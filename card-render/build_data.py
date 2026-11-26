@@ -452,7 +452,24 @@ def _skill_sig(sk: dict) -> tuple:
     return (sk.get("rank", ""), sk.get("cd", ""), chain)
 
 
-def parse_bond(text: str, sid: str) -> dict:
+def _clean_ce_effect(text: str, name: str = "", klass: str = "") -> str:
+    """礼装效果文本清洗：wiki 模板残留的 [servantName 704000](狂战士) 换成「摩根(Berserker)」。"""
+    text = (text or "").strip()
+    lead = False
+    m = re.match(r"\[servantName\s+\d+\]\(([^)]*)\)", text)
+    if m:
+        lead = True
+        label = name
+        if klass:
+            label = f"{name}({klass.capitalize()})"
+        text = label + text[m.end():]
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)     # 其它 markdown 链接去掉
+    if lead and not text.startswith("只有"):
+        text = "只有" + text
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def parse_bond(text: str, sid: str, name: str = "", klass: str = "") -> dict:
     m = re.search(r"\*\*羁绊礼装\*\*:\s*\[\[礼装/(\d+)\]\]", text)
     if not m:
         return {}
@@ -471,8 +488,22 @@ def parse_bond(text: str, sid: str) -> dict:
             img = (rd.get("extraAssets", {}).get("charaGraph", {}).get("equip") or {}).get(ce_id, "")
         except Exception:
             img = ""
+    # 羁绊礼装的效果文本（卡片上要显示，替代原来的「Lv.10 / 类型星级COST」废话）
+    effect = ""
+    for header in ("未破效果", "满破效果"):
+        sec = _section(ct, header)
+        m_eff = re.search(r"\*\*效果\*\*[：:]\s*(.+)", sec)
+        if m_eff:
+            effect = re.sub(r"\[最大解放\]", "", m_eff.group(1)).strip()
+            break
+    if not effect:
+        body = _section(ct, "技能效果")
+        m_eff = re.search(r"\*\*效果\*\*[：:]\s*(.+)", body)
+        if m_eff:
+            effect = re.sub(r"\[最大解放\]", "", m_eff.group(1)).strip()
     return {"name": head, "type": meta.get("类型", ""), "rarity": meta.get("星级", ""),
-            "cost": meta.get("COST", ""), "img_url": img}
+            "cost": meta.get("COST", ""), "img_url": img, "ce_id": ce_id,
+            "effect": _clean_ce_effect(effect, name, klass)}
 
 
 def _subsection(text: str, header: str) -> str:
@@ -698,7 +729,7 @@ def parse_servant(sid: str) -> dict:
         "forms": forms or None,
         "artist": (artist.group(1) if artist else "") or _raw_profile(sid, region).get("illustrator", ""),
         "cv": (cv.group(1) if cv else "") or _raw_profile(sid, region).get("cv", ""),
-        "bond": parse_bond(text, sid),
+        "bond": parse_bond(text, sid, name, klass),
         "art_url": art_url,
         "class_icon_url": class_icon_url,
         "art_pos": "50% 5%",
