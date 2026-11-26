@@ -13,16 +13,25 @@ REVERSE = WIKI / "entities/bond-ce/从者适配反查.md"
 INDEX = WIKI / "entities/bond-ce/index.md"
 
 # 条件原文 → (卡片金色词, 需要的特性)。金色词优先用 wiki 特性原词。
-COND_RULES = {
-    "〔秩序〕且〔善〕": ("秩序善", ["秩序", "善"]),
-    "〔拥有灵衣之人〕": ("持有灵衣之人", ["持有灵衣之人"]),
-    "〔秩序〕且〔女性〕": ("秩序女", ["秩序", "女性"]),
-    "〔兽科从者〕": ("兽科从者", ["兽科从者"]),
-    "〔活在当下的人类〕": ("活在当下的人类", ["活在当下的人类"]),
-    "〔中立〕": ("中立", ["中立"]),
+# 条件里的叫法 → 从者特性/阵营里的实际词
+TERM_ALIAS = {
+    "拥有灵衣之人": "持有灵衣之人",
+    "星属性": "星", "天属性": "天", "地属性": "地", "人属性": "人", "兽属性": "兽",
+    "七骑士职阶": "七骑士职阶",     # 由职阶推导出来的伪特性
+    "兽科从者": "兽科从者", "活在当下的人类": "活在当下的人类",
 }
-# 或关系条件单独处理：任一命中即可
-COND_ANY = {"〔恶〕或〔星属性〕": ["恶", "星"]}
+SEVEN_KNIGHTS = {"saber", "archer", "lancer", "rider", "caster", "assassin", "berserker"}
+_STAGE = re.compile(r"〔仅[^〕]*〕")     # 〔仅第4阶段〕这类修饰不参与判断
+_TERM = re.compile(r"〔([^〕]+)〕")
+
+
+def _cond_terms(cond: str) -> list[str]:
+    return _TERM.findall(_STAGE.sub("", cond or ""))
+
+
+def _short_label(cond: str) -> str:
+    """条件短标：拆成单个词用「・」连，别再出现「秩序女」这种拼接词。"""
+    return "・".join(_cond_terms(cond)) or cond
 
 
 def _ce_names() -> dict[str, str]:
@@ -59,36 +68,40 @@ def lookup(collection_no: int) -> list[dict]:
                 "no": m.group(1),
                 "name": names.get(m.group(1), ""),
                 "cond": cond,
-                "short": COND_RULES.get(cond, (cond, []))[0],
+                "short": _short_label(cond),
                 "bonus": b.group(1) if b else "",
             })
         return out
     return []
 
 
-def fit(collection_no: int, traits: list[str]) -> tuple[list[str], set[str]]:
+def fit(collection_no: int, traits: list[str], klass: str = "") -> tuple[list[str], set[str]]:
     """按该从者实际特性，算出能吃到加成的金色词 + 已被金色词消费的特性。
 
-    只有从者真的具备条件特性时才输出金色词（反查表已按适配过滤，这里再兜一层）。
+    条件按〔词〕逐个匹配：命中的词各自高亮；未在特性行出现的词（如「女性」）只算条件、不上色。
     """
     have = set(traits)
+    if (klass or "").lower() in SEVEN_KNIGHTS:
+        have.add("七骑士职阶")
     gold, consumed = [], set()
     for ce in lookup(collection_no):
-        cond = ce["cond"]
-        words: list[str] = []
-        need: list[str] = []
-        if cond in COND_RULES:
-            word, need = COND_RULES[cond]
-            if all(t in have for t in need):
-                words = [word]
-        elif cond in COND_ANY:
-            hit = [t for t in COND_ANY[cond] if t in have]
-            if hit:
-                words, need = hit, hit
+        cond = ce.get("cond", "")
+        terms = _cond_terms(cond)
+        if not terms:
+            continue
+        norm = [TERM_ALIAS.get(t, t) for t in terms]
+        hit = [t for t in norm if t in have]
+        if "或" in cond:
+            ok, words = bool(hit), hit
+        else:
+            ok = len(hit) == len(norm)
+            words = norm if ok else []
+        if not ok:
+            continue
         for w in words:
-            if w not in gold:
+            if w in traits and w not in gold:
                 gold.append(w)
-        consumed.update(need)
+        consumed.update(w for w in words if w in have)
     return gold, consumed
 
 
