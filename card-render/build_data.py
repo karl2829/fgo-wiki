@@ -404,20 +404,46 @@ def _parse_np_block(body: str, sid: str, region: str = "CN") -> dict:
             "effects": kept}
 
 
-def load_jp(sid: str) -> dict:
-    """读日服 MD，取真日文名（从者 / 技能 / 宝具）。"""
-    md = _wiki(f"entities/servants/JP/{sid}.md")
-    if not md.exists():
+def _jp_raw(sid: str) -> dict:
+    fp = _wiki(f"raw/servants/JP/{sid}.json")
+    if not fp.exists():
         return {}
-    t = md.read_text(encoding="utf-8")
-    base = _kv(_table_rows(_section(t, "基础信息")))
+    try:
+        return json.loads(fp.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def load_jp(sid: str) -> dict:
+    """读日服 MD / raw，取真日文名（从者 / 技能 / 宝具）。
+
+    有些从者的日文名与中文名同形（伊吹童子就是汉字），MD 里没有假名可判，
+    这时退到日服 raw 的 ruby（「イブキドウジ」）当副标题，避免名字下面空着。
+    """
+    md = _wiki(f"entities/servants/JP/{sid}.md")
+    raw = _jp_raw(sid)
     name_jp = ""
-    for cand in (base.get("名称", ""), base.get("原始名称（日文）", "")):
-        if has_kana(cand):                       # 名称被人工改成中文时退回原始名称
-            name_jp = cand
-            break
-    jp_np = parse_np(t, sid, region="JP")
-    return {"name_jp": name_jp, "skills": parse_skills(t, keep_all=True), "np": jp_np}
+    t = ""
+    if md.exists():
+        t = md.read_text(encoding="utf-8")
+        base = _kv(_table_rows(_section(t, "基础信息")))
+        for cand in (base.get("名称", ""), base.get("原始名称（日文）", "")):
+            if has_kana(cand):                   # 名称被人工改成中文时退回原始名称
+                name_jp = cand
+                break
+    if not name_jp:
+        for cand in (raw.get("originalName", ""), raw.get("name", "")):
+            if cand and has_kana(cand):
+                name_jp = cand
+                break
+    if not name_jp:
+        ruby = (raw.get("ruby") or "").strip()
+        if has_kana(ruby) and ruby != raw.get("name"):
+            name_jp = ruby
+    jp_np = parse_np(t, sid, region="JP") if t else {"name": "", "name_jp": "", "sub": "", "rank": "", "note": "", "chips": [], "effects": []}
+    return {"name_jp": name_jp, "skills": parse_skills(t, keep_all=True) if t else [],
+            "np": jp_np}
+
 
 
 def _skill_sig(sk: dict) -> tuple:
