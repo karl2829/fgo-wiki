@@ -10,6 +10,17 @@ from fgo_api_types.nice import (
     NiceFuncType, NiceBuffType,
 )
 
+ACQUISITION_JSON = Path(__file__).resolve().parent / "raw" / "acquisition" / "servants.json"
+
+
+def _acquisition_map():
+    try:
+        import json as _json
+        return _json.loads(ACQUISITION_JSON.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
 WIKI = os.path.expanduser("~/fgo-wiki")
 
 # ── Footer toggle ──
@@ -69,6 +80,16 @@ CARD_ICONS = {
     "Beast": "",
 }
 CDN_BASE = "https://cdn.jsdelivr.net/gh/karl2829/fgo-images@main"
+ACQ_BUCKET = {
+    "期间限定": "限定", "剧情限定": "剧情限定",
+    "圣晶石常驻": "常驻", "圣晶石常驻<br>友情点召唤": "常驻", "友情点召唤": "常驻",
+    "通关报酬<br>圣晶石常驻<br>友情点召唤": "常驻", "通关报酬<br>友情点召唤": "常驻",
+    "初始获得": "常驻", "通关报酬<br>剧情限定": "剧情限定",
+    "活动赠送": "活动从者", "友情点召唤<br>活动通关奖励": "活动从者",
+    "事前登录赠送<br>活动赠送<br>友情点召唤": "活动从者",
+    "通关报酬": "其它", "无法获得": "无法获得",
+}
+
 CLASS_NAMES = {
     1: "Saber", 2: "Archer", 3: "Lancer", 4: "Rider",
     5: "Caster", 6: "Assassin", 7: "Berserker",
@@ -2213,25 +2234,9 @@ def generate(data):
         alignment = f"{p}·{pe}" if p and pe else f"{p}{pe}"
 
     gender = GENDER_MAP.get(data.get("gender", ""), data.get("gender", ""))
-    svt_type = data.get("type", "")
-    svt_flag = data.get("flag", "")
-    acquisition = TYPE_LABELS.get(svt_type, svt_type)
-    if svt_flag == "limited":
-        acquisition = "限定"
-    elif svt_flag == "storyLimited":
-        acquisition = "剧情限定"
-    # 卡池特殊覆盖: 个别从者 type/flag 不可靠(如 U-奥尔加玛丽 type=normal 但实际限定)
-    # key = collectionNo
-    POOL_OVERRIDE = {
-        314: "限定",   # 光之高扬斯卡娅(Atlas type/flag 均为 normal/空，实际期间限定)
-        444: "限定",   # U-奥尔加玛丽
-        2: "剧情限定",  # 阿尔托莉雅(Saber)
-        70: "限定",     # 斯卡哈(Lancer)
-        12: "限定",     # 吉尔伽美什
-        51: "限定",     # 坂田金时(Berserker)
-        20: "常驻",     # 库丘林(Proto)
-    }
-    acquisition = POOL_OVERRIDE.get(cno, acquisition)
+    # 获取途径改由 Mooncell 快照提供（raw/acquisition/servants.json），
+    # Atlas 的 type/flag 不可靠且需要人工覆盖，这里不再推导。
+    acquisition = ""
 
     # Traits
     trait_names = []
@@ -2355,7 +2360,7 @@ def generate(data):
         ("职阶", f"![]({class_icon}) {class_name}"),
         ("星级", stars), ("编队消耗", cost),
         ("属性", alignment), ("阵营", attr),
-        ("性别", gender), ("卡池", acquisition),
+        ("性别", gender),
         ("指令卡", card_icons_str),
         ("特性", "、".join(trait_names) if trait_names else "-"),
     ]:
@@ -2693,7 +2698,13 @@ def generate(data):
     val = ", ".join(f"[[礼装/{v}]]" for v in valentine) if valentine else "待补充"
     h(f"- **羁绊礼装**: {ce}")
     h(f"- **情人节礼物**: {val}")
-    h(f"- **卡池**: [[卡池/{name}]]")
+    acq = _acquisition_map().get(str(cno), {})
+    method = (acq.get("method") or "").replace("<br>", " / ").strip()
+    acq_bucket = ACQ_BUCKET.get(method, "其它") if method else ""
+    if acq_bucket:
+        h(f"- **获取途径**: [[获取途径/从者获取途径#{acq_bucket}]]（{method}）")
+    else:
+        h("- **获取途径**: 待补充")
     h()
 
     if not DISABLE_FOOTER:
