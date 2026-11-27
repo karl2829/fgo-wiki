@@ -6,6 +6,18 @@ from datetime import datetime
 import urllib.request
 import urllib.error
 
+ACQUISITION_CE = Path(__file__).resolve().parent / "raw" / "acquisition" / "ces.json"
+
+
+def _ce_acquisition(cno: str) -> str:
+    try:
+        import json as _json
+        data = _json.loads(ACQUISITION_CE.read_text(encoding="utf-8"))
+        return (data.get(str(cno), {}).get("type") or "").strip()
+    except Exception:
+        return ""
+
+
 WIKI = os.path.expanduser("~/fgo-wiki")
 
 RARITY_STARS = {1: "★", 2: "★★", 3: "★★★", 4: "★★★★", 5: "★★★★★"}
@@ -181,6 +193,13 @@ def generate(data: dict) -> str:
                     lines.append(f"![]({url})")
             else:
                 lines.append(f"![]({val})")
+        lines.append("")
+
+    ce_way = _ce_acquisition(str(cno))
+    if ce_way:
+        lines.append("## 获取途径")
+        lines.append("")
+        lines.append(f"- [[获取途径/礼装获取途径#{ce_way}]]（{ce_way}）")
         lines.append("")
 
     lines.append("---")

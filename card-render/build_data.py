@@ -621,6 +621,29 @@ def parse_forms(text: str) -> list[dict]:
     return forms
 
 
+def _acq_path() -> Path:
+    """获取途径快照的位置（兼容 dsh / mila 两种运行身份）。"""
+    cands = [
+        Path(os.environ.get("FGO_WIKI", "")) / "raw" / "acquisition" / "servants.json",
+        WIKI / "raw" / "acquisition" / "servants.json",
+        Path("/home/mila/fgo-wiki/raw/acquisition/servants.json"),
+        Path("/home/dsh/fgo-wiki/raw/acquisition/servants.json"),
+    ]
+    for p in cands:
+        if p.is_file():
+            return p
+    return cands[1]
+
+
+def _acq_method(cno) -> str:
+    """获取途径：Mooncell 快照的 method 字段（期间限定/剧情限定/圣晶石常驻/活动赠送…）。"""
+    try:
+        d = json.loads(_acq_path().read_text(encoding="utf-8"))
+        return (d.get(str(cno), {}).get("method") or "").replace("<br>", " / ").strip()
+    except Exception:
+        return ""
+
+
 def parse_servant(sid: str) -> dict:
     md_path = _wiki(f"entities/servants/CN/{sid}.md")
     text = md_path.read_text(encoding="utf-8")
@@ -716,7 +739,7 @@ def parse_servant(sid: str) -> dict:
         "gender": base.get("性别", ""),
         "alignment": base.get("属性", ""),
         "camp": base.get("阵营", ""),
-        "limited": base.get("卡池", ""),
+        "limited": _acq_method(coll) or base.get("卡池", ""),
         "traits": traits,
         "cards": cards,
         "atk": int(atk.replace(",", "")) if atk.replace(",", "").isdigit() else atk,
