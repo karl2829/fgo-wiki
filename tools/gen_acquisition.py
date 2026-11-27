@@ -96,7 +96,7 @@ def write_servant_index(rows: dict) -> dict[str, int]:
     ]
     for b in SERVANT_ORDER:
         if groups.get(b):
-            lines.append(f"| [[#^{b}]] | {len(groups[b])} |")
+            lines.append(f"| [[#{b}]] | {len(groups[b])} |")
     lines.append("")
     for b in SERVANT_ORDER:
         items = sorted(groups.get(b, []), key=lambda x: int(x[0]))
@@ -126,7 +126,7 @@ def write_ce_index(rows: dict) -> dict[str, int]:
     ]
     for t in CE_ORDER:
         if groups.get(t):
-            lines.append(f"| [[#^{t}]] | {len(groups[t])} |")
+            lines.append(f"| [[#{t}]] | {len(groups[t])} |")
     lines.append("")
     for t in CE_ORDER:
         items = sorted(groups.get(t, []), key=lambda x: int(x[0]))
