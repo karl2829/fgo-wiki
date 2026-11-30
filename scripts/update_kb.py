@@ -121,6 +121,9 @@ def main():
     if added:
         json.dump(am, open(am_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"  新增别名 {len(added)}: {added if added else '无'}")
+    # 同名从者（不同职阶 / 泳装）的默认别名按编号归位：
+    # 不这么做的话，「蓝呆」这种会被挂到后加的〔Ruler〕上（No.265 而不是 No.2）
+    run(f"{PY} scripts/normalize_aliases.py")
     print("  ⚠ JP 从者中文名需人工补（Mooncell 英灵图鉴），补完改 raw.name + 重生成 + 再加 alias")
 
     print("\n== 7. 特性统计联动 ==")
