@@ -18,7 +18,7 @@
 | 属性 | `attribute` | earth/human/sky/star/beast → 地/人/天/星/兽 |
 | 性别 | `gender` | female/male/unknown/none → 女性/男性/不明/无 |
 | 阵营 | `alignment.policy` + `alignment.personality` | 秩序·善 等 |
-| 获取方式 | `type` + `flag` | 常驻/限定/剧情限定/活动赠送... |
+| 获取方式 | `raw/acquisition/servants.json`（Mooncell 快照，key=图鉴编号） | 常驻/限定/剧情限定/活动赠送；**不再用 Atlas 的 type/flag** |
 | 画师 | `illustrator` / `profile.illustrator` | |
 | 声优 | `cv` / `profile.cv` | |
 | 特性标签 | `traits[]` | 过滤黑名单，映射中文 |
@@ -161,4 +161,6 @@ get_scale_div(func_type) -> int  # 0/10/100
 - `get_skill_modules()` 检测双模组：同 num 存在多个不同 priority 版本，且所有 num 版本数完全一致（如 num1/2/3 各有 priority=1 和 priority=2 两套）→ 多模组。否则走原 `get_current_skills`（强化前后）逻辑。强化前后（仅某单一 num 有旧版本）不算多模组。
 - 技能渲染循环按模组分组输出 `### 技能模组 N`。
 - 特殊职阶专名映射：className 非标准职阶（如 `unBeastOlgaMarie`）→ 用 `CLASS_NAMES[class_id]` 标准名（Beast）。
-- 卡池字段覆盖 `POOL_OVERRIDE`（key=collectionNo）：type/flag 不可靠的从者硬编码卡池类型。已收录：444=限定、2=剧情限定、70=限定、12=限定、51=限定、20=常驻。**新增确认的限定/活动从者需同步加入此表**，否则 regenerate 会按 type 错误覆盖。
+- **获取途径改为 Mooncell 快照**（`raw/acquisition/servants.json`，key=图鉴编号）：
+  Atlas 的 `type`/`flag` 不可靠，人工维护的 `POOL_OVERRIDE` 表容易漏，两者都已废弃。
+  更新获取途径只需刷新快照，不再改代码。
