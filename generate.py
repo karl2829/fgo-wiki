@@ -2234,9 +2234,8 @@ def generate(data):
         alignment = f"{p}·{pe}" if p and pe else f"{p}{pe}"
 
     gender = GENDER_MAP.get(data.get("gender", ""), data.get("gender", ""))
-    # 获取途径改由 Mooncell 快照提供（raw/acquisition/servants.json），
-    # Atlas 的 type/flag 不可靠且需要人工覆盖，这里不再推导。
-    acquisition = ""
+    # 获取途径由 Mooncell 快照在渲染阶段提供（见 _acquisition_map），
+    # Atlas 的 type/flag 不可靠，此处不再推导。
 
     # Traits
     trait_names = []
