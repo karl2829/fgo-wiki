@@ -4,6 +4,7 @@
 import json, os, sys, re
 from collections import defaultdict
 from datetime import datetime
+from pathlib import Path
 
 from fgo_api_types.nice import (
     NiceServant, NiceFunction, NiceBuff, Vals,
@@ -21,7 +22,7 @@ def _acquisition_map():
         return {}
 
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 
 # ── Footer toggle ──
 DISABLE_FOOTER = False  # False = 显示版权页脚
