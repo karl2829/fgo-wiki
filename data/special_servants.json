@@ -179,6 +179,21 @@
    "note": "两套宝具（num=1/98）",
    "status": "已支持",
    "entities_md": "entities/servants/CN/2301100.md"
+  },
+  {
+   "collectionNo": 457,
+   "internalId": "306200",
+   "name": "伊丽莎白·巴托里",
+   "region": "CN",
+   "features": {
+    "skill_modules": false,
+    "np_modules": true,
+    "np_nums": [],
+    "form_variant_skills": 0
+   },
+   "note": "2026-12-04：同 num=1 两套不同名宝具（不完整·鲜血行星 B- / 成为完整的血之行星 EX，condQuestId 均为 0），按形态宝具处理；generate.py 已支持同 num 多名的模组判定，MD 按等级从低到高排序",
+   "status": "已支持",
+   "entities_md": "entities/servants/CN/306200.md"
   }
  ]
 }

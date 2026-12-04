@@ -591,6 +591,23 @@ def dedup_identical_nps(nps):
     return uniq
 
 
+_RANK_BASE = {"E": 1, "D": 2, "C": 3, "B": 4, "A": 5, "EX": 6}
+
+
+def _rank_weight(rank) -> float:
+    s = str(rank or "").strip().upper()
+    if not s:
+        return 0.0
+    base = _RANK_BASE.get(s.rstrip("+-"))
+    if base is None:
+        return 0.0
+    if s.endswith("+"):
+        return base + 0.2
+    if s.endswith("-"):
+        return base - 0.2
+    return float(base)
+
+
 def get_np_modules(nps):
     """Detect multi-module NP servants (双宝具模组: 多套宝具, num 不同).
 
@@ -609,7 +626,21 @@ def get_np_modules(nps):
     if not nps:
         return False, []
     if len({n.get("num", 1) for n in nps}) == 1:
-        # 同 num 的多个版本是「强化前/后」，即使内容相同也保留，交给调用方标注
+        # 同 num 的多个版本一般是「强化前/后」，交给调用方标注。
+        # 但如果名字不同、且都不是强化关卡解锁（condQuestId=0），那是形态切换型宝具
+        # （梅柳齐娜 对人/对界、托勒密 月/书库、伊丽莎白 不完整/完整），按模组处理。
+        if (len({str(n.get("name") or "") for n in nps}) > 1
+                and all(not n.get("condQuestId") for n in nps)):
+            keep, seen = [], set()
+            for n in sorted(nps, key=lambda x: x.get("priority", 0)):
+                nm = str(n.get("name") or "")
+                if nm in seen:
+                    continue                     # 同名多副本（伊丽莎白 102/104）只留第一条
+                seen.add(nm)
+                keep.append(n)
+            keep.sort(key=lambda n: (_rank_weight(n.get("rank")), n.get("priority", 0)))
+            if len(keep) > 1:
+                return True, keep
         return False, []
     # 不同 num 也可能是同一宝具的重复副本（埃列什基伽勒 num=1/98 名字、卡色、
     # functions 全同）→ 内容完全一致只留一份；去重后只剩一个 num 就按单宝具处理
