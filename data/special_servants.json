@@ -8,7 +8,7 @@
   "features.form_variant_skills": "含【X再临形象时】双文本的技能数量（技能内部双形态）",
   "status": "已支持 / 待修复 / 手动维护"
  },
- "_updated": "2026-10-24",
+ "_updated": "2026-12-04",
  "servants": [
   {
    "collectionNo": 1,
@@ -72,12 +72,12 @@
    "name": "梅柳齐娜",
    "region": "CN",
    "features": {
-    "skill_modules": true,
+    "skill_modules": false,
     "np_modules": false,
     "np_nums": [],
     "form_variant_skills": 0
    },
-   "note": "三技能同 num 两套完整效果，按【第1、第2阶段形象时】/【第3阶段形象时】切换；condQuestId 均为 0。宝具 num 唯一，仅强化记录",
+   "note": "2026-12-04 核对：CN/JP API 均只有技能3 有两个 priority 副本且名字相同、condQuestId=0（形态切换的同一技能），技能1/2 各一份 → 不是技能模组，改标 false。宝具为两套不同名的 num=1 版本",
    "status": "已支持",
    "entities_md": "entities/servants/CN/304800.md"
   },
@@ -105,12 +105,12 @@
    "name": "托勒密",
    "region": "CN",
    "features": {
-    "skill_modules": true,
+    "skill_modules": false,
     "np_modules": false,
     "np_nums": [],
     "form_variant_skills": 0
    },
-   "note": "三技能同 num 两套完整效果，按阶段形象切换（含换装宝具）；condQuestId 均为 0。宝具 num 唯一，仅强化记录",
+   "note": "2026-12-04 核对：CN/JP API 均只有技能3 有两个 priority 副本且名字相同、condQuestId=0（形态切换的同一技能），技能1/2 各一份 → 不是技能模组，改标 false。宝具为两套不同名的 num=1 版本",
    "status": "已支持",
    "entities_md": "entities/servants/CN/205000.md"
   },
@@ -121,14 +121,11 @@
    "region": "CN",
    "features": {
     "skill_modules": false,
-    "np_modules": true,
-    "np_nums": [
-     1,
-     98
-    ],
+    "np_modules": false,
+    "np_nums": [],
     "form_variant_skills": 0
    },
-   "note": "两套宝具（num=1/98）",
+   "note": "2026-12-04 核对：num=1(prio101) 与 num=98(prio0) 名字/卡色/functions 完全相同，是同一宝具的重复记录 → 去重后按单宝具处理；generate.py 的 get_np_modules 已加判重",
    "status": "已支持",
    "entities_md": "entities/servants/CN/3300200.md"
   },
