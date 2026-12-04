@@ -572,6 +572,25 @@ def get_skill_modules(skills):
     return False, []
 
 
+def dedup_identical_nps(nps):
+    """去掉内容完全相同的宝具副本（名字/等级/卡色/functions 全同，只有 num/priority 不同）。
+
+    埃列什基伽勒的 num=1 与 num=98 是同一宝具的两条记录；不去重会渲染出两个
+    一模一样的「宝具模组」。卫宫/太空伊什塔尔等多宝具从者的 functions 各不相同，
+    不会被误删。
+    """
+    uniq, seen = [], set()
+    for n in sorted(nps or [], key=lambda x: (x.get("num", 0), x.get("priority", 0))):
+        sig = json.dumps({k: n.get(k) for k in
+                          ("name", "rank", "type", "card", "functions")},
+                         ensure_ascii=False, sort_keys=True)
+        if sig in seen:
+            continue
+        seen.add(sig)
+        uniq.append(n)
+    return uniq
+
+
 def get_np_modules(nps):
     """Detect multi-module NP servants (双宝具模组: 多套宝具, num 不同).
 
@@ -588,6 +607,14 @@ def get_np_modules(nps):
     # 过滤 ??? 占位宝具版本（与正式版本成对、效果重复）；全占位时兜底保留
     nps = [n for n in nps if n.get("name") != "？？？"]
     if not nps:
+        return False, []
+    if len({n.get("num", 1) for n in nps}) == 1:
+        # 同 num 的多个版本是「强化前/后」，即使内容相同也保留，交给调用方标注
+        return False, []
+    # 不同 num 也可能是同一宝具的重复副本（埃列什基伽勒 num=1/98 名字、卡色、
+    # functions 全同）→ 内容完全一致只留一份；去重后只剩一个 num 就按单宝具处理
+    nps = dedup_identical_nps(nps)
+    if len({n.get("num", 1) for n in nps}) == 1:
         return False, []
     nums = {np.get("num", 1) for np in nps}
     if len(nums) > 1:
@@ -2529,6 +2556,9 @@ def generate(data):
         filtered_nps = [n for n in nps if n.get("name") != "？？？"]
         if not filtered_nps:
             filtered_nps = nps
+        # 只在「不同 num」时去重：那是同一宝具的重复副本；同 num 的强化前/后要保留
+        if len({n.get("num", 1) for n in filtered_nps}) > 1:
+            filtered_nps = dedup_identical_nps(filtered_nps)
         sorted_nps = sorted(filtered_nps, key=lambda x: x.get("priority", 0))
         for ni, np in enumerate(sorted_nps):
             is_current = (ni == len(sorted_nps) - 1)
