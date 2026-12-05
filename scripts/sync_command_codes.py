@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """FGO 指令纹章批量导入 v2 — 直接枚举 #1~200"""
 
+import os
 import json, os, sys, time, math
 from datetime import datetime
 import urllib.request
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_FILE = f"{WIKI}/raw/command-codes/all.json"
 ENT_DIR = f"{WIKI}/entities/command-codes"
 INDEX_FILE = f"{ENT_DIR}/index.md"

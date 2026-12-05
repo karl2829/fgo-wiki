@@ -6,7 +6,7 @@
 """
 import json, os, sys, glob, importlib.util
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_DIR = os.path.join(WIKI, "raw/servants/CN")
 ENTITY_DIR = os.path.join(WIKI, "entities/servants/CN")
 DATA_DIR = os.path.join(WIKI, "data")

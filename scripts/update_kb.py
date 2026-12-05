@@ -8,9 +8,10 @@
 必须用装了 fgo_api_types 的 Python 跑：
     ~/.hermes/hermes-agent/.venv/bin/python3
 """
+import os
 import json, os, sys, subprocess, urllib.request, importlib.util, glob
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 PY = sys.executable
 RAW = os.path.join(WIKI, "raw", "servants")
 API = "https://api.atlasacademy.io/export/{srv}/basic_servant.json"

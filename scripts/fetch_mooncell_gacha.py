@@ -11,11 +11,12 @@ Usage:
   3. 跳过已有 ID 的卡池，只新增不存在的
   4. 更新 last_sync_at
 """
+import os
 import json, os, re, sys, glob
 from datetime import datetime, timezone
 from urllib.parse import quote, unquote
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_DIR = os.path.join(WIKI, "raw/gacha")
 ENT_DIR = os.path.join(WIKI, "entities/gacha")
 DATA_DIR = os.path.join(WIKI, "data")

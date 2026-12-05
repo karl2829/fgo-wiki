@@ -6,11 +6,12 @@
   entities/mechanics/campaign_timeline.md
 支持增量（state 记录 synced_ids + last_sync_at）。
 """
+import os
 import json, os, sys
 from datetime import datetime, timezone, timedelta
 import urllib.request
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 OUT_FILE = f"{WIKI}/entities/mechanics/campaign_timeline.md"
 INDEX_FILE = f"{WIKI}/entities/mechanics/index.md"
 STATE_FILE = f"{WIKI}/data/campaign_sync_state.json"

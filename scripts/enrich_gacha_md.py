@@ -9,7 +9,7 @@ import os
 import re
 from urllib.parse import unquote
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_GACHA = os.path.join(WIKI, "raw/gacha/gacha_raw.json")
 CACHE = "/home/mila/.hermes/cache/web/fgo.wiki-8375a12bfb.md"
 

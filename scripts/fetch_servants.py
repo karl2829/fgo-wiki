@@ -3,7 +3,7 @@
 import json, os, time, glob, urllib.request, sys
 from datetime import datetime, timezone
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_DIR = os.path.join(WIKI, "raw/servants/CN")
 STATE_PATH = os.path.join(WIKI, "data", "servant_sync_state.json")
 os.makedirs(RAW_DIR, exist_ok=True)

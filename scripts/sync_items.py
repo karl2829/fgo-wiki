@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """FGO 道具同步脚本 v1 — 全量拉取 + 增量更新"""
 
+import os
 import json, os, sys, re
 from datetime import datetime
 import urllib.request
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_FILE = f"{WIKI}/raw/items/all.json"
 ACTIVE_FILE = f"{WIKI}/entities/items/active_items.json"
 STATE_FILE = f"{WIKI}/data/item_sync_state.json"

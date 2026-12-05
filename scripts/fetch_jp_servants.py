@@ -22,7 +22,7 @@ import time
 import urllib.error
 import urllib.request
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_DIR = os.path.join(WIKI, "raw/servants/JP")
 BASIC_URL = "https://api.atlasacademy.io/export/JP/basic_servant.json"
 NICE_URL = "https://api.atlasacademy.io/nice/JP/servant/{sid}?lore=true"

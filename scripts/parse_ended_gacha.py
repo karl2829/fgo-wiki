@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Parse Mooncell ended gacha pages and generate MD files."""
+import os
 import json, os, re, glob
 from datetime import datetime, timezone
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 ENT_DIR = os.path.join(WIKI, "entities/gacha")
 RAW_DIR = os.path.join(WIKI, "raw/gacha")
 DATA_DIR = os.path.join(WIKI, "data")

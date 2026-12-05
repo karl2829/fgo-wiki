@@ -14,7 +14,7 @@
 import json, os, subprocess, sys, time
 from datetime import datetime, timezone
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 SCRIPTS = os.path.join(WIKI, "scripts")
 
 # 各类型: (脚本名, 需要预下载的 /tmp 依赖文件, 说明)

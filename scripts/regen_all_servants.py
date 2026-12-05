@@ -1,7 +1,8 @@
 """全量重生成 CN 从者 MD（跳过手工维护名单），备份旧文件并统计变更。"""
+import os
 import json, os, sys, glob, importlib.util, shutil
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW = os.path.join(WIKI, "raw/servants/CN")
 ENT = os.path.join(WIKI, "entities/servants/CN")
 BACKUP = "/tmp/md_backup_2"
