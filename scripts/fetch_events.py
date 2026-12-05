@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Batch fetch & generate FGO event markdown files."""
+import os
 import json, os, sys, glob, re
 from datetime import datetime, timezone
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 THRESHOLD_EVENT = 80549       # 因陀罗的大试炼
 THRESHOLD_TIME = 1784008799   # 2026-07-14 05:59:59 UTC
 REQUEST_DELAY = 0.5

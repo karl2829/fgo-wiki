@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Fetch JP-only servants not in CN, 0.5s interval, resumable."""
+import os
 import json, urllib.request, time, os, glob
 
-home = os.path.expanduser("~/fgo-wiki")
+home = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 raw_dir = os.path.join(home, "raw/servants/JP")
 os.makedirs(raw_dir, exist_ok=True)
 

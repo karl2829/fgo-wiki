@@ -23,7 +23,7 @@ import sys
 import glob
 import datetime
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 ENT_DIR = os.path.join(WIKI, "entities/gacha")
 RAW_GACHA = os.path.join(WIKI, "raw/gacha/gacha_raw.json")
 TODAY = datetime.date.today().isoformat()

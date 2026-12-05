@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Batch fetch all FGO servant data from Atlas Academy API (incremental)."""
+import os
 import json, os, sys, time, glob, re
 from datetime import datetime, timezone
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_DIR = os.path.join(WIKI, "raw/servants")
 STATE_PATH = os.path.join(WIKI, "data", "servant_sync_state.json")
 INCREMENTAL = "--incremental" in sys.argv
