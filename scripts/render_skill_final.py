@@ -44,7 +44,7 @@ VAL_BG = "#F5F3F0"
 SHADOW_COLOR = "#000000"
 
 # 知识库路径
-KB_DIR = os.path.expanduser("~/fgo-wiki")
+KB_DIR = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 DATA_DIR = os.path.join(KB_DIR, "data")
 ENT_DIR = os.path.join(KB_DIR, "entities")
 SVT_DIR = os.path.join(ENT_DIR, "servants", "CN")

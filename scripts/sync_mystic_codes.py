@@ -5,7 +5,7 @@ import json, os, time
 from datetime import datetime
 import urllib.request
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_FILE = f"{WIKI}/raw/mystic-codes/all.json"
 ENT_DIR = f"{WIKI}/entities/mystic-codes"
 INDEX_FILE = f"{ENT_DIR}/index.md"

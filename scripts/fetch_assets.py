@@ -39,7 +39,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-WIKI = Path(os.path.expanduser("~/fgo-wiki"))
+WIKI = Path(os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki")))
 A = WIKI / "assets"
 UA = "fgo-wiki-updater"
 INTERVAL = 0.5

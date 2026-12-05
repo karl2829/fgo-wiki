@@ -5,7 +5,7 @@ import json, os, sys, glob, re
 from datetime import datetime, timezone
 import urllib.request, time
 
-WIKI = os.path.expanduser("~/fgo-wiki")
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_BASE = os.path.join(WIKI, "raw/craft-essences")
 ENT_BASE = os.path.join(WIKI, "entities/craft-essences")
 STATE_FILE = os.path.join(WIKI, "data/ce_sync_state.json")
@@ -226,9 +226,20 @@ if __name__ == "__main__":
         lore_file = "/tmp/cn_nice_equip.json"
         if os.path.exists(lore_file):
             file_age = (time.time() - os.path.getmtime(lore_file)) / 86400
-            if file_age < 30:  # 30天内无需检查
-                print(f"    本地数据较新 ({file_age:.0f} 天), 跳过")
-                sys.exit(0)
+            if file_age < 30:  # 30天内无需检查 —— 但要先确认导出里没有本地缺的新礼装
+                try:
+                    _fresh = json.load(open(lore_file))
+                except Exception:
+                    _fresh = []
+                _have = {int(os.path.basename(p)[:-5])
+                         for p in glob.glob(os.path.join(RAW_BASE, "CN", "*.json"))
+                         if os.path.basename(p)[:-5].isdigit()}
+                _new = [c for c in _fresh if int(c.get("id") or 0)
+                        and c.get("rarity", 0) >= 3 and int(c["id"]) not in _have]
+                if not _new:
+                    print(f"    本地数据较新 ({file_age:.0f} 天) 且无新礼装, 跳过")
+                    sys.exit(0)
+                print(f"    发现 {len(_new)} 张新礼装, 继续")
     
     cn_idx, jp_idx = [], []
     
