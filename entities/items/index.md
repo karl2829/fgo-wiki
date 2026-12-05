@@ -1,6 +1,6 @@
 # 道具索引
 
-> 更新时间：2026-08-16 | 共 994 个活跃道具
+> 更新时间：2026-12-05 | 共 995 个活跃道具
 
 | ID | 名称 | 类型 | 稀有度 | 图标 |
 |----|------|------|--------|------|
@@ -912,6 +912,7 @@
 | 94152803 | [[94152803|ぐんぐん肥料]] | eventItem | gold | ![icon](https://static.atlasacademy.io/CN/Items/94152803.png) |
 | 94152804 | [[94152804|はなさかポイント]] | eventPoint | silver | ![icon](https://static.atlasacademy.io/CN/Items/94152804.png) |
 | 94152805 | [[94152805|花園のコサージュ]] | eventItem | gold | ![icon](https://static.atlasacademy.io/CN/Items/94152805.png) |
+| 94162101 | [[94162101|全世界1亿下载突破纪念兑换券]] | eventItem | gold | ![icon](https://static.atlasacademy.io/CN/Items/94162101.png) |
 | 100010001 | [[100010001|从者币]] | svtCoin | silver | ![icon](https://static.atlasacademy.io/CN/Items/100010001.png) |
 | 100020001 | [[100020001|从者币]] | svtCoin | silver | ![icon](https://static.atlasacademy.io/CN/Items/100020001.png) |
 | 100030001 | [[100030001|从者币]] | svtCoin | silver | ![icon](https://static.atlasacademy.io/CN/Items/100030001.png) |
