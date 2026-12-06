@@ -1,0 +1,31 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-06T11:18:02+08:00",
+ "artifacts": {
+  "ascension.json": {
+   "count": 67,
+   "counts": {
+    "servants": 67,
+    "rows": 206
+   },
+   "generated_at": "2026-12-06T11:17:59+08:00",
+   "sha256": "4f25529a6293e700"
+  },
+  "servant_cno.json": {
+   "count": 487,
+   "counts": {
+    "servants": 487
+   },
+   "generated_at": "2026-12-06T11:18:02+08:00",
+   "sha256": "c463de31c078f8c6"
+  },
+  "ce_names.json": {
+   "count": 2525,
+   "counts": {
+    "ces": 2525
+   },
+   "generated_at": "2026-12-06T11:18:02+08:00",
+   "sha256": "c2600f0a897e9cd3"
+  }
+ }
+}
