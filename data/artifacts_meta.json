@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T11:33:52+08:00",
+ "generated_at": "2026-12-06T12:02:55+08:00",
  "artifacts": {
   "ascension.json": {
    "count": 67,
@@ -78,6 +78,23 @@
     "svts": 848
    },
    "generated_at": "2026-12-06T11:33:52+08:00"
+  },
+  "strengthenings.json": {
+   "count": 49,
+   "counts": {
+    "servants": 49,
+    "scanned": 459,
+    "rows": 49
+   },
+   "generated_at": "2026-12-06T12:02:55+08:00"
+  },
+  "servant_cards_jp.json": {
+   "count": 487,
+   "counts": {
+    "servants": 487,
+    "failed": 0
+   },
+   "generated_at": "2026-12-06T12:02:52+08:00"
   }
  }
 }
