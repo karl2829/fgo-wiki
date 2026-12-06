@@ -644,8 +644,9 @@ def _acq_method(cno) -> str:
         return ""
 
 
-def parse_servant(sid: str) -> dict:
-    md_path = _wiki(f"entities/servants/CN/{sid}.md")
+def parse_servant(sid: str, region: str = "CN") -> dict:
+    """解析某个从者的卡片模型。region=CN/JP：读对应区服的 MD（技能/宝具文本语言不同）。"""
+    md_path = _wiki(f"entities/servants/{region}/{sid}.md")
     text = md_path.read_text(encoding="utf-8")
 
     name = text.splitlines()[0].lstrip("# ").strip()
@@ -717,7 +718,7 @@ def parse_servant(sid: str) -> dict:
                     break
         sk["name_jp"] = (jp_by_id.get(key) or jp_map.get(_skill_sig(sk)) or "")
 
-    np_cn = parse_np(text, sid, region="CN")
+    np_cn = parse_np(text, sid, region=region)
     np_jp = jp.get("np") or {}
     np_cn["name_jp"] = np_jp.get("name", "")
     ruby = np_jp.get("sub", "")                 # JP raw 的 ruby（读音/英文名）

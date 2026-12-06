@@ -27,6 +27,8 @@ STEPS = [
     ("atlas_exports", "fetch_atlas_exports.py", [], "Atlas 导出（war/shop/gacha/basic_equip）"),
     ("data_artifacts", "gen_machine_data.py", [], "机器契约数据（下游用）"),
     ("bond_svt", "gen_bond_bonus_data.py", [], "羁绊加成达标名单（Mooncell 校订）"),
+    ("cards_jp", "gen_cards_jp.py", [], "日服从者卡模型（区域切换用）"),
+    ("strengthenings", "gen_strengthenings.py", [], "待强化清单"),
     ("events", "fetch_events.py",
      ["/tmp/cn_basic_event.json", "/tmp/jp_basic_event.json"], "活动(CN+JP)"),
     ("items", "sync_items.py", [], "道具"),
