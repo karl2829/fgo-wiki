@@ -24,6 +24,7 @@ STEPS = [
     ("servants_map", "rebuild_servants_id.py", [], "从者ID映射重建"),
     ("craft_essences", "generate_ce.py",
      ["/tmp/cn_nice_equip.json", "/tmp/jp_nice_equip.json"], "礼装(CN+JP)"),
+    ("atlas_exports", "fetch_atlas_exports.py", [], "Atlas 导出（war/shop/gacha/basic_equip）"),
     ("data_artifacts", "gen_machine_data.py", [], "机器契约数据（下游用）"),
     ("events", "fetch_events.py",
      ["/tmp/cn_basic_event.json", "/tmp/jp_basic_event.json"], "活动(CN+JP)"),
