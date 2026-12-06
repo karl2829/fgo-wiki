@@ -28,6 +28,8 @@ import glob
 import json
 import os
 import sys
+import time
+import urllib.request
 
 WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW = os.path.join(WIKI, "raw", "servants")
@@ -36,6 +38,9 @@ ARTIFACT = os.path.join(DATA_DIR, "strengthenings.json")
 META = os.path.join(DATA_DIR, "artifacts_meta.json")
 SCHEMA_VERSION = 1
 SHRINK_GUARD = 0.90
+QUEST_API = "https://api.atlasacademy.io/nice/JP/quest/{qid}"
+QUEST_CACHE = os.path.join(WIKI, "raw", "atlas", "quests_JP")
+UA = "fgo-wiki-updater"
 
 
 def _now() -> str:
@@ -82,6 +87,40 @@ def _brief(e: dict) -> dict:
     }
 
 
+def _quest_info(qid: int) -> dict:
+    """强化本信息（日服）：名称/开放时间。raw 缓存，quest 数据不会变。"""
+    if not qid:
+        return {}
+    os.makedirs(QUEST_CACHE, exist_ok=True)
+    path = os.path.join(QUEST_CACHE, f"{qid}.json")
+    data = None
+    if os.path.exists(path):
+        try:
+            with open(path, encoding="utf-8") as f:
+                data = json.load(f)
+        except Exception:
+            data = None
+    if data is None:
+        try:
+            req = urllib.request.Request(QUEST_API.format(qid=qid), headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                raw = r.read()
+            data = json.loads(raw)
+            with open(path, "wb") as f:
+                f.write(raw)
+        except Exception:
+            return {}
+        time.sleep(0.25)
+    name = str(data.get("name") or "")
+    # 日文「強化クエスト」→ 中文「强化关卡」，从者名保留
+    name_cn = name.replace("強化クエスト", "强化关卡").replace("クエスト", "关卡")
+    ts = int(data.get("openedAt") or 0)
+    opened = ""
+    if ts:
+        opened = datetime.datetime.fromtimestamp(ts, datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d")
+    return {"quest_name": name_cn, "quest_name_jp": name, "opened_at": ts, "opened_date": opened}
+
+
 def diff_one(cn: dict, jp: dict) -> list[dict]:
     """返回这个从者「日服已强化、国服没有」的条目。"""
     out: list[dict] = []
@@ -94,14 +133,16 @@ def diff_one(cn: dict, jp: dict) -> list[dict]:
             j_max = int(j_versions[-1].get("priority") or 0)
             if j_max > c_max:
                 before, after = c_versions[-1], j_versions[-1]
+                qid = int(after.get("condQuestId") or 0)
                 out.append({
                     "kind": kind,
                     "num": num,
                     "name_cn": before.get("name") or "",
                     "name_jp": after.get("name") or "",
-                    "quest_id": int(after.get("condQuestId") or 0),
+                    "quest_id": qid,
                     "before": _brief(before),
                     "after": _brief(after),
+                    **_quest_info(qid),
                 })
     return out
 

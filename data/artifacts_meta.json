@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T15:42:48+08:00",
+ "generated_at": "2026-12-06T16:09:02+08:00",
  "artifacts": {
   "ascension.json": {
    "count": 67,
@@ -86,7 +86,7 @@
     "scanned": 459,
     "rows": 49
    },
-   "generated_at": "2026-12-06T15:42:34+08:00"
+   "generated_at": "2026-12-06T16:09:02+08:00"
   },
   "servant_cards_jp.json": {
    "count": 487,
