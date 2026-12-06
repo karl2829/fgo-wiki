@@ -178,6 +178,27 @@ def generate_ce(data):
     
     return "\n".join(lines)
 
+def write_raw_all(region, data_list):
+    """把导出里的礼装**全部**落 raw（含 1~2★），MD 仍只生成 3★ 以上。
+
+    raw 是下游（FGOUID）的机器数据来源，不能因为「展示只写 3★」就把低星礼装
+    的名字丢了（ce_names 需要全量）。
+    """
+    raw_dir = os.path.join(RAW_BASE, region)
+    os.makedirs(raw_dir, exist_ok=True)
+    added = 0
+    for ce in data_list:
+        ce_id = ce.get("id")
+        if not ce_id:
+            continue
+        p = os.path.join(raw_dir, f"{ce_id}.json")
+        if not os.path.exists(p):
+            with open(p, "w", encoding="utf-8") as f:
+                json.dump(ce, f, ensure_ascii=False, indent=2)
+            added += 1
+    return added
+
+
 def process_region(region, data_list):
     raw_dir = os.path.join(RAW_BASE, region)
     ent_dir = os.path.join(ENT_BASE, region)
@@ -212,6 +233,18 @@ if __name__ == "__main__":
     cn_path = "/tmp/cn_nice_equip.json"
     jp_path = "/tmp/jp_nice_equip.json"
     
+    # 先把导出里的礼装全部落 raw（含低星），保证机器数据完整；
+    # 再按原逻辑决定是否生成 MD
+    cn_data, jp_data = [], []
+    if os.path.exists(cn_path):
+        cn_data = json.load(open(cn_path))
+        _added = write_raw_all("CN", cn_data)
+        if _added:
+            print(f"  补 raw: CN +{_added}")
+    if os.path.exists(jp_path):
+        jp_data = json.load(open(jp_path))
+        # JP raw 只存「国服没有」的礼装（沿用原约定）：jp_only 的 raw 由 process_region 写
+
     # 增量更新: 读取状态 + 检查本地文件时效
     state = {}
     if os.path.exists(STATE_FILE):
@@ -243,14 +276,12 @@ if __name__ == "__main__":
     
     cn_idx, jp_idx = [], []
     
-    if os.path.exists(cn_path):
-        cn_data = json.load(open(cn_path))
+    if cn_data:
         cn_filtered = [ce for ce in cn_data if ce.get("rarity", 0) >= 3]
         print(f"CN: {len(cn_filtered)} 张")
         cn_idx = process_region("CN", cn_filtered)
     
-    if os.path.exists(jp_path):
-        jp_data = json.load(open(jp_path))
+    if jp_data:
         jp_all = [ce for ce in jp_data if ce.get("rarity", 0) >= 3]
         cn_ids = {ce[0] for ce in cn_idx} if cn_idx else set()
         jp_only = [ce for ce in jp_all if ce.get("id") not in cn_ids]
