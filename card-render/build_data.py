@@ -186,6 +186,44 @@ def parse_skills(text: str, keep_all: bool = False) -> list[dict]:
 
 
 
+def _current_skills_from_raw(sid: str, region: str, text: str,
+                             parsed: list[dict]) -> list[dict]:
+    """日服 MD 会把「强化前/强化后」的技能都列出来，卡片只该显示当前版本。
+
+    以 raw 里每个技能 num 的最高 priority 版本为准（名字通常带阶级后缀），
+    从 MD 全量块里挑出对应名字并去重；匹配不上时退回普通解析结果。
+    """
+    raw = _wiki(f"raw/servants/{region}/{sid}.json")
+    if not raw.exists():
+        return parsed
+    try:
+        rd = json.loads(raw.read_text(encoding="utf-8"))
+    except Exception:
+        return parsed
+    best: dict[int, tuple[int, str]] = {}
+    for sk in rd.get("skills") or []:
+        num = int(sk.get("num") or 0)
+        pri = int(sk.get("priority") or 0)
+        name = str(sk.get("name") or "").strip()
+        if name and (num not in best or pri > best[num][0]):
+            best[num] = (pri, name)
+    want = {v[1] for v in best.values() if v[1]}
+    if not want:
+        return parsed
+
+    all_blocks = parse_skills(text, keep_all=True)
+    out, seen = [], set()
+    for sk in all_blocks:
+        full = f"{sk['name']} {sk['rank']}".strip()
+        if (sk["name"] in want or full in want) and full not in seen:
+            out.append(sk)
+            seen.add(full)
+    if not out:                       # 名字格式差异过大时退回
+        return parsed
+    # 把匹配到的当前版本排回「技能 num」顺序更符合直觉；MD 顺序一般已是如此
+    return out
+
+
 def _parse_slot_skills(body: str) -> list[dict]:
     """手维护格式（玛修这种多形态从者）：`| 槽位 | 技能 | 阶级 | 充能 |` 概览表
     + `**技能1 · 名称**` 分块。同名槽位若带「（强化后）」则取强化后那版。
@@ -694,8 +732,8 @@ def parse_servant(sid: str, region: str = "CN") -> dict:
 
     # 技能 id 跨服一致，优先用它配日文名；id 缺失（如日服已强化换代）再退签名匹配
     cn_ids, jp_by_id = {}, {}
-    for region, bucket in (("CN", "cn"), ("JP", "jp")):
-        fp = _wiki(f"raw/servants/{region}/{sid}.json")
+    for rg, bucket in (("CN", "cn"), ("JP", "jp")):
+        fp = _wiki(f"raw/servants/{rg}/{sid}.json")
         if not fp.exists():
             continue
         try:
@@ -709,6 +747,8 @@ def parse_servant(sid: str, region: str = "CN") -> dict:
             jp_by_id = {x.get("id"): x.get("name", "") for x in (rj.get("skills") or [])}
 
     cn_skills = parse_skills(text)
+    if region != "CN":
+        cn_skills = _current_skills_from_raw(sid, region, text, cn_skills)
     for sk in cn_skills:
         key = cn_ids.get(sk["name"]) if isinstance(cn_ids, dict) else None
         if not key:                             # 名称不完全一致（如带等级后缀差异）再按前缀找
