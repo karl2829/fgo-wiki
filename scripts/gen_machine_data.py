@@ -292,6 +292,35 @@ def gen_shops() -> dict | None:
     }
 
 
+# ── 产物：礼装区服/名称（校验羁绊礼装国服/日服用）──────────
+def gen_ce_regions() -> dict:
+    items: dict[str, dict] = {}
+    for region, key in (("CN", "name_cn"), ("JP", "name_jp")):
+        for fp in sorted(glob.glob(os.path.join(RAW_CE, region, "*.json"))):
+            try:
+                d = _load_json(fp)
+            except Exception:
+                continue
+            cid = d.get("id")
+            if not cid:
+                continue
+            name = str(d.get("name") or "")
+            if not name:
+                continue
+            items.setdefault(str(cid), {})[key] = name
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": _now(),
+        "source": ["raw/craft-essences/CN", "raw/craft-essences/JP"],
+        "desc": "礼装 id → 国服/日服名称（有 CN 名 = 国服已实装）",
+        "count": len(items),
+        "counts": {"ces": len(items),
+                   "cn": sum(1 for v in items.values() if v.get("name_cn")),
+                   "jp": sum(1 for v in items.values() if v.get("name_jp"))},
+        "items": items,
+    }
+
+
 # ── 校验 ─────────────────────────────────────────────────────
 def validate(name: str, payload: dict, prev: dict, force: bool) -> list[str]:
     errs: list[str] = []
@@ -355,6 +384,7 @@ def main() -> int:
         "gacha_ids.json": gen_gacha_ids,
         "quests.json": gen_quests,
         "shops.json": gen_shops,
+        "ce_regions.json": gen_ce_regions,
     }
     meta = load_meta()
     artifacts = meta.get("artifacts") or {}

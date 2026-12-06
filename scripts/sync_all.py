@@ -26,6 +26,7 @@ STEPS = [
      ["/tmp/cn_nice_equip.json", "/tmp/jp_nice_equip.json"], "礼装(CN+JP)"),
     ("atlas_exports", "fetch_atlas_exports.py", [], "Atlas 导出（war/shop/gacha/basic_equip）"),
     ("data_artifacts", "gen_machine_data.py", [], "机器契约数据（下游用）"),
+    ("bond_svt", "gen_bond_bonus_data.py", [], "羁绊加成达标名单（Mooncell 校订）"),
     ("events", "fetch_events.py",
      ["/tmp/cn_basic_event.json", "/tmp/jp_basic_event.json"], "活动(CN+JP)"),
     ("items", "sync_items.py", [], "道具"),
