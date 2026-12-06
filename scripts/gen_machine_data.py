@@ -27,6 +27,7 @@ import sys
 WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_SERVANTS = os.path.join(WIKI, "raw", "servants")
 RAW_CE = os.path.join(WIKI, "raw", "craft-essences")
+RAW_ATLAS = os.path.join(WIKI, "raw", "atlas")
 DATA_DIR = os.path.join(WIKI, "data")
 META = os.path.join(DATA_DIR, "artifacts_meta.json")
 SCHEMA_VERSION = 1
@@ -173,6 +174,124 @@ def gen_ce_names() -> dict:
     }
 
 
+# ── 产物：羁绊礼装 ↔ 从者 ───────────────────────────────────
+def gen_bond_ce() -> dict | None:
+    path = os.path.join(RAW_ATLAS, "basic_equip.json")
+    if not os.path.exists(path):
+        return None
+    data = _load_json(path)
+    items: dict[str, dict] = {}
+    for it in data or []:
+        owner = it.get("bondEquipOwner")
+        ce_id = str(it.get("id") or "")
+        if owner and ce_id.startswith("93"):
+            items[ce_id] = {"svt_id": str(owner), "name": it.get("name") or ""}
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": _now(),
+        "source": ["raw/atlas/basic_equip.json"],
+        "desc": "羁绊礼装 id → 归属从者（bondEquipOwner）",
+        "count": len(items),
+        "counts": {"ces": len(items)},
+        "items": items,
+    }
+
+
+# ── 产物：游戏 gachaId → 卡池 ───────────────────────────────
+def gen_gacha_ids() -> dict | None:
+    path = os.path.join(RAW_ATLAS, "nice_gacha.json")
+    if not os.path.exists(path):
+        return None
+    items: dict[str, dict] = {}
+    for g in _load_json(path) or []:
+        try:
+            gid = int(g.get("id") or 0)
+        except (TypeError, ValueError):
+            continue
+        name = str(g.get("name") or "").strip()
+        if not gid or not name:
+            continue
+        items[str(gid)] = {
+            "name": name,
+            "type": g.get("type") or "",
+            "opened_at": int(g.get("openedAt") or 0),
+            "closed_at": int(g.get("closedAt") or 0),
+            "featured": [int(x) for x in (g.get("featuredSvtIds") or [])],
+        }
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": _now(),
+        "source": ["raw/atlas/nice_gacha.json"],
+        "desc": "游戏 gachaId → 名称/类型/时间/UP 名单（CN）",
+        "count": len(items),
+        "counts": {"gachas": len(items),
+                   "with_featured": sum(1 for v in items.values() if v["featured"])},
+        "items": items,
+    }
+
+
+# ── 产物：关卡名 ─────────────────────────────────────────────
+def gen_quests() -> dict | None:
+    path = os.path.join(RAW_ATLAS, "nice_war.json")
+    if not os.path.exists(path):
+        return None
+    wars = _load_json(path) or []
+    rows: dict[int, dict] = {}
+
+    def walk(quests, war_name, war_id):
+        for q in quests or []:
+            qid = q.get("id")
+            if not qid:
+                continue
+            rows[int(qid)] = {
+                "name": str(q.get("name") or ""),
+                "type": str(q.get("type") or ""),
+                "war": str(war_name or ""),
+                "war_id": int(war_id or 0),
+            }
+
+    for w in wars:
+        name, wid = w.get("longName") or w.get("name") or "", w.get("id") or 0
+        walk(w.get("quests"), name, wid)
+        for spot in w.get("spots") or []:
+            walk(spot.get("quests"), name, wid)
+    items = {str(k): v for k, v in rows.items()}
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": _now(),
+        "source": ["raw/atlas/nice_war.json"],
+        "desc": "关卡 id → 名称/类型/所属 war",
+        "count": len(items),
+        "counts": {"quests": len(items), "wars": len(wars)},
+        "items": items,
+    }
+
+
+# ── 产物：商店名 ─────────────────────────────────────────────
+def gen_shops() -> dict | None:
+    path = os.path.join(RAW_ATLAS, "nice_shop.json")
+    if not os.path.exists(path):
+        return None
+    items: dict[str, dict] = {}
+    for x in _load_json(path) or []:
+        try:
+            sid = int(x.get("id") or 0)
+        except (TypeError, ValueError):
+            continue
+        if sid:
+            items[str(sid)] = {"name": str(x.get("name") or ""),
+                              "pay_type": str(x.get("payType") or "")}
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": _now(),
+        "source": ["raw/atlas/nice_shop.json"],
+        "desc": "商店 id → 名称/支付类型",
+        "count": len(items),
+        "counts": {"shops": len(items)},
+        "items": items,
+    }
+
+
 # ── 校验 ─────────────────────────────────────────────────────
 def validate(name: str, payload: dict, prev: dict, force: bool) -> list[str]:
     errs: list[str] = []
@@ -232,6 +351,10 @@ def main() -> int:
         "ascension.json": gen_ascension,
         "servant_cno.json": gen_servant_cno,
         "ce_names.json": gen_ce_names,
+        "bond_ce.json": gen_bond_ce,
+        "gacha_ids.json": gen_gacha_ids,
+        "quests.json": gen_quests,
+        "shops.json": gen_shops,
     }
     meta = load_meta()
     artifacts = meta.get("artifacts") or {}
@@ -247,6 +370,9 @@ def main() -> int:
             payload = _load_json(path)
         else:
             payload = fn()
+            if payload is None:
+                print(f"! {name}: 缺 raw/atlas 导出，跳过（保留旧产物；先跑 fetch_atlas_exports.py）")
+                continue
         errs = validate(name, payload, artifacts.get(name) or {}, force)
         info = payload.get("counts") or {}
         print(f"{'✓' if not errs else '✗'} {name}: count={payload.get('count')} {info}")
