@@ -1,0 +1,1386 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-06T11:17:59+08:00",
+ "source": [
+  "raw/servants/CN",
+  "raw/servants/JP"
+ ],
+ "desc": "按灵基的阵营/属性/特性（Atlas ascensionAdd.individuality）",
+ "count": 67,
+ "counts": {
+  "servants": 67,
+  "rows": 206
+ },
+ "items": {
+  "1000700": [
+   {
+    "asc": 0,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、拥有灵衣之人"
+   },
+   {
+    "asc": 1,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、拥有灵衣之人"
+   },
+   {
+    "asc": 2,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、拥有灵衣之人"
+   },
+   {
+    "asc": 3,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、拥有灵衣之人"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、拥有灵衣之人"
+   }
+  ],
+  "1001300": [
+   {
+    "asc": 3,
+    "alignment": "中立·中庸",
+    "attribute": "地",
+    "traits": "中立、中庸、地、女性"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·中庸",
+    "attribute": "地",
+    "traits": "中立、中庸、地、女性"
+   }
+  ],
+  "1001600": [
+   {
+    "asc": 0,
+    "alignment": "混沌·恶",
+    "attribute": "星",
+    "traits": "混沌、恶、星、女性、神性、龙、兽科从者"
+   },
+   {
+    "asc": 1,
+    "alignment": "混沌·恶",
+    "attribute": "星",
+    "traits": "混沌、恶、星、女性、神性、龙、兽科从者"
+   },
+   {
+    "asc": 2,
+    "alignment": "混沌·恶",
+    "attribute": "星",
+    "traits": "混沌、恶、星、女性、神性、龙、兽科从者"
+   }
+  ],
+  "1001700": [
+   {
+    "asc": 0,
+    "alignment": "秩序·善",
+    "attribute": "",
+    "traits": "秩序、善、女性、神性、活在当下的人类"
+   },
+   {
+    "asc": 1,
+    "alignment": "秩序·善",
+    "attribute": "",
+    "traits": "秩序、善、女性、神性、活在当下的人类"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·善",
+    "attribute": "",
+    "traits": "秩序、善、女性、神性、活在当下的人类"
+   },
+   {
+    "asc": 3,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、不明、神性"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、不明、神性"
+   }
+  ],
+  "1001800": [
+   {
+    "asc": 0,
+    "alignment": "秩序·善",
+    "attribute": "地",
+    "traits": "秩序、善、地、女性、拥有灵衣之人"
+   },
+   {
+    "asc": 1,
+    "alignment": "秩序·善",
+    "attribute": "地",
+    "traits": "秩序、善、地、女性、拥有灵衣之人"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·善",
+    "attribute": "地",
+    "traits": "秩序、善、地、女性、拥有灵衣之人"
+   },
+   {
+    "asc": 3,
+    "alignment": "秩序·善",
+    "attribute": "地",
+    "traits": "秩序、善、地、女性、拥有灵衣之人"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·善",
+    "attribute": "地",
+    "traits": "秩序、善、地、女性、拥有灵衣之人"
+   }
+  ],
+  "105000": [
+   {
+    "asc": 0,
+    "alignment": "混沌·善",
+    "attribute": "地",
+    "traits": "混沌、善、地、女性、兽科从者、七骑士职阶、剑士"
+   }
+  ],
+  "105100": [
+   {
+    "asc": 0,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、不明、七骑士职阶、剑士"
+   },
+   {
+    "asc": 1,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、不明、七骑士职阶、剑士"
+   },
+   {
+    "asc": 2,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、不明、七骑士职阶、剑士"
+   }
+  ],
+  "1100600": [
+   {
+    "asc": 3,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、男性、复仇者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、男性、复仇者"
+   }
+  ],
+  "1100900": [
+   {
+    "asc": 3,
+    "alignment": "秩序·恶",
+    "attribute": "星",
+    "traits": "秩序、恶、星、女性、神性、拥有灵衣之人、复仇者"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·恶",
+    "attribute": "星",
+    "traits": "秩序、恶、星、女性、神性、拥有灵衣之人、复仇者"
+   }
+  ],
+  "1101100": [
+   {
+    "asc": 0,
+    "alignment": "中立·恶",
+    "attribute": "天",
+    "traits": "中立、恶、天、女性、神性、复仇者"
+   },
+   {
+    "asc": 3,
+    "alignment": "中立·恶",
+    "attribute": "天",
+    "traits": "中立、恶、天、女性、神性、复仇者"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·恶",
+    "attribute": "天",
+    "traits": "中立、恶、天、女性、神性、复仇者"
+   }
+  ],
+  "1101600": [
+   {
+    "asc": 3,
+    "alignment": "混沌·善",
+    "attribute": "",
+    "traits": "混沌、善、女性、活在当下的人类、拥有灵衣之人、复仇者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·善",
+    "attribute": "",
+    "traits": "混沌、善、女性、活在当下的人类、拥有灵衣之人、复仇者"
+   }
+  ],
+  "1101700": [
+   {
+    "asc": 3,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、男性、复仇者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、男性、复仇者"
+   }
+  ],
+  "1101800": [
+   {
+    "asc": 3,
+    "alignment": "秩序·恶",
+    "attribute": "天",
+    "traits": "秩序、恶、天、女性、神性、复仇者"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·恶",
+    "attribute": "天",
+    "traits": "秩序、恶、天、女性、神性、复仇者"
+   }
+  ],
+  "202500": [
+   {
+    "asc": 3,
+    "alignment": "混沌·中庸",
+    "attribute": "",
+    "traits": "混沌、中庸、女性、七骑士职阶、弓兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·中庸",
+    "attribute": "",
+    "traits": "混沌、中庸、女性、七骑士职阶、弓兵"
+   }
+  ],
+  "204300": [
+   {
+    "asc": 0,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、女性、拥有灵衣之人、七骑士职阶、弓兵"
+   }
+  ],
+  "204800": [
+   {
+    "asc": 3,
+    "alignment": "秩序·中庸",
+    "attribute": "天",
+    "traits": "秩序、中庸、天、女性、神性、活在当下的人类、七骑士职阶、弓兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·中庸",
+    "attribute": "天",
+    "traits": "秩序、中庸、天、女性、神性、活在当下的人类、七骑士职阶、弓兵"
+   }
+  ],
+  "205300": [
+   {
+    "asc": 0,
+    "alignment": "秩序·善",
+    "attribute": "",
+    "traits": "秩序、善、男性、神性、王、拥有灵衣之人、七骑士职阶、弓兵"
+   },
+   {
+    "asc": 1,
+    "alignment": "秩序·善",
+    "attribute": "",
+    "traits": "秩序、善、男性、神性、王、拥有灵衣之人、七骑士职阶、弓兵"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·善",
+    "attribute": "",
+    "traits": "秩序、善、男性、神性、王、拥有灵衣之人、七骑士职阶、弓兵"
+   },
+   {
+    "asc": 3,
+    "alignment": "秩序·善",
+    "attribute": "",
+    "traits": "秩序、善、男性、神性、王、拥有灵衣之人、七骑士职阶、弓兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·善",
+    "attribute": "",
+    "traits": "秩序、善、男性、神性、王、拥有灵衣之人、七骑士职阶、弓兵"
+   }
+  ],
+  "205400": [
+   {
+    "asc": 3,
+    "alignment": "混沌·夏",
+    "attribute": "星",
+    "traits": "混沌、夏、星、女性、神性、龙、兽科从者、七骑士职阶、弓兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·夏",
+    "attribute": "星",
+    "traits": "混沌、夏、星、女性、神性、龙、兽科从者、七骑士职阶、弓兵"
+   }
+  ],
+  "2300400": [
+   {
+    "asc": 0,
+    "alignment": "秩序·恶",
+    "attribute": "地",
+    "traits": "秩序、恶、地、女性"
+   },
+   {
+    "asc": 1,
+    "alignment": "秩序·恶",
+    "attribute": "地",
+    "traits": "秩序、恶、地、女性"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·恶",
+    "attribute": "地",
+    "traits": "秩序、恶、地、女性"
+   },
+   {
+    "asc": 3,
+    "alignment": "秩序·恶",
+    "attribute": "地",
+    "traits": "秩序、恶、地、女性、兽科从者"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·恶",
+    "attribute": "地",
+    "traits": "秩序、恶、地、女性、兽科从者"
+   }
+  ],
+  "2300500": [
+   {
+    "asc": 0,
+    "alignment": "混沌·善",
+    "attribute": "星",
+    "traits": "混沌、善、星、女性"
+   },
+   {
+    "asc": 1,
+    "alignment": "中立·善",
+    "attribute": "星",
+    "traits": "中立、善、星、女性"
+   },
+   {
+    "asc": 2,
+    "alignment": "中立·善",
+    "attribute": "星",
+    "traits": "中立、善、星、女性"
+   },
+   {
+    "asc": 3,
+    "alignment": "混沌·善",
+    "attribute": "星",
+    "traits": "混沌、善、星、女性"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·善",
+    "attribute": "星",
+    "traits": "混沌、善、星、女性"
+   }
+  ],
+  "2300600": [
+   {
+    "asc": 1,
+    "alignment": "混沌·善",
+    "attribute": "星",
+    "traits": "混沌、善、星、女性、神性"
+   },
+   {
+    "asc": 2,
+    "alignment": "混沌·善",
+    "attribute": "星",
+    "traits": "混沌、善、星、女性、神性"
+   },
+   {
+    "asc": 3,
+    "alignment": "混沌·善",
+    "attribute": "星",
+    "traits": "混沌、善、星、女性、神性"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·善",
+    "attribute": "星",
+    "traits": "混沌、善、星、女性、神性"
+   }
+  ],
+  "2301000": [
+   {
+    "asc": 3,
+    "alignment": "秩序·善",
+    "attribute": "地",
+    "traits": "秩序、善、地、女性、神性"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·善",
+    "attribute": "地",
+    "traits": "秩序、善、地、女性、神性"
+   }
+  ],
+  "2301100": [
+   {
+    "asc": 0,
+    "alignment": "混沌·善",
+    "attribute": "",
+    "traits": "混沌、善、女性、活在当下的人类、拥有灵衣之人"
+   },
+   {
+    "asc": 1,
+    "alignment": "混沌·善",
+    "attribute": "",
+    "traits": "混沌、善、女性、活在当下的人类、拥有灵衣之人"
+   },
+   {
+    "asc": 2,
+    "alignment": "混沌·善",
+    "attribute": "",
+    "traits": "混沌、善、女性、活在当下的人类、拥有灵衣之人"
+   },
+   {
+    "asc": 3,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、拥有灵衣之人"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、拥有灵衣之人"
+   }
+  ],
+  "2500100": [
+   {
+    "asc": 3,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、女性、神性、降临者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、女性、神性、降临者"
+   }
+  ],
+  "2500200": [
+   {
+    "asc": 3,
+    "alignment": "混沌·中庸",
+    "attribute": "",
+    "traits": "混沌、中庸、女性、神性、降临者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·中庸",
+    "attribute": "",
+    "traits": "混沌、中庸、女性、神性、降临者"
+   }
+  ],
+  "2500400": [
+   {
+    "asc": 3,
+    "alignment": "混沌·善",
+    "attribute": "",
+    "traits": "混沌、善、女性、神性、降临者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·善",
+    "attribute": "",
+    "traits": "混沌、善、女性、神性、降临者"
+   }
+  ],
+  "2500600": [
+   {
+    "asc": 3,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、女性、神性、降临者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、女性、神性、降临者"
+   }
+  ],
+  "2500700": [
+   {
+    "asc": 0,
+    "alignment": "秩序·恶",
+    "attribute": "地",
+    "traits": "秩序、恶、地、女性、神性、降临者"
+   }
+  ],
+  "2501000": [
+   {
+    "asc": 3,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、神性、降临者"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、神性、降临者"
+   }
+  ],
+  "2501300": [
+   {
+    "asc": 3,
+    "alignment": "混沌·善",
+    "attribute": "天",
+    "traits": "混沌、善、天、不明、拥有灵衣之人、降临者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·善",
+    "attribute": "天",
+    "traits": "混沌、善、天、不明、拥有灵衣之人、降临者"
+   }
+  ],
+  "2800600": [
+   {
+    "asc": 0,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、女性、伪装者"
+   },
+   {
+    "asc": 1,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、女性、伪装者"
+   },
+   {
+    "asc": 2,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、女性、伪装者"
+   },
+   {
+    "asc": 3,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、女性、伪装者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·恶",
+    "attribute": "地",
+    "traits": "混沌、恶、地、女性、伪装者"
+   }
+  ],
+  "2800900": [
+   {
+    "asc": 1,
+    "alignment": "秩序·善",
+    "attribute": "星",
+    "traits": "秩序、善、星、女性、伪装者"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·善",
+    "attribute": "星",
+    "traits": "秩序、善、星、女性、伪装者"
+   }
+  ],
+  "2801100": [
+   {
+    "asc": 0,
+    "alignment": "混沌·恶",
+    "attribute": "天",
+    "traits": "混沌、恶、天、女性、神性、龙、兽科从者、拥有灵衣之人、伪装者"
+   },
+   {
+    "asc": 3,
+    "alignment": "混沌·恶",
+    "attribute": "天",
+    "traits": "混沌、恶、天、女性、神性、龙、兽科从者、拥有灵衣之人、伪装者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·恶",
+    "attribute": "天",
+    "traits": "混沌、恶、天、女性、神性、龙、兽科从者、拥有灵衣之人、伪装者"
+   }
+  ],
+  "304200": [
+   {
+    "asc": 3,
+    "alignment": "混沌·中庸",
+    "attribute": "天",
+    "traits": "混沌、中庸、天、不明、神性、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·中庸",
+    "attribute": "天",
+    "traits": "混沌、中庸、天、不明、神性、七骑士职阶、枪兵"
+   }
+  ],
+  "304800": [
+   {
+    "asc": 0,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、龙、兽科从者、拥有灵衣之人、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 3,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、龙、兽科从者、拥有灵衣之人、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、龙、兽科从者、拥有灵衣之人、七骑士职阶、枪兵"
+   }
+  ],
+  "305900": [
+   {
+    "asc": 0,
+    "alignment": "中立·中庸",
+    "attribute": "天",
+    "traits": "中立、中庸、天、不明、神性、王、七骑士职阶、枪兵"
+   }
+  ],
+  "306000": [
+   {
+    "asc": 0,
+    "alignment": "秩序·善",
+    "attribute": "",
+    "traits": "秩序、善、女性、活在当下的人类、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 1,
+    "alignment": "秩序·善",
+    "attribute": "",
+    "traits": "秩序、善、女性、活在当下的人类、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·善",
+    "attribute": "",
+    "traits": "秩序、善、女性、活在当下的人类、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 3,
+    "alignment": "秩序·恶",
+    "attribute": "",
+    "traits": "秩序、恶、女性、活在当下的人类、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·恶",
+    "attribute": "",
+    "traits": "秩序、恶、女性、活在当下的人类、七骑士职阶、枪兵"
+   }
+  ],
+  "306200": [
+   {
+    "asc": 3,
+    "alignment": "混沌·恶",
+    "attribute": "星",
+    "traits": "混沌、恶、星、女性、龙、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·恶",
+    "attribute": "星",
+    "traits": "混沌、恶、星、女性、龙、七骑士职阶、枪兵"
+   }
+  ],
+  "3300100": [
+   {
+    "asc": 0,
+    "alignment": "混沌·恶",
+    "attribute": "兽",
+    "traits": "混沌、恶、兽、女性、龙、王"
+   },
+   {
+    "asc": 1,
+    "alignment": "混沌·恶",
+    "attribute": "兽",
+    "traits": "混沌、恶、兽、女性、龙、王"
+   },
+   {
+    "asc": 2,
+    "alignment": "混沌·恶",
+    "attribute": "兽",
+    "traits": "混沌、恶、兽、女性、龙、王"
+   }
+  ],
+  "3300200": [
+   {
+    "asc": 0,
+    "alignment": "混沌·善",
+    "attribute": "兽",
+    "traits": "混沌、善、兽、女性、神性、王"
+   },
+   {
+    "asc": 1,
+    "alignment": "混沌·善",
+    "attribute": "兽",
+    "traits": "混沌、善、兽、女性、神性、王"
+   },
+   {
+    "asc": 2,
+    "alignment": "混沌·善",
+    "attribute": "兽",
+    "traits": "混沌、善、兽、女性、神性、王"
+   },
+   {
+    "asc": 3,
+    "alignment": "混沌·善",
+    "attribute": "兽",
+    "traits": "混沌、善、兽、女性、神性、王"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·善",
+    "attribute": "兽",
+    "traits": "混沌、善、兽、女性、神性、王"
+   }
+  ],
+  "4000100": [
+   {
+    "asc": 0,
+    "alignment": "秩序·恶",
+    "attribute": "星",
+    "traits": "秩序、恶、星、女性、神性、拥有灵衣之人"
+   },
+   {
+    "asc": 1,
+    "alignment": "秩序·恶",
+    "attribute": "星",
+    "traits": "秩序、恶、星、女性、神性、拥有灵衣之人"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·恶",
+    "attribute": "星",
+    "traits": "秩序、恶、星、女性、神性、拥有灵衣之人"
+   },
+   {
+    "asc": 3,
+    "alignment": "秩序·善",
+    "attribute": "星",
+    "traits": "秩序、善、星、女性、神性、活在当下的人类、拥有灵衣之人"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·善",
+    "attribute": "星",
+    "traits": "秩序、善、星、女性、神性、活在当下的人类、拥有灵衣之人"
+   }
+  ],
+  "400900": [
+   {
+    "asc": 3,
+    "alignment": "混沌·恶",
+    "attribute": "",
+    "traits": "混沌、恶、女性、七骑士职阶、骑兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·恶",
+    "attribute": "",
+    "traits": "混沌、恶、女性、七骑士职阶、骑兵"
+   }
+  ],
+  "405500": [
+   {
+    "asc": 3,
+    "alignment": "秩序·善",
+    "attribute": "地",
+    "traits": "秩序、善、地、女性、七骑士职阶、骑兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·善",
+    "attribute": "地",
+    "traits": "秩序、善、地、女性、七骑士职阶、骑兵"
+   }
+  ],
+  "405700": [
+   {
+    "asc": 0,
+    "alignment": "秩序·善",
+    "attribute": "星",
+    "traits": "秩序、善、星、男性、神性、七骑士职阶、骑兵"
+   },
+   {
+    "asc": 1,
+    "alignment": "秩序·善",
+    "attribute": "星",
+    "traits": "秩序、善、星、男性、神性、七骑士职阶、骑兵"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·善",
+    "attribute": "星",
+    "traits": "秩序、善、星、男性、神性、七骑士职阶、骑兵"
+   },
+   {
+    "asc": 3,
+    "alignment": "秩序·善",
+    "attribute": "星",
+    "traits": "秩序、善、星、男性、神性、七骑士职阶、骑兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·善",
+    "attribute": "星",
+    "traits": "秩序、善、星、男性、神性、七骑士职阶、骑兵"
+   }
+  ],
+  "500400": [
+   {
+    "asc": 0,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 1,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 2,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 3,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·中庸",
+    "attribute": "",
+    "traits": "中立、中庸、女性、七骑士职阶、魔术师"
+   }
+  ],
+  "502800": [
+   {
+    "asc": 1,
+    "alignment": "中立·善",
+    "attribute": "",
+    "traits": "中立、善、女性、活在当下的人类、拥有灵衣之人、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 2,
+    "alignment": "中立·善",
+    "attribute": "",
+    "traits": "中立、善、女性、活在当下的人类、拥有灵衣之人、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 3,
+    "alignment": "中立·善",
+    "attribute": "",
+    "traits": "中立、善、女性、活在当下的人类、拥有灵衣之人、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·善",
+    "attribute": "",
+    "traits": "中立、善、女性、活在当下的人类、拥有灵衣之人、七骑士职阶、魔术师"
+   }
+  ],
+  "504200": [
+   {
+    "asc": 3,
+    "alignment": "中立·善",
+    "attribute": "",
+    "traits": "中立、善、女性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·善",
+    "attribute": "",
+    "traits": "中立、善、女性、七骑士职阶、魔术师"
+   }
+  ],
+  "505300": [
+   {
+    "asc": 0,
+    "alignment": "秩序·善",
+    "attribute": "地",
+    "traits": "秩序、善、地、女性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 1,
+    "alignment": "秩序·中庸",
+    "attribute": "地",
+    "traits": "秩序、中庸、地、女性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·中庸",
+    "attribute": "地",
+    "traits": "秩序、中庸、地、女性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 3,
+    "alignment": "秩序·夏",
+    "attribute": "地",
+    "traits": "秩序、夏、地、女性、王、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·夏",
+    "attribute": "地",
+    "traits": "秩序、夏、地、女性、王、七骑士职阶、魔术师"
+   }
+  ],
+  "505500": [
+   {
+    "asc": 0,
+    "alignment": "混沌·善",
+    "attribute": "",
+    "traits": "混沌、善、女性、活在当下的人类、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 1,
+    "alignment": "混沌·善",
+    "attribute": "",
+    "traits": "混沌、善、女性、活在当下的人类、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 2,
+    "alignment": "混沌·善",
+    "attribute": "",
+    "traits": "混沌、善、女性、活在当下的人类、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 3,
+    "alignment": "混沌·恶",
+    "attribute": "",
+    "traits": "混沌、恶、女性、活在当下的人类、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·恶",
+    "attribute": "",
+    "traits": "混沌、恶、女性、活在当下的人类、七骑士职阶、魔术师"
+   }
+  ],
+  "505800": [
+   {
+    "asc": 0,
+    "alignment": "中立·中庸",
+    "attribute": "天",
+    "traits": "中立、中庸、天、女性、神性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 1,
+    "alignment": "中立·中庸",
+    "attribute": "天",
+    "traits": "中立、中庸、天、女性、神性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 2,
+    "alignment": "中立·中庸",
+    "attribute": "天",
+    "traits": "中立、中庸、天、女性、神性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 3,
+    "alignment": "中立·中庸",
+    "attribute": "天",
+    "traits": "中立、中庸、天、女性、神性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·中庸",
+    "attribute": "天",
+    "traits": "中立、中庸、天、女性、神性、七骑士职阶、魔术师"
+   }
+  ],
+  "603700": [
+   {
+    "asc": 0,
+    "alignment": "混沌·恶",
+    "attribute": "天",
+    "traits": "混沌、恶、天、女性、神性、七骑士职阶、暗杀者"
+   },
+   {
+    "asc": 3,
+    "alignment": "混沌·恶",
+    "attribute": "天",
+    "traits": "混沌、恶、天、女性、神性、七骑士职阶、暗杀者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·恶",
+    "attribute": "天",
+    "traits": "混沌、恶、天、女性、神性、七骑士职阶、暗杀者"
+   }
+  ],
+  "604000": [
+   {
+    "asc": 0,
+    "alignment": "中立·夏",
+    "attribute": "",
+    "traits": "中立、夏、女性、七骑士职阶、暗杀者"
+   },
+   {
+    "asc": 1,
+    "alignment": "中立·夏",
+    "attribute": "",
+    "traits": "中立、夏、女性、七骑士职阶、暗杀者"
+   },
+   {
+    "asc": 2,
+    "alignment": "中立·夏",
+    "attribute": "",
+    "traits": "中立、夏、女性、七骑士职阶、暗杀者"
+   }
+  ],
+  "703700": [
+   {
+    "asc": 0,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、龙、兽科从者、七骑士职阶、狂战士"
+   }
+  ],
+  "704700": [
+   {
+    "asc": 1,
+    "alignment": "中立·善",
+    "attribute": "星",
+    "traits": "中立、善、星、女性、七骑士职阶、狂战士"
+   },
+   {
+    "asc": 2,
+    "alignment": "中立·善",
+    "attribute": "星",
+    "traits": "中立、善、星、女性、七骑士职阶、狂战士"
+   },
+   {
+    "asc": 3,
+    "alignment": "中立·善",
+    "attribute": "星",
+    "traits": "中立、善、星、女性、七骑士职阶、狂战士"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·善",
+    "attribute": "星",
+    "traits": "中立、善、星、女性、七骑士职阶、狂战士"
+   }
+  ],
+  "705000": [
+   {
+    "asc": 0,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、七骑士职阶、狂战士"
+   },
+   {
+    "asc": 1,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、七骑士职阶、狂战士"
+   },
+   {
+    "asc": 2,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、七骑士职阶、狂战士"
+   },
+   {
+    "asc": 3,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、兽科从者、七骑士职阶、狂战士"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、兽科从者、七骑士职阶、狂战士"
+   }
+  ],
+  "900900": [
+   {
+    "asc": 0,
+    "alignment": "秩序·夏",
+    "attribute": "天",
+    "traits": "秩序、夏、天、女性、龙、王、裁定者"
+   },
+   {
+    "asc": 3,
+    "alignment": "秩序·夏",
+    "attribute": "天",
+    "traits": "秩序、夏、天、女性、龙、王、裁定者"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·夏",
+    "attribute": "天",
+    "traits": "秩序、夏、天、女性、龙、王、裁定者"
+   }
+  ],
+  "901700": [
+   {
+    "asc": 3,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、龙、兽科从者、裁定者"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·恶",
+    "attribute": "地",
+    "traits": "中立、恶、地、女性、龙、兽科从者、裁定者"
+   }
+  ],
+  "901800": [
+   {
+    "asc": 3,
+    "alignment": "混沌·中庸",
+    "attribute": "地",
+    "traits": "混沌、中庸、地、女性、神性、裁定者"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·中庸",
+    "attribute": "地",
+    "traits": "混沌、中庸、地、女性、神性、裁定者"
+   }
+  ],
+  "1002200": [
+   {
+    "asc": 0,
+    "alignment": "秩序·恶",
+    "attribute": "天",
+    "traits": "秩序、恶、天、男性、神性"
+   },
+   {
+    "asc": 1,
+    "alignment": "秩序·恶",
+    "attribute": "天",
+    "traits": "秩序、恶、天、男性、神性"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·恶",
+    "attribute": "天",
+    "traits": "秩序、恶、天、男性、神性"
+   },
+   {
+    "asc": 3,
+    "alignment": "秩序·恶",
+    "attribute": "天",
+    "traits": "秩序、恶、天、男性、神性"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·恶",
+    "attribute": "天",
+    "traits": "秩序、恶、天、男性、神性"
+   }
+  ],
+  "1102000": [
+   {
+    "asc": 1,
+    "alignment": "中立·恶",
+    "attribute": "",
+    "traits": "中立、恶、男性、王、复仇者"
+   },
+   {
+    "asc": 2,
+    "alignment": "中立·恶",
+    "attribute": "",
+    "traits": "中立、恶、男性、王、复仇者"
+   }
+  ],
+  "2501700": [
+   {
+    "asc": 0,
+    "alignment": "混沌·夏",
+    "attribute": "",
+    "traits": "混沌、夏、女性、拥有灵衣之人、降临者"
+   }
+  ],
+  "306400": [
+   {
+    "asc": 0,
+    "alignment": "秩序·中庸",
+    "attribute": "天",
+    "traits": "秩序、中庸、天、女性、神性、拥有灵衣之人、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 1,
+    "alignment": "秩序·中庸",
+    "attribute": "天",
+    "traits": "秩序、中庸、天、女性、神性、拥有灵衣之人、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·中庸",
+    "attribute": "天",
+    "traits": "秩序、中庸、天、女性、神性、拥有灵衣之人、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 3,
+    "alignment": "秩序·中庸",
+    "attribute": "天",
+    "traits": "秩序、中庸、天、女性、神性、拥有灵衣之人、七骑士职阶、枪兵"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·中庸",
+    "attribute": "天",
+    "traits": "秩序、中庸、天、女性、神性、拥有灵衣之人、七骑士职阶、枪兵"
+   }
+  ],
+  "405900": [
+   {
+    "asc": 0,
+    "alignment": "混沌·夏",
+    "attribute": "地",
+    "traits": "混沌、夏、地、女性、神性、兽科从者、七骑士职阶、骑兵"
+   },
+   {
+    "asc": 1,
+    "alignment": "混沌·夏",
+    "attribute": "地",
+    "traits": "混沌、夏、地、女性、神性、兽科从者、七骑士职阶、骑兵"
+   },
+   {
+    "asc": 2,
+    "alignment": "混沌·夏",
+    "attribute": "地",
+    "traits": "混沌、夏、地、女性、神性、兽科从者、七骑士职阶、骑兵"
+   }
+  ],
+  "406100": [
+   {
+    "asc": 0,
+    "alignment": "秩序·夏",
+    "attribute": "",
+    "traits": "秩序、夏、女性、七骑士职阶、骑兵"
+   }
+  ],
+  "505900": [
+   {
+    "asc": 0,
+    "alignment": "中立·善",
+    "attribute": "地",
+    "traits": "中立、善、地、男性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 1,
+    "alignment": "中立·善",
+    "attribute": "地",
+    "traits": "中立、善、地、男性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 2,
+    "alignment": "中立·善",
+    "attribute": "地",
+    "traits": "中立、善、地、男性、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 3,
+    "alignment": "中立·善",
+    "attribute": "地",
+    "traits": "中立、善、地、男性、兽科从者、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·善",
+    "attribute": "地",
+    "traits": "中立、善、地、男性、兽科从者、七骑士职阶、魔术师"
+   }
+  ],
+  "605300": [
+   {
+    "asc": 0,
+    "alignment": "秩序·恶",
+    "attribute": "",
+    "traits": "秩序、恶、男性、七骑士职阶、暗杀者"
+   },
+   {
+    "asc": 1,
+    "alignment": "秩序·恶",
+    "attribute": "",
+    "traits": "秩序、恶、男性、七骑士职阶、暗杀者"
+   },
+   {
+    "asc": 2,
+    "alignment": "秩序·恶",
+    "attribute": "",
+    "traits": "秩序、恶、男性、七骑士职阶、暗杀者"
+   },
+   {
+    "asc": 3,
+    "alignment": "秩序·恶",
+    "attribute": "",
+    "traits": "秩序、恶、不明、七骑士职阶、暗杀者"
+   },
+   {
+    "asc": 4,
+    "alignment": "秩序·恶",
+    "attribute": "",
+    "traits": "秩序、恶、不明、七骑士职阶、暗杀者"
+   }
+  ],
+  "705400": [
+   {
+    "asc": 3,
+    "alignment": "中立·恶",
+    "attribute": "",
+    "traits": "中立、恶、男性、女性、七骑士职阶、狂战士"
+   },
+   {
+    "asc": 4,
+    "alignment": "中立·恶",
+    "attribute": "",
+    "traits": "中立、恶、男性、女性、七骑士职阶、狂战士"
+   }
+  ]
+ }
+}

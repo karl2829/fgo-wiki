@@ -55,6 +55,22 @@ fgo-wiki/
 - 主数据：Atlas Academy API（https://api.atlasacademy.io），拉取 `lore=true` 完整版
 - 补充数据：Mooncell（https://fgo.wiki），主要用于活动开放条件、卡池信息、灵衣名单等 API 缺失或滞后的部分
 
+## 机器数据契约（`data/*.json`）
+
+`data/` 下的 JSON 是**给程序读的稳定契约**（FGOUID 等下游只读这些，不直连 Atlas/Mooncell）：
+
+| 文件 | 内容 | 生成 |
+|---|---|---|
+| `ascension.json` | 按灵基的阵营/属性/特性（`ascensionAdd.individuality`）| `scripts/gen_machine_data.py` |
+| `servant_cno.json` | 内部 id → 图鉴编号 | 同上 |
+| `ce_names.json` | 礼装 id → 名称（含 1~2★）| 同上 |
+| `artifacts_meta.json` | 每个产物的条数/时间戳/哈希（对账用）| 同上 |
+
+规则：
+- 由 `sync_all.py` 的 `data_artifacts` 步骤每天自动生成；
+- 条数比上次少 10% 以上视为异常（抓空保护），需 `--force` 才覆盖；
+- `raw/` 只是本地缓存，**不作为契约**；契约只看 `data/*.json`。
+
 ## 主要脚本
 
 | 脚本 | 作用 |
