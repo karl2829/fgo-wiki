@@ -1,21 +1,25 @@
 #!/usr/bin/env python3
 """Generate servant MD files from raw JSON data.
 
-默认增量：只生成 entities/servants/CN/ 中缺失的 MD（新拉取的从者）。
---full: 强制全量重新生成（generate.py 模板/规则升级后使用）。
+默认增量：只生成缺失的 MD（新拉取的从者）。
+--changed: 还重生成「raw 比 MD 新」的从者（raw 刷新后同步 MD）。
+--full:    强制全量重新生成（generate.py 模板/规则升级后使用）。
+--region:  CN（默认）/ JP。
 """
 import json, os, sys, glob, importlib.util
 
 WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
-RAW_DIR = os.path.join(WIKI, "raw/servants/CN")
-ENTITY_DIR = os.path.join(WIKI, "entities/servants/CN")
+REGION = "JP" if "--region" in sys.argv and sys.argv[sys.argv.index("--region") + 1].upper() == "JP" else "CN"
+RAW_DIR = os.path.join(WIKI, "raw/servants", REGION)
+ENTITY_DIR = os.path.join(WIKI, "entities/servants", REGION)
 os.makedirs(ENTITY_DIR, exist_ok=True)
 
 FULL = "--full" in sys.argv
+CHANGED = "--changed" in sys.argv
 
 # 手工维护名单（internalId）：不参与通用渲染，MD 全靠人工维护。
 # 玛修(No.1/800100)：技能组与宝具按战斗形象(灵衣)整套切换，Atlas 数据无法可靠推导。
-MANUAL_SERVANTS = {800100}
+MANUAL_SERVANTS = {800100} if REGION == "CN" else set()
 
 sys.path.insert(0, WIKI)
 spec = importlib.util.spec_from_file_location("generate", os.path.join(WIKI, "generate.py"))
@@ -30,7 +34,8 @@ print(f"找到 {len(raw_files)} 个原始JSON文件")
 existing = set()
 for fp in glob.glob(os.path.join(ENTITY_DIR, "*.md")):
     existing.add(os.path.basename(fp).replace(".md", ""))
-print(f"已有 {len(existing)} 个MD文件" + ("" if FULL else "，仅生成缺失项"))
+print(f"已有 {len(existing)} 个MD文件" + ("，全量重生成" if FULL else
+      ("，缺失 + raw 更新的都重生成" if CHANGED else "，仅生成缺失项")))
 
 count = 0
 skipped = 0
@@ -45,9 +50,14 @@ for fp in raw_files:
     if entity_id.isdigit() and int(entity_id) in MANUAL_SERVANTS:
         skipped += 1
         continue
-    if not FULL and os.path.exists(out_path):
+    if int(data.get("collectionNo") or 0) <= 0:
+        # cno=0 = 未实装/隐藏条目（Atlas 数据挖掘占位），不进 MD/卡/检索
         skipped += 1
         continue
+    if not FULL and os.path.exists(out_path):
+        if not CHANGED or os.path.getmtime(out_path) >= os.path.getmtime(fp):
+            skipped += 1
+            continue
     try:
         md = generate(data)
         with open(out_path, "w", encoding="utf-8") as f:

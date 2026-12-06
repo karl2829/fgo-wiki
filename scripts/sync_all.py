@@ -19,8 +19,10 @@ SCRIPTS = os.path.join(WIKI, "scripts")
 
 # 各类型: (脚本名, 需要预下载的 /tmp 依赖文件, 说明)
 STEPS = [
-    ("servants", "fetch_servants.py", [], "CN从者拉取(增量)"),
+    ("servants", "fetch_servants.py", [], "CN从者拉取(ETag 增量)"),
+    ("servants_jp", "fetch_jp_servants.py", [], "JP从者拉取(ETag 增量)"),
     ("servants_gen", "generate_all_servants.py", [], "从者MD生成"),
+    ("servants_jp_gen", "generate_all_servants.py", [], "JP从者MD生成"),
     ("servants_map", "rebuild_servants_id.py", [], "从者ID映射重建"),
     ("craft_essences", "generate_ce.py",
      ["/tmp/cn_nice_equip.json", "/tmp/jp_nice_equip.json"], "礼装(CN+JP)"),
@@ -37,6 +39,12 @@ STEPS = [
     ("campaigns", "sync_campaigns.py", [], "特殊奖励时段(Campaign)"),
 ]
 GACHA_STEP = ("gacha", "fetch_mooncell_gacha.py", [], "卡池(Mooncell, banner人工确认)")
+
+# 需要额外命令行参数的步骤
+STEP_ARGS = {
+    "servants_gen": ["--changed"],
+    "servants_jp_gen": ["--region", "JP", "--changed"],
+}
 
 # 预下载: 需要 /tmp 依赖的脚本所需基础文件
 PREREQ = {
@@ -90,7 +98,7 @@ def run_step(name, script, deps, desc, enabled=True):
         return False
     try:
         r = subprocess.run(
-            [sys.executable, script_path],
+            [sys.executable, script_path] + STEP_ARGS.get(name, []),
             cwd=WIKI, capture_output=True, text=True, timeout=1800)
         out = (r.stdout or "") + (r.stderr or "")
         # 只显示尾部关键信息
