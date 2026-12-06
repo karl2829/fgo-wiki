@@ -118,6 +118,8 @@ def main() -> int:
         cn, jp = _load(fp), _load(jp_fp)
         if not cn or not jp:
             continue
+        if int(cn.get("collectionNo") or 0) <= 0:
+            continue
         scanned += 1
         pending = diff_one(cn, jp)
         if not pending:

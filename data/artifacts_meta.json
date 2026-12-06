@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T15:25:53+08:00",
+ "generated_at": "2026-12-06T15:42:48+08:00",
  "artifacts": {
   "ascension.json": {
    "count": 67,
@@ -8,32 +8,32 @@
     "servants": 67,
     "rows": 206
    },
-   "generated_at": "2026-12-06T11:33:43+08:00",
-   "sha256": "82bd736126551dce"
+   "generated_at": "2026-12-06T15:42:27+08:00",
+   "sha256": "3f005fdd3beeb50c"
   },
   "servant_cno.json": {
    "count": 487,
    "counts": {
     "servants": 487
    },
-   "generated_at": "2026-12-06T11:33:46+08:00",
-   "sha256": "7ef66fb17014b236"
+   "generated_at": "2026-12-06T15:42:30+08:00",
+   "sha256": "e70c41658a4c8cc5"
   },
   "ce_names.json": {
    "count": 2525,
    "counts": {
     "ces": 2525
    },
-   "generated_at": "2026-12-06T11:33:46+08:00",
-   "sha256": "66f52aeca006fdf5"
+   "generated_at": "2026-12-06T15:42:30+08:00",
+   "sha256": "56c927c7e3c65eca"
   },
   "bond_ce.json": {
    "count": 448,
    "counts": {
     "ces": 448
    },
-   "generated_at": "2026-12-06T11:33:46+08:00",
-   "sha256": "7b9d6c84926701da"
+   "generated_at": "2026-12-06T15:42:30+08:00",
+   "sha256": "701d64d90c14e633"
   },
   "gacha_ids.json": {
    "count": 3219,
@@ -41,8 +41,8 @@
     "gachas": 3219,
     "with_featured": 836
    },
-   "generated_at": "2026-12-06T11:33:46+08:00",
-   "sha256": "6741e00b93c185cf"
+   "generated_at": "2026-12-06T15:42:30+08:00",
+   "sha256": "ea050bf1d4eef143"
   },
   "quests.json": {
    "count": 15353,
@@ -50,16 +50,16 @@
     "quests": 15353,
     "wars": 231
    },
-   "generated_at": "2026-12-06T11:33:47+08:00",
-   "sha256": "61aa36d50133308c"
+   "generated_at": "2026-12-06T15:42:30+08:00",
+   "sha256": "ea12f630ec58fb86"
   },
   "shops.json": {
    "count": 4523,
    "counts": {
     "shops": 4523
    },
-   "generated_at": "2026-12-06T11:33:47+08:00",
-   "sha256": "e96564b8b4f99f8a"
+   "generated_at": "2026-12-06T15:42:31+08:00",
+   "sha256": "beb988c88b9f4597"
   },
   "ce_regions.json": {
    "count": 2733,
@@ -68,8 +68,8 @@
     "cn": 2525,
     "jp": 208
    },
-   "generated_at": "2026-12-06T11:33:47+08:00",
-   "sha256": "31985f134a40bd35"
+   "generated_at": "2026-12-06T15:42:31+08:00",
+   "sha256": "ba981ee99139c48b"
   },
   "bond_bonus_svt.json": {
    "count": 8,
@@ -86,7 +86,7 @@
     "scanned": 459,
     "rows": 49
    },
-   "generated_at": "2026-12-06T12:02:55+08:00"
+   "generated_at": "2026-12-06T15:42:34+08:00"
   },
   "servant_cards_jp.json": {
    "count": 487,
@@ -94,7 +94,7 @@
     "servants": 487,
     "failed": 0
    },
-   "generated_at": "2026-12-06T15:25:53+08:00"
+   "generated_at": "2026-12-06T15:42:48+08:00"
   }
  }
 }

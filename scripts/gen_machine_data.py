@@ -113,6 +113,8 @@ def gen_ascension() -> dict:
                 d = _load_json(fp)
             except Exception:
                 continue
+            if int(d.get("collectionNo") or 0) <= 0:
+                continue
             rows = asc_rows(d)
             if rows:
                 items[str(d.get("id") or os.path.basename(fp)[:-5])] = rows
