@@ -99,6 +99,11 @@
     "collectionNo": 3,
     "className": "saber"
   },
+  "1002100": {
+    "name": "フローラ",
+    "collectionNo": 0,
+    "className": "alterEgo"
+  },
   "100300": {
     "name": "阿尔托莉雅·潘德拉贡〔Lily〕",
     "collectionNo": 4,
@@ -847,6 +852,11 @@
   "2501400": {
     "name": "苍崎青子",
     "collectionNo": 413,
+    "className": "foreigner"
+  },
+  "2501500": {
+    "name": "苍崎青子",
+    "collectionNo": 0,
     "className": "foreigner"
   },
   "2501600": {
@@ -1713,6 +1723,11 @@
     "name": "亨利·杰基尔＆海德",
     "collectionNo": 81,
     "className": "assassin"
+  },
+  "600710": {
+    "name": "亨利·杰基尔＆海德",
+    "collectionNo": 0,
+    "className": "berserker"
   },
   "600800": {
     "name": "克娄巴特拉",

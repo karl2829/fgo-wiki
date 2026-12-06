@@ -1,6 +1,6 @@
 # FGO 特殊奖励时段表（Campaign）
 
-> 来源：Atlas Academy API `basic_event.json` | 最后更新：2026-12-05 | 时间为北京时间
+> 来源：Atlas Academy API `basic_event.json` | 最后更新：2026-12-06 | 时间为北京时间
 
 涵盖：强化『大成功＆极大成功』率提升、从者/额外职阶获得经验值提升、AP消耗减半/0、牵绊获得量提升、风暴罐使用、开放条件缓和等特殊奖励时段。
 登录奖励类（loginCampaign）不在收录范围。
