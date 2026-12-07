@@ -507,19 +507,25 @@ def _clean_ce_effect(text: str, name: str = "", klass: str = "") -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def parse_bond(text: str, sid: str, name: str = "", klass: str = "") -> dict:
+def parse_bond(text: str, sid: str, name: str = "", klass: str = "",
+               region: str = "CN") -> dict:
     m = re.search(r"\*\*羁绊礼装\*\*:\s*\[\[礼装/(\d+)\]\]", text)
     if not m:
         return {}
     ce_id = m.group(1)
-    ce_md = _wiki(f"entities/craft-essences/CN/{ce_id}.md")
+    other = "JP" if region == "CN" else "CN"
+    ce_md = _wiki(f"entities/craft-essences/{region}/{ce_id}.md")
+    if not ce_md.exists():
+        ce_md = _wiki(f"entities/craft-essences/{other}/{ce_id}.md")
     if not ce_md.exists():
         return {}
     ct = ce_md.read_text(encoding="utf-8")
     head = ct.splitlines()[0].lstrip("# ").strip()
     meta = _kv(_table_rows(_section(ct, "基础信息")))
     img = ""
-    raw = _wiki(f"raw/craft-essences/CN/{ce_id}.json")
+    raw = _wiki(f"raw/craft-essences/{region}/{ce_id}.json")
+    if not raw.exists():
+        raw = _wiki(f"raw/craft-essences/{other}/{ce_id}.json")
     if raw.exists():
         try:
             rd = json.loads(raw.read_text(encoding="utf-8"))
@@ -795,7 +801,7 @@ def parse_servant(sid: str, region: str = "CN") -> dict:
         "forms": forms or None,
         "artist": (artist.group(1) if artist else "") or _raw_profile(sid, region).get("illustrator", ""),
         "cv": (cv.group(1) if cv else "") or _raw_profile(sid, region).get("cv", ""),
-        "bond": parse_bond(text, sid, name, klass),
+        "bond": parse_bond(text, sid, name, klass, region),
         "art_url": art_url,
         "class_icon_url": class_icon_url,
         "art_pos": "50% 5%",
