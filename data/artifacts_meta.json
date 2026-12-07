@@ -95,6 +95,14 @@
     "failed": 0
    },
    "generated_at": "2026-12-07T17:14:27+08:00"
+  },
+  "servant_cards.json": {
+   "count": 486,
+   "counts": {
+    "CN": 458,
+    "JP": 486
+   },
+   "generated_at": "2026-12-07T18:43:23+08:00"
   }
  }
 }
