@@ -24,6 +24,17 @@ def _cn_progress():
 
 
 CN_PROGRESS = _cn_progress()   # 国服已推进到日服 2025-12 进度
+_ACQ = None
+
+
+def _acq_map():
+    global _ACQ
+    if _ACQ is None:
+        try:
+            _ACQ = json.loads((WIKI / "raw" / "acquisition" / "servants.json").read_text(encoding="utf-8"))
+        except Exception:
+            _ACQ = {}
+    return _ACQ
 
 
 def _item_maps():
@@ -263,6 +274,10 @@ def build(sid, cn=None, jp=None):
     base_jp = kv(sec(sj, "基础信息")) if jp else {}
     base = dict(base_jp)
     base.update({k: v for k, v in base_cn.items() if v not in ("", "-")})
+    if not base.get("卡池"):
+        m = (_acq_map().get(str(base.get("图鉴编号") or "")) or {}).get("method")
+        if m:
+            base["卡池"] = m
     # 职阶图标只保留一份：国服已实装用国服，否则日服
     class_icon = icon_of(base_cn if cn else base_jp, "职阶")
     klass = base.get("职阶", "")
