@@ -67,7 +67,7 @@ def _versions(entries, key="skills"):
 
 
 def _np_versions(d):
-    """宝具：noblePhantasms[].npSvts 里是版本列表。返回 {num: [version, ...]}"""
+    """宝具：同一 num 下可能有多个形态（玛修），靠「强化关卡」过滤区分。"""
     out: dict[int, list[dict]] = {}
     for n in d.get("noblePhantasms") or []:
         num = int(n.get("num") or 0)
@@ -118,7 +118,8 @@ def _quest_info(qid: int) -> dict:
     opened = ""
     if ts:
         opened = datetime.datetime.fromtimestamp(ts, datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d")
-    return {"quest_name": name_cn, "quest_name_jp": name, "opened_at": ts, "opened_date": opened}
+    return {"quest_name": name_cn, "quest_name_jp": name, "opened_at": ts,
+            "opened_date": opened, "quest_type": str(data.get("type") or "")}
 
 
 def diff_one(cn: dict, jp: dict) -> list[dict]:
@@ -134,6 +135,11 @@ def diff_one(cn: dict, jp: dict) -> list[dict]:
             if j_max > c_max:
                 before, after = c_versions[-1], j_versions[-1]
                 qid = int(after.get("condQuestId") or 0)
+                qi = _quest_info(qid) if qid else {}
+                qname = str(qi.get("quest_name_jp") or "")
+                # 只认「强化关卡」；玛修那种主线/幕间 quest 不算（避免误报）
+                if "強化" not in qname and "强化" not in qname and qi.get("quest_type") != "strengthen":
+                    continue
                 out.append({
                     "kind": kind,
                     "num": num,

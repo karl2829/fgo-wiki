@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T20:01:36+08:00",
+ "generated_at": "2026-12-07T18:24:19+08:00",
  "source": [
   "raw/servants/CN",
   "raw/servants/JP"
  ],
  "desc": "待强化：日服已开强化本、国服尚未开的技能/宝具",
- "count": 49,
+ "count": 47,
  "counts": {
-  "servants": 49,
+  "servants": 47,
   "scanned": 459,
-  "rows": 49
+  "rows": 47
  },
  "items": {
   "100100": {
@@ -41,7 +41,8 @@
      "quest_name": "强化关卡 アルトリア・ペンドラゴン 3",
      "quest_name_jp": "強化クエスト アルトリア・ペンドラゴン 3",
      "opened_at": 1786266000,
-     "opened_date": "2026-08-09"
+     "opened_date": "2026-08-09",
+     "quest_type": "event"
     }
    ]
   },
@@ -73,7 +74,8 @@
      "quest_name": "强化关卡 宮本武蔵 3",
      "quest_name_jp": "強化クエスト 宮本武蔵 3",
      "opened_at": 1792141200,
-     "opened_date": "2026-10-16"
+     "opened_date": "2026-10-16",
+     "quest_type": "event"
     }
    ]
   },
@@ -105,7 +107,8 @@
      "quest_name": "强化关卡 ジル・ド・レェ 3",
      "quest_name_jp": "強化クエスト ジル・ド・レェ 3",
      "opened_at": 1786006800,
-     "opened_date": "2026-08-06"
+     "opened_date": "2026-08-06",
+     "quest_type": "event"
     }
    ]
   },
@@ -137,7 +140,8 @@
      "quest_name": "强化关卡 アーサー・ペンドラゴン〔プロトタイプ〕 3",
      "quest_name_jp": "強化クエスト アーサー・ペンドラゴン〔プロトタイプ〕 3",
      "opened_at": 1783414800,
-     "opened_date": "2026-07-07"
+     "opened_date": "2026-07-07",
+     "quest_type": "event"
     }
    ]
   },
@@ -169,7 +173,8 @@
      "quest_name": "强化关卡 フランケンシュタイン",
      "quest_name_jp": "強化クエスト フランケンシュタイン",
      "opened_at": 1787130000,
-     "opened_date": "2026-08-19"
+     "opened_date": "2026-08-19",
+     "quest_type": "event"
     }
    ]
   },
@@ -201,7 +206,8 @@
      "quest_name": "强化关卡 シグルド 3",
      "quest_name_jp": "強化クエスト シグルド 3",
      "opened_at": 1779267600,
-     "opened_date": "2026-05-20"
+     "opened_date": "2026-05-20",
+     "quest_type": "event"
     }
    ]
   },
@@ -233,39 +239,8 @@
      "quest_name": "强化关卡 ディルムッド",
      "quest_name_jp": "強化クエスト ディルムッド",
      "opened_at": 1781226000,
-     "opened_date": "2026-06-12"
-    }
-   ]
-  },
-  "104700": {
-   "name_cn": "渡边纲",
-   "name_jp": "渡辺綱",
-   "cno": 298,
-   "class": "saber",
-   "rarity": 4,
-   "pending": [
-    {
-     "kind": "skill",
-     "num": 2,
-     "name_cn": "水天之徒 B",
-     "name_jp": "水天の徒 A",
-     "quest_id": 91104701,
-     "before": {
-      "name": "水天之徒 B",
-      "detail": "付与自身回避状态(1回合)＆技指令卡的暴击星集中度提升(1回合)＆宝具值获得量提升(1回合)",
-      "rank": "",
-      "cd": "8→8→8→8→8→7→7→7→7→6"
-     },
-     "after": {
-      "name": "水天の徒 A",
-      "detail": "自身に回避状態を付与(1ターン)＆Artsカードのスター集中度をアップ(1ターン)＆NP獲得量をアップ(1ターン)＆NPを増やす▲＆宝具威力をアップ(3ターン)▲ ＋ 〔水辺〕のあるフィールドにおいてのみ、自身の宝具威力をアップ(3ターン)▲ ＋ スターを獲得▲",
-      "rank": "",
-      "cd": "8→8→8→8→8→7→7→7→7→6"
-     },
-     "quest_name": "鬼と修羅と華と華",
-     "quest_name_jp": "鬼と修羅と華と華",
-     "opened_at": 1790758800,
-     "opened_date": "2026-09-30"
+     "opened_date": "2026-06-12",
+     "quest_type": "event"
     }
    ]
   },
@@ -297,7 +272,8 @@
      "quest_name": "强化关卡 沖田総司〔オルタ〕",
      "quest_name_jp": "強化クエスト 沖田総司〔オルタ〕",
      "opened_at": 1794560400,
-     "opened_date": "2026-11-13"
+     "opened_date": "2026-11-13",
+     "quest_type": "event"
     }
    ]
   },
@@ -329,7 +305,8 @@
      "quest_name": "强化关卡 リチャードⅠ世",
      "quest_name_jp": "強化クエスト リチャードⅠ世",
      "opened_at": 1777280400,
-     "opened_date": "2026-04-27"
+     "opened_date": "2026-04-27",
+     "quest_type": "event"
     }
    ]
   },
@@ -361,7 +338,8 @@
      "quest_name": "强化关卡 アタランテ 2",
      "quest_name_jp": "強化クエスト アタランテ 2",
      "opened_at": 1783242000,
-     "opened_date": "2026-07-05"
+     "opened_date": "2026-07-05",
+     "quest_type": "event"
     }
    ]
   },
@@ -393,7 +371,8 @@
      "quest_name": "强化关卡 ダビデ 2",
      "quest_name_jp": "強化クエスト ダビデ 2",
      "opened_at": 1780484400,
-     "opened_date": "2026-06-03"
+     "opened_date": "2026-06-03",
+     "quest_type": "event"
     }
    ]
   },
@@ -425,7 +404,8 @@
      "quest_name": "强化关卡 オリオン",
      "quest_name_jp": "強化クエスト オリオン",
      "opened_at": 1771405200,
-     "opened_date": "2026-02-18"
+     "opened_date": "2026-02-18",
+     "quest_type": "event"
     }
    ]
   },
@@ -457,7 +437,8 @@
      "quest_name": "强化关卡 巴御前",
      "quest_name_jp": "強化クエスト 巴御前",
      "opened_at": 1771318800,
-     "opened_date": "2026-02-17"
+     "opened_date": "2026-02-17",
+     "quest_type": "event"
     }
    ]
   },
@@ -489,7 +470,8 @@
      "quest_name": "强化关卡 ナポレオン",
      "quest_name_jp": "強化クエスト ナポレオン",
      "opened_at": 1773565200,
-     "opened_date": "2026-03-15"
+     "opened_date": "2026-03-15",
+     "quest_type": "event"
     }
    ]
   },
@@ -521,7 +503,8 @@
      "quest_name": "强化关卡 アシュヴァッターマン",
      "quest_name_jp": "強化クエスト アシュヴァッターマン",
      "opened_at": 1786870800,
-     "opened_date": "2026-08-16"
+     "opened_date": "2026-08-16",
+     "quest_type": "event"
     }
    ]
   },
@@ -553,7 +536,8 @@
      "quest_name": "强化关卡 パリス",
      "quest_name_jp": "強化クエスト パリス",
      "opened_at": 1782903600,
-     "opened_date": "2026-07-01"
+     "opened_date": "2026-07-01",
+     "quest_type": "event"
     }
    ]
   },
@@ -585,7 +569,8 @@
      "quest_name": "强化关卡 蒼崎青子",
      "quest_name_jp": "強化クエスト 蒼崎青子",
      "opened_at": 1795165200,
-     "opened_date": "2026-11-20"
+     "opened_date": "2026-11-20",
+     "quest_type": "event"
     }
    ]
   },
@@ -617,7 +602,8 @@
      "quest_name": "强化关卡 レオニダス 3",
      "quest_name_jp": "強化クエスト レオニダス 3",
      "opened_at": 1785920400,
-     "opened_date": "2026-08-05"
+     "opened_date": "2026-08-05",
+     "quest_type": "event"
     }
    ]
   },
@@ -649,7 +635,8 @@
      "quest_name": "强化关卡 ロムルス 3",
      "quest_name_jp": "強化クエスト ロムルス 3",
      "opened_at": 1786266000,
-     "opened_date": "2026-08-09"
+     "opened_date": "2026-08-09",
+     "quest_type": "event"
     }
    ]
   },
@@ -681,7 +668,8 @@
      "quest_name": "强化关卡 玉藻の前 2",
      "quest_name_jp": "強化クエスト 玉藻の前 2",
      "opened_at": 1792746000,
-     "opened_date": "2026-10-23"
+     "opened_date": "2026-10-23",
+     "quest_type": "event"
     }
    ]
   },
@@ -713,7 +701,8 @@
      "quest_name": "强化关卡 ワルキューレ",
      "quest_name_jp": "強化クエスト ワルキューレ",
      "opened_at": 1779267600,
-     "opened_date": "2026-05-20"
+     "opened_date": "2026-05-20",
+     "quest_type": "event"
     }
    ]
   },
@@ -745,7 +734,8 @@
      "quest_name": "强化关卡 ヴリトラ",
      "quest_name_jp": "強化クエスト ヴリトラ",
      "opened_at": 1786179600,
-     "opened_date": "2026-08-08"
+     "opened_date": "2026-08-08",
+     "quest_type": "event"
     }
    ]
   },
@@ -777,7 +767,8 @@
      "quest_name": "强化关卡 フランシス・ドレイク 2",
      "quest_name_jp": "強化クエスト フランシス・ドレイク 2",
      "opened_at": 1772096400,
-     "opened_date": "2026-02-26"
+     "opened_date": "2026-02-26",
+     "quest_type": "event"
     }
    ]
   },
@@ -809,7 +800,8 @@
      "quest_name": "强化关卡 ケツァル・コアトル 2",
      "quest_name_jp": "強化クエスト ケツァル・コアトル 2",
      "opened_at": 1771405200,
-     "opened_date": "2026-02-18"
+     "opened_date": "2026-02-18",
+     "quest_type": "event"
     }
    ]
   },
@@ -841,7 +833,8 @@
      "quest_name": "强化关卡 アルトリア・ペンドラゴン〔オルタ〕 2",
      "quest_name_jp": "強化クエスト アルトリア・ペンドラゴン〔オルタ〕 2",
      "opened_at": 1787130000,
-     "opened_date": "2026-08-19"
+     "opened_date": "2026-08-19",
+     "quest_type": "event"
     }
    ]
   },
@@ -873,7 +866,8 @@
      "quest_name": "强化关卡 ジル・ド・レェ 4",
      "quest_name_jp": "強化クエスト ジル・ド・レェ 4",
      "opened_at": 1786006800,
-     "opened_date": "2026-08-06"
+     "opened_date": "2026-08-06",
+     "quest_type": "event"
     }
    ]
   },
@@ -905,7 +899,8 @@
      "quest_name": "强化关卡 玉藻の前 2",
      "quest_name_jp": "強化クエスト 玉藻の前 2",
      "opened_at": 1792746000,
-     "opened_date": "2026-10-23"
+     "opened_date": "2026-10-23",
+     "quest_type": "event"
     }
    ]
   },
@@ -937,7 +932,8 @@
      "quest_name": "强化关卡 メフィストフェレス 3",
      "quest_name_jp": "強化クエスト メフィストフェレス 3",
      "opened_at": 1785834000,
-     "opened_date": "2026-08-04"
+     "opened_date": "2026-08-04",
+     "quest_type": "event"
     }
    ]
   },
@@ -969,7 +965,8 @@
      "quest_name": "强化关卡 アマデウス 3",
      "quest_name_jp": "強化クエスト アマデウス 3",
      "opened_at": 1785834000,
-     "opened_date": "2026-08-04"
+     "opened_date": "2026-08-04",
+     "quest_type": "event"
     }
    ]
   },
@@ -1001,7 +998,8 @@
      "quest_name": "强化关卡 酒呑童子",
      "quest_name_jp": "強化クエスト 酒呑童子",
      "opened_at": 1788944400,
-     "opened_date": "2026-09-09"
+     "opened_date": "2026-09-09",
+     "quest_type": "event"
     }
    ]
   },
@@ -1033,7 +1031,8 @@
      "quest_name": "强化关卡 ミス・クレーン",
      "quest_name_jp": "強化クエスト ミス・クレーン",
      "opened_at": 1780650000,
-     "opened_date": "2026-06-05"
+     "opened_date": "2026-06-05",
+     "quest_type": "event"
     }
    ]
   },
@@ -1065,7 +1064,8 @@
      "quest_name": "强化关卡 張角",
      "quest_name_jp": "強化クエスト 張角",
      "opened_at": 1769158800,
-     "opened_date": "2026-01-23"
+     "opened_date": "2026-01-23",
+     "quest_type": "event"
     }
    ]
   },
@@ -1097,7 +1097,8 @@
      "quest_name": "强化关卡 久遠寺有珠",
      "quest_name_jp": "強化クエスト 久遠寺有珠",
      "opened_at": 1795165200,
-     "opened_date": "2026-11-20"
+     "opened_date": "2026-11-20",
+     "quest_type": "event"
     }
    ]
   },
@@ -1129,7 +1130,8 @@
      "quest_name": "强化关卡 百貌のハサン",
      "quest_name_jp": "強化クエスト 百貌のハサン",
      "opened_at": 1777453200,
-     "opened_date": "2026-04-29"
+     "opened_date": "2026-04-29",
+     "quest_type": "event"
     }
    ]
   },
@@ -1161,7 +1163,8 @@
      "quest_name": "强化关卡 ジキル＆ハイド 2",
      "quest_name_jp": "強化クエスト ジキル＆ハイド 2",
      "opened_at": 1786093200,
-     "opened_date": "2026-08-07"
+     "opened_date": "2026-08-07",
+     "quest_type": "event"
     }
    ]
   },
@@ -1193,7 +1196,8 @@
      "quest_name": "强化关卡 ファントム 3",
      "quest_name_jp": "強化クエスト ファントム 3",
      "opened_at": 1785747600,
-     "opened_date": "2026-08-03"
+     "opened_date": "2026-08-03",
+     "quest_type": "event"
     }
    ]
   },
@@ -1225,7 +1229,8 @@
      "quest_name": "强化关卡 虞美人 2",
      "quest_name_jp": "強化クエスト 虞美人 2",
      "opened_at": 1769850000,
-     "opened_date": "2026-01-31"
+     "opened_date": "2026-01-31",
+     "quest_type": "event"
     }
    ]
   },
@@ -1257,7 +1262,8 @@
      "quest_name": "强化关卡 李書文",
      "quest_name_jp": "強化クエスト 李書文",
      "opened_at": 1773565200,
-     "opened_date": "2026-03-15"
+     "opened_date": "2026-03-15",
+     "quest_type": "event"
     }
    ]
   },
@@ -1289,7 +1295,8 @@
      "quest_name": "强化关卡 果心居士",
      "quest_name_jp": "強化クエスト 果心居士",
      "opened_at": 1790067600,
-     "opened_date": "2026-09-22"
+     "opened_date": "2026-09-22",
+     "quest_type": "event"
     }
    ]
   },
@@ -1321,7 +1328,8 @@
      "quest_name": "强化关卡 エイリーク 3",
      "quest_name_jp": "強化クエスト エイリーク 3",
      "opened_at": 1786179600,
-     "opened_date": "2026-08-08"
+     "opened_date": "2026-08-08",
+     "quest_type": "event"
     }
    ]
   },
@@ -1353,7 +1361,8 @@
      "quest_name": "强化关卡 タマモキャット 3",
      "quest_name_jp": "強化クエスト タマモキャット 3",
      "opened_at": 1792746000,
-     "opened_date": "2026-10-23"
+     "opened_date": "2026-10-23",
+     "quest_type": "event"
     }
    ]
   },
@@ -1385,7 +1394,8 @@
      "quest_name": "强化关卡 クー・フーリン〔オルタ〕 2",
      "quest_name_jp": "強化クエスト クー・フーリン〔オルタ〕 2",
      "opened_at": 1785920400,
-     "opened_date": "2026-08-05"
+     "opened_date": "2026-08-05",
+     "quest_type": "event"
     }
    ]
   },
@@ -1417,7 +1427,8 @@
      "quest_name": "强化关卡 ペンテシレイア",
      "quest_name_jp": "強化クエスト ペンテシレイア",
      "opened_at": 1777280400,
-     "opened_date": "2026-04-27"
+     "opened_date": "2026-04-27",
+     "quest_type": "event"
     }
    ]
   },
@@ -1449,7 +1460,8 @@
      "quest_name": "强化关卡 鬼女紅葉",
      "quest_name_jp": "強化クエスト 鬼女紅葉",
      "opened_at": 1785747600,
-     "opened_date": "2026-08-03"
+     "opened_date": "2026-08-03",
+     "quest_type": "event"
     }
    ]
   },
@@ -1481,39 +1493,8 @@
      "quest_name": "强化关卡 千利休",
      "quest_name_jp": "強化クエスト 千利休",
      "opened_at": 1794992400,
-     "opened_date": "2026-11-18"
-    }
-   ]
-  },
-  "800100": {
-   "name_cn": "玛修·基列莱特",
-   "name_jp": "マシュ・キリエライト",
-   "cno": 1,
-   "class": "shielder",
-   "rarity": 4,
-   "pending": [
-    {
-     "kind": "np",
-     "num": 1,
-     "name_cn": "",
-     "name_jp": "",
-     "quest_id": 4000529,
-     "before": {
-      "name": "",
-      "detail": "",
-      "rank": "",
-      "cd": ""
-     },
-     "after": {
-      "name": "",
-      "detail": "",
-      "rank": "",
-      "cd": ""
-     },
-     "quest_name": "エピローグ",
-     "quest_name_jp": "エピローグ",
-     "opened_at": 1746010800,
-     "opened_date": "2025-04-30"
+     "opened_date": "2026-11-18",
+     "quest_type": "event"
     }
    ]
   },
@@ -1545,7 +1526,8 @@
      "quest_name": "强化关卡 始皇帝",
      "quest_name_jp": "強化クエスト 始皇帝",
      "opened_at": 1774256400,
-     "opened_date": "2026-03-23"
+     "opened_date": "2026-03-23",
+     "quest_type": "event"
     }
    ]
   },
@@ -1577,7 +1559,8 @@
      "quest_name": "强化关卡 卑弥呼",
      "quest_name_jp": "強化クエスト 卑弥呼",
      "opened_at": 1786093200,
-     "opened_date": "2026-08-07"
+     "opened_date": "2026-08-07",
+     "quest_type": "event"
     }
    ]
   }
