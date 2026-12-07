@@ -688,10 +688,11 @@ def _acq_method(cno) -> str:
         return ""
 
 
-def parse_servant(sid: str, region: str = "CN") -> dict:
-    """解析某个从者的卡片模型。region=CN/JP：读对应区服的 MD（技能/宝具文本语言不同）。"""
-    md_path = _wiki(f"entities/servants/{region}/{sid}.md")
-    text = md_path.read_text(encoding="utf-8")
+def parse_servant(sid: str, region: str = "CN", text: str | None = None) -> dict:
+    """解析从者卡片模型。text 由调用方传入（raw 现生成）；不传则读旧区服 MD。"""
+    if text is None:
+        md_path = _wiki(f"entities/servants/{region}/{sid}.md")
+        text = md_path.read_text(encoding="utf-8")
 
     name = text.splitlines()[0].lstrip("# ").strip()
     h3 = text.splitlines()[2]

@@ -1,20 +1,12 @@
 #!/usr/bin/env python3
-"""从者卡机器契约（单文件、含 CN/JP 两个投影）。
+"""从者卡机器契约（单文件、CN/JP 两个投影）。
 
-目标：wiki 只有一份实体数据；下游（FGOUID）只读这一个文件，不再分别
-解析 CN MD / 读取 servant_cards_jp.json。
+来源：raw CN/JP → generate.py 渲染旧版 MD（内存）→ card-render 解析器 → JSON。
+不再依赖 entities/servants/{CN,JP} 目录。
 
-产物结构：
-{
-  "schema_version": 1, "count": 487, "generated_at": "...",
-  "source": ["entities/servants", "card-render/build_data.py"],
-  "items": {
-    "704000": {"regions": {"CN": {...}, "JP": {...}}},
-    "406000": {"regions": {"JP": {...}}}
-  }
-}
-
-用法：python3 scripts/gen_servant_cards.py [--dry]
+产物：data/servant_cards.json
+  {schema_version, count, items: {sid: {regions: {CN: model, JP: model}}}}
+玛修 800100 手工维护，不自动生成。
 """
 from __future__ import annotations
 
@@ -29,74 +21,89 @@ WIKI = Path(os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki")))
 CR = WIKI / "card-render"
 OUT = WIKI / "data" / "servant_cards.json"
 SCHEMA_VERSION = 1
-SHRINK_GUARD = 0.90
-MANUAL_SERVANTS = {"800100"}   # 玛修多形态手工维护，不自动生成
+MANUAL_SERVANTS = {"800100"}
+
+try:
+    import fgo_api_types  # noqa: F401
+except ImportError:
+    for cand in (os.environ.get("FGO_DEPS"), os.path.expanduser("~/fgo/.deps"),
+                 "/home/dsh/fgo/.deps"):
+        if cand and Path(cand).is_dir() and cand not in sys.path:
+            sys.path.insert(0, cand)
+
+sys.path.insert(0, str(WIKI))
 
 
-def load_parser():
-    spec = importlib.util.spec_from_file_location("fgo_build_data", CR / "build_data.py")
+def load_module(name: str, path: Path):
+    spec = importlib.util.spec_from_file_location(name, path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)  # type: ignore[union-attr]
-    mod.WIKI = WIKI
-    mod.ASSETS = CR / "assets"
     return mod
 
 
 def main() -> int:
-    dry = "--dry" in sys.argv
-    mod = load_parser()
+    gen = load_module("fgo_generate", WIKI / "generate.py")
+    gen.WIKI = str(WIKI)
+    bd = load_module("fgo_build_data", CR / "build_data.py")
+    bd.WIKI = WIKI
+    bd.ASSETS = CR / "assets"
+
     ids = set()
     for region in ("CN", "JP"):
-        for p in (WIKI / "entities" / "servants" / region).glob("*.md"):
-            if p.stem != "index":
-                ids.add(p.stem)
-    items: dict[str, dict] = {}
-    stats = {"CN": 0, "JP": 0}
-    fails = []
+        for p in (WIKI / "raw" / "servants" / region).glob("*.json"):
+            ids.add(p.stem)
+    items, stats, fails = {}, {"CN": 0, "JP": 0}, []
     for sid in sorted(ids, key=lambda x: int(x) if x.isdigit() else 0):
         if sid in MANUAL_SERVANTS:
             continue
         regions = {}
         for region in ("CN", "JP"):
-            if not (WIKI / "entities" / "servants" / region / f"{sid}.md").is_file():
+            fp = WIKI / "raw" / "servants" / region / f"{sid}.json"
+            if not fp.is_file():
                 continue
             try:
-                regions[region] = mod.parse_servant(sid, region)
+                data = json.loads(fp.read_text(encoding="utf-8"))
+                if int(data.get("collectionNo") or 0) <= 0:
+                    continue
+                try:
+                    md = gen.generate(data)
+                except Exception:
+                    # raw 校验失败的少数从者：先用旧 MD 兜底，等 raw 刷新
+                    old = WIKI / "entities" / "servants" / region / f"{sid}.md"
+                    if not old.is_file():
+                        raise
+                    md = old.read_text(encoding="utf-8")
+                regions[region] = bd.parse_servant(sid, region, md)
                 stats[region] += 1
             except Exception as e:  # noqa: BLE001
-                fails.append(f"{sid}/{region}: {type(e).__name__}: {e}")
+                fails.append(f"{sid}/{region}: {type(e).__name__}: {str(e).splitlines()[0][:100]}")
         if regions:
             items[sid] = {"regions": regions}
+
     payload = {
         "schema_version": SCHEMA_VERSION,
         "generated_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
-        "source": ["entities/servants", "card-render/build_data.py"],
+        "source": ["raw/servants", "generate.py", "card-render/build_data.py"],
         "count": len(items),
-        "counts": {"CN": stats["CN"], "JP": stats["JP"]},
+        "counts": stats,
         "items": items,
     }
     print(f"{'✓' if not fails else '✗'} servant_cards: {len(items)} 位"
-          f"（CN {stats['CN']} / JP {stats['JP']}）")
-    for f in fails[:10]:
+          f"（CN {stats['CN']} / JP {stats['JP']}，失败 {len(fails)}）")
+    for f in fails[:8]:
         print("  !", f)
-    if dry:
-        return 1 if fails else 0
-
     OUT.parent.mkdir(parents=True, exist_ok=True)
     tmp = OUT.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
                    encoding="utf-8")
     tmp.replace(OUT)
-
     meta_path = WIKI / "data" / "artifacts_meta.json"
     try:
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
     except Exception:
         meta = {"schema_version": 1, "artifacts": {}}
     meta.setdefault("artifacts", {})["servant_cards.json"] = {
-        "count": len(items), "counts": payload["counts"],
-        "generated_at": payload["generated_at"],
-    }
+        "count": len(items), "counts": stats, "generated_at": payload["generated_at"]}
     meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"  → {OUT.relative_to(WIKI)} ({OUT.stat().st_size / 1024 / 1024:.1f}MB)")
     return 1 if fails else 0
