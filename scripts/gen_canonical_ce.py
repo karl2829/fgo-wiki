@@ -6,6 +6,7 @@ CN-only 的礼装标「日服状态未知」。
 """
 from __future__ import annotations
 
+import json
 import os
 import re
 from pathlib import Path
@@ -14,6 +15,18 @@ WIKI = Path(os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki")))
 SRC = WIKI / "entities" / "craft-essences"
 OUT = SRC
 MANUAL: set[str] = set()
+
+
+def _load_jp_names() -> dict[str, str]:
+    """Atlas JP 导出补的日文名（scripts/fill_ce_jp_names.py 生成）。"""
+    p = WIKI / "data" / "ce_names_jp.json"
+    try:
+        return json.loads(p.read_text(encoding="utf-8")).get("items") or {}
+    except Exception:
+        return {}
+
+
+JP_NAMES = _load_jp_names()
 
 
 def split(text: str):
@@ -51,6 +64,8 @@ def build(cid: str):
     hj, sj = split(jp) if jp else ([], {})
     cn_name = hc[0].lstrip("# ").strip() if hc else ""
     jp_name = hj[0].lstrip("# ").strip() if hj else ""
+    if not jp_name or jp_name == cn_name:
+        jp_name = JP_NAMES.get(cid) or jp_name
     name_cn, name_jp = cn_name or jp_name, jp_name or cn_name
     base = kv(sc.get("基础信息", "")) or kv(sj.get("基础信息", ""))
     out = [f"# {name_cn}" + (f"｜{name_jp}" if name_jp != name_cn else ""), ""]
