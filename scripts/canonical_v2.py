@@ -245,8 +245,11 @@ def icon_of(kvbase, key):
     return m.group(1) if m else ""
 
 
-def build(sid):
-    cn, jp = read("CN", sid), read("JP", sid)
+def build(sid, cn=None, jp=None):
+    if cn is None:
+        cn = read("CN", sid)
+    if jp is None:
+        jp = read("JP", sid)
     if not cn and not jp: return None
     hc, sc = sections(cn) if cn else ([], [])
     hj, sj = sections(jp) if jp else ([], [])
@@ -281,6 +284,9 @@ def build(sid):
     out.append(f"- 日文原名：{name_jp}")
     out.append(f"- 属性 / 阵营 / 性别：{base.get('属性','')} / {base.get('阵营','')} / {base.get('性别','')}")
     out.append(f"- 编队消耗 / 卡池：{base.get('编队消耗','')} / {base.get('卡池','')}")
+    al = base.get("别名", "").strip()
+    if al and al != "-":
+        out.append(f"- 别名：{al}")
     traits_cn = [x for x in base.get('特性','').split('、') if x]
     traits_jp = [x for x in base_jp.get('特性','').split('、') if x]
     extra = [t for t in traits_jp if t and t not in traits_cn]
