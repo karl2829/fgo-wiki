@@ -25,6 +25,7 @@ STEPS = [
     ("servants_map", "rebuild_servants_id.py", [], "从者ID映射重建"),
     ("craft_essences", "generate_ce.py",
      ["/tmp/cn_nice_equip.json", "/tmp/jp_nice_equip.json"], "礼装(CN+JP)"),
+    ("craft_essences_jp", "fill_ce_jp_names.py", [], "礼装日文名（Atlas JP）"),
     ("atlas_exports", "fetch_atlas_exports.py", [], "Atlas 导出（war/shop/gacha/basic_equip）"),
     ("data_artifacts", "gen_machine_data.py", [], "机器契约数据（下游用）"),
     ("bond_svt", "gen_bond_bonus_data.py", [], "羁绊加成达标名单（Mooncell 校订）"),
