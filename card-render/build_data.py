@@ -725,7 +725,9 @@ def parse_servant(sid: str, region: str = "CN") -> dict:
 
     vis = _section(text, "视觉资源")
     art_urls = re.findall(r"CharaGraph/\d+/(\S+?\.png)", vis)
-    art_url = f"https://static.atlasacademy.io/CN/CharaGraph/{sid}/{art_urls[-1]}" if art_urls else ""
+    # 立绘必须按区服取：JP-only 从者的图在 JP 桶里，写死 CN 会 404（卡片空白）
+    art_url = (f"https://static.atlasacademy.io/{region}/CharaGraph/{sid}/{art_urls[-1]}"
+               if art_urls else "")
 
     jp = load_jp(sid)
     jp_map = {_skill_sig(k): k["name"] for k in jp.get("skills", [])}
