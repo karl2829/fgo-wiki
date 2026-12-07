@@ -54,6 +54,10 @@ for fp in raw_files:
     if sid_int in MANUAL_SERVANTS:
         skipped += 1
         continue
+    if int(data.get("collectionNo") or 0) <= 0:
+        # cno=0 = 未实装/隐藏占位，不生成 MD（映射仍全量保留）
+        skipped += 1
+        continue
     if not FULL and os.path.exists(out_path):
         skipped += 1
         continue
