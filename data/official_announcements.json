@@ -1,0 +1,317 @@
+{
+ "schema_version": 1,
+ "built_at": "2026-12-09",
+ "source": "official",
+ "events": [
+  {
+   "id": "18499",
+   "kind": "event",
+   "title": "「Final Order Project 『第2部 终章』临近！最终冲刺纪念活动」举办",
+   "raw_title": "【限时】「Final Order Project 『第2部 终章』临近！最终冲刺纪念活动」举办！",
+   "start_at": "2026-10-27",
+   "end_at": "2026-12-20",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18514",
+   "kind": "event",
+   "title": "「Final Order Project『第2部 终章』将近！最终倒计时纪念活动」举办",
+   "raw_title": "【限时】「Final Order Project『第2部 终章』将近！最终倒计时纪念活动」举办！",
+   "start_at": "2026-10-28",
+   "end_at": "2026-12-20",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18577",
+   "kind": "maint",
+   "title": "活动维护公告（2026年11月13日 14时）",
+   "raw_title": "活动维护公告（2026年11月13日 14时）",
+   "start_at": "2026-11-13",
+   "end_at": "2026-11-13",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18603",
+   "kind": "maint",
+   "title": "活动维护公告（2026年11月21日 14时）",
+   "raw_title": "活动维护公告（2026年11月21日 14时）",
+   "start_at": "2026-11-21",
+   "end_at": "2026-11-21",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18617",
+   "kind": "maint",
+   "title": "活动维护公告（2026年11月24日 14时）",
+   "raw_title": "活动维护公告（2026年11月24日 14时）",
+   "start_at": "2026-11-24",
+   "end_at": "2026-11-24",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18638",
+   "kind": "maint",
+   "title": "活动维护公告（2026年12月1日 14时）",
+   "raw_title": "活动维护公告（2026年12月1日 14时）",
+   "start_at": "2026-12-01",
+   "end_at": "2026-12-01",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18622",
+   "kind": "event",
+   "title": "「冠位戴冠战：Caster」开幕前夕纪念活动举办",
+   "raw_title": "【限时】『「冠位戴冠战：Caster」开幕前夕纪念活动』举办！",
+   "start_at": "2026-12-03",
+   "end_at": "2026-12-10",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18653",
+   "kind": "maint",
+   "title": "活动维护公告（2026年12月3日 14时）",
+   "raw_title": "活动维护公告（2026年12月3日 14时）",
+   "start_at": "2026-12-03",
+   "end_at": "2026-12-03",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18655",
+   "kind": "event",
+   "title": "「最终物资补给作战」举办",
+   "raw_title": "【限时】「最终物资补给作战」举办！",
+   "start_at": "2026-12-03",
+   "end_at": "2026-12-10",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/16e151eb918ffe74fb8776cff9fe2e228cb46cc5.png",
+   "source": "official"
+  },
+  {
+   "id": "18675",
+   "kind": "maint",
+   "title": "活动维护公告（2026年12月10日 14时）",
+   "raw_title": "活动维护公告（2026年12月10日 14时）",
+   "start_at": "2026-12-10",
+   "end_at": "",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18688",
+   "kind": "event",
+   "title": "「第2部 终章」开幕前夕纪念活动举办",
+   "raw_title": "【限时】『「第2部 终章」开幕前夕纪念活动』举办！",
+   "start_at": "2026-12-10",
+   "end_at": "2026-12-20",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18581",
+   "kind": "event",
+   "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章I篇～」举办",
+   "raw_title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章I篇～」举办！",
+   "start_at": "",
+   "end_at": "",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18605",
+   "kind": "event",
+   "title": "「冠位戴冠战：Rider」&「冠位戴冠战：Assassin」风暴罐消耗0！纪念活动",
+   "raw_title": "【限时】『「冠位戴冠战：Rider」&「冠位戴冠战：Assassin」风暴罐消耗0！纪念活动』！",
+   "start_at": "",
+   "end_at": "",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18620",
+   "kind": "event",
+   "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章II篇～」举办",
+   "raw_title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章II篇～」举办！",
+   "start_at": "",
+   "end_at": "",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18666",
+   "kind": "event",
+   "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章IV篇～」举办",
+   "raw_title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章IV篇～」举办！",
+   "start_at": "",
+   "end_at": "",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18687",
+   "kind": "event",
+   "title": "全「冠位戴冠战」风暴罐消耗0！纪念活动举办",
+   "raw_title": "【限时】『全「冠位戴冠战」风暴罐消耗0！纪念活动』举办！",
+   "start_at": "",
+   "end_at": "",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  }
+ ],
+ "gacha": [
+  {
+   "id": "18582",
+   "kind": "gacha",
+   "title": "Fate/Grand Order「Road to 终章」奏章I篇纪念 美杜莎（Saber）推荐召唤",
+   "raw_title": "【限时】『Fate/Grand Order「Road to 终章」奏章I篇纪念 美杜莎（Saber）推荐召唤』！",
+   "start_at": "2026-11-17",
+   "end_at": "2026-11-24",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/a0c51482a53a979c3db38a0788d1e14780b41d91.png",
+   "source": "official"
+  },
+  {
+   "id": "18604",
+   "kind": "gacha",
+   "title": "「冠位戴冠战：Rider」&「冠位戴冠战：Assassin」推荐召唤",
+   "raw_title": "【限时】『「冠位戴冠战：Rider」&「冠位戴冠战：Assassin」推荐召唤』！",
+   "start_at": "2026-11-21",
+   "end_at": "2026-11-28",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/f0a641e644bd7e8a572cac8fbdf72385bbe78baf.png",
+   "source": "official"
+  },
+  {
+   "id": "18606",
+   "kind": "gacha",
+   "title": "哈贝特洛特友情点推荐召唤",
+   "raw_title": "【限时】「哈贝特洛特友情点推荐召唤」！",
+   "start_at": "2026-11-21",
+   "end_at": "2026-11-28",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/1c95c2b9b7a50628fdc0ebdea98fb1a48582e567.png",
+   "source": "official"
+  },
+  {
+   "id": "18619",
+   "kind": "gacha",
+   "title": "「OVER THE SAME SKY-NOVEMBER-」推荐召唤",
+   "raw_title": "【限时】『「OVER THE SAME SKY-NOVEMBER-」推荐召唤』！",
+   "start_at": "2026-11-24",
+   "end_at": "",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/a52e98c5f0df78c623fdd2f7fc5614456c11bf22.png",
+   "source": "official"
+  },
+  {
+   "id": "18621",
+   "kind": "gacha",
+   "title": "Fate/Grand Order「Road to 终章」奏章II篇纪念 岩窟王 基督山推荐召唤",
+   "raw_title": "【限时】『Fate/Grand Order「Road to 终章」奏章II篇纪念 岩窟王 基督山推荐召唤』！",
+   "start_at": "2026-11-24",
+   "end_at": "2026-12-01",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/22e3d3396aedee0536b17f8a71261109c8bb6912.png",
+   "source": "official"
+  },
+  {
+   "id": "18623",
+   "kind": "gacha",
+   "title": "「冠位戴冠战：Caster」推荐召唤",
+   "raw_title": "【限时】『「冠位戴冠战：Caster」推荐召唤』！",
+   "start_at": "2026-11-24",
+   "end_at": "2026-12-10",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/1a573ad492412724cf688cf6c08450a9658d577d.png",
+   "source": "official"
+  },
+  {
+   "id": "18640",
+   "kind": "gacha",
+   "title": "Fate/Grand Order「Road to 终章」奏章III篇纪念 BB迪拜推荐召唤",
+   "raw_title": "【限时】『Fate/Grand Order「Road to 终章」奏章III篇纪念 BB迪拜推荐召唤』！",
+   "start_at": "2026-12-01",
+   "end_at": "2026-12-08",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/b6c502fd02dfdbd926436508d364ebc9e839fb42.png",
+   "source": "official"
+  },
+  {
+   "id": "18643",
+   "kind": "gacha",
+   "title": "第2部通关应援福袋召唤 第2弹",
+   "raw_title": "【限时】「第2部通关应援福袋召唤 第2弹」！",
+   "start_at": "2026-12-01",
+   "end_at": "2026-12-31",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/1ec968a1ca2e51936bd5fe9de25202a7d7e45e0c.png",
+   "source": "official"
+  },
+  {
+   "id": "18676",
+   "kind": "gacha",
+   "title": "363骑从者被推荐召唤的『「第2部 终章」开幕！从者全骑推荐召唤』开放",
+   "raw_title": "【限时】363骑从者被推荐召唤的『「第2部 终章」开幕！从者全骑推荐召唤』开放！",
+   "start_at": "2026-12-10",
+   "end_at": "2026-12-29",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18686",
+   "kind": "gacha",
+   "title": "「第2部 终章」限定概念礼装“英灵极点”被推荐召唤的卡池登场",
+   "raw_title": "【限时】「第2部 终章」限定概念礼装“英灵极点”被推荐召唤的卡池登场！",
+   "start_at": "2026-12-10",
+   "end_at": "2026-12-20",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18667",
+   "kind": "gacha",
+   "title": "Fate/Grand Order「Road to 终章」奏章IV篇纪念 莉莉丝推荐召唤",
+   "raw_title": "【限时】『Fate/Grand Order「Road to 终章」奏章IV篇纪念 莉莉丝推荐召唤』！",
+   "start_at": "",
+   "end_at": "",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18685",
+   "kind": "gacha",
+   "title": "6种友情点召唤卡池再度开放",
+   "raw_title": "【限时】6种友情点召唤卡池再度开放！",
+   "start_at": "",
+   "end_at": "",
+   "detail_url": "",
+   "banner_url": "",
+   "source": "official"
+  }
+ ]
+}
