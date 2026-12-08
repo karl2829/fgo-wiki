@@ -11,7 +11,7 @@
    "start_at": "2026-10-27",
    "end_at": "2026-12-20",
    "detail_url": "",
-   "banner_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/d747f1e017ce6a93692fbc009a32ecc1f9914141.png",
    "source": "official"
   },
   {
@@ -22,7 +22,7 @@
    "start_at": "2026-10-28",
    "end_at": "2026-12-20",
    "detail_url": "",
-   "banner_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/758e4f2b5d3e9e83880bf8edfc1a254b6ffb1eed.png",
    "source": "official"
   },
   {
@@ -37,6 +37,17 @@
    "source": "official"
   },
   {
+   "id": "18581",
+   "kind": "event",
+   "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章I篇～」举办",
+   "raw_title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章I篇～」举办！",
+   "start_at": "2026-11-17",
+   "end_at": "2026-11-24",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/aec4b04fc05e61d5294a5554ef61aaa1ae454434.png",
+   "source": "official"
+  },
+  {
    "id": "18603",
    "kind": "maint",
    "title": "活动维护公告（2026年11月21日 14时）",
@@ -45,6 +56,17 @@
    "end_at": "2026-11-21",
    "detail_url": "",
    "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18605",
+   "kind": "event",
+   "title": "「冠位戴冠战：Rider」&「冠位戴冠战：Assassin」风暴罐消耗0！纪念活动",
+   "raw_title": "【限时】『「冠位戴冠战：Rider」&「冠位戴冠战：Assassin」风暴罐消耗0！纪念活动』！",
+   "start_at": "2026-11-21",
+   "end_at": "2026-11-28",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/27cfd3a55b08f6a9db0f227b01a4ba1a41fc3f4c.png",
    "source": "official"
   },
   {
@@ -59,14 +81,14 @@
    "source": "official"
   },
   {
-   "id": "18638",
-   "kind": "maint",
-   "title": "活动维护公告（2026年12月1日 14时）",
-   "raw_title": "活动维护公告（2026年12月1日 14时）",
-   "start_at": "2026-12-01",
+   "id": "18620",
+   "kind": "event",
+   "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章II篇～」举办",
+   "raw_title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章II篇～」举办！",
+   "start_at": "2026-11-24",
    "end_at": "2026-12-01",
    "detail_url": "",
-   "banner_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/32ea52313ca263d8822255eedc84ccec995a82aa.png",
    "source": "official"
   },
   {
@@ -74,8 +96,19 @@
    "kind": "event",
    "title": "「冠位戴冠战：Caster」开幕前夕纪念活动举办",
    "raw_title": "【限时】『「冠位戴冠战：Caster」开幕前夕纪念活动』举办！",
-   "start_at": "2026-12-03",
+   "start_at": "2026-11-24",
    "end_at": "2026-12-10",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/be6334c81088a2b16bf05559e197643dbdcd19a8.png",
+   "source": "official"
+  },
+  {
+   "id": "18638",
+   "kind": "maint",
+   "title": "活动维护公告（2026年12月1日 14时）",
+   "raw_title": "活动维护公告（2026年12月1日 14时）",
+   "start_at": "2026-12-01",
+   "end_at": "2026-12-01",
    "detail_url": "",
    "banner_url": "",
    "source": "official"
@@ -103,14 +136,36 @@
    "source": "official"
   },
   {
+   "id": "18666",
+   "kind": "event",
+   "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章IV篇～」举办",
+   "raw_title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章IV篇～」举办！",
+   "start_at": "2026-12-08",
+   "end_at": "2026-12-15",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/9f773f591e56bd1236ee9b5ea619b9de1cda952a.png",
+   "source": "official"
+  },
+  {
    "id": "18675",
    "kind": "maint",
    "title": "活动维护公告（2026年12月10日 14时）",
    "raw_title": "活动维护公告（2026年12月10日 14时）",
    "start_at": "2026-12-10",
-   "end_at": "",
+   "end_at": "2026-12-10",
    "detail_url": "",
    "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18687",
+   "kind": "event",
+   "title": "全「冠位戴冠战」风暴罐消耗0！纪念活动举办",
+   "raw_title": "【限时】『全「冠位戴冠战」风暴罐消耗0！纪念活动』举办！",
+   "start_at": "2026-12-10",
+   "end_at": "2026-12-20",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/64e6bb555c24d58057983f0c546af41f5f4d0a69.png",
    "source": "official"
   },
   {
@@ -121,7 +176,7 @@
    "start_at": "2026-12-10",
    "end_at": "2026-12-20",
    "detail_url": "",
-   "banner_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/b03fd4d518c8a2649b83cdb729b288301e2b2be3.png",
    "source": "official"
   }
  ],
@@ -215,6 +270,17 @@
    "source": "official"
   },
   {
+   "id": "18667",
+   "kind": "gacha",
+   "title": "Fate/Grand Order「Road to 终章」奏章IV篇纪念 莉莉丝推荐召唤",
+   "raw_title": "【限时】『Fate/Grand Order「Road to 终章」奏章IV篇纪念 莉莉丝推荐召唤』！",
+   "start_at": "2026-12-08",
+   "end_at": "2026-12-15",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/bd490809f017015e9d3115c84d49efa09b9f7a97.png",
+   "source": "official"
+  },
+  {
    "id": "18676",
    "kind": "gacha",
    "title": "363骑从者被推荐召唤的『「第2部 终章」开幕！从者全骑推荐召唤』开放",
@@ -222,7 +288,18 @@
    "start_at": "2026-12-10",
    "end_at": "2026-12-29",
    "detail_url": "",
-   "banner_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/c74d92c501f6460893d63318ffb20b000ef5ea9f.png",
+   "source": "official"
+  },
+  {
+   "id": "18685",
+   "kind": "gacha",
+   "title": "6种友情点召唤卡池再度开放",
+   "raw_title": "【限时】6种友情点召唤卡池再度开放！",
+   "start_at": "2026-12-10",
+   "end_at": "2026-12-29",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/284e9524c8517bdc672fb2f11fce9b714f75c144.png",
    "source": "official"
   },
   {
@@ -233,7 +310,7 @@
    "start_at": "2026-12-10",
    "end_at": "2026-12-20",
    "detail_url": "",
-   "banner_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/8f18a1c3be58a5f6f6d280bf34b27fa9eb579a6a.png",
    "source": "official"
   }
  ]
