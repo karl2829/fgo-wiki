@@ -123,61 +123,6 @@
    "detail_url": "",
    "banner_url": "",
    "source": "official"
-  },
-  {
-   "id": "18581",
-   "kind": "event",
-   "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章I篇～」举办",
-   "raw_title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章I篇～」举办！",
-   "start_at": "",
-   "end_at": "",
-   "detail_url": "",
-   "banner_url": "",
-   "source": "official"
-  },
-  {
-   "id": "18605",
-   "kind": "event",
-   "title": "「冠位戴冠战：Rider」&「冠位戴冠战：Assassin」风暴罐消耗0！纪念活动",
-   "raw_title": "【限时】『「冠位戴冠战：Rider」&「冠位戴冠战：Assassin」风暴罐消耗0！纪念活动』！",
-   "start_at": "",
-   "end_at": "",
-   "detail_url": "",
-   "banner_url": "",
-   "source": "official"
-  },
-  {
-   "id": "18620",
-   "kind": "event",
-   "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章II篇～」举办",
-   "raw_title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章II篇～」举办！",
-   "start_at": "",
-   "end_at": "",
-   "detail_url": "",
-   "banner_url": "",
-   "source": "official"
-  },
-  {
-   "id": "18666",
-   "kind": "event",
-   "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章IV篇～」举办",
-   "raw_title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章IV篇～」举办！",
-   "start_at": "",
-   "end_at": "",
-   "detail_url": "",
-   "banner_url": "",
-   "source": "official"
-  },
-  {
-   "id": "18687",
-   "kind": "event",
-   "title": "全「冠位戴冠战」风暴罐消耗0！纪念活动举办",
-   "raw_title": "【限时】『全「冠位戴冠战」风暴罐消耗0！纪念活动』举办！",
-   "start_at": "",
-   "end_at": "",
-   "detail_url": "",
-   "banner_url": "",
-   "source": "official"
   }
  ],
  "gacha": [
@@ -287,28 +232,6 @@
    "raw_title": "【限时】「第2部 终章」限定概念礼装“英灵极点”被推荐召唤的卡池登场！",
    "start_at": "2026-12-10",
    "end_at": "2026-12-20",
-   "detail_url": "",
-   "banner_url": "",
-   "source": "official"
-  },
-  {
-   "id": "18667",
-   "kind": "gacha",
-   "title": "Fate/Grand Order「Road to 终章」奏章IV篇纪念 莉莉丝推荐召唤",
-   "raw_title": "【限时】『Fate/Grand Order「Road to 终章」奏章IV篇纪念 莉莉丝推荐召唤』！",
-   "start_at": "",
-   "end_at": "",
-   "detail_url": "",
-   "banner_url": "",
-   "source": "official"
-  },
-  {
-   "id": "18685",
-   "kind": "gacha",
-   "title": "6种友情点召唤卡池再度开放",
-   "raw_title": "【限时】6种友情点召唤卡池再度开放！",
-   "start_at": "",
-   "end_at": "",
    "detail_url": "",
    "banner_url": "",
    "source": "official"
