@@ -2051,7 +2051,7 @@ def format_np_new(np_data, is_current=False):
     detail = detail.replace("【效果根据状态变化】", "").strip()
 
     # Step 1: Split effects by ＆ and ＋, clean ▲
-    raw_parts = re.split(r"[＆＋]", detail)
+    raw_parts = re.split(r"[＆＋+]", detail)
     raw_parts = [p.strip() for p in raw_parts if p.strip()]
     effects_clean = [p.replace("▲", "").strip() for p in raw_parts]
 
@@ -2077,6 +2077,11 @@ def format_np_new(np_data, is_current=False):
         buffs = fn.get("buffs", [])
         buff_name = buffs[0].get("name", "") if buffs else ""
         buff_det = buffs[0].get("detail", "") if buffs else ""
+        # 部分 NP 的 functions 会多带一条「暴击率提升」，detail 没写就不占效果段，
+        # 否则后面的伤害/诅咒会整体错位（凯特·库·米可科尔）。
+        if (buff_name in ("暴击率提升", "暴击发生率提升")
+                and "暴击率" not in detail and "暴击发生率" not in detail):
+            continue
 
         vals = [s.get("Value") for s in svals]
         numeric = [v for v in vals if v is not None and isinstance(v, (int, float))]
