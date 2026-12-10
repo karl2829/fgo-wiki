@@ -2066,6 +2066,9 @@ def format_np_new(np_data, is_current=False):
             effects_clean[ej] = e.replace(f"〔{tokou_target}〕特攻", "").strip()
 
     # Step 3: Render each function → corresponding effect
+    # 注意：效果段索引要单独维护。SKIP_FUNCTYPES 里的函数不占 detail 段，
+    # 否则「充能增加」被跳过后，后面的伤害函数会错配到下一条效果（梅柳齐娜 NP1）。
+    eff_idx = 0
     for fi, fn in enumerate(fns):
         ft = fn.get("funcType", "")
         if ft in SKIP_FUNCTYPES:
@@ -2088,12 +2091,12 @@ def format_np_new(np_data, is_current=False):
         oc_values, oc_mode = get_oc_values(fn, ft)
         has_oc = oc_mode not in ("none", "fixed") and len(oc_values) >= 5
 
-        eff_desc = effects_clean[fi] if fi < len(effects_clean) else (buff_name or buff_det or ft)
+        eff_desc = effects_clean[eff_idx] if eff_idx < len(effects_clean) else (buff_name or buff_det or ft)
         # Strip OC tag from base damage description (it belongs to the OC row)
         eff_desc = re.sub(r"<过量充能时特攻威力提升>", "", eff_desc).strip()
         eff_desc = " ".join(eff_desc.split())          # 兜底：效果名永远单行
         is_damage = ft in ("damageNp", "damageNpIndividual", "damageNpPierce", "damageNpIndividualSum")
-        handle_tokou = (tokou_target and is_damage and fi == tokou_effect_idx)
+        handle_tokou = (tokou_target and is_damage and eff_idx == tokou_effect_idx)
 
         if handle_tokou:
             # Split: Base attack
@@ -2181,6 +2184,7 @@ def format_np_new(np_data, is_current=False):
             else:
                 lines.append("固定效果")
                 lines.append("")
+        eff_idx += 1
 
     return "\n".join(lines)
 
