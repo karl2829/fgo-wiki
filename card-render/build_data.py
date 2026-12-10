@@ -287,6 +287,77 @@ def _raw_profile(sid: str, region: str = "CN") -> dict:
     return _PROFILE_CACHE[key]
 
 
+_APPEND_VALUE_PH = re.compile(r"\{\{1:Value:[a-z]\}\}%?")
+
+
+def _format_append_val(v, func_type: str = "") -> str | None:
+    """追加技能数值：gainNp/lossNp 按 /100，暴击星按原值，其余按 /10（与 generate.py 一致）。"""
+    if v is None:
+        return None
+    if isinstance(v, str):
+        try:
+            v = int(v)
+        except ValueError:
+            return str(v)
+    div = 100 if func_type in ("gainNp", "lossNp") else (0 if func_type == "gainStar" else 10)
+    if div == 0:
+        return str(v)
+    val = v / div
+    return f"{int(val)}%" if val == int(val) else f"{val:.1f}%"
+
+
+def parse_append_skills(sid: str, region: str = "CN") -> list[dict]:
+    """追加技能（appendPassive）：名称/官方描述/图标/Lv.1~10 主数值。
+
+    MD 的追加技能段对共享技能只写引用，部分描述还留着 ``{{1:Value:m}}`` 占位；
+    结构化数值在 raw 里，所以这里直接读 raw，保证 5 条和数值准确。
+    """
+    fp = _wiki(f"raw/servants/{region}/{sid}.json")
+    if not fp.is_file():
+        return []
+    try:
+        data = json.loads(fp.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    out: list[dict] = []
+    for i, ap in enumerate(data.get("appendPassive") or [], start=1):
+        sk = ap.get("skill") or {}
+        name = sk.get("name") or sk.get("originalName") or ""
+        detail = sk.get("detail") or ""
+        icon = Path(str(sk.get("icon") or "")).name
+        values: list[str] = []
+        label = ""
+        for fn in sk.get("functions") or []:
+            popup = str(fn.get("funcPopupText") or "").strip()
+            raw_vals = [s.get("Value") for s in (fn.get("svals") or [])
+                        if s.get("Value") is not None]
+            if not popup or not raw_vals:
+                continue
+            if any(isinstance(v, (int, float)) and v >= 100000 for v in raw_vals):
+                continue
+            fmt = [_format_append_val(v, str(fn.get("funcType") or "")) for v in raw_vals]
+            fmt = [x for x in fmt if x is not None]
+            if not fmt:
+                continue
+            values, label = fmt[:10], popup
+            break
+        if values:
+            detail = _APPEND_VALUE_PH.sub(values[0], detail).strip()
+        else:
+            detail = re.sub(r"\{\{.*?\}\}", "", detail).strip()
+        if not name:
+            continue
+        out.append({
+            "no": i,
+            "name": name,
+            "detail": detail,
+            "icon": icon,
+            "values": values or None,
+            "values_label": label or None,
+        })
+    return out
+
+
 def parse_np(text: str, sid: str, region: str = "CN") -> dict:
     """解析宝具。
 
@@ -798,6 +869,7 @@ def parse_servant(sid: str, region: str = "CN", text: str | None = None) -> dict
         "hex": hexes,
         "npgain": stats.get("NP获得率(攻击)", ""),
         "skills": cn_skills,
+        "append_skills": parse_append_skills(sid, region),
         "np": np_cn,
         "forms": forms or None,
         "artist": (artist.group(1) if artist else "") or _raw_profile(sid, region).get("illustrator", ""),
