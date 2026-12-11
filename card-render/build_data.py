@@ -358,10 +358,36 @@ def parse_append_skills(sid: str, region: str = "CN") -> list[dict]:
     return out
 
 
-def parse_class_skills(sid: str, region: str = "CN") -> list[dict]:
-    """职阶技能（classPassive）：数量不固定，无等级/CD/数值。
+def _class_skill_funcs(skill_id: int, region: str = "CN") -> list[dict]:
+    """职阶技能的部分 function Value 是「子技能 ID」（如逆光 970733）。
 
-    只保留图标、名称、官方描述；不解析 functions，职阶技能没有 Lv.1–10。
+    子技能 JSON 缓存在 raw/skills/<region>/<id>.json；这里只读缓存，不在
+    生成契约时联网。缺缓存时视为无拆分数据，卡片显示「数值暂缺」。
+    """
+    fp = _wiki(f"raw/skills/{region}/{int(skill_id)}.json")
+    if not fp.is_file():
+        return []
+    try:
+        d = json.loads(fp.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    out: list[dict] = []
+    for fn in d.get("functions") or []:
+        label = str(fn.get("funcPopupText") or "").strip()
+        vals = [s.get("Value") for s in (fn.get("svals") or [])
+                if s.get("Value") is not None]
+        if not label or not vals:
+            continue
+        out.append({"type": str(fn.get("funcType") or ""),
+                    "label": label, "value": vals[0]})
+    return out
+
+
+def parse_class_skills(sid: str, region: str = "CN") -> list[dict]:
+    """职阶技能（classPassive）：数量不固定，无等级/CD。
+
+    只保留图标、名称、官方描述、固定效果值；职阶技能的 functions 里
+    有时 Value 是子技能 ID（如逆光），需展开 raw/skills 缓存。
     """
     fp = _wiki(f"raw/servants/{region}/{sid}.json")
     if not fp.is_file():
@@ -384,6 +410,11 @@ def parse_class_skills(sid: str, region: str = "CN") -> list[dict]:
             vals = [s.get("Value") for s in (fn.get("svals") or [])
                     if s.get("Value") is not None]
             if not label or not vals:
+                continue
+            # 950000+ 的 Value 是子技能 ID，不是效果数值
+            if any(isinstance(v, (int, float)) and 950000 <= v < 1000000
+                   for v in vals):
+                funcs.extend(_class_skill_funcs(int(vals[0]), region))
                 continue
             if any(isinstance(v, (int, float)) and v >= 100000 for v in vals):
                 continue
