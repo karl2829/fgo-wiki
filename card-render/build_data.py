@@ -358,6 +358,30 @@ def parse_append_skills(sid: str, region: str = "CN") -> list[dict]:
     return out
 
 
+def parse_class_skills(sid: str, region: str = "CN") -> list[dict]:
+    """职阶技能（classPassive）：数量不固定，无等级/CD/数值。
+
+    只保留图标、名称、官方描述；不解析 functions，职阶技能没有 Lv.1–10。
+    """
+    fp = _wiki(f"raw/servants/{region}/{sid}.json")
+    if not fp.is_file():
+        return []
+    try:
+        data = json.loads(fp.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    out: list[dict] = []
+    for i, cp in enumerate(data.get("classPassive") or [], start=1):
+        name = str(cp.get("name") or cp.get("originalName") or "").strip()
+        if not name:
+            continue
+        detail = str(cp.get("detail") or cp.get("unmodifiedDetail") or "").strip()
+        detail = re.sub(r"\{\{.*?\}\}", "", detail).strip()
+        icon = Path(str(cp.get("icon") or "")).name
+        out.append({"no": i, "name": name, "detail": detail, "icon": icon})
+    return out
+
+
 def parse_np(text: str, sid: str, region: str = "CN") -> dict:
     """解析宝具。
 
@@ -870,6 +894,7 @@ def parse_servant(sid: str, region: str = "CN", text: str | None = None) -> dict
         "npgain": stats.get("NP获得率(攻击)", ""),
         "skills": cn_skills,
         "append_skills": parse_append_skills(sid, region),
+        "class_skills": parse_class_skills(sid, region),
         "np": np_cn,
         "forms": forms or None,
         "artist": (artist.group(1) if artist else "") or _raw_profile(sid, region).get("illustrator", ""),
