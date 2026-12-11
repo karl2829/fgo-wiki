@@ -378,7 +378,19 @@ def parse_class_skills(sid: str, region: str = "CN") -> list[dict]:
         detail = str(cp.get("detail") or cp.get("unmodifiedDetail") or "").strip()
         detail = re.sub(r"\{\{.*?\}\}", "", detail).strip()
         icon = Path(str(cp.get("icon") or "")).name
-        out.append({"no": i, "name": name, "detail": detail, "icon": icon})
+        funcs: list[dict] = []
+        for fn in cp.get("functions") or []:
+            label = str(fn.get("funcPopupText") or "").strip()
+            vals = [s.get("Value") for s in (fn.get("svals") or [])
+                    if s.get("Value") is not None]
+            if not label or not vals:
+                continue
+            if any(isinstance(v, (int, float)) and v >= 100000 for v in vals):
+                continue
+            funcs.append({"type": str(fn.get("funcType") or ""),
+                          "label": label, "value": vals[0]})
+        out.append({"no": i, "name": name, "detail": detail, "icon": icon,
+                    "funcs": funcs})
     return out
 
 
