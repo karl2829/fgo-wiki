@@ -350,6 +350,7 @@ def parse_append_skills(sid: str, region: str = "CN") -> list[dict]:
         out.append({
             "no": i,
             "name": name,
+            "name_jp": name if region == "JP" else "",
             "detail": detail,
             "icon": icon,
             "values": values or None,
@@ -420,8 +421,9 @@ def parse_class_skills(sid: str, region: str = "CN") -> list[dict]:
                 continue
             funcs.append({"type": str(fn.get("funcType") or ""),
                           "label": label, "value": vals[0]})
-        out.append({"no": i, "name": name, "detail": detail, "icon": icon,
-                    "funcs": funcs})
+        out.append({"no": i, "id": int(cp.get("id") or 0), "name": name,
+                    "name_jp": name if region == "JP" else "",
+                    "detail": detail, "icon": icon, "funcs": funcs})
     return out
 
 
@@ -916,6 +918,21 @@ def parse_servant(sid: str, region: str = "CN", text: str | None = None) -> dict
         cn_skills = forms[-1]["skills"] or cn_skills
         np_cn = forms[-1]["np"] or np_cn
 
+    append_skills = parse_append_skills(sid, region)
+    class_skills = parse_class_skills(sid, region)
+    if region == "CN":
+        jp_raw = _jp_raw(sid)
+        jp_class = {int(x.get("id") or 0): x.get("name", "")
+                    for x in (jp_raw.get("classPassive") or [])}
+        # appendPassive 的编号与 CN/JP 顺序一致；按 no 对齐（两服数组顺序一致）
+        jp_append_list = (jp_raw.get("appendPassive") or [])
+        for i, sk in enumerate(append_skills):
+            if i < len(jp_append_list):
+                jsk = jp_append_list[i].get("skill") or {}
+                sk["name_jp"] = str(jsk.get("name") or "")
+        for sk in class_skills:
+            sk["name_jp"] = str(jp_class.get(int(sk.get("id") or 0)) or "")
+
     return {
         "servant_id": int(sid),
         "collection_no": coll,
@@ -936,8 +953,8 @@ def parse_servant(sid: str, region: str = "CN", text: str | None = None) -> dict
         "hex": hexes,
         "npgain": stats.get("NP获得率(攻击)", ""),
         "skills": cn_skills,
-        "append_skills": parse_append_skills(sid, region),
-        "class_skills": parse_class_skills(sid, region),
+        "append_skills": append_skills,
+        "class_skills": class_skills,
         "np": np_cn,
         "forms": forms or None,
         "artist": (artist.group(1) if artist else "") or _raw_profile(sid, region).get("illustrator", ""),
