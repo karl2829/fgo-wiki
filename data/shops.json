@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T20:01:12+08:00",
+ "generated_at": "2026-12-12T20:00:53+08:00",
  "source": [
   "raw/atlas/nice_shop.json"
  ],
  "desc": "商店 id → 名称/支付类型",
- "count": 4523,
+ "count": 4671,
  "counts": {
-  "shops": 4523
+  "shops": 4671
  },
  "items": {
   "1": {
@@ -7688,6 +7688,598 @@
   },
   "4001585": {
    "name": "莉莉丝",
+   "pay_type": "anonymous"
+  },
+  "4001586": {
+   "name": "冲田总司",
+   "pay_type": "anonymous"
+  },
+  "4001587": {
+   "name": "尼禄·克劳狄乌斯〔新娘〕",
+   "pay_type": "anonymous"
+  },
+  "4001588": {
+   "name": "两仪式",
+   "pay_type": "anonymous"
+  },
+  "4001589": {
+   "name": "宫本武藏",
+   "pay_type": "anonymous"
+  },
+  "4001590": {
+   "name": "亚瑟·潘德拉贡〔Prototype〕",
+   "pay_type": "anonymous"
+  },
+  "4001591": {
+   "name": "齐格鲁德",
+   "pay_type": "anonymous"
+  },
+  "4001592": {
+   "name": "红阎魔",
+   "pay_type": "anonymous"
+  },
+  "4001593": {
+   "name": "阿斯托尔福",
+   "pay_type": "anonymous"
+  },
+  "4001594": {
+   "name": "伊吹童子",
+   "pay_type": "anonymous"
+  },
+  "4001595": {
+   "name": "千子村正",
+   "pay_type": "anonymous"
+  },
+  "4001596": {
+   "name": "冲田总司〔Alter〕",
+   "pay_type": "anonymous"
+  },
+  "4001597": {
+   "name": "征氏姐妹",
+   "pay_type": "anonymous"
+  },
+  "4001598": {
+   "name": "查理曼",
+   "pay_type": "anonymous"
+  },
+  "4001599": {
+   "name": "美杜莎",
+   "pay_type": "anonymous"
+  },
+  "4001600": {
+   "name": "大和武尊",
+   "pay_type": "anonymous"
+  },
+  "4001601": {
+   "name": "理查一世",
+   "pay_type": "anonymous"
+  },
+  "4001602": {
+   "name": "Passionlip",
+   "pay_type": "anonymous"
+  },
+  "4001603": {
+   "name": "近藤勇",
+   "pay_type": "anonymous"
+  },
+  "4001604": {
+   "name": "吉尔伽美什",
+   "pay_type": "anonymous"
+  },
+  "4001605": {
+   "name": "尼古拉·特斯拉",
+   "pay_type": "anonymous"
+  },
+  "4001606": {
+   "name": "阿尔托莉雅·潘德拉贡",
+   "pay_type": "anonymous"
+  },
+  "4001607": {
+   "name": "伊什塔尔",
+   "pay_type": "anonymous"
+  },
+  "4001608": {
+   "name": "詹姆斯·莫里亚蒂",
+   "pay_type": "anonymous"
+  },
+  "4001609": {
+   "name": "贞德",
+   "pay_type": "anonymous"
+  },
+  "4001610": {
+   "name": "超人俄里翁",
+   "pay_type": "anonymous"
+  },
+  "4001611": {
+   "name": "清少纳言",
+   "pay_type": "anonymous"
+  },
+  "4001612": {
+   "name": "高杉晋作",
+   "pay_type": "anonymous"
+  },
+  "4001613": {
+   "name": "杜尔伽",
+   "pay_type": "anonymous"
+  },
+  "4001614": {
+   "name": "托勒密",
+   "pay_type": "anonymous"
+  },
+  "4001615": {
+   "name": "图坦卡蒙",
+   "pay_type": "anonymous"
+  },
+  "4001616": {
+   "name": "幼体／提亚马特",
+   "pay_type": "anonymous"
+  },
+  "4001617": {
+   "name": "斯卡哈",
+   "pay_type": "anonymous"
+  },
+  "4001618": {
+   "name": "布伦希尔德",
+   "pay_type": "anonymous"
+  },
+  "4001619": {
+   "name": "阿尔托莉雅·潘德拉贡〔枪兵〕",
+   "pay_type": "anonymous"
+  },
+  "4001620": {
+   "name": "玉藻前",
+   "pay_type": "anonymous"
+  },
+  "4001621": {
+   "name": "埃列什基伽勒",
+   "pay_type": "anonymous"
+  },
+  "4001622": {
+   "name": "罗穆路斯·奎里努斯",
+   "pay_type": "anonymous"
+  },
+  "4001623": {
+   "name": "梅柳齐娜",
+   "pay_type": "anonymous"
+  },
+  "4001624": {
+   "name": "坂本龙马",
+   "pay_type": "anonymous"
+  },
+  "4001625": {
+   "name": "布里托玛特",
+   "pay_type": "anonymous"
+  },
+  "4001626": {
+   "name": "怖军",
+   "pay_type": "anonymous"
+  },
+  "4001627": {
+   "name": "比肖内",
+   "pay_type": "anonymous"
+  },
+  "4001628": {
+   "name": "因陀罗",
+   "pay_type": "anonymous"
+  },
+  "4001629": {
+   "name": "伊丽莎白·巴托里",
+   "pay_type": "anonymous"
+  },
+  "4001630": {
+   "name": "女王梅芙",
+   "pay_type": "anonymous"
+  },
+  "4001631": {
+   "name": "伊斯坎达尔",
+   "pay_type": "anonymous"
+  },
+  "4001632": {
+   "name": "魁札尔·科亚特尔",
+   "pay_type": "anonymous"
+  },
+  "4001633": {
+   "name": "阿尔托莉雅·潘德拉贡〔Alter〕",
+   "pay_type": "anonymous"
+  },
+  "4001634": {
+   "name": "伊凡雷帝",
+   "pay_type": "anonymous"
+  },
+  "4001635": {
+   "name": "莱妮丝",
+   "pay_type": "anonymous"
+  },
+  "4001636": {
+   "name": "莱昂纳多·达·芬奇",
+   "pay_type": "anonymous"
+  },
+  "4001637": {
+   "name": "君士坦丁十一世",
+   "pay_type": "anonymous"
+  },
+  "4001638": {
+   "name": "曲亭马琴",
+   "pay_type": "anonymous"
+  },
+  "4001639": {
+   "name": "武田晴信",
+   "pay_type": "anonymous"
+  },
+  "4001640": {
+   "name": "安德洛墨达",
+   "pay_type": "anonymous"
+  },
+  "4001641": {
+   "name": "尼莫／诺亚",
+   "pay_type": "anonymous"
+  },
+  "4001642": {
+   "name": "莱昂纳多·达·芬奇",
+   "pay_type": "anonymous"
+  },
+  "4001643": {
+   "name": "伊莉雅丝菲尔·冯·爱因兹贝伦",
+   "pay_type": "anonymous"
+  },
+  "4001644": {
+   "name": "梅林",
+   "pay_type": "anonymous"
+  },
+  "4001645": {
+   "name": "尼禄·克劳狄乌斯",
+   "pay_type": "anonymous"
+  },
+  "4001646": {
+   "name": "斯卡哈·斯卡蒂",
+   "pay_type": "anonymous"
+  },
+  "4001647": {
+   "name": "紫式部",
+   "pay_type": "anonymous"
+  },
+  "4001648": {
+   "name": "阿尔托莉雅·卡斯特",
+   "pay_type": "anonymous"
+  },
+  "4001649": {
+   "name": "克莱恩小姐",
+   "pay_type": "anonymous"
+  },
+  "4001650": {
+   "name": "出云阿国",
+   "pay_type": "anonymous"
+  },
+  "4001651": {
+   "name": "雨之魔女梣",
+   "pay_type": "anonymous"
+  },
+  "4001652": {
+   "name": "久远寺有珠",
+   "pay_type": "anonymous"
+  },
+  "4001653": {
+   "name": "小野小町",
+   "pay_type": "anonymous"
+  },
+  "4001654": {
+   "name": "谜之女主角X",
+   "pay_type": "anonymous"
+  },
+  "4001655": {
+   "name": "酒吞童子",
+   "pay_type": "anonymous"
+  },
+  "4001656": {
+   "name": "克娄巴特拉",
+   "pay_type": "anonymous"
+  },
+  "4001657": {
+   "name": "“山中老人”",
+   "pay_type": "anonymous"
+  },
+  "4001658": {
+   "name": "塞弥拉弥斯",
+   "pay_type": "anonymous"
+  },
+  "4001659": {
+   "name": "李书文",
+   "pay_type": "anonymous"
+  },
+  "4001660": {
+   "name": "迦摩",
+   "pay_type": "anonymous"
+  },
+  "4001661": {
+   "name": "光之高扬斯卡娅",
+   "pay_type": "anonymous"
+  },
+  "4001662": {
+   "name": "吾绰",
+   "pay_type": "anonymous"
+  },
+  "4001663": {
+   "name": "特斯卡特利波卡",
+   "pay_type": "anonymous"
+  },
+  "4001664": {
+   "name": "河上彦斋",
+   "pay_type": "anonymous"
+  },
+  "4001665": {
+   "name": "坂田金时",
+   "pay_type": "anonymous"
+  },
+  "4001666": {
+   "name": "库·丘林〔Alter〕",
+   "pay_type": "anonymous"
+  },
+  "4001667": {
+   "name": "源赖光",
+   "pay_type": "anonymous"
+  },
+  "4001668": {
+   "name": "谜之女主角X〔Alter〕",
+   "pay_type": "anonymous"
+  },
+  "4001669": {
+   "name": "土方岁三",
+   "pay_type": "anonymous"
+  },
+  "4001670": {
+   "name": "阿周那〔Alter〕",
+   "pay_type": "anonymous"
+  },
+  "4001671": {
+   "name": "宫本武藏",
+   "pay_type": "anonymous"
+  },
+  "4001672": {
+   "name": "摩根",
+   "pay_type": "anonymous"
+  },
+  "4001673": {
+   "name": "伊吹童子",
+   "pay_type": "anonymous"
+  },
+  "4001674": {
+   "name": "千利休",
+   "pay_type": "anonymous"
+  },
+  "4001675": {
+   "name": "阿尔托莉雅·卡斯特",
+   "pay_type": "anonymous"
+  },
+  "4001676": {
+   "name": "天草四郎",
+   "pay_type": "anonymous"
+  },
+  "4001677": {
+   "name": "夏洛克·福尔摩斯",
+   "pay_type": "anonymous"
+  },
+  "4001678": {
+   "name": "祖政",
+   "pay_type": "anonymous"
+  },
+  "4001679": {
+   "name": "阿尔托莉雅·潘德拉贡",
+   "pay_type": "anonymous"
+  },
+  "4001680": {
+   "name": "卑弥呼",
+   "pay_type": "anonymous"
+  },
+  "4001681": {
+   "name": "阿摩耳〔卡莲〕",
+   "pay_type": "anonymous"
+  },
+  "4001682": {
+   "name": "詹姆斯·莫里亚蒂",
+   "pay_type": "anonymous"
+  },
+  "4001683": {
+   "name": "斯卡哈·斯卡蒂",
+   "pay_type": "anonymous"
+  },
+  "4001684": {
+   "name": "女教皇若安",
+   "pay_type": "anonymous"
+  },
+  "4001685": {
+   "name": "梅柳齐娜",
+   "pay_type": "anonymous"
+  },
+  "4001686": {
+   "name": "上杉谦信",
+   "pay_type": "anonymous"
+  },
+  "4001687": {
+   "name": "梅塔特隆·贞德",
+   "pay_type": "anonymous"
+  },
+  "4001688": {
+   "name": "岩窟王",
+   "pay_type": "anonymous"
+  },
+  "4001689": {
+   "name": "贞德〔Alter〕",
+   "pay_type": "anonymous"
+  },
+  "4001690": {
+   "name": "魔王信长",
+   "pay_type": "anonymous"
+  },
+  "4001691": {
+   "name": "太空伊什塔尔",
+   "pay_type": "anonymous"
+  },
+  "4001692": {
+   "name": "平景清",
+   "pay_type": "anonymous"
+  },
+  "4001693": {
+   "name": "迦摩",
+   "pay_type": "anonymous"
+  },
+  "4001694": {
+   "name": "源赖光／丑御前",
+   "pay_type": "anonymous"
+  },
+  "4001695": {
+   "name": "玛丽·安托瓦内特〔Alter〕",
+   "pay_type": "anonymous"
+  },
+  "4001696": {
+   "name": "岩窟王　基督山",
+   "pay_type": "anonymous"
+  },
+  "4001697": {
+   "name": "Meltryllis",
+   "pay_type": "anonymous"
+  },
+  "4001698": {
+   "name": "瞑生院祈荒",
+   "pay_type": "anonymous"
+  },
+  "4001699": {
+   "name": "冲田总司〔Alter〕",
+   "pay_type": "anonymous"
+  },
+  "4001700": {
+   "name": "志度内",
+   "pay_type": "anonymous"
+  },
+  "4001701": {
+   "name": "Kingprotea",
+   "pay_type": "anonymous"
+  },
+  "4001702": {
+   "name": "芦屋道满",
+   "pay_type": "anonymous"
+  },
+  "4001703": {
+   "name": "马纳南·麦克·利尔〔巴泽特〕",
+   "pay_type": "anonymous"
+  },
+  "4001704": {
+   "name": "超级班扬",
+   "pay_type": "anonymous"
+  },
+  "4001705": {
+   "name": "格里戈里·拉斯普京",
+   "pay_type": "anonymous"
+  },
+  "4001706": {
+   "name": "幼体／提亚马特",
+   "pay_type": "anonymous"
+  },
+  "4001707": {
+   "name": "响＆千键",
+   "pay_type": "anonymous"
+  },
+  "4001708": {
+   "name": "Kazuradrop",
+   "pay_type": "anonymous"
+  },
+  "4001709": {
+   "name": "BB",
+   "pay_type": "anonymous"
+  },
+  "4001710": {
+   "name": "瞑生院祈荒",
+   "pay_type": "anonymous"
+  },
+  "4001711": {
+   "name": "Archetype：Earth",
+   "pay_type": "anonymous"
+  },
+  "4001712": {
+   "name": "谜之代行者C.I.E.L",
+   "pay_type": "anonymous"
+  },
+  "4001713": {
+   "name": "ＢＢ迪拜",
+   "pay_type": "anonymous"
+  },
+  "4001714": {
+   "name": "玉兔",
+   "pay_type": "anonymous"
+  },
+  "4001715": {
+   "name": "阿比盖尔·威廉姆斯",
+   "pay_type": "anonymous"
+  },
+  "4001716": {
+   "name": "葛饰北斋",
+   "pay_type": "anonymous"
+  },
+  "4001717": {
+   "name": "琰女",
+   "pay_type": "anonymous"
+  },
+  "4001718": {
+   "name": "旅行者",
+   "pay_type": "anonymous"
+  },
+  "4001719": {
+   "name": "阿比盖尔·威廉姆斯〔夏〕",
+   "pay_type": "anonymous"
+  },
+  "4001720": {
+   "name": "梵高",
+   "pay_type": "anonymous"
+  },
+  "4001721": {
+   "name": "雅克·德·莫莱",
+   "pay_type": "anonymous"
+  },
+  "4001722": {
+   "name": "暗之高扬斯卡娅",
+   "pay_type": "anonymous"
+  },
+  "4001723": {
+   "name": "库库尔坎",
+   "pay_type": "anonymous"
+  },
+  "4001724": {
+   "name": "旺吉娜",
+   "pay_type": "anonymous"
+  },
+  "4001725": {
+   "name": "苍崎青子",
+   "pay_type": "anonymous"
+  },
+  "4001726": {
+   "name": "奥伯龙",
+   "pay_type": "anonymous"
+  },
+  "4001727": {
+   "name": "阿瓦隆女士",
+   "pay_type": "anonymous"
+  },
+  "4001728": {
+   "name": "Phantasmoon",
+   "pay_type": "anonymous"
+  },
+  "4001729": {
+   "name": "但丁·阿利吉耶里",
+   "pay_type": "anonymous"
+  },
+  "4001730": {
+   "name": "堤丰·厄斐墨洛斯",
+   "pay_type": "anonymous"
+  },
+  "4001731": {
+   "name": "所多玛之兽／德拉科",
+   "pay_type": "anonymous"
+  },
+  "4001732": {
+   "name": "埃列什基伽勒",
+   "pay_type": "anonymous"
+  },
+  "4001733": {
+   "name": "Ｕ－奥尔加玛丽",
    "pay_type": "anonymous"
   },
   "5000001": {

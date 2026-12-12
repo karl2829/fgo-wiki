@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T18:24:19+08:00",
+ "generated_at": "2026-12-12T20:01:51+08:00",
  "source": [
   "raw/servants/CN",
   "raw/servants/JP"
  ],
  "desc": "待强化：日服已开强化本、国服尚未开的技能/宝具",
- "count": 47,
+ "count": 49,
  "counts": {
-  "servants": 47,
+  "servants": 49,
   "scanned": 459,
-  "rows": 47
+  "rows": 49
  },
  "items": {
   "100100": {
@@ -471,6 +471,39 @@
      "quest_name_jp": "強化クエスト ナポレオン",
      "opened_at": 1773565200,
      "opened_date": "2026-03-15",
+     "quest_type": "event"
+    }
+   ]
+  },
+  "203200": {
+   "name_cn": "贞德",
+   "name_jp": "ジャンヌ・ダルク",
+   "cno": 216,
+   "class": "archer",
+   "rarity": 5,
+   "pending": [
+    {
+     "kind": "np",
+     "num": 1,
+     "name_cn": "",
+     "name_jp": "",
+     "quest_id": 94165800,
+     "before": {
+      "name": "",
+      "detail": "",
+      "rank": "",
+      "cd": ""
+     },
+     "after": {
+      "name": "",
+      "detail": "",
+      "rank": "",
+      "cd": ""
+     },
+     "quest_name": "强化关卡 ジャンヌ・ダルク",
+     "quest_name_jp": "強化クエスト ジャンヌ・ダルク",
+     "opened_at": 1796979600,
+     "opened_date": "2026-12-11",
      "quest_type": "event"
     }
    ]
@@ -1428,6 +1461,39 @@
      "quest_name_jp": "強化クエスト ペンテシレイア",
      "opened_at": 1777280400,
      "opened_date": "2026-04-27",
+     "quest_type": "event"
+    }
+   ]
+  },
+  "703000": {
+   "name_cn": "阿塔兰忒〔Alter〕",
+   "name_jp": "アタランテ〔オルタ〕",
+   "cno": 202,
+   "class": "berserker",
+   "rarity": 4,
+   "pending": [
+    {
+     "kind": "skill",
+     "num": 3,
+     "name_cn": "野兽的逻辑 B",
+     "name_jp": "歓喜たる獣狩 A+",
+     "quest_id": 94165802,
+     "before": {
+      "name": "野兽的逻辑 B",
+      "detail": "付与自身回避状态(1回合)＆暴击威力提升(3回合)",
+      "rank": "",
+      "cd": "8→8→8→8→8→7→7→7→7→6"
+     },
+     "after": {
+      "name": "歓喜たる獣狩 A+",
+      "detail": "自身に回避状態を付与(1ターン)＆攻撃力をアップ(3ターン)▲＆クリティカル威力をアップ(3ターン)＆〔地の力を持つ敵〕特攻状態を付与(3ターン)▲＆NPを増やす▲",
+      "rank": "",
+      "cd": "8→8→8→8→8→7→7→7→7→6"
+     },
+     "quest_name": "强化关卡 アタランテ〔オルタ〕",
+     "quest_name_jp": "強化クエスト アタランテ〔オルタ〕",
+     "opened_at": 1796979600,
+     "opened_date": "2026-12-11",
      "quest_type": "event"
     }
    ]

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built_at": "2026-12-09",
+ "built_at": "2026-12-12",
  "source": "official",
  "events": [
   {
@@ -114,6 +114,17 @@
    "source": "official"
   },
   {
+   "id": "18639",
+   "kind": "event",
+   "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章III篇～」举办",
+   "raw_title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章III篇～」举办！",
+   "start_at": "2026-12-01",
+   "end_at": "2026-12-08",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/13b3de0281e89cb5d15e62e1ac4205af73bb2afe.png",
+   "source": "official"
+  },
+  {
    "id": "18653",
    "kind": "maint",
    "title": "活动维护公告（2026年12月3日 14时）",
@@ -177,6 +188,28 @@
    "end_at": "2026-12-20",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/b03fd4d518c8a2649b83cdb729b288301e2b2be3.png",
+   "source": "official"
+  },
+  {
+   "id": "18705",
+   "kind": "maint",
+   "title": "「第2部 终章」12月20日（周日）维护后开幕",
+   "raw_title": "【公告PV公开中！】「第2部 终章」12月20日（周日）维护后开幕！",
+   "start_at": "2026-12-12",
+   "end_at": "2026-12-20",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/7e6d8e792b7a592c0db3e4472019991d86a31fe6.png",
+   "source": "official"
+  },
+  {
+   "id": "18704",
+   "kind": "event",
+   "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～第1章~奏章IV篇～」举办",
+   "raw_title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～第1章~奏章IV篇～」举办！",
+   "start_at": "2026-12-15",
+   "end_at": "2026-12-20",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/faa73ce8bb12ce944ff1e42822e5d527937176c0.png",
    "source": "official"
   }
  ],
@@ -264,7 +297,7 @@
    "title": "第2部通关应援福袋召唤 第2弹",
    "raw_title": "【限时】「第2部通关应援福袋召唤 第2弹」！",
    "start_at": "2026-12-01",
-   "end_at": "2026-12-31",
+   "end_at": "",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/1ec968a1ca2e51936bd5fe9de25202a7d7e45e0c.png",
    "source": "official"
