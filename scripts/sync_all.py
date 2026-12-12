@@ -42,7 +42,7 @@ GACHA_STEP = ("gacha", "fetch_mooncell_gacha.py", [], "卡池(Mooncell, banner�
 
 # 需要额外命令行参数的步骤
 STEP_ARGS = {
-    "servants_gen": ["--changed"],
+    # gen_canonical_servants.py 已移除 --changed；增量由内部 raw diff 处理
     "servants_jp_gen": ["--region", "JP", "--changed"],
 }
 
