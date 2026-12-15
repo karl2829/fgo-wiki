@@ -238,21 +238,6 @@ def resolve_append_ref(name):
         return base
     return None
 
-# JP append skill refs
-SHARED_APPEND_JP = {
-    "追撃技巧向上": "references/skills_jp/append/追撃技巧向上.md",
-    "魔力装填": "references/skills_jp/append/魔力装填.md",
-    "特撃技巧向上": "references/skills_jp/append/特撃技巧向上.md",
-    "スキル再装填": "references/skills_jp/append/スキル再装填.md",
-}
-def resolve_append_ref_jp(name):
-    if not name:
-        return None
-    base = f"references/skills_jp/append/{name}.md"
-    if os.path.exists(os.path.join(WIKI, base)):
-        return base
-    return None
-
 SHARED_CLASS = {
     "对魔力": "references/skills/class/对魔力.md",
     "骑乘": "references/skills/class/骑乘.md",
@@ -276,22 +261,60 @@ SHARED_CLASS = {
     "人理的守护者": "references/skills/class/人理的守护者.md",
     "重力操控": "references/skills/class/重力操控.md",
 }
-SHARED_CLASS_JP = {
-    "対魔力": "references/skills_jp/class/対魔力.md",
-    "単独行動": "references/skills_jp/class/単独行動.md",
-    "騎乗": "references/skills_jp/class/騎乗.md",
-    "陣地作成": "references/skills_jp/class/陣地作成.md",
-    "道具作成": "references/skills_jp/class/道具作成.md",
-    "神性": "references/skills_jp/class/神性.md",
-    "狂化": "references/skills_jp/class/狂化.md",
-    "気配遮断": "references/skills_jp/class/気配遮断.md",
-    "復讐者": "references/skills_jp/class/復讐者.md",
-    "忘却補正": "references/skills_jp/class/忘却補正.md",
-    "自己回復（魔力）": "references/skills_jp/class/自己回復（魔力）.md",
-    "女神の神核": "references/skills_jp/class/女神の神核.md",
-    "単独顕現": "references/skills_jp/class/単独顕現.md",
-    "人理の防人": "references/skills_jp/class/人理の防人.md",
-    "千里眼": "references/skills_jp/class/千里眼.md",
+JP_SKILL_REF = {
+    'スキル再装填': 'references/skills/append/技能再装填.md',
+    'ハイ・サーヴァント': 'references/skills/class/高等从者.md',
+    '人理の防人': 'references/skills/class/人理的守护者.md',
+    '千里眼': 'references/skills/class/千里眼.md',
+    '単独行動': 'references/skills/class/单独行动.md',
+    '単独顕現': 'references/skills/class/单独显现.md',
+    '女神の神核': 'references/skills/class/女神的神核.md',
+    '妖精眼': 'references/skills/class/妖精眼.md',
+    '対アサシン攻撃適性': 'references/skills/append/对暗匿者攻击适性.md',
+    '対アルターエゴ攻撃適性': 'references/skills/append/对他人格攻击适性.md',
+    '対アヴェンジャー攻撃適性': 'references/skills/append/对复仇者攻击适性.md',
+    '対アーチャー攻撃適性': 'references/skills/append/对弓兵攻击适性.md',
+    '対エクストラクラス攻撃適性': 'references/skills/append/对额外职阶攻击适性.md',
+    '対キャスター攻撃適性': 'references/skills/append/对魔术师攻击适性.md',
+    '対セイバー攻撃適性': 'references/skills/append/对剑士攻击适性.md',
+    '対セイバー／対ライダー攻撃適性': 'references/skills/append/对剑士／对骑兵攻击适性.md',
+    '対バーサーカー攻撃適性': 'references/skills/append/对狂战士攻击适性.md',
+    '対ビースト攻撃適性': 'references/skills/append/对兽攻击适性.md',
+    '対フォーリナー攻撃適性': 'references/skills/append/对降临者攻击适性.md',
+    '対プリテンダー攻撃適性': 'references/skills/append/对身披角色者攻击适性.md',
+    '対ムーンキャンサー攻撃適性': 'references/skills/append/对月之癌攻击适性.md',
+    '対ライダー攻撃適性': 'references/skills/append/对骑兵攻击适性.md',
+    '対ランサー攻撃適性': 'references/skills/append/对枪兵攻击适性.md',
+    '対ルーラー攻撃適性': 'references/skills/append/对裁定者攻击适性.md',
+    '対魔力': 'references/skills/class/对魔力.md',
+    '対ｱｰﾁｬｰｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对弓兵暴击耐性.md',
+    '対ｱｳﾞｪﾝｼﾞｬｰｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对复仇者暴击耐性.md',
+    '対ｱｻｼﾝｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对暗匿者暴击耐性.md',
+    '対ｱﾙﾀｰｴｺﾞｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对他人格暴击耐性.md',
+    '対ｷｬｽﾀｰｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对魔术师暴击耐性.md',
+    '対ｾｲﾊﾞｰｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对剑士暴击耐性.md',
+    '対ﾊﾞｰｻｰｶｰｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对狂战士暴击耐性.md',
+    '対ﾌﾟﾘﾃﾝﾀﾞｰｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对身披角色者暴击发生耐性.md',
+    '対ﾑｰﾝｷｬﾝｻｰｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对月之癌暴击耐性.md',
+    '対ﾗｲﾀﾞｰｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对骑兵暴击耐性.md',
+    '対ﾗﾝｻｰｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对枪兵暴击耐性.md',
+    '対ﾙｰﾗｰｸﾘﾃｨｶﾙ発生耐性': 'references/skills/append/对裁定者暴击耐性.md',
+    '復讐者': 'references/skills/class/复仇者.md',
+    '忘却補正': 'references/skills/class/忘却补正.md',
+    '気配遮断': 'references/skills/class/气息遮断.md',
+    '無限の魔力供給': 'references/skills/class/无限的魔力供给.md',
+    '特撃技巧向上': 'references/skills/append/特击技巧提升.md',
+    '狂化': 'references/skills/class/狂化.md',
+    '獣の権能': 'references/skills/class/兽之权能.md',
+    '神性': 'references/skills/class/神性.md',
+    '竜種': 'references/skills/class/龙种.md',
+    '自己回復（魔力）': 'references/skills/class/自我回复（魔力）.md',
+    '追撃技巧向上': 'references/skills/append/追击技巧提升.md',
+    '道具作成': 'references/skills/class/道具作成.md',
+    '陣地作成': 'references/skills/class/阵地建造.md',
+    '領域外の生命': 'references/skills/class/领域外生命.md',
+    '騎乗': 'references/skills/class/骑乘.md',
+    '魔力装填': 'references/skills/append/魔力装填.md',
 }
 
 
@@ -2541,7 +2564,7 @@ def generate(data):
                 ft = fn.get("funcType", "")
                 fv = format_val(svals[0].get('Value', ''), ft)
                 cp_val_str = f" {fv}" if fv is not None else ""
-        ref_path = SHARED_CLASS.get(cp_base) or SHARED_CLASS_JP.get(cp_base)
+        ref_path = SHARED_CLASS.get(cp_base) or JP_SKILL_REF.get(cp_base)
         if ref_path:
             h(f"- **[[{cp_name}]]** ({ref_path}): {cp_detail}{cp_val_str}")
         else:
@@ -2555,7 +2578,7 @@ def generate(data):
         ask = ap.get("skill", {})
         ask_name = ask.get("name", "???")
         ask_detail = ask.get("detail", "")
-        ref_path = SHARED_APPEND.get(ask_name) or resolve_append_ref(ask_name) or SHARED_APPEND_JP.get(ask_name) or resolve_append_ref_jp(ask_name)
+        ref_path = SHARED_APPEND.get(ask_name) or resolve_append_ref(ask_name) or JP_SKILL_REF.get(ask_name)
         if ref_path:
             h(f"- **[[{ask_name}]]** ({ref_path}): {ask_detail}")
         else:
