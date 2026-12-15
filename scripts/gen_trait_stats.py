@@ -48,6 +48,7 @@ if m:
 NAME_OVERRIDES = {
     'havingAnimalsCharacteristics': ('兽科从者', '动物特性'),
     'genderCaenisServant': ('性别不明（凯妮斯型）', '性别不明·凯尼斯'),
+    'demonicBeastServant': ('魔兽型从者', '兽科'),
 }
 
 # Atlas API 缺失、Mooncell 明确判定的补充名单（人工核验；必须保留来源说明）
