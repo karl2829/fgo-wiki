@@ -1,15 +1,18 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T00:55:08+08:00",
+ "generated_at": "2026-12-16T03:03:23+08:00",
  "artifacts": {
   "ascension.json": {
    "count": 67,
    "counts": {
     "servants": 67,
-    "rows": 206
+    "rows": 206,
+    "form_servants": 487,
+    "forms": 1613,
+    "costumes": 153
    },
-   "generated_at": "2026-12-15T20:00:42+08:00",
-   "sha256": "41adf4575ad6f31c"
+   "generated_at": "2026-12-16T03:03:09+08:00",
+   "sha256": "97acbe42abe9f0e8"
   },
   "servant_cno.json": {
    "count": 487,
@@ -75,9 +78,9 @@
    "count": 8,
    "counts": {
     "ces": 8,
-    "svts": 848
+    "svts": 847
    },
-   "generated_at": "2026-12-15T20:00:52+08:00"
+   "generated_at": "2026-12-16T03:03:23+08:00"
   },
   "strengthenings.json": {
    "count": 49,
