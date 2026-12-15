@@ -12,11 +12,11 @@
 
 ```
 fgo-wiki/
-├── entities/              # 知识库主体（Markdown）
-│   ├── servants/          # 从者（CN/JP 分目录，按内部 ID 命名）
-│   ├── craft-essences/    # 概念礼装
-│   ├── events/            # 活动（新活动完整版，老活动简略版）
-│   ├── gacha/             # 卡池（当前/未来单文件 + expired_gacha.md 汇总）
+├── entities/              # 知识库主体（Markdown，单文件 + 双语 + 进度）
+│   ├── servants/          # 从者（按内部 ID 命名，无 CN/JP 目录）
+│   ├── craft-essences/    # 概念礼装（按 ID 命名）
+│   ├── events/            # 活动（按 ID 命名）
+│   ├── gacha/             # 卡池（按 ID 命名 + expired_gacha.md 汇总）
 │   ├── command-codes/     # 指令纹章
 │   ├── mystic-codes/      # 御主礼装
 │   ├── items/             # 道具
@@ -25,14 +25,14 @@ fgo-wiki/
 │   ├── traits/            # 特性统计（按职阶分类的从者合集）
 │   ├── bond-ce/           # 羁绊加成礼装 → 从者归属（8 张限定礼装 + 从者反查）
 │   └── tokou/             # 特攻一览（从者/礼装/纹章）
+├── references/            # 资料/语音（按内部 ID，一个文件内中/日两段）；技能引用
 ├── raw/                   # 原始 API JSON（不入库，可重新拉取）
 ├── assets/                # 出图素材库（classes/ cards/ stars/ skills/ items/ 入库，servants/ 本地缓存；见 assets/README.md）
 ├── scripts/               # 同步、生成、渲染脚本
 ├── card-render/           # 从者卡出图管线（pytakumi，附属子项目，规则见 card-render/RULES.md）
-├── references/            # 从者语音、资料、技能引用
 ├── rules/                 # 各实体类型的生成规则
 ├── data/                  # 映射表、翻译表、同步状态
-├── generate.py            # 从者 MD 生成器
+├── generate.py            # 从者渲染内核（raw → MD 文本；CLI 转 gen_canonical_servants）
 ├── RULES.md               # 生成规则总索引
 └── SCHEMA.md              # 数据结构说明
 ```
@@ -41,14 +41,12 @@ fgo-wiki/
 
 | 类型 | 数量 |
 |------|------|
-| 从者（国服） | 458 |
-| 从者（日服，全量） | 487 |
-| 概念礼装（国服） | 2284 |
-| 概念礼装（日服） | 333 |
-| 活动（国服） | 334 |
-| 活动（日服） | 67 |
+| 从者（全量，国服已实装 459） | 487 |
+| 概念礼装（canonical MD） | 2725 |
+| 活动（canonical MD） | 396 |
+| 卡池（canonical MD） | 89 |
 | 指令纹章 | 199 |
-| 御主礼装 | 27 |
+| 御主礼装 | 26 |
 
 ## 数据来源
 
@@ -64,7 +62,11 @@ fgo-wiki/
 | `ascension.json` | 按灵基的阵营/属性/特性（`ascensionAdd.individuality`）| `scripts/gen_machine_data.py` |
 | `servant_cno.json` | 内部 id → 图鉴编号 | 同上 |
 | `ce_names.json` | 礼装 id → 名称（含 1~2★）| 同上 |
-| `artifacts_meta.json` | 每个产物的条数/时间戳/哈希（对账用）| 同上 |
+| `ce_regions.json` | 礼装 id → 国服/日服名称（羁绊礼装校验）| 同上 |
+| `servant_cards.json` | 从者卡模型（`regions.CN/JP` 两投影）| `scripts/gen_servant_cards.py` |
+| `strengthenings.json` | 待强化清单与日期 | `scripts/gen_strengthenings.py` |
+| `bond_ce.json` / `bond_bonus_svt.json` | 羁绊礼装 / 羁绊加成达标名单 | `scripts/gen_bond_ce.py` / `gen_bond_bonus_data.py` |
+| `artifacts_meta.json` | 每个产物的条数/时间戳/哈希（对账用）| `gen_machine_data.py` |
 
 规则：
 - 由 `sync_all.py` 的 `data_artifacts` 步骤每天自动生成；
@@ -75,29 +77,33 @@ fgo-wiki/
 
 | 脚本 | 作用 |
 |------|------|
-| `scripts/sync_all.py` | 一键同步入口（默认跳过卡池，`--with-gacha` 开启） |
+| `scripts/sync_all.py` | 一键同步入口（raw → canonical → data 契约；默认跳过卡池，`--with-gacha` 开启） |
+| `scripts/gen_canonical_servants.py` | 从者 MD（raw → 单文件双语/进度） |
+| `scripts/gen_canonical_ce.py` | 礼装 MD（raw → 单文件双语/进度） |
+| `scripts/gen_canonical_events.py` | 活动 MD（raw → 单文件双语/档期） |
+| `scripts/gen_references.py` | 资料/语音 references（按 ID，中/日分段） |
+| `scripts/gen_servant_cards.py` | 从者卡机器契约 `data/servant_cards.json` |
 | `scripts/fetch_servants.py` | 国服从者增量拉取 |
 | `scripts/fetch_jp_servants.py` | 日服从者**全量**补全（日文名/宝具名/技能名数据源，2026-11 起） |
-| `scripts/generate_ce.py` | 礼装 MD 生成 + 索引重建 |
+| `scripts/generate_ce.py` | 礼装 raw 刷新（MD 由 gen_canonical_ce 生成） |
 | `scripts/gen_bond_ce.py` | 羁绊加成礼装归属索引（纯本地，生成 `entities/bond-ce/`） |
-| `scripts/fetch_events.py` | 活动增量同步 |
-| `scripts/fetch_mooncell_gacha.py` | 卡池（从 Mooncell 爬取） |
+| `scripts/fetch_events.py` | 活动增量同步（只落 raw） |
+| `scripts/fetch_mooncell_gacha.py` | 卡池（从 Mooncell 爬取；根目录单文件） |
 | `scripts/sync_command_codes.py` | 指令纹章 |
 | `scripts/sync_mystic_codes.py` | 御主礼装 |
 | `scripts/sync_items.py` | 道具 |
 | `scripts/sync_campaigns.py` | 特殊奖励时段（CN 已公告 + JP 未来一年预估） |
 | `scripts/render_skill_card.py` | 技能卡图片渲染（Pillow） |
 | `scripts/render_noble_phantasm.py` | 宝具图渲染 |
-| `scripts/rebuild_servants_id.py` | 从者 MD 重建（默认增量，`--full` 全量） |
+| `scripts/rebuild_servants_id.py` | 从者 ID 映射重建 |
 | `scripts/fetch_assets.py` | 素材库拉取（图标/技能/道具/从者素材，本地优先） |
-| `scripts/audit_servants.py` | 从者 MD 审计（字段完整性抽查） |
-| `scripts/regen_all_servants.py` | CN 从者 MD 全量重生成（备份 + 变更统计） |
-| `card-render/build_data.py` | 从者卡数据管线（MD → JSON + 资产） |
+| `scripts/audit_servants.py` | 从者 raw 审计（字段完整性抽查） |
+| `card-render/build_data.py` | 从者卡数据管线（raw → 内存 MD → JSON + 资产） |
 | `card-render/make_card.py` | 从者卡渲染（pytakumi，2200px 宽） |
 
 ## 从者卡出图
 
-`card-render/` 是从者卡渲染管线，数据全部取自本仓库的 MD（CN 主数据 + JP 日文名），
+`card-render/` 是从者卡渲染管线，数据取自本仓库 raw（CN/JP）+ `generate.py` 的内存 MD；
 pytakumi 直接把 HTML/CSS 渲染成 PNG，不启浏览器。生成口径（效果四态、`∅`、日文名、
 资产、数值口径）见 [`card-render/RULES.md`](card-render/RULES.md)。
 

@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import os
 import re
@@ -20,7 +21,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-WIKI = Path.home() / "fgo-wiki"
+WIKI = Path(os.environ.get("FGO_WIKI", str(Path.home() / "fgo-wiki"))).expanduser()
 ASSETS = ROOT / "assets"
 
 RANK_RE = re.compile(r"^(EX|[A-E]\+{0,2})$")
@@ -592,18 +593,50 @@ def _jp_raw(sid: str) -> dict:
         return {}
 
 
+_GEN_MOD = None
+
+
+def _ensure_fgo_deps() -> None:
+    try:
+        import fgo_api_types  # noqa: F401
+        return
+    except ImportError:
+        pass
+    for cand in (os.environ.get("FGO_DEPS"), os.path.expanduser("~/fgo/.deps"),
+                 "/home/user/fgo/.deps"):
+        if cand and Path(cand).is_dir() and cand not in sys.path:
+            sys.path.insert(0, cand)
+
+
+def _servant_md(region: str, sid: str):
+    """工具入口：raw → 旧版临时 MD（仅内存），避免读已删除的 CN/JP 目录。"""
+    global _GEN_MOD
+    p = _wiki(f"raw/servants/{region}/{sid}.json")
+    if not p.is_file():
+        return None
+    if _GEN_MOD is None:
+        _ensure_fgo_deps()
+        spec = importlib.util.spec_from_file_location("wiki_generate", _wiki("generate.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)  # type: ignore[union-attr]
+        mod.WIKI = str(WIKI)
+        _GEN_MOD = mod
+    try:
+        return _GEN_MOD.generate(json.loads(p.read_text(encoding="utf-8")))
+    except Exception:
+        return None
+
+
 def load_jp(sid: str) -> dict:
     """读日服 MD / raw，取真日文名（从者 / 技能 / 宝具）。
 
     有些从者的日文名与中文名同形（伊吹童子就是汉字），MD 里没有假名可判，
     这时退到日服 raw 的 ruby（「イブキドウジ」）当副标题，避免名字下面空着。
     """
-    md = _wiki(f"entities/servants/JP/{sid}.md")
     raw = _jp_raw(sid)
     name_jp = ""
-    t = ""
-    if md.exists():
-        t = md.read_text(encoding="utf-8")
+    t = _servant_md("JP", sid) or ""
+    if t:
         base = _kv(_table_rows(_section(t, "基础信息")))
         for cand in (base.get("名称", ""), base.get("原始名称（日文）", "")):
             if has_kana(cand):                   # 名称被人工改成中文时退回原始名称
@@ -654,14 +687,17 @@ def parse_bond(text: str, sid: str, name: str = "", klass: str = "",
         return {}
     ce_id = m.group(1)
     other = "JP" if region == "CN" else "CN"
-    ce_md = _wiki(f"entities/craft-essences/{region}/{ce_id}.md")
-    if not ce_md.exists():
-        ce_md = _wiki(f"entities/craft-essences/{other}/{ce_id}.md")
+    ce_md = _wiki(f"entities/craft-essences/{ce_id}.md")
     if not ce_md.exists():
         return {}
     ct = ce_md.read_text(encoding="utf-8")
-    head = ct.splitlines()[0].lstrip("# ").strip()
-    meta = _kv(_table_rows(_section(ct, "基础信息")))
+    head = ct.splitlines()[0].lstrip("# ").strip().split("｜", 1)[0]
+    m_type = re.search(r"^- 类型：(.+)$", ct, re.M)
+    m_rar = re.search(r"\*\*星级\*\*:\s*(★+)", ct)
+    m_cost = re.search(r"\*\*COST\*\*:\s*(\d+)", ct)
+    meta = {"类型": m_type.group(1).strip() if m_type else "",
+            "星级": m_rar.group(1) if m_rar else "",
+            "COST": m_cost.group(1) if m_cost else ""}
     img = ""
     raw = _wiki(f"raw/craft-essences/{region}/{ce_id}.json")
     if not raw.exists():
@@ -831,8 +867,9 @@ def _acq_method(cno) -> str:
 def parse_servant(sid: str, region: str = "CN", text: str | None = None) -> dict:
     """解析从者卡片模型。text 由调用方传入（raw 现生成）；不传则读旧区服 MD。"""
     if text is None:
-        md_path = _wiki(f"entities/servants/{region}/{sid}.md")
-        text = md_path.read_text(encoding="utf-8")
+        text = _servant_md(region, sid)
+        if text is None:
+            raise FileNotFoundError(f"raw/servants/{region}/{sid}.json")
 
     name = text.splitlines()[0].lstrip("# ").strip()
     h3 = text.splitlines()[2]

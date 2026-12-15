@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Batch fetch & generate FGO event markdown files."""
+"""Batch fetch FGO events → raw JSON（MD 由 gen_canonical_events.py 生成）。"""
 import os
 import json, os, sys, glob, re
 from datetime import datetime, timezone
@@ -164,7 +164,7 @@ def generate_full(ev_data):
         h()
         for sid in sorted(svt_ids):
             if sid:
-                h(f"- [[servants/CN/{sid}|#{sid}]]")
+                h(f"- [[servants/{sid}|#{sid}]]")
         h()
     
     h("---")
@@ -173,42 +173,13 @@ def generate_full(ev_data):
 
 
 def save_event(region, eid, basic, full_data=None):
-    """Save event MD and raw JSON."""
+    """只落 raw；canonical MD 由 gen_canonical_events.py 从 raw 生成。"""
     raw_dir = os.path.join(RAW_BASE, region)
-    ent_dir = os.path.join(ENT_BASE, region)
     os.makedirs(raw_dir, exist_ok=True)
-    os.makedirs(ent_dir, exist_ok=True)
-    
-    ts = basic.get("endedAt", 0)
-    is_full = ts >= THRESHOLD_TIME
-    
-    if is_full and full_data:
-        # Save raw JSON
-        with open(os.path.join(raw_dir, f"{eid}.json"), "w", encoding="utf-8") as f:
-            json.dump(full_data, f, ensure_ascii=False, indent=2)
-        md = generate_full(full_data)
-    else:
-        md = generate_brief(basic)
-    
-    with open(os.path.join(ent_dir, f"{eid}.md"), "w", encoding="utf-8") as f:
-        f.write(md)
-    
-    return is_full
-
-
-def make_index(region, events):
-    """Generate index.md for a region."""
-    lines = [f"# 活动索引（{region}）", "", "| ID | 名称 | 类型 | 开始时间 | 结束时间 | 状态 |", "|---|---|---|---|---|---|"]
-    for eid, name, ev_type, started, ended, is_full in sorted(events, key=lambda x: x[0]):
-        status = "完整" if is_full else "简略"
-        s = datetime.fromtimestamp(started, tz=timezone.utc).strftime("%Y-%m-%d") if started else "?"
-        e = datetime.fromtimestamp(ended, tz=timezone.utc).strftime("%Y-%m-%d") if ended else "?"
-        lines.append(f"| [{eid}]({eid}.md) | {name} | {ev_type} | {s} | {e} | {status} |")
-    
-    path = os.path.join(ENT_BASE, region, "index.md")
-    with open(path, "w", encoding="utf-8") as f:
-        f.write("\n".join(lines))
-    return path
+    payload = full_data or basic
+    with open(os.path.join(raw_dir, f"{eid}.json"), "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    return bool(full_data)
 
 
 if __name__ == "__main__":
@@ -305,6 +276,4 @@ if __name__ == "__main__":
                 continue
             is_f = e.get("endedAt", 0) >= THRESHOLD_TIME
             event_list.append((e["id"], e.get("name","?"), e.get("type","?"), e.get("startedAt",0), e.get("endedAt",0), is_f))
-        idx = make_index(r, event_list)
-        print(f"  Index: {idx}")
-        print(f"  Done: {len(new_synced)} events ({len(full_ids)} full, {len(brief_ids)} brief)")
+        print(f"  Done: {len(new_synced)} events ({len(full_ids)} full, {len(brief_ids)} brief; raw 已落)")

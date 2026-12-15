@@ -14,28 +14,29 @@
 
 ## 核心生成原则
 
-1. **数据来源严格限定**：所有数据必须来自本地 `~/fgo-wiki/entities/` 目录下的文件，不得引用互联网搜索结果或凭空编造。查不到就回复「知识库中暂无此数据」，并建议更精确的名称。
-2. **数据源优先级**：**从者（servants）CN / JP 双份全量存储**，其它实体类型仍按「JP 仅补充 CN 没有的数据」。
-   - **从者例外（2026-11 用户定）**：日文名、宝具名、技能名以日服为准，故 JP 从者必须全量拉取并生成 MD，不再只存「国服未实装」的从者；CN / JP 同 ID 各存一份，互不覆盖
-   - 其它实体：优先 CN，JP 只拉 CN 不存在的条目（按 ID 去重）
-   - 已拉取过的数据不重复拉取（增量更新）
-   - CN 和 JP 都无数据则标记为待补充
+1. **数据来源严格限定**：所有数据必须来自本地 `~/fgo-wiki/raw/` 或 `entities/` 下的文件，不得引用互联网搜索结果或凭空编造。查不到就回复「知识库中暂无此数据」，并建议更精确的名称。
+2. **无区服实体模型**：`entities/` 里**不存在 CN/JP 目录，也不存在「国服实体 / 日服实体」**。
+   - 从者/礼装：一份实体 MD，中文/日文是语言字段，`## 进度` 写国服实装状态；
+   - 从者 raw 的 CN/JP 两份都是语言来源，日文名、宝具名、技能名以日服为准；
+   - 礼装 raw 同时保留 CN/JP 完整数据，canonical MD 写双语；低星（1★/2★）只进 raw/ce_names，不生成 MD；
+   - 活动/卡池：ID 本身跨区不同时按 ID 各存一份，国服实装/参考档期写进进度；
+   - 已拉取过的数据不重复拉取（增量更新）；CN/JP 都无数据则标记为待补充
 3. **只保留一份数据**：API 数据只拉取 `lore=true` 或 `_lore` 完整版，**不保留非 lore 副本**。一份数据涵盖全部字段，减少冗余和混淆。
 4. **数据优先**：原始 JSON → 结构化解析 → Markdown，不硬编码
 5. **表格标准化**：固定表头、固定列数、统一图标 CDN
 6. **引用分离**：活动不存关卡，只引用 War；War 存完整关卡
 7. **API 请求间隔**：拉取外部 API 数据时，每次请求间隔至少 **0.5 秒**，避免被限流或加入黑名单。
 8. **容错优先**：字段缺失用默认值或跳过，不报错中断
-9. **目录结构统一**：**已分服**的类型（`servants/`、`craft-essences/`、`events/`、`gacha/`）一律用 `{类型}/CN/` 和 `{类型}/JP/` 子目录；**暂未分服**的类型（`items/`、`command-codes/`、`mystic-codes/`、`mechanics/`、`traits/`、`tokou/`、`bond-ce/`、`wars/`）直接放类型目录下，按各自规则命名。不要在 `entities/` 根下直接放文件，也不用 `_jp` 后缀。
+9. **目录结构统一**：所有实体类型都直接放类型目录下，**禁止 `entities/*/CN|JP` 子目录**；`entities/servants|craft-essences|events|gacha/` 按内部 ID 命名。`references/lore|voices/` 按内部 ID、一个文件内中/日两段；`references/skills|skills_jp/` 仍按技能名分开。
 10. **增量生成**：单个实体独立生成，批量跑脚本
 11. **增量更新标准**：所有数据类型的增量脚本统一用 `last_sync_at` + `synced_ids` 判断：
     - **卡池**：`fetch_mooncell_gacha.py` — 从 Mooncell 主页面拉新增池
     - **从者**：`fetch_servants.py`（CN 增量）+ `fetch_jp_servants.py`（JP 全量补全，2026-11 起取代 `fetch_jp_only.py`）
-    - **活动**：`fetch_events.py` — 分界线 + 增量差集
+    - **活动**：`fetch_events.py` — 分界线 + 增量差集，只落 raw；canonical 由 `gen_canonical_events.py` 生成
     - **道具**：`sync_items.py` — 全量对比 `synced_ids` ✅
     - **御主礼装**：`sync_mystic_codes.py` — max_id 步长探测 ✅
     - **指令纹章**：`sync_command_codes.py` — state 文件跳过已同步 ✅
-    - **礼装**：`generate_ce.py` — 30天内本地缓存跳过 ✅
+    - **礼装**：`generate_ce.py` — 30天内本地缓存跳过；canonical 由 `gen_canonical_ce.py` 生成
 12. **卡池横幅 CDN**：当前/未来卡池的 banner 图上传至 `fgo/gacha/` 目录，CDN 路径为 `https://cdn.jsdelivr.net/gh/karl2829/fgo-images@main/fgo/gacha/{gid}.png`。新卡池获取流程：
     - 从 Mooncell 拉取 → 下载 banner → 用 `zxgpcli upload` 上传
     - `gacha_raw.json` 中 `banner` 字段使用 CDN URL
@@ -110,10 +111,10 @@ format_ce_effects(ce_data) -> str        # 礼装效果
 ```
 fgo-wiki/
 ├── entities/
-│   ├── servants/{CN,JP}/    # 从者 MD（按内部 ID 命名）
-│   ├── craft-essences/{CN,JP}/  # 礼装 MD
-│   ├── events/{CN,JP}/      # 活动 MD（按短名命名）
-│   ├── gacha/{CN,JP}/       # 卡池（当前/未来 + expired_gacha 汇总）
+│   ├── servants/            # 从者 MD（按内部 ID 命名，单文件双语）
+│   ├── craft-essences/      # 礼装 MD（按内部 ID 命名）
+│   ├── events/              # 活动 MD（按 ID 命名）
+│   ├── gacha/               # 卡池（按 ID 命名 + expired_gacha 汇总）
 │   ├── items/               # 道具 MD（按 item ID 命名，未分服）
 │   ├── command-codes/       # 指令纹章（未分服）
 │   ├── mystic-codes/        # 御主礼装（未分服）
@@ -122,8 +123,9 @@ fgo-wiki/
 │   ├── tokou/               # 特攻一览
 │   ├── bond-ce/             # 羁绊加成礼装归属索引
 │   └── wars/                # War MD（按 War ID 命名）
+├── references/              # lore/voices：{id}.md 内中/日两段
 ├── raw/                     # 原始 API JSON（gitignore，可重新拉取）
-│   └── {类型}/{CN,JP}/{id}.json
+│   └── {类型}/{CN,JP}/{id}.json  # 仅原始抓取缓存，不是实体维度
 ├── assets/                  # 出图素材（classes/ 职阶图标、external/ 网图索引）
 ├── scripts/                 # 同步、生成、审计脚本
 ├── card-render/             # 从者卡出图管线（pytakumi，规则见 card-render/RULES.md）
@@ -167,8 +169,8 @@ fgo-wiki/
 
 ## 更新维护清单
 
-- [ ] 新增从者 → 跑 `generate.py <id>` → 检查 NP/技能表格 → **根据该从者特性追加到 `entities/traits/特性：*.md`**（若已有对应特性文件则补充该从者，否则新建；含灵基/灵衣条件追加的标注形态）
-- [ ] 新增活动 → 跑 `generate_events.py <id>` → 检查商店/抽奖/加成从者 → **检查商店是否存在灵衣兑换权限，若存在则把对应从者更新到 `entities/traits/特性：持有灵衣之人.md`**（Atlas 可能未及时标注 hasCostume，以活动商店灵衣为准）
+- [ ] 新增从者 → 跑 `python3 scripts/gen_canonical_servants.py --ids <id>` 与 `python3 scripts/gen_references.py` → 检查 NP/技能表格 → **根据该从者特性追加到 `entities/traits/特性：*.md`**
+- [ ] 新增活动 → 跑 `python3 scripts/gen_canonical_events.py` → 检查商店/抽奖/加成从者 → **检查商店是否存在灵衣兑换权限，若存在则把对应从者更新到 `entities/traits/特性：持有灵衣之人.md`**
 - [ ] 新增 War → 检查主线/自由关卡、敌人配置
 - [ ] 机制文档变更 → 更新对应 `mechanics/*.md` + 头部日期
 - [ ] 道具 DB 更新 → 跑同步脚本 → 修复 icon 字段
@@ -190,4 +192,4 @@ fgo-wiki/
 
 ---
 
-> 最后更新：2026-11-25 | 维护者：Mila | 规则变更：JP 从者全量存储、card-render 并入
+> 最后更新：2026-12-15 | 维护者：Mila | 规则变更：无区服 canonical 收尾、references 按 ID 双语、生成器不再写 CN/JP 目录
