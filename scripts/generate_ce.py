@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate CE markdown files from raw JSON and create index.
+"""CE raw 同步：Atlas 导出 → raw/craft-essences（MD 由 gen_canonical_ce.py 生成）。
 支持增量: 先拉 basic_equip.json 对比已知 ID，只下载新增的 lore 数据。"""
 import json, os, sys, glob, re
 from datetime import datetime, timezone
@@ -178,46 +178,40 @@ def generate_ce(data):
     
     return "\n".join(lines)
 
-def write_raw_all(region, data_list):
+def write_raw_all(region, data_list, overwrite=False):
     """把导出里的礼装**全部**落 raw（含 1~2★），MD 仍只生成 3★ 以上。
 
-    raw 是下游（FGOUID）的机器数据来源，不能因为「展示只写 3★」就把低星礼装
-    的名字丢了（ce_names 需要全量）。
+    raw 是下游（FGOUID）和 canonical 生成器的数据来源，不能因为「展示只写 3★」
+    就把低星礼装的名字丢了。``/tmp`` 的导出是 lore 完整版；已有 raw 可能只是
+    basic 版（没有 profile.comments），默认覆盖，避免 canonical 重建丢解说。
     """
     raw_dir = os.path.join(RAW_BASE, region)
     os.makedirs(raw_dir, exist_ok=True)
-    added = 0
+    written = 0
     for ce in data_list:
         ce_id = ce.get("id")
         if not ce_id:
             continue
         p = os.path.join(raw_dir, f"{ce_id}.json")
-        if not os.path.exists(p):
+        if overwrite or not os.path.exists(p):
             with open(p, "w", encoding="utf-8") as f:
                 json.dump(ce, f, ensure_ascii=False, indent=2)
-            added += 1
-    return added
+            written += 1
+    return written
 
 
 def process_region(region, data_list):
+    """只落 raw；MD 由 gen_canonical_ce.py 从 raw 生成（不再写 CN/JP 目录）。"""
     raw_dir = os.path.join(RAW_BASE, region)
-    ent_dir = os.path.join(ENT_BASE, region)
     os.makedirs(raw_dir, exist_ok=True)
-    os.makedirs(ent_dir, exist_ok=True)
-    
     by_id = {ce["id"]: ce for ce in data_list if ce.get("id")}
-    
     for ce_id in sorted(by_id.keys()):
         ce = by_id[ce_id]
         raw_path = os.path.join(raw_dir, f"{ce_id}.json")
         if not os.path.exists(raw_path):
             with open(raw_path, "w", encoding="utf-8") as f:
                 json.dump(ce, f, ensure_ascii=False, indent=2)
-        md = generate_ce(ce)
-        with open(os.path.join(ent_dir, f"{ce_id}.md"), "w", encoding="utf-8") as f:
-            f.write(md)
-
-    print(f"  {region}: {len(by_id)} 张礼装")
+    print(f"  {region}: {len(by_id)} 张礼装（raw）")
     return [(ce_id, by_id[ce_id].get("name","?"), by_id[ce_id].get("rarity",0)) for ce_id in sorted(by_id.keys())]
 
 def generate_index(cn_list, jp_list):
@@ -238,12 +232,15 @@ if __name__ == "__main__":
     cn_data, jp_data = [], []
     if os.path.exists(cn_path):
         cn_data = json.load(open(cn_path))
-        _added = write_raw_all("CN", cn_data)
+        _added = write_raw_all("CN", cn_data, overwrite=True)
         if _added:
-            print(f"  补 raw: CN +{_added}")
+            print(f"  raw 刷新: CN {_added}")
     if os.path.exists(jp_path):
         jp_data = json.load(open(jp_path))
-        # JP raw 只存「国服没有」的礼装（沿用原约定）：jp_only 的 raw 由 process_region 写
+        # JP 全量落 raw（canonical 要保留中/日两段；之前只存 JP-only 会把日文段落丢掉）
+        _jp_added = write_raw_all("JP", jp_data, overwrite=True)
+        if _jp_added:
+            print(f"  raw 刷新: JP {_jp_added}")
 
     # 增量更新: 读取状态 + 检查本地文件时效
     state = {}
@@ -289,10 +286,7 @@ if __name__ == "__main__":
         if jp_only:
             jp_idx = process_region("JP", jp_only)
     
-    idx_md = generate_index(cn_idx, jp_idx)
-    with open(os.path.join(ENT_BASE, "index.md"), "w", encoding="utf-8") as f:
-        f.write(idx_md)
-    print(f"Index: {len(cn_idx)} CN + {len(jp_idx)} JP")
+    print(f"raw: {len(cn_idx)} CN + {len(jp_idx)} JP（canonical 由 gen_canonical_ce 生成）")
     
     # Update sync state
     all_ce_ids = {ce[0] for ce in cn_idx} | {ce[0] for ce in jp_idx}

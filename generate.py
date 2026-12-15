@@ -2671,18 +2671,8 @@ def generate(data):
     h()
     h(f"- **画师**: {illustrator}")
     h(f"- **声优**: {cv}")
-    h(f"- **完整资料**: [[资料/{name}]]")
+    h(f"- **完整资料**: [[资料/{sid}]]")
     h()
-    # Write lore to separate file
-    lore_lines = [f"# {name} - 资料", "",
-                  f"- **画师**: {illustrator}", f"- **声优**: {cv}", ""]
-    for c in comments:
-        lore_lines.append(f"### 资料 {c.get('id', '?')}")
-        lore_lines.append(c.get("comment", ""))
-        lore_lines.append("")
-    lore_path = os.path.join(WIKI, "references", "lore", f"{name}.md")
-    with open(lore_path, "w", encoding="utf-8") as lf:
-        lf.write("\n".join(lore_lines))
 
     # ══ 材料需求 ══
     h("## 材料需求")
@@ -2716,46 +2706,8 @@ def generate(data):
     # ══ 语音 ══
     h("## 语音")
     h()
-    h(f"- **完整语音**: [[语音/{name}]]")
+    h(f"- **完整语音**: [[语音/{sid}]]")
     h()
-    # Write voices to separate file
-    voice_lines = [f"# {name} - 语音", ""]
-    from collections import defaultdict
-    by_type = defaultdict(list)
-    for vg in voices:
-        vtype = vg.get("type", "")
-        by_type[vtype].append(vg)
-    for vtype, groups in by_type.items():
-        vlabel = VOICE_TYPE_NAMES.get(vtype, vtype)
-        voice_lines.append(f"## {vlabel}")
-        voice_lines.append("")
-        if len(groups) == 1 and groups[0].get("voicePrefix", 0) == 0:
-            for vl in groups[0].get("voiceLines", []):
-                vname = vl.get("name", "")
-                vtext = vl.get("text", "")
-                if isinstance(vtext, list): vtext = " ".join(vtext)
-                vtext = vtext.replace("[r]", "").replace("\\n", " ").strip()
-                if not vtext: continue
-                voice_lines.append(f"- **{vname}**: {vtext[:200]}")
-        else:
-            for vg in groups:
-                vp = vg.get("voicePrefix", 0)
-                prefix_label = f"形态{vp}" if vp > 0 else "基础"
-                voice_lines.append(f"### {prefix_label}")
-                voice_lines.append("")
-                for vl in vg.get("voiceLines", []):
-                    vname = vl.get("name", "")
-                    vtext = vl.get("text", "")
-                    if isinstance(vtext, list): vtext = " ".join(vtext)
-                    vtext = vtext.replace("[r]", "").replace("\\n", " ").strip()
-                    if not vtext: continue
-                    voice_lines.append(f"- **{vname}**: {vtext[:200]}")
-                voice_lines.append("")
-        voice_lines.append("")
-    voice_path = os.path.join(WIKI, "references", "voices", f"{name}.md")
-    with open(voice_path, "w", encoding="utf-8") as vf:
-        vf.write("\n".join(voice_lines))
-
     # ══ 关联内容 ══
     h("## 关联内容")
     h()
@@ -2789,20 +2741,10 @@ def main():
     if len(sys.argv) < 2:
         print("Usage: python3 generate.py <servant_id>")
         sys.exit(1)
+    import subprocess
     sid = sys.argv[1]
-    json_path = os.path.join(WIKI, f"raw/servants/CN/{sid}.json")
-    if not os.path.exists(json_path):
-        print(f"Error: {json_path} not found")
-        sys.exit(1)
-    with open(json_path, encoding="utf-8") as f:
-        data = json.load(f)
-    md = generate(data)
-    name = data.get("name", str(sid)).replace("/", "·").replace("\\", "")
-    entity_id = data.get("id", sid)
-    entity_path = os.path.join(WIKI, "entities/servants/CN", f"{entity_id}.md")
-    with open(entity_path, "w", encoding="utf-8") as f:
-        f.write(md)
-    print(f"Generated: {entity_path} ({len(md)} chars)")
+    script = os.path.join(WIKI, "scripts", "gen_canonical_servants.py")
+    raise SystemExit(subprocess.call([sys.executable, script, "--ids", sid]))
 
 
 if __name__ == "__main__":

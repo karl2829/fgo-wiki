@@ -1,18 +1,15 @@
 #!/usr/bin/env python3
-"""gen_gacha_md.py — 从 gacha_raw.json 生成卡池 MD（按区服分目录 + 按日期自动归档）。
+"""gen_gacha_md.py — 从 gacha_raw.json 生成卡池 MD（单文件；按日期归档过期池）。
 
 目录结构:
-  entities/gacha/CN/{id}.md        # 国服当前/未来卡池
-  entities/gacha/CN/index.md
-  entities/gacha/JP/{id}.md        # 未来视卡池（region=JP & estimated）
-  entities/gacha/JP/index.md
+  entities/gacha/{id}.md           # 当前/未来/未来视卡池（单文件，按 ID）
   entities/gacha/未来视.md          # 国服未来一年卡池预测时间线
   entities/gacha/expired_gacha.md  # 过期卡池汇总（四大章节）
 
 分类规则:
   end_date < today            → 过期（只进 expired_gacha.md 汇总，不生成单 MD）
-  estimated=True              → 未来视（JP/ 目录，⚠预估）
-  start_date <= today <= end  → 当前；start_date > today → 未来（CN/ 目录）
+  estimated=True              → 未来视（⚠预估，国服未实装）
+  start_date <= today <= end  → 当前；start_date > today → 未来
 
 用法:
     python3 scripts/gen_gacha_md.py [--full]
@@ -34,7 +31,8 @@ FOOTER = "\n---\n*数据来源: Mooncell* | *遵循 CC BY-NC-SA 4.0 协议*"
 def load_svt_by_cno():
     """collectionNo → {name, class, rarity}（CN + JP raw）"""
     svt = {}
-    for region in ["CN", "JP"]:
+    # JP 先读、CN 后覆盖：有国服译名时优先显示中文，JP-only 仍显示日文
+    for region in ["JP", "CN"]:
         for fp in glob.glob(os.path.join(WIKI, f"raw/servants/{region}/*.json")):
             try:
                 d = json.load(open(fp))
@@ -73,6 +71,9 @@ def render_detail(g, svt_by_cno, ce_names):
     est = " ⚠预估" if g.get("estimated") else ""
     L = []
     L.append(f"# {g.get('name', '?')}")
+    L.append("")
+    jp_data = bool(g.get("estimated")) or g.get("region") == "JP"
+    L.append(f"> **国服实装**: {'❌' if g.get('estimated') else '✅'} | **日文数据**: {'✅' if jp_data else '—'}")
     L.append(f"> **ID**: {g.get('id')} | **类型**: {g.get('type', '?')} | **状态**: {status}{est} | **区服**: {region_tag}")
     L.append("")
     L.append("## 时间")
@@ -154,7 +155,7 @@ def render_future_timeline(fv_items, svt_by_cno):
                 names.append("…")
             if not names:
                 names.append("待补充")
-        L.append(f"| [{g['name']}](JP/{g['id']}.md) | {g.get('start_date', '?')} | {g.get('end_date', '?')} | {'、'.join(names)} |")
+        L.append(f"| [{g['name']}]({g['id']}.md) | {g.get('start_date', '?')} | {g.get('end_date', '?')} | {'、'.join(names)} |")
     L.append("")
     L.append(FOOTER)
     return "\n".join(L)
@@ -245,27 +246,15 @@ def main():
         else:
             cn_items[gid] = g
 
-    # 目录
-    cn_dir = os.path.join(ENT_DIR, "CN")
-    jp_dir = os.path.join(ENT_DIR, "JP")
-    os.makedirs(cn_dir, exist_ok=True)
-    os.makedirs(jp_dir, exist_ok=True)
+    os.makedirs(ENT_DIR, exist_ok=True)
 
-    # 详情 MD
+    # 详情 MD：单文件，直接放 entities/gacha/
     for gid, g in cn_items.items():
-        with open(os.path.join(cn_dir, f"{gid}.md"), "w", encoding="utf-8") as f:
+        with open(os.path.join(ENT_DIR, f"{gid}.md"), "w", encoding="utf-8") as f:
             f.write(render_detail(g, svt_by_cno, ce_names))
     for gid, g in jp_items.items():
-        with open(os.path.join(jp_dir, f"{gid}.md"), "w", encoding="utf-8") as f:
+        with open(os.path.join(ENT_DIR, f"{gid}.md"), "w", encoding="utf-8") as f:
             f.write(render_detail(g, svt_by_cno, ce_names))
-
-    # 索引
-    with open(os.path.join(cn_dir, "index.md"), "w", encoding="utf-8") as f:
-        f.write(render_index(cn_items.values(), "国服卡池索引",
-                             note=f"当前/未来卡池 {len(cn_items)} 个，过期见 [expired_gacha.md](../expired_gacha.md)"))
-    with open(os.path.join(jp_dir, "index.md"), "w", encoding="utf-8") as f:
-        f.write(render_index(jp_items.values(), "未来视卡池索引（国服未来一年预测）",
-                             note="⚠ 预估时间仅供参考，来源 Mooncell 未来视"))
 
     # 未来视时间线
     with open(os.path.join(ENT_DIR, "未来视.md"), "w", encoding="utf-8") as f:
@@ -276,7 +265,7 @@ def main():
         f.write(render_expired(expired, svt_by_cno, ce_names, last_sync))
 
     print(f"✅ CN 卡池: {len(cn_items)} | 未来视(JP): {len(jp_items)} | 过期: {len(expired)}")
-    print(f"   输出: {cn_dir} ({len(cn_items)}+index) / {jp_dir} ({len(jp_items)}+index) / 未来视.md / expired_gacha.md")
+    print("   输出: entities/gacha/{id}.md（单文件） / 未来视.md / expired_gacha.md")
 
 
 if __name__ == "__main__":

@@ -1,83 +1,141 @@
-# FGO 从者知识库 Schema
+# FGO 知识库 Schema（无区服 canonical）
 
-## 领域
-Fate/Grand Order (FGO) 从者数据知识库。覆盖所有从者的基础信息、数值、技能、宝具、资料、材料需求。
+> 2026-12-15 收尾版。`entities/` 里只有实体，没有 CN/JP 目录；中文/日文是字段，
+> 国服实装状态是进度。FGOUID 等下游只读 `data/*.json` 契约，不直接连 API。
 
-## 数据来源
-- Atlas Academy API: `https://api.atlasacademy.io/nice/CN/servant/{id}?lore=true`
-- 从者列表: `https://api.atlasacademy.io/export/CN/basic_servant.json`
-- 区域优先: CN（国服）→ JP（日服）回退
+## 数据流
 
-## 目录结构
 ```
-~/fgo-wiki/
-├── SCHEMA.md           # 本文件
-├── index.md            # 从者总目录
-├── log.md              # 操作日志
-├── generate.py         # 生成脚本
-├── raw/servants/       # 原始 API JSON（{id}.json）
-└── entities/servants/{CN,JP}/  # 生成的 Markdown 从者页面（{内部ID}.md）
+raw/servants/{CN,JP}/<id>.json
+        │
+        ├─ scripts/gen_canonical_servants.py ──► entities/servants/<id>.md（人看 + 可解析）
+        ├─ scripts/gen_references.py ──────────► references/lore|voices/<id>.md
+        └─ scripts/gen_servant_cards.py ───────► data/servant_cards.json（机器契约）
+
+raw/craft-essences/{CN,JP}/<id>.json ─► scripts/gen_canonical_ce.py ─► entities/craft-essences/<id>.md
+raw/events/{CN,JP}/<id>.json         ─► scripts/gen_canonical_events.py ─► entities/events/<id>.md
+raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entities/gacha/<id>.md
 ```
 
-## 从者页面结构
-每个从者页面的固定章节（按顺序）：
-1. 标题 + ID/编号/职阶/星级摘要
-2. 基础信息表格
-3. 数值表格（ATK/HP/六维参数）
-4. Hit 信息表格
-5. 技能（持有技能 + 职阶技能）
-6. 宝具
-7. 视觉资源（头像/卡面）
-8. 资料（画师/声优 + 资料1~N）
-9. 材料需求（灵基再临表格）
-10. 页脚（数据来源 + 更新日期）
+- `raw/` 是重新拉取的缓存（gitignore），不是给人类阅读的实体；
+- `entities/*.md` 是 canonical 实体，**禁止再出现 `entities/*/CN|JP` 目录**；
+- 1★/2★ 礼装只保留在 `raw/` 和 `data/ce_names.json`，不生成 MD。
 
-## 字段映射规则
-| 页面字段 | JSON 路径 |
-|----------|----------|
-| id | .id |
-| collectionNo | .collectionNo |
-| name | .name |
-| originalName | .originalName |
-| className | .className |
-| rarity | .rarity |
-| cost | .cost |
-| attribute | .attribute → 天/地/人/星/兽 映射 |
-| alignment | .limits[0].policy + .limits[0].personality → 秩序·善 等 |
-| gender | .gender → 女性/男性 映射 |
-| atkBase / atkMax | .atkBase / .atkMax |
-| hpBase / hpMax | .hpBase / .hpMax |
-| 筋力/耐久/敏捷/魔力/幸运/宝具 | .limits[0].{strength,endurance,agility,magic,luck,np} |
-| hits | .hitsDistribution → 统计每张卡牌的 hit 数量 |
-| skills | .skills → 提取 name, coolDown, 效果描述 |
-| classPassive | .classPassive → 提取 name, 效果描述 |
-| np | .noblePhantasms[0] → name, rank, card, type, 效果描述 |
-| faces | .extraAssets.faces.ascension[1] |
-| ascension | .extraAssets.charaGraph.ascension[1] |
-| illustrator | .profile.illustrator |
-| cv | .profile.cv |
-| profile | .profile.comments → 每个 comment 的 id 作为标题，comment 作为内容 |
-| ascensionMaterials | .ascensionMaterials → items 中每项的 item.name + amount |
+## 从者 MD：`entities/servants/<内部ID>.md`
 
-## 技能效果描述规则
-- funcType 映射为中文名（查 FUNCTYPE_NAMES 表）
-- 效果值取 Lv1 和 Lv10 的范围（如 "30% → 50%"）
-- 不变时只显示一个值
-- Value > 100 时除以 10 加 %（游戏中千分比表示）
-- Turn/Count 附加回合/次数信息
+```markdown
+# 中文名｜日文名
 
-## Tag 分类
-- 职阶: saber, archer, lancer, rider, caster, assassin, berserker, ruler, avenger, alterego, mooncancer, foreigner, pretender, shielder
-- 星级: 1star ~ 5star
-- 属性: sky, earth, human, star, beast
-- 阵营: lawful, chaotic, neutral, good, evil, balanced
+> **图鉴编号**: 309 | **职阶**: ... | **星级**: ★★★★★
+> **国服实装**: ✅ 已实装
 
-## 更新策略
-- 每次 ingest 时检查 SHA256，跳过未变化的源数据
-- 如果 API 返回的 JSON 与已有 raw/ 不同，更新 raw/ 并重新生成页面
-- 新增从者时同步更新 index.md
-- 所有操作记录到 log.md
+## 基础
+- 中文名：...
+- 日文原名：...
+- 属性 / 阵营 / 性别：...
+- 编队消耗 / 卡池：...
+- 特性：...
+- 指令卡：...
 
-## 页面命名
-- raw/servants/{id}.json — 以内部 ID 命名
-- entities/servants/{CN,JP}/{内部ID}.md — 按内部 ID 命名，CN/JP 分目录
+## 数值
+（只一份；数值差异写进 `## 待核查`）
+
+## 持有技能
+### 中文名 B｜日文名 B
+- 中文说明：...
+- 日文说明：...
+- 充能：...
+- 国服：✅ 已实装 / ❌ 未实装
+- 强化历史：...
+
+#### 数值（国服现行）
+| Lv.1 | ... | Lv.10 |
+
+## 宝具
+（同上：中文/日文 + 数值）
+
+## 职阶技能 / 追加技能
+### 中文
+...
+### 日文
+...
+
+## 资料 / 语音
+- **画师**: ...
+- **完整资料**: [[资料/<内部ID>]]
+- **完整语音**: [[语音/<内部ID>]]
+
+## 视觉资源（日服优先）
+...
+
+## 材料需求
+（材料名带日文名称列）
+
+## 进度
+| 项目 | 国服状态 | 备注 |
+|---|---|---|
+| 从者实装 | ✅ 已实装 | |
+| 技能强化本 | ❌ 未实装 | 名称（参考上线日期）|
+
+## 待核查
+（CN/JP 数值差异时出现）
+```
+
+规则：
+
+- 技能/宝具按 raw 的 `id` / `priority` 对齐；强化前/后都保留；
+- 数值、材料、图标只存一份，差异进 `## 待核查`；
+- 国服未实装用 `❌`，不编日期；缺失写「未知」；
+- 800100 玛修手工维护，生成器跳过。
+
+## 礼装 MD：`entities/craft-essences/<内部ID>.md`
+
+- 标题 `中文名｜日文名`，页首 `**国服实装**`；
+- `## 基础`、`## 数值`、`## 技能效果`（`### 中文`/`### 日文`）、
+  `## 解说`（`### 中文`/`### 日文`）、`## 进度`；
+- 日文数据缺失时只写中文段；日文名可用 `data/ce_names_jp.json` 回填；
+- 索引 `entities/craft-essences/index.md` 为单表：ID / 中文名 / 日文名 / 稀有度 / 国服状态。
+
+## 活动 MD：`entities/events/<ID>.md`
+
+- 同一 ID 一份；`## 基础`、`## 档期`（国服/日服两列）、
+  其余章节按 `### 中文` / `### 日文` 分段、`## 进度`；
+- 只有国服 raw / 只有日服 raw 时对应列写 `—`；
+- 国服未实装也列出，标 `❌ 未实装`。
+
+## 卡池 MD：`entities/gacha/<ID>.md`
+
+- 卡池 CN/JP ID 不同的按 ID 各存一份，不跨区硬合并；
+- 页首两行：
+
+```markdown
+> **国服实装**: ❌ | **日文数据**: ✅
+> **ID**: ... | **类型**: ... | **状态**: 未来 ⚠预估 | **区服**: JP（未来视）
+```
+
+- 汇总：`未来视.md`（国服未来一年预测）、`expired_gacha.md`（过期池）；
+- 卡池页脚数据来源 Mooncell。
+
+## references
+
+- `references/lore/<内部ID>.md`、`references/voices/<内部ID>.md`：
+  **一个文件内 `## 中文` / `## 日文` 两段**，文件名用内部 ID，避免同名覆盖；
+- `references/skills/`、`references/skills_jp/`：技能说明引用，目前仍按语言分开；
+- 从者 MD 用 `[[资料/<内部ID>]]`、`[[语音/<内部ID>]]` 链接。
+
+## data/*.json 机器契约
+
+| 文件 | 内容 |
+|---|---|
+| `data/servant_cards.json` | 从者卡模型，`items[id].regions.CN/JP` 两个投影；玛修手工注入 |
+| `data/servant_cno.json` | 内部 ID → 图鉴编号 |
+| `data/ce_names.json` | 礼装 ID → 名称（含 1~2★） |
+| `data/ce_names_jp.json` | 礼装 ID → 日文名 |
+| `data/ce_regions.json` | 礼装 ID → 国服/日服名称（FC 校验用） |
+| `data/ascension.json` | 按灵基的阵营/副属性/特性 |
+| `data/strengthenings.json` | 待强化清单与日期 |
+| `data/bond_ce.json` / `bond_bonus_svt.json` | 羁绊礼装 / 加成达标名单 |
+| `data/gacha_ids.json` / `quests.json` / `shops.json` | 卡池 ID / 关卡名 / 商店名 |
+| `data/artifacts_meta.json` | 产物条数/时间戳/哈希（对账） |
+
+`data/*.json` 由脚本生成，不手改；契约变更必须同步 FGOUID 消费端与模块文档。

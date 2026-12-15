@@ -11,19 +11,23 @@
 
 ## 2. 数据源
 
-- **唯一数据源：`~/fgo-wiki` 的实体 MD**，不做补算、不猜规则。
-- 中文内容取 `entities/servants/CN/<内部ID>.md`；**日文内容取 `entities/servants/JP/<内部ID>.md`**（2026-11 起 JP 从者全量存在）。
-- `raw/servants/{CN,JP}/<id>.json` 只用于 **技能 id 配对**（CN 中文名 → id → JP 日文名）与**宝具读音 ruby**，不直接进版式。
+- **数据源：`raw/servants/{CN,JP}/<id>.json` → `generate.py` 内存 MD**，不做补算、不猜规则。
+- `entities/servants/<内部ID>.md` 是 canonical 人类可读视图（单文件、中/日双语），不再有 CN/JP 目录。
+- 中文/日文内容都从 raw 生成；`gen_servant_cards.py` 直接走同一路径；独立 `build_data.py` 也改为读 raw，不再读旧区服 MD。
+- `raw` 同时用于 **技能 id 配对**与**宝具读音 ruby**；不再有 `entities/servants/{CN,JP}`。
+- 羁绊礼装读 canonical `entities/craft-essences/<ce_id>.md`（单文件）。
 - 数据口径按 API：`减少敌方全体充能 0.1%` 保留原值，不换算成「1 格」。
 
 ## 3. 生成流程
 
 ```bash
-cd ~/card-render
-.venv/bin/python build_data.py <内部ID>              # → data/<内部ID>.json（含资产下载）
-.venv/bin/python make_card.py <内部ID> -o out/x.png --no-art
-bash /home/user/ops/publish_image.sh "$PWD/out/x.png"  # → https://gen.karlhub.cn/<时间戳>_x.png
+cd /home/user/fgo-wiki/card-render
+FGO_WIKI=/home/user/fgo-wiki .venv/bin/python build_data.py <内部ID>   # → data/<内部ID>.json（含资产下载）
+FGO_WIKI=/home/user/fgo-wiki .venv/bin/python make_card.py <内部ID> -o out/x.png --no-art
+bash /home/user/ops/publish_image.sh "$PWD/out/x.png"               # → https://gen.karlhub.cn/<时间戳>_x.png
 ```
+
+> 日常唯一入口仍是 `scripts/gen_servant_cards.py`（raw → 契约）；`build_data.py` 只是单从者排版调试工具。
 
 - `build_data.py --no-assets` 会跳过立绘/职阶图标同步，**重建时别带**（否则图标缺失）。
 - 发布文件名带 `YYYYMMDD-HHMMSS` 前缀，防浏览器缓存。

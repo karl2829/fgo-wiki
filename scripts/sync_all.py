@@ -23,16 +23,19 @@ STEPS = [
     ("servants_jp", "fetch_jp_servants.py", [], "JP从者拉取(ETag 增量)"),
     ("servants_gen", "gen_canonical_servants.py", [], "从者 canonical MD 生成（双语/进度）"),
     ("servants_map", "rebuild_servants_id.py", [], "从者ID映射重建"),
+    ("references", "gen_references.py", [], "从者资料/语音引用（ID，双语）"),
     ("craft_essences", "generate_ce.py",
      ["/tmp/cn_nice_equip.json", "/tmp/jp_nice_equip.json"], "礼装(CN+JP)"),
     ("craft_essences_jp", "fill_ce_jp_names.py", [], "礼装日文名（Atlas JP）"),
+    ("ce_canonical", "gen_canonical_ce.py", [], "礼装 canonical MD（raw 直出、双语）"),
     ("atlas_exports", "fetch_atlas_exports.py", [], "Atlas 导出（war/shop/gacha/basic_equip）"),
     ("data_artifacts", "gen_machine_data.py", [], "机器契约数据（下游用）"),
     ("bond_svt", "gen_bond_bonus_data.py", [], "羁绊加成达标名单（Mooncell 校订）"),
     ("cards_all", "gen_servant_cards.py", [], "从者卡机器契约（CN/JP 单文件）"),
     ("strengthenings", "gen_strengthenings.py", [], "待强化清单"),
     ("events", "fetch_events.py",
-     ["/tmp/cn_basic_event.json", "/tmp/jp_basic_event.json"], "活动(CN+JP)"),
+     ["/tmp/cn_basic_event.json", "/tmp/jp_basic_event.json"], "活动 raw（CN+JP）"),
+    ("events_canonical", "gen_canonical_events.py", [], "活动 canonical MD（raw 直出）"),
     ("items", "sync_items.py", [], "道具"),
     ("mystic_codes", "sync_mystic_codes.py", [], "御主礼装"),
     ("command_codes", "sync_command_codes.py", [], "指令纹章"),
@@ -43,7 +46,6 @@ GACHA_STEP = ("gacha", "fetch_mooncell_gacha.py", [], "卡池(Mooncell, banner�
 # 需要额外命令行参数的步骤
 STEP_ARGS = {
     # gen_canonical_servants.py 已移除 --changed；增量由内部 raw diff 处理
-    "servants_jp_gen": ["--region", "JP", "--changed"],
 }
 
 # 预下载: 需要 /tmp 依赖的脚本所需基础文件

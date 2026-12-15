@@ -5,7 +5,7 @@
 输出: ~/fgo-wiki/entities/tokou/特攻一览.md
 
 数据源:
-- 从者: raw/servants/{CN,JP}/*.json (宝具伤害特攻 svals.Target) + entities/servants/CN|JP/*.md (技能特攻状态)
+- 从者: raw/servants/{CN,JP}/*.json (宝具伤害特攻 svals.Target) + entities/servants/{id}.md (技能特攻状态)
 - 礼装: raw/craft-essences/CN/*.json (skills detail 含〔X〕特攻)
 - 纹章: entities/command-codes/*.md (效果文本含〔X〕特攻)
 """
@@ -94,7 +94,7 @@ for region in ['CN', 'JP']:
         if cno in svt_data and region == 'JP':
             continue
         items = []
-        mdpath = os.path.join(FGO_WIKI, 'entities/servants', region, os.path.basename(fn).replace('.json', '.md'))
+        mdpath = os.path.join(FGO_WIKI, 'entities/servants', os.path.basename(fn).replace('.json', '.md'))
         if os.path.exists(mdpath):
             items = scan_servant_md(mdpath)
         if items:
