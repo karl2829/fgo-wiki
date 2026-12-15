@@ -10,6 +10,8 @@ raw/servants/{CN,JP}/<id>.json
         │
         ├─ scripts/gen_canonical_servants.py ──► entities/servants/<id>.md（人看 + 可解析）
         ├─ scripts/gen_references.py ──────────► references/lore|voices/<id>.md
+        ├─ scripts/gen_trait_stats.py ─────────► entities/traits/* + data/traits.json
+        ├─ scripts/gen_tokou_overview.py ──────► entities/tokou/* + data/tokou.json
         └─ scripts/gen_servant_cards.py ───────► data/servant_cards.json（机器契约）
 
 raw/craft-essences/{CN,JP}/<id>.json ─► scripts/gen_canonical_ce.py ─► entities/craft-essences/<id>.md
@@ -124,6 +126,22 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
   技能名用中文名（JP-only 用日文名），`skills_jp/` 已并入并删除；
 - 从者 MD 用 `[[资料/<内部ID>]]`、`[[语音/<内部ID>]]` 链接。
 
+## 特性 MD：`entities/traits/`
+
+- `index.md`：脚本生成，列出全部特性与命中从者数；**不得手改**，计数必须与特性文件一致。
+- `特性：<显示名>.md`：`## 特性分布`（职阶计数）+ `## 持有该特性的从者`
+  （按固定职阶顺序，成员 `名称(#图鉴编号)`，日服先行带 `*`，部分形态带 `[仅部分形态:...]`）。
+- 头部：`特性名`、`key`、可选 `别名`、`持有该特性的从者数`（canonical 487 口径，含 JP 先行与不可获得/NPC）。
+- 特性范围、组合特性与 Mooncell 补充见 `rules/traits.md`；不会为属性/性别/职阶等结构性条件生成特性页。
+
+## 特攻 MD：`entities/tokou/`
+
+- `特攻一览.md`：按图鉴编号列当前有特攻的从者；每条给出当前技能/宝具名与目标；
+  有 `多重特攻` / `万物特攻` 标签；JP 先行带 `*`。
+- `万物特攻.md`：特殊分类；由 `overrides/tokou_universal.json` 人工名单生成，
+  列状态目标、来源技能/宝具与备注；不自动推断。
+- 数据来源与判定见 `rules/tokou.md`；不解析从者 MD 展示文本。
+
 ## data/*.json 机器契约
 
 | 文件 | 内容 |
@@ -136,6 +154,8 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 | `data/ascension.json` | 按灵基的阵营/副属性/特性 |
 | `data/strengthenings.json` | 待强化清单与日期 |
 | `data/bond_ce.json` / `bond_bonus_svt.json` | 羁绊礼装 / 加成达标名单 |
+| `data/traits.json` | 特性索引 + 每个特性的从者成员/职阶（`schema_version=1`，见 `rules/traits.md`）|
+| `data/tokou.json` | 特攻从者 + 攻击来源 + 目标集合（`schema_version=1`，见 `rules/tokou.md`）|
 | `data/gacha_ids.json` / `quests.json` / `shops.json` | 卡池 ID / 关卡名 / 商店名 |
 | `data/artifacts_meta.json` | 产物条数/时间戳/哈希（对账） |
 

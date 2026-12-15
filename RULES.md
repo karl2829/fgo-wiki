@@ -9,6 +9,8 @@
 | `rules/war.md` | War MD (`entities/wars/`) | 主线/自由关卡、敌人配置、掉落 |
 | `rules/event.md` | 活动 MD (`entities/events/`) | 时间、商店、抽奖、加成从者、礼装 |
 | `rules/mechanics.md` | 机制文档 (`entities/mechanics/`) | 13个子文档的详细生成规范 |
+| `rules/traits.md` | 特性反向索引 (`entities/traits/`) + `data/traits.json` | 成员判定、组合/补充、索引与契约 |
+| `rules/tokou.md` | 特攻 (`entities/tokou/`) + `data/tokou.json` | 技能/宝具特攻解析、目标集合、万物/多重特攻 |
 
 ---
 
@@ -49,6 +51,7 @@
     ```
     *部分数据参考自 [Mooncell](https://fgo.wiki)，遵循 CC BY-NC-SA 4.0 协议*
     ```
+14. **特性/特攻以 raw 结构化字段为准**：特性成员按 `rules/traits.md`，特攻从技能/宝具 `functions` 判定，不解析展示文本（见 `rules/tokou.md`）；`data/traits.json`、`data/tokou.json` 为下游契约，必须由脚本生成、不手改；`万物特攻` 只认人工核对的 `overrides/tokou_universal.json`。
 
 ---
 
@@ -119,8 +122,8 @@ fgo-wiki/
 │   ├── command-codes/       # 指令纹章（未分服）
 │   ├── mystic-codes/        # 御主礼装（未分服）
 │   ├── mechanics/           # 机制文档（未分服）
-│   ├── traits/              # 特性统计（按职阶分类的从者合集）
-│   ├── tokou/               # 特攻一览
+│   ├── traits/              # 特性反向索引（特性：*.md + index.md，按职阶）
+│   ├── tokou/               # 特攻一览 + 万物特攻（技能/宝具解析）
 │   ├── bond-ce/             # 羁绊加成礼装归属索引
 │   └── wars/                # War MD（按 War ID 命名）
 ├── references/              # lore/voices：{id}.md 内中/日两段
@@ -132,6 +135,7 @@ fgo-wiki/
 ├── references/              # 从者语音、资料、技能引用
 ├── data/                    # 映射表、翻译表、同步状态
 ├── rules/                   # 各实体类型的生成规则
+├── overrides/               # 人工修正/核验名单（tokou_universal.json 等）
 ├── generate.py              # 从者 MD 主生成脚本
 ├── RULES.md                 # 本文件（规则总索引）
 ├── SCHEMA.md                # 数据结构说明
@@ -169,13 +173,12 @@ fgo-wiki/
 
 ## 更新维护清单
 
-- [ ] 新增从者 → 跑 `python3 scripts/gen_canonical_servants.py --ids <id>` 与 `python3 scripts/gen_references.py` → 检查 NP/技能表格 → **根据该从者特性追加到 `entities/traits/特性：*.md`**
+- [ ] 新增从者 → 跑 `python3 scripts/gen_canonical_servants.py --ids <id>` 与 `python3 scripts/gen_references.py` → 检查 NP/技能表格 → **重跑 `scripts/gen_trait_stats.py` 更新 `entities/traits/`、`index.md`、`data/traits.json`**
+- [ ] 新增从者/礼装/纹章，或从者技能/宝具变化 → 重跑 `scripts/gen_tokou_overview.py` 更新 `entities/tokou/` 与 `data/tokou.json`；万物特攻人工名单见 `overrides/tokou_universal.json`
 - [ ] 新增活动 → 跑 `python3 scripts/gen_canonical_events.py` → 检查商店/抽奖/加成从者 → **检查商店是否存在灵衣兑换权限，若存在则把对应从者更新到 `entities/traits/特性：持有灵衣之人.md`**
 - [ ] 新增 War → 检查主线/自由关卡、敌人配置
 - [ ] 机制文档变更 → 更新对应 `mechanics/*.md` + 头部日期
 - [ ] 道具 DB 更新 → 跑同步脚本 → 修复 icon 字段
-- [ ] 新增从者/礼装/纹章 → 重跑 `scripts/gen_tokou_overview.py` 更新特攻一览
-- [ ] 新增从者 → 重跑 `scripts/gen_trait_stats.py` 更新特性统计
 
 ---
 
@@ -192,4 +195,4 @@ fgo-wiki/
 
 ---
 
-> 最后更新：2026-12-15 | 维护者：Mila | 规则变更：无区服 canonical 收尾、references 按 ID 双语、生成器不再写 CN/JP 目录
+> 最后更新：2026-12-15 | 维护者：Mila | 规则变更：无区服 canonical 收尾、references 按 ID 双语、生成器不再写 CN/JP 目录、特性/特攻规则与机器契约
