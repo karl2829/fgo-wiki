@@ -22,15 +22,16 @@ fgo-wiki/
 │   ├── items/             # 道具
 │   ├── wars/              # 关卡
 │   ├── mechanics/         # 机制文档（伤害公式、NP 获取、buff 系统等）
-│   ├── traits/            # 特性统计（按职阶分类的从者合集）
+│   ├── traits/            # 特性反向索引（特性：*.md + index.md，按职阶）
 │   ├── bond-ce/           # 羁绊加成礼装 → 从者归属（8 张限定礼装 + 从者反查）
-│   └── tokou/             # 特攻一览（从者/礼装/纹章）
+│   └── tokou/             # 特攻一览 + 万物特攻（技能/宝具解析）
 ├── references/            # 资料/语音（按内部 ID）与技能引用（按技能名），均一文件内中/日两段
 ├── raw/                   # 原始 API JSON（不入库，可重新拉取）
 ├── assets/                # 出图素材库（classes/ cards/ stars/ skills/ items/ 入库，servants/ 本地缓存；见 assets/README.md）
 ├── scripts/               # 同步、生成、渲染脚本
 ├── card-render/           # 从者卡出图管线（pytakumi，附属子项目，规则见 card-render/RULES.md）
 ├── rules/                 # 各实体类型的生成规则
+├── overrides/             # 人工修正/核验名单（如 tokou_universal.json）
 ├── data/                  # 映射表、翻译表、同步状态
 ├── generate.py            # 从者渲染内核（raw → MD 文本；CLI 转 gen_canonical_servants）
 ├── RULES.md               # 生成规则总索引
@@ -48,10 +49,13 @@ fgo-wiki/
 | 指令纹章 | 199 |
 | 御主礼装 | 26 |
 
+> 特性/特攻数量随 raw 生成，分别以 `entities/traits/index.md` 和 `data/tokou.json` 为准。
+
 ## 数据来源
 
 - 主数据：Atlas Academy API（https://api.atlasacademy.io），拉取 `lore=true` 完整版
 - 补充数据：Mooncell（https://fgo.wiki），主要用于活动开放条件、卡池信息、灵衣名单等 API 缺失或滞后的部分
+- 特性/特攻：`raw/servants` 的 `traits` 与技能/宝具 `functions` 结构化解析；Mooncell 仅作脚本内显式补充
 
 ## 机器数据契约（`data/*.json`）
 
@@ -66,10 +70,12 @@ fgo-wiki/
 | `servant_cards.json` | 从者卡模型（`regions.CN/JP` 两投影）| `scripts/gen_servant_cards.py` |
 | `strengthenings.json` | 待强化清单与日期 | `scripts/gen_strengthenings.py` |
 | `bond_ce.json` / `bond_bonus_svt.json` | 羁绊礼装 / 羁绊加成达标名单 | `scripts/gen_bond_ce.py` / `gen_bond_bonus_data.py` |
-| `artifacts_meta.json` | 每个产物的条数/时间戳/哈希（对账用）| `gen_machine_data.py` |
+| `traits.json` | 特性索引 + 每个特性的从者成员/职阶（`schema_version=1`）| `scripts/gen_trait_stats.py` |
+| `tokou.json` | 特攻从者 + 攻击来源 + 特攻目标集合（`schema_version=1`）| `scripts/gen_tokou_overview.py` |
+| `artifacts_meta.json` | 每个产物的条数/时间戳/哈希（对账用）| 各生成脚本 / `gen_machine_data.py` |
 
 规则：
-- 由 `sync_all.py` 的 `data_artifacts` 步骤每天自动生成；
+- 各产物由对应生成脚本产出，并登记到 `sync_all.py` 按顺序执行；`artifacts_meta.json` 由生成脚本 / `gen_machine_data.py` 更新；
 - 条数比上次少 10% 以上视为异常（抓空保护），需 `--force` 才覆盖；
 - `raw/` 只是本地缓存，**不作为契约**；契约只看 `data/*.json`。
 
@@ -83,6 +89,8 @@ fgo-wiki/
 | `scripts/gen_canonical_events.py` | 活动 MD（raw → 单文件双语/档期） |
 | `scripts/gen_references.py` | 资料/语音 references（按 ID，中/日分段） |
 | `scripts/gen_servant_cards.py` | 从者卡机器契约 `data/servant_cards.json` |
+| `scripts/gen_trait_stats.py` | 从者特性反向索引 MD + `index.md` + `data/traits.json` |
+| `scripts/gen_tokou_overview.py` | 特攻一览/万物特攻 MD + `data/tokou.json` |
 | `scripts/fetch_servants.py` | 国服从者增量拉取 |
 | `scripts/fetch_jp_servants.py` | 日服从者**全量**补全（日文名/宝具名/技能名数据源，2026-11 起） |
 | `scripts/generate_ce.py` | 礼装 raw 刷新（MD 由 gen_canonical_ce 生成） |

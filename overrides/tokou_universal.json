@@ -1,0 +1,233 @@
+{
+ "schema_version": 1,
+ "note": "万物特攻人工名单。仅收录：有状态类特攻目标，且自身技能/宝具可对任意敌人附加该状态。新增条目必须核对 raw 技能/宝具效果、改本文件并重跑 scripts/gen_tokou_overview.py。",
+ "entries": [
+  {
+   "servant_id": "200300",
+   "state_keys": [
+    "buffPoison"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔毒〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "400100",
+   "state_keys": [
+    "buffImmobilize"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔无法行动〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "701300",
+   "state_keys": [
+    "buffBurn"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔灼伤〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "1100400",
+   "state_keys": [
+    "buffImmobilize"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔无法行动〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "2500100",
+   "state_keys": [
+    "buffTerrorStunChanceAfterTurn"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔恐怖〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "603200",
+   "state_keys": [
+    "buffPoison"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔毒〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "603700",
+   "state_keys": [
+    "buffCharm"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔魅惑〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "703300",
+   "state_keys": [
+    "buffNegativeEffect"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔弱化状态〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "404000",
+   "state_keys": [
+    "buffCharm"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔魅惑〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "2500400",
+   "state_keys": [
+    "buffBurn"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔灼伤〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "2300400",
+   "state_keys": [
+    "buffMentalEffect"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔精神异常〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "204300",
+   "state_keys": [
+    "buffCurse"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔诅咒〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "504800",
+   "state_keys": [
+    "skillSeal"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔技能封印〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "1101100",
+   "state_keys": [
+    "burningLove",
+    "buffCharm"
+   ],
+   "note": "技能「盛夏之海的魔罗 EX」使普通攻击付与〔爱炎〕，并对〔爱炎〕特攻；技能「虚无之魔 EX」付与敌方全体〔魅惑〕，宝具对〔魅惑〕状态特攻。"
+  },
+  {
+   "servant_id": "2501000",
+   "state_keys": [
+    "buffCurse"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔诅咒〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "1101400",
+   "state_keys": [
+    "buffCurse"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔诅咒〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "604800",
+   "state_keys": [
+    "buffPoison"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔毒〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "604900",
+   "state_keys": [
+    "buffBound"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔束缚〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "1101300",
+   "state_keys": [
+    "buffCurse"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔诅咒〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "1101700",
+   "state_keys": [
+    "buffBurn"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔灼伤〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "305700",
+   "state_keys": [
+    "buffPoison"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔毒〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "705100",
+   "state_keys": [
+    "buffCharm"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔魅惑〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "1001900",
+   "state_keys": [
+    "buffMentalEffect"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔精神异常〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "106600",
+   "state_keys": [
+    "buffBurn"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔灼伤〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "205500",
+   "state_keys": [
+    "pastAlteration"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔过去篡改〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "1002200",
+   "state_keys": [
+    "buffDeathResistDown"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔即死耐性下降〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "605300",
+   "state_keys": [
+    "deathThirst"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔死之渴〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "2301200",
+   "state_keys": [
+    "targetCapture"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔目标捕捉〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "506000",
+   "state_keys": [
+    "buffPoison"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔毒〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "405900",
+   "state_keys": [
+    "buffCharm",
+    "buffConfusion"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔魅惑、混乱〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "406000",
+   "state_keys": [
+    "buffCharm",
+    "buffMentalEffect"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔魅惑、精神异常〕状态，故归入万物特攻。"
+  },
+  {
+   "servant_id": "2501700",
+   "state_keys": [
+    "buffCurse"
+   ],
+   "note": "自身技能/宝具可对敌方附加〔诅咒〕状态，故归入万物特攻。"
+  }
+ ]
+}

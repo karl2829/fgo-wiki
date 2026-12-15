@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T20:02:08+08:00",
+ "generated_at": "2026-12-15T20:46:39+08:00",
  "artifacts": {
   "ascension.json": {
    "count": 67,
@@ -95,6 +95,27 @@
     "JP": 486
    },
    "generated_at": "2026-12-15T20:02:05+08:00"
+  },
+  "traits.json": {
+   "count": 89,
+   "counts": {
+    "traits": 89,
+    "servants": 487,
+    "jp_only": 28
+   },
+   "generated_at": "2026-12-15T20:32:15+08:00"
+  },
+  "tokou.json": {
+   "count": 226,
+   "counts": {
+    "servants": 226,
+    "cn": 202,
+    "jp_only": 24,
+    "multiple": 71,
+    "universal": 32,
+    "targets": 88
+   },
+   "generated_at": "2026-12-15T20:46:39+08:00"
   }
  }
 }
