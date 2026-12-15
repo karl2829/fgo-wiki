@@ -83,11 +83,12 @@ def main() -> int:
                 cn_md = gen.generate(cn_data) if cn_data else None
                 jp_md = gen.generate(jp_data) if jp_data else None
             except Exception:
-                # raw 校验失败（如新版字段缺失）→ 退回旧 MD 合并，至少先保住数据
-                md = C.build(sid)
-                if not md:
-                    raise
-                cn_md = jp_md = None
+                # raw 校验失败（少数新版字段缺失）：保留已有 canonical，不覆盖
+                out_path = OUT / f"{sid}.md"
+                if out_path.is_file():
+                    ok.append(sid)
+                    continue
+                raise
             md = C.build(sid, cn_md, jp_md) if cn_md or jp_md else md
             if not md:
                 raise ValueError("canonical 为空")
