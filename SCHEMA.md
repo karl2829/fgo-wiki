@@ -19,7 +19,7 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 
 - `raw/` 是重新拉取的缓存（gitignore），不是给人类阅读的实体；
 - `entities/*.md` 是 canonical 实体，**禁止再出现 `entities/*/CN|JP` 目录**；
-- 1★/2★ 礼装只保留在 `raw/` 和 `data/ce_names.json`，不生成 MD。
+- 1★/2★ 礼装默认只保留在 `raw/` 和 `data/ce_names.json`；仓库已有 10 份历史低星 MD 保留，不再新增。
 
 ## 从者 MD：`entities/servants/<内部ID>.md`
 
