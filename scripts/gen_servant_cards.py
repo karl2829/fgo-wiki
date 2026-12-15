@@ -48,6 +48,12 @@ def main() -> int:
     bd.WIKI = WIKI
     bd.ASSETS = CR / "assets"
 
+    old = {}
+    if OUT.is_file():
+        try:
+            old = json.loads(OUT.read_text(encoding="utf-8")).get("items") or {}
+        except Exception:
+            old = {}
     ids = set()
     for region in ("CN", "JP"):
         for p in (WIKI / "raw" / "servants" / region).glob("*.json"):
@@ -67,13 +73,14 @@ def main() -> int:
                     continue
                 try:
                     md = gen.generate(data)
+                    regions[region] = bd.parse_servant(sid, region, md)
                 except Exception:
-                    # raw 校验失败的少数从者：先用旧 MD 兜底，等 raw 刷新
-                    old = WIKI / "entities" / "servants" / region / f"{sid}.md"
-                    if not old.is_file():
+                    # raw 校验失败：沿用上一次契约里的模型，等 raw 刷新
+                    prev = ((old.get(sid) or {}).get("regions") or {}).get(region)
+                    if prev:
+                        regions[region] = prev
+                    else:
                         raise
-                    md = old.read_text(encoding="utf-8")
-                regions[region] = bd.parse_servant(sid, region, md)
                 stats[region] += 1
             except Exception as e:  # noqa: BLE001
                 fails.append(f"{sid}/{region}: {type(e).__name__}: {str(e).splitlines()[0][:100]}")
