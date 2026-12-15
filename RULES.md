@@ -27,7 +27,7 @@
 6. **引用分离**：活动不存关卡，只引用 War；War 存完整关卡
 7. **API 请求间隔**：拉取外部 API 数据时，每次请求间隔至少 **0.5 秒**，避免被限流或加入黑名单。
 8. **容错优先**：字段缺失用默认值或跳过，不报错中断
-9. **目录结构统一**：所有实体类型都直接放类型目录下，**禁止 `entities/*/CN|JP` 子目录**；`entities/servants|craft-essences|events|gacha/` 按内部 ID 命名。`references/lore|voices/` 按内部 ID、一个文件内中/日两段；`references/skills|skills_jp/` 仍按技能名分开。
+9. **目录结构统一**：所有实体类型都直接放类型目录下，**禁止 `entities/*/CN|JP` 子目录**；`entities/servants|craft-essences|events|gacha/` 按内部 ID 命名。`references/lore|voices/` 按内部 ID、一个文件内中/日两段；`references/skills/{class,append}/` 也同样一个文件内中/日两段。
 10. **增量生成**：单个实体独立生成，批量跑脚本
 11. **增量更新标准**：所有数据类型的增量脚本统一用 `last_sync_at` + `synced_ids` 判断：
     - **卡池**：`fetch_mooncell_gacha.py` — 从 Mooncell 主页面拉新增池

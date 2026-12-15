@@ -25,7 +25,7 @@ fgo-wiki/
 │   ├── traits/            # 特性统计（按职阶分类的从者合集）
 │   ├── bond-ce/           # 羁绊加成礼装 → 从者归属（8 张限定礼装 + 从者反查）
 │   └── tokou/             # 特攻一览（从者/礼装/纹章）
-├── references/            # 资料/语音（按内部 ID，一个文件内中/日两段）；技能引用
+├── references/            # 资料/语音（按内部 ID）与技能引用（按技能名），均一文件内中/日两段
 ├── raw/                   # 原始 API JSON（不入库，可重新拉取）
 ├── assets/                # 出图素材库（classes/ cards/ stars/ skills/ items/ 入库，servants/ 本地缓存；见 assets/README.md）
 ├── scripts/               # 同步、生成、渲染脚本

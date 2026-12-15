@@ -120,7 +120,8 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 
 - `references/lore/<内部ID>.md`、`references/voices/<内部ID>.md`：
   **一个文件内 `## 中文` / `## 日文` 两段**，文件名用内部 ID，避免同名覆盖；
-- `references/skills/`、`references/skills_jp/`：技能说明引用，目前仍按语言分开；
+- `references/skills/{class,append}/<技能>.md`：一个文件内 `## 中文` / `## 日文` 两段；
+  技能名用中文名（JP-only 用日文名），`skills_jp/` 已并入并删除；
 - 从者 MD 用 `[[资料/<内部ID>]]`、`[[语音/<内部ID>]]` 链接。
 
 ## data/*.json 机器契约
