@@ -49,6 +49,11 @@ CE_PAGES: dict[str, list[str]] = {
 # 条件里点名的从者（不在特性页里）
 CE_NAME_EXTRA: dict[str, list[str]] = {"2509": ["所罗门"]}
 
+# Mooncell 人工页已核实错误：2026-12 校准发现「副属性：星」页把
+# #413 苍崎青子误列为星属性（Mooncell 人物页/副属性:人页和 Atlas raw 均为「人」）。
+# 这里显式剔除；其余页面以 raw 逐形态数据为准，名单只做校验。
+MOONCELL_EXCLUDE_CNOS: dict[str, set[int]] = {"2437": {413}}
+
 
 def _now() -> str:
     return datetime.datetime.now().astimezone().isoformat(timespec="seconds")
@@ -84,6 +89,10 @@ def main() -> int:
             print(f"  {ce_no} {title} → {len(got)} 位")
             ids |= set(got)
             time.sleep(0.5)
+        excl = MOONCELL_EXCLUDE_CNOS.get(ce_no, set())
+        if excl:
+            ids -= excl
+            print(f"  已剔除 Mooncell 校准错误：{sorted(excl)}")
         if ids:
             items[ce_no] = {"pages": pages, "cnos": sorted(ids)}
 

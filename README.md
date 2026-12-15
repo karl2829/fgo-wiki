@@ -63,7 +63,7 @@ fgo-wiki/
 
 | 文件 | 内容 | 生成 |
 |---|---|---|
-| `ascension.json` | 按灵基的阵营/属性/特性（`ascensionAdd.individuality`）| `scripts/gen_machine_data.py` |
+| `ascension.json` | 战斗形象（第1/2/3阶段+灵衣）的阵营/属性/特性；含属性覆盖、traitAdd、Mooncell 灵衣名（`forms`；`items` 为旧灵基字段兼容）| `scripts/gen_machine_data.py` |
 | `servant_cno.json` | 内部 id → 图鉴编号 | 同上 |
 | `ce_names.json` | 礼装 id → 名称（含 1~2★）| 同上 |
 | `ce_regions.json` | 礼装 id → 国服/日服名称（羁绊礼装校验）| 同上 |

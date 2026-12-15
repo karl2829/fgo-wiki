@@ -6,7 +6,7 @@
   data/*.json    给机器看 —— 本脚本负责（字段稳定、可 diff、可对账）
 
 产物：
-  data/ascension.json    按灵基的阵营 / 属性 / 特性（raw 的 ascensionAdd）
+  data/ascension.json    按战斗形象的阵营 / 属性 / 特性（raw 的 ascensionAdd + costume + 属性覆盖）
   data/servant_cno.json  图鉴编号（raw 的 collectionNo）
   data/ce_names.json     礼装名（raw/craft-essences，含 1~2★）
 
@@ -17,12 +17,14 @@
 """
 from __future__ import annotations
 
+import collections
 import datetime
 import glob
 import hashlib
 import json
 import os
 import sys
+import unicodedata
 
 WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_SERVANTS = os.path.join(WIKI, "raw", "servants")
@@ -40,8 +42,13 @@ ALIGN = {
     "alignmentSummer": "夏", "alignmentMad": "狂", "alignmentInsane": "狂",
 }
 ATTR = {
-    "attributeMan": "人", "attributeSky": "天", "attributeEarth": "地",
-    "attributeStar": "星", "attributeBeast": "兽",
+    "attributeHuman": "人", "attributeMan": "人", "attributeSky": "天",
+    "attributeEarth": "地", "attributeStar": "星", "attributeBeast": "兽",
+}
+# raw 的 ascensionAdd.attribute / 顶层 attribute 使用的英文值 → 中文属性
+ATTR_BY_VALUE = {
+    "human": "人", "man": "人", "sky": "天", "earth": "地",
+    "star": "星", "beast": "兽",
 }
 CLASS = {
     "classSaber": "剑士", "classArcher": "弓兵", "classLancer": "枪兵",
@@ -52,11 +59,34 @@ CLASS = {
     "classGrandCaster": "魔术师",
 }
 SPECIAL = {
-    "livingHuman": "活在当下的人类", "demonicBeastServant": "兽科从者",
-    "standardClassServant": "七骑士职阶", "hasCostume": "拥有灵衣之人",
+    "livingHuman": "活在当下的人类",
+    "havingAnimalsCharacteristics": "兽科从者",
+    "demonicBeastServant": "魔兽型从者",
+    "standardClassServant": "七骑士职阶",
+    "hasCostume": "持有灵衣之人",
     "divine": "神性", "dragon": "龙", "king": "王",
     "genderFemale": "女性", "genderMale": "男性", "genderUnknown": "不明",
 }
+
+# 灵衣登记表（data/costumes.json）里少数从者名与 canonical 名不同；按 cno 显式映射
+# 2026-12 已核对：Mooncell 灵衣一览 = 150 件，raw JP canonical 110 位有灵衣。
+COSTUME_SERVANT_BY_CNO = {
+    1: "玛修·基列莱特", 23: "美杜莎", 25: "爱德华·蒂奇", 38: "库·丘林(Caster)",
+    121: "兰斯洛特(Saber)", 145: "吉尔伽美什(Caster)", 156: "新宿的Archer",
+    159: "新宿的Assassin", 171: "黄金国的Berserker", 220: "BB(SSR)",
+    235: "李书文(Assassin)", 253: "莱昂纳多·达·芬奇(Rider)",
+    261: "宫本武藏(Berserker)", 311: "妖精骑士崔斯坦", 312: "妖精骑士兰斯洛特",
+    346: "詹姆斯·莫里亚蒂(Ruler)", 357: "斯卡哈·斯卡蒂(Ruler)",
+    388: "克洛伊·冯·爱因兹贝伦(Avenger)", 465: "得墨忒耳",
+    481: "哈贝特洛特(Pretender)",
+}
+
+# 特殊形态（Mooncell 特性页口径）：
+# 亨利·杰基尔＆海德 raw 有 600700（杰基尔）与 600710（海德）两个 svtId；
+# 特性页把 600700 基础形态写作「灵基为〔杰基尔〕」，把海德形态/灵衣合并写作
+# 「战斗形象「未知灵基11」」。这里显式拼成三个形态，避免把海德形态丢掉。
+JEKYLL_SVT_ID = "600700"
+JEKYLL_HYDE_SVT_ID = "600710"
 
 
 def _now() -> str:
@@ -87,26 +117,238 @@ def _write(name: str, payload: dict) -> str:
     return path
 
 
-# ── 产物：按灵基数据 ─────────────────────────────────────────
+# ── 产物：按灵基/战斗形象数据 ─────────────────────────────────
+def _raw_trait_add(d: dict) -> list[str]:
+    """traitAdd：Atlas 的永久/活动追加特性；对所有形态生效，不只基础形态。"""
+    out: list[str] = []
+    for ta in d.get("traitAdd") or []:
+        for t in ta.get("trait") or []:
+            if isinstance(t, dict) and t.get("name"):
+                out.append(t["name"])
+    return list(dict.fromkeys(out))
+
+
+def _raw_names(d: dict) -> list[str]:
+    out = []
+    for t in d.get("traits") or []:
+        if isinstance(t, dict) and t.get("name"):
+            out.append(t["name"])
+    return out
+
+
+def _mapped_form(d: dict, names: list[str], *, attr_override=None,
+                 use_top_attr: bool = False, extra_names=()) -> tuple[str, str, str]:
+    """把一组 raw trait key 映射成中文特性串，并处理属性覆盖。
+
+    Atlas raw 的 ascensionAdd.attribute 会在个别灵基/灵衣改写属性
+    （例如 U-奥尔加玛丽 asc3/4 → 人，响&千键 asc3/4 → 星）；
+    ascensionAdd.individuality 里的 attributeStar 可能是旧值，必须先覆盖。
+    同时输出「星」和「星属性」两种写法，兼容礼装条件与旧筛选。
+    """
+    all_names = list(names) + list(extra_names)
+    al = list(dict.fromkeys(ALIGN[n] for n in all_names if n in ALIGN))
+    at = list(dict.fromkeys(ATTR[n] for n in all_names if n in ATTR))
+    if attr_override is not None:
+        val = ATTR_BY_VALUE.get(str(attr_override), "")
+        at = [val] if val else []
+    elif use_top_attr:
+        val = ATTR_BY_VALUE.get(str(d.get("attribute")), "")
+        at = [val] if val else []
+    if not at:
+        val = ATTR_BY_VALUE.get(str(d.get("attribute")), "")
+        if val:
+            at = [val]
+    rest = [SPECIAL[n] for n in all_names if n in SPECIAL]
+    rest += [CLASS[n] for n in all_names if n in CLASS]
+    # 不重复、保持映射顺序；属性词同时输出「X」与「X属性」
+    trait_names = al + at + [f"{a}属性" for a in at] + rest
+    traits = "、".join(dict.fromkeys(trait_names))
+    return "·".join(al), "".join(at), traits
+
+
+def _mc_costumes():
+    """读取 Mooncell 灵衣登记表（data/costumes.json），按从者名分组。"""
+    path = os.path.join(DATA_DIR, "costumes.json")
+    try:
+        data = _load_json(path)
+    except Exception:
+        return {}
+    groups: dict[str, list[dict]] = collections.defaultdict(list)
+    for c in data.get("costumes") or []:
+        if isinstance(c, dict) and c.get("servant"):
+            groups[str(c["servant"])].append(c)
+    for k in groups:
+        groups[k].sort(key=lambda x: int(x.get("order") or 0))
+    return groups
+
+
+def _norm_name(s: str) -> str:
+    s = unicodedata.normalize("NFKC", str(s or ""))
+    return "".join(s.split())
+
+
+def _clean_label(s: str) -> str:
+    return str(s or "").replace("<br>", "").replace("<br/>", "").replace("<br />", "").strip()
+
+
+def _raw_entries():
+    """cno → 该图鉴编号的所有 raw 记录（CN/JP 都留，形态以 JP 为准）。"""
+    by_cno: dict[int, list[tuple[str, dict]]] = collections.defaultdict(list)
+    for region in ("CN", "JP"):
+        for fp in _raw_files(region):
+            try:
+                d = _load_json(fp)
+            except Exception:
+                continue
+            try:
+                cno = int(d.get("collectionNo") or 0)
+            except (TypeError, ValueError):
+                continue
+            if cno > 0:
+                by_cno[cno].append((region, d))
+    return by_cno
+
+
+def _costume_labels(cno: int, by_cno: dict[int, list[tuple[str, dict]]],
+                    mc: dict[str, list[dict]]) -> list[str]:
+    if not mc:
+        return []
+    if cno in COSTUME_SERVANT_BY_CNO:
+        key = COSTUME_SERVANT_BY_CNO[cno]
+        return [_clean_label(c.get("name")) for c in mc.get(key, [])]
+    names = []
+    for _, d in by_cno.get(cno, []):
+        names += [d.get("name"), d.get("originalName")]
+    nmap = {_norm_name(k): k for k in mc}
+    for name in names:
+        k = nmap.get(_norm_name(name))
+        if k:
+            return [_clean_label(c.get("name")) for c in mc[k]]
+    return []
+
+
+def _forms_for(d: dict, cno: int, costume_names: list[str]) -> list[dict]:
+    """一从者的战斗形象：第1/2/3阶段 + 每个灵衣（Mooncell 名称）。"""
+    base = _raw_names(d)
+    add = _raw_trait_add(d)
+    ind = ((d.get("ascensionAdd") or {}).get("individuality") or {})
+    asc = ind.get("ascension") or {}
+    cost = ind.get("costume") or {}
+    attr = ((d.get("ascensionAdd") or {}).get("attribute") or {})
+    asc_attr = attr.get("ascension") or {}
+    cost_attr = attr.get("costume") or {}
+
+    forms: list[dict] = []
+    # Atlas asc 0→第1阶段，1/2→第2阶段，3/4→第3阶段；同一阶段多行合并
+    for stage, keys in ((1, (0,)), (2, (1, 2)), (3, (3, 4))):
+        rows: list[tuple[int, list[str]]] = []
+        for k in keys:
+            arr = asc.get(str(k)) or []
+            names = [t.get("name") for t in arr if isinstance(t, dict) and t.get("name")]
+            if names:
+                rows.append((k, names))
+        if rows:
+            merged = []
+            for _, nms in rows:
+                merged += nms
+            ov = None
+            for k, _ in rows:
+                if str(k) in asc_attr:
+                    ov = asc_attr[str(k)]
+            al, at, tr = _mapped_form(d, merged, attr_override=ov, extra_names=add)
+        else:
+            # 该阶段没有 ascensionAdd → 沿用基础形态（例如无再临差异从者）
+            al, at, tr = _mapped_form(d, base, use_top_attr=True, extra_names=add)
+        forms.append({
+            "key": f"stage:{stage}", "kind": "stage", "stage": stage,
+            "label": f"战斗形象「第{stage}阶段」",
+            "alignment": al, "attribute": at, "traits": tr,
+        })
+
+    for idx, cid in enumerate(sorted(cost.keys())):
+        arr = cost.get(cid) or []
+        names = [t.get("name") for t in arr if isinstance(t, dict) and t.get("name")]
+        if not names:
+            names = base
+        ov = cost_attr.get(str(cid))
+        al, at, tr = _mapped_form(d, names, attr_override=ov, extra_names=add)
+        cname = costume_names[idx] if idx < len(costume_names) else f"灵衣{cid}"
+        forms.append({
+            "key": f"costume:{cid}", "kind": "costume", "costume_id": int(cid) if str(cid).isdigit() else str(cid),
+            "label": f"战斗形象「{cname}」",
+            "alignment": al, "attribute": at, "traits": tr,
+        })
+    return forms
+
+
+def _jekyll_forms(d700: dict, d710: dict) -> list[dict]:
+    """Jekyll/Hyde：Mooncell 特性页用「灵基为〔杰基尔〕」和「未知灵基11」两套特殊形态。"""
+    base700 = _raw_names(d700)
+    add700 = _raw_trait_add(d700)
+    ind700 = ((d700.get("ascensionAdd") or {}).get("individuality") or {})
+    cost700 = ind700.get("costume") or {}
+    forms = [{
+        "key": "special:jekyll", "kind": "special",
+        "label": "灵基为〔杰基尔〕",
+    }]
+    al, at, tr = _mapped_form(d700, base700, use_top_attr=True, extra_names=add700)
+    forms[0].update({"alignment": al, "attribute": at, "traits": tr})
+    # Jekyll 灵衣 → 小红帽＆大坏狼
+    for cid in sorted(cost700):
+        arr = cost700.get(cid) or []
+        names = [t.get("name") for t in arr if isinstance(t, dict) and t.get("name")] or base700
+        al, at, tr = _mapped_form(d700, names, extra_names=add700)
+        forms.append({
+            "key": f"costume:{cid}", "kind": "costume", "costume_id": int(cid),
+            "label": "战斗形象「小红帽＆大坏狼」",
+            "alignment": al, "attribute": at, "traits": tr,
+        })
+    # Hyde：600710 基础 + 600740 灵衣合并；Mooncell 特性页记为「未知灵基11」
+    base710 = _raw_names(d710)
+    add710 = _raw_trait_add(d710)
+    ind710 = ((d710.get("ascensionAdd") or {}).get("individuality") or {})
+    cost710 = ind710.get("costume") or {}
+    merged = list(base710)
+    for arr in cost710.values():
+        merged += [t.get("name") for t in arr if isinstance(t, dict) and t.get("name")]
+    al, at, tr = _mapped_form(d710, merged, extra_names=add710)
+    forms.append({
+        "key": "special:hyde", "kind": "special",
+        "label": "战斗形象「未知灵基11」",
+        "alignment": al, "attribute": at, "traits": tr,
+    })
+    return forms
+
+
 def asc_rows(d: dict) -> list[dict]:
+    """旧契约（svt_ascension）保留：只有 raw 写了 ascensionAdd 的非空行才输出。"""
     aa = ((d.get("ascensionAdd") or {}).get("individuality") or {}).get("ascension") or {}
+    attr = ((d.get("ascensionAdd") or {}).get("attribute") or {}).get("ascension") or {}
+    add = _raw_trait_add(d)
     out: list[dict] = []
     for asc, arr in aa.items():
         names = [t.get("name") for t in arr if isinstance(t, dict) and t.get("name")]
         if not names:
             continue
-        al = [ALIGN[n] for n in names if n in ALIGN]
-        at = [ATTR[n] for n in names if n in ATTR]
-        rest = [SPECIAL[n] for n in names if n in SPECIAL]
-        rest += [CLASS[n] for n in names if n in CLASS]
-        traits = "、".join(dict.fromkeys(al + at + rest))
-        out.append({"asc": int(asc), "alignment": "·".join(al), "attribute": "".join(at),
+        al, at, traits = _mapped_form(d, names, attr_override=attr.get(str(asc)), extra_names=add)
+        out.append({"asc": int(asc), "alignment": al, "attribute": at,
                     "traits": traits})
     return out
 
 
 def gen_ascension() -> dict:
+    """输出 ascension.json（schema 1，新增 forms 字段）。
+
+    items  : 兼容旧 svt_ascension 的 asc 行（0-4，只有 raw 有追加时才列出）
+    forms  : 战斗形象表：3 个阶段 + 各灵衣（Mooncell 灵衣名）；含属性覆盖、
+             traitAdd、Jekyll/Hyde 特殊形态；供 FGOUID 逐形态匹配/显示。
+    """
+    by_cno = _raw_entries()
+    mc = _mc_costumes()
     items: dict[str, list[dict]] = {}
+    forms: dict[str, dict] = {}
+
+    # 旧契约：维持 CN→JP 覆盖、仅列出有 ascensionAdd 非空行的从者
     for region in ("CN", "JP"):
         for fp in _raw_files(region):
             try:
@@ -118,15 +360,52 @@ def gen_ascension() -> dict:
             rows = asc_rows(d)
             if rows:
                 items[str(d.get("id") or os.path.basename(fp)[:-5])] = rows
+
+    # 战斗形象：每个 canonical cno 取 JP 最新 raw（缺失时 CN），优先 JP 内部 ID
+    for cno in sorted(by_cno):
+        entries = by_cno[cno]
+        chosen_region, d = next(((r, x) for r, x in entries if r == "JP"), entries[0])
+        sid = str(d.get("id") or "")
+        if not sid:
+            continue
+        costume_names = _costume_labels(cno, by_cno, mc)
+        if sid == JEKYLL_SVT_ID:
+            hyde = None
+            for _, x in entries:
+                if str(x.get("id")) == JEKYLL_HYDE_SVT_ID:
+                    hyde = x
+                    break
+            if hyde is None:
+                # JP 目录按 svtId 直接找
+                for region in ("JP", "CN"):
+                    path = os.path.join(RAW_SERVANTS, region, f"{JEKYLL_HYDE_SVT_ID}.json")
+                    if os.path.exists(path):
+                        hyde = _load_json(path)
+                        break
+            if hyde is not None:
+                form_list = _jekyll_forms(d, hyde)
+            else:
+                form_list = _forms_for(d, cno, costume_names)
+        else:
+            form_list = _forms_for(d, cno, costume_names)
+        forms[sid] = {"name": d.get("name") or "", "cno": cno,
+                      "region": chosen_region, "forms": form_list}
+
     return {
         "schema_version": SCHEMA_VERSION,
         "generated_at": _now(),
-        "source": ["raw/servants/CN", "raw/servants/JP"],
-        "desc": "按灵基的阵营/属性/特性（Atlas ascensionAdd.individuality）",
+        "source": ["raw/servants/JP（形态以 JP 为准，CN 补缺）", "Mooncell 灵衣一览"],
+        "desc": "按战斗形象的阵营/属性/特性（Atlas ascensionAdd + 属性覆盖 + traitAdd + 灵衣）；含 Mooncell 灵衣名与 Jekyll/Hyde 特殊形态",
         "count": len(items),
-        "counts": {"servants": len(items),
-                   "rows": sum(len(v) for v in items.values())},
+        "counts": {
+            "servants": len(items),
+            "rows": sum(len(v) for v in items.values()),
+            "form_servants": len(forms),
+            "forms": sum(len(v["forms"]) for v in forms.values()),
+            "costumes": sum(1 for v in forms.values() for f in v["forms"] if f["kind"] == "costume"),
+        },
         "items": items,
+        "forms": forms,
     }
 
 
@@ -349,6 +628,20 @@ def validate(name: str, payload: dict, prev: dict, force: bool) -> list[str]:
         elif not v:
             errs.append(f"{name}: {k} 值为空")
             break
+    if name == "ascension":
+        forms = payload.get("forms")
+        if not isinstance(forms, dict) or not forms:
+            errs.append(f"{name}: forms 为空或不是对象")
+        else:
+            for k, v in list(forms.items())[:2000]:
+                fs = v.get("forms") if isinstance(v, dict) else None
+                if not isinstance(fs, list) or not fs:
+                    errs.append(f"{name}: forms.{k} 没有形态")
+                    break
+                for row in fs:
+                    if not {"key", "kind", "label", "alignment", "attribute", "traits"} <= set(row):
+                        errs.append(f"{name}: forms.{k} 形态行缺字段 {row}")
+                        break
     if not force and prev:
         old = int(prev.get("count") or 0)
         if old and len(items) < old * SHRINK_GUARD:
