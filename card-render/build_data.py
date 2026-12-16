@@ -188,19 +188,22 @@ def parse_skills(text: str, keep_all: bool = False) -> list[dict]:
 
 
 def _current_skills_from_raw(sid: str, region: str, text: str,
-                             parsed: list[dict]) -> list[dict]:
+                             parsed: list[dict], raw_data: dict | None = None) -> list[dict]:
     """日服 MD 会把「强化前/强化后」的技能都列出来，卡片只该显示当前版本。
 
     以 raw 里每个技能 num 的最高 priority 版本为准（名字通常带阶级后缀），
     从 MD 全量块里挑出对应名字并去重；匹配不上时退回普通解析结果。
     """
-    raw = _wiki(f"raw/servants/{region}/{sid}.json")
-    if not raw.exists():
-        return parsed
-    try:
-        rd = json.loads(raw.read_text(encoding="utf-8"))
-    except Exception:
-        return parsed
+    if raw_data is not None:
+        rd = raw_data
+    else:
+        raw = _wiki(f"raw/servants/{region}/{sid}.json")
+        if not raw.exists():
+            return parsed
+        try:
+            rd = json.loads(raw.read_text(encoding="utf-8"))
+        except Exception:
+            return parsed
     best: dict[int, tuple[int, str]] = {}
     for sk in rd.get("skills") or []:
         num = int(sk.get("num") or 0)
@@ -307,19 +310,23 @@ def _format_append_val(v, func_type: str = "") -> str | None:
     return f"{int(val)}%" if val == int(val) else f"{val:.1f}%"
 
 
-def parse_append_skills(sid: str, region: str = "CN") -> list[dict]:
+def parse_append_skills(sid: str, region: str = "CN",
+                        raw_data: dict | None = None) -> list[dict]:
     """追加技能（appendPassive）：名称/官方描述/图标/Lv.1~10 主数值。
 
     MD 的追加技能段对共享技能只写引用，部分描述还留着 ``{{1:Value:m}}`` 占位；
     结构化数值在 raw 里，所以这里直接读 raw，保证 5 条和数值准确。
     """
-    fp = _wiki(f"raw/servants/{region}/{sid}.json")
-    if not fp.is_file():
-        return []
-    try:
-        data = json.loads(fp.read_text(encoding="utf-8"))
-    except Exception:
-        return []
+    if raw_data is not None:
+        data = raw_data
+    else:
+        fp = _wiki(f"raw/servants/{region}/{sid}.json")
+        if not fp.is_file():
+            return []
+        try:
+            data = json.loads(fp.read_text(encoding="utf-8"))
+        except Exception:
+            return []
     out: list[dict] = []
     for i, ap in enumerate(data.get("appendPassive") or [], start=1):
         sk = ap.get("skill") or {}
@@ -385,19 +392,23 @@ def _class_skill_funcs(skill_id: int, region: str = "CN") -> list[dict]:
     return out
 
 
-def parse_class_skills(sid: str, region: str = "CN") -> list[dict]:
+def parse_class_skills(sid: str, region: str = "CN",
+                       raw_data: dict | None = None) -> list[dict]:
     """职阶技能（classPassive）：数量不固定，无等级/CD。
 
     只保留图标、名称、官方描述、固定效果值；职阶技能的 functions 里
     有时 Value 是子技能 ID（如逆光），需展开 raw/skills 缓存。
     """
-    fp = _wiki(f"raw/servants/{region}/{sid}.json")
-    if not fp.is_file():
-        return []
-    try:
-        data = json.loads(fp.read_text(encoding="utf-8"))
-    except Exception:
-        return []
+    if raw_data is not None:
+        data = raw_data
+    else:
+        fp = _wiki(f"raw/servants/{region}/{sid}.json")
+        if not fp.is_file():
+            return []
+        try:
+            data = json.loads(fp.read_text(encoding="utf-8"))
+        except Exception:
+            return []
     out: list[dict] = []
     for i, cp in enumerate(data.get("classPassive") or [], start=1):
         name = str(cp.get("name") or cp.get("originalName") or "").strip()
@@ -864,7 +875,8 @@ def _acq_method(cno) -> str:
         return ""
 
 
-def parse_servant(sid: str, region: str = "CN", text: str | None = None) -> dict:
+def parse_servant(sid: str, region: str = "CN", text: str | None = None,
+                  raw_data: dict | None = None, translated: bool = False) -> dict:
     """解析从者卡片模型。text 由调用方传入（raw 现生成）；不传则读旧区服 MD。"""
     if text is None:
         text = _servant_md(region, sid)
@@ -934,7 +946,7 @@ def parse_servant(sid: str, region: str = "CN", text: str | None = None) -> dict
 
     cn_skills = parse_skills(text)
     if region != "CN":
-        cn_skills = _current_skills_from_raw(sid, region, text, cn_skills)
+        cn_skills = _current_skills_from_raw(sid, region, text, cn_skills, raw_data=raw_data)
     for sk in cn_skills:
         key = cn_ids.get(sk["name"]) if isinstance(cn_ids, dict) else None
         if not key:                             # 名称不完全一致（如带等级后缀差异）再按前缀找
@@ -955,8 +967,8 @@ def parse_servant(sid: str, region: str = "CN", text: str | None = None) -> dict
         cn_skills = forms[-1]["skills"] or cn_skills
         np_cn = forms[-1]["np"] or np_cn
 
-    append_skills = parse_append_skills(sid, region)
-    class_skills = parse_class_skills(sid, region)
+    append_skills = parse_append_skills(sid, region, raw_data=raw_data)
+    class_skills = parse_class_skills(sid, region, raw_data=raw_data)
     if region == "CN":
         jp_raw = _jp_raw(sid)
         jp_class = {int(x.get("id") or 0): x.get("name", "")
@@ -1000,6 +1012,7 @@ def parse_servant(sid: str, region: str = "CN", text: str | None = None) -> dict
         "art_url": art_url,
         "class_icon_url": class_icon_url,
         "art_pos": "50% 5%",
+        **({"translated": True} if translated else {}),
     }
 
 

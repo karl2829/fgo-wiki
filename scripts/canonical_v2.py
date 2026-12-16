@@ -256,12 +256,21 @@ def icon_of(kvbase, key):
     return m.group(1) if m else ""
 
 
-def build(sid, cn=None, jp=None):
+def build(sid, cn=None, jp=None, cn_official=None, cn_translated=False):
+    """cn 可以是官方 CN MD 或 JP-only 的中文试译 MD。
+
+    cn_official 决定「国服实装」/进度等状态；必须由官方 CN raw 是否存在决定，
+    不能因为传入了试译文本而被判成已实装。
+    """
+    if cn_official is None:
+        cn_official = bool(cn)
     if cn is None:
         cn = read("CN", sid)
     if jp is None:
         jp = read("JP", sid)
     if not cn and not jp: return None
+    display_cn = bool(cn)
+    released = bool(cn_official)
     hc, sc = sections(cn) if cn else ([], [])
     hj, sj = sections(jp) if jp else ([], [])
     cn_name = hc[0].lstrip("# ").strip() if hc else ""
@@ -278,24 +287,28 @@ def build(sid, cn=None, jp=None):
         m = (_acq_map().get(str(base.get("图鉴编号") or "")) or {}).get("method")
         if m:
             base["卡池"] = m
-    # 职阶图标只保留一份：国服已实装用国服，否则日服
-    class_icon = icon_of(base_cn if cn else base_jp, "职阶")
+    # 职阶图标只保留一份：有中文展示用中文源，否则日服
+    class_icon = icon_of(base_cn if display_cn else base_jp, "职阶")
     klass = base.get("职阶", "")
     klass = re.sub(r"!\[[^\]]*\]\([^)]*\)\s*", "", klass).strip()
     stars = base.get("星级", "")
     cards = base.get("指令卡", "")
     card_icons = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", cards)
-    if not cn:  # 国服未实装：用日服图标
+    if not display_cn:  # 国服未实装且无试译：用日服图标
         card_icons = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", base_jp.get("指令卡", ""))
 
     out = [f"# {name_cn}" + (f"｜{name_jp}" if name_jp != name_cn else ""), ""]
     icon_md = f"![{klass}]({class_icon}) " if class_icon else ""
     out.append(f"> **图鉴编号**: {base.get('图鉴编号','')} | **职阶**: {icon_md}{klass} | **星级**: {stars}")
-    out.append(f"> **国服实装**: {'✅ 已实装' if cn else '❌ 未实装'}")
+    out.append(f"> **国服实装**: {'✅ 已实装' if released else '❌ 未实装'}")
 
     # 基础
     out += ["", "## 基础", ""]
-    out.append(f"- 中文名：{name_cn if cn else '—（未实装，无中文译名）'}")
+    if display_cn:
+        cn_line = name_cn + ("（日服试译，非官方）" if cn_translated and not released else "")
+    else:
+        cn_line = '—（未实装，无中文译名）'
+    out.append(f"- 中文名：{cn_line}")
     out.append(f"- 日文原名：{name_jp}")
     out.append(f"- 属性 / 阵营 / 性别：{base.get('属性','')} / {base.get('阵营','')} / {base.get('性别','')}")
     out.append(f"- 编队消耗 / 卡池：{base.get('编队消耗','')} / {base.get('卡池','')}")
@@ -337,7 +350,9 @@ def build(sid, cn=None, jp=None):
                 i += len(vers[num])
             return g
 
-        gcn, gjp = group(sb_cn, vcn), group(sb_jp, vjp)
+        # 试译 MD 没有官方 CN raw 的版本表，展示分组沿用 JP 的版本顺序
+        gcn = group(sb_cn, vjp if (cn_translated and not released) else vcn)
+        gjp = group(sb_jp, vjp)
         for num in sorted(set(gcn) | set(gjp)):
             bc, bj = gcn.get(num, []), gjp.get(num, [])
             if not bc and not bj:
@@ -355,7 +370,8 @@ def build(sid, cn=None, jp=None):
                 for tb in tables(body_cn)[:1] or tables(body_jp)[:1]:
                     out += [tb, ""]
             if tl_cn:
-                out.append("- 中文说明：")
+                out.append("- 中文说明（日服试译）：" if (cn_translated and not released)
+                           else "- 中文说明：")
                 out += bullet(tl_cn)
             else:
                 out.append("- 中文说明：—（未实装）")
@@ -416,10 +432,14 @@ def build(sid, cn=None, jp=None):
     # 职阶 / 追加 / 资料 / 语音
     for title in ("职阶技能", "追加技能", "资料", "语音"):
         bcn, bjp = sec(sc, title), sec(sj, title)
+        # 试译只覆盖技能/宝具；资料/语音未翻译时不能把日文标成中文
+        if cn_translated and not released and title in ("资料", "语音"):
+            bcn = ""
         if not bcn and not bjp: continue
         out += ["", f"## {title}", ""]
         if bcn:
-            out += ["### 中文", ""] + textlines(bcn)
+            out += ["### 中文" + ("（日服试译）" if (cn_translated and not released)
+                                  and title in ("职阶技能", "追加技能") else ""), ""] + textlines(bcn)
         if bjp:
             out += ["### 日文", ""] + textlines(bjp)
 
@@ -434,7 +454,7 @@ def build(sid, cn=None, jp=None):
         out += ["", "## 材料需求", "", add_material_names(mats.strip())]
 
     # 进度
-    rows = [("从者实装", "✅ 已实装" if cn else "❌ 未实装", "")]
+    rows = [("从者实装", "✅ 已实装" if released else "❌ 未实装", "")]
     try:
         d = json.loads((WIKI / "data" / "strengthenings.json").read_text(encoding="utf-8"))
         item = (d.get("items") or {}).get(str(sid))
@@ -460,7 +480,7 @@ def build(sid, cn=None, jp=None):
 
     # 待核查：数值差异（CN/JP 的数值表文本不同）
     st_cn, st_jp = sec(sc, "数值"), sec(sj, "数值")
-    if cn and jp and st_cn != st_jp:
+    if released and jp and st_cn != st_jp:
         out += ["", "## 待核查", "", "> ⚠ 国服/日服数值表存在差异，需人工确认哪份正确。"]
     text = "\n".join(out).rstrip() + "\n"
     # 最终文件在 entities/servants/{id}.md：相对 assets 路径少一层

@@ -21,6 +21,7 @@ SCRIPTS = os.path.join(WIKI, "scripts")
 STEPS = [
     ("servants", "fetch_servants.py", [], "CN从者拉取(ETag 增量)"),
     ("servants_jp", "fetch_jp_servants.py", [], "JP从者拉取(ETag 增量)"),
+    ("jp_translations", "gen_jp_translations.py", [], "JP-only 从者中文试译缓存（人工/记忆库/AI）"),
     ("servants_gen", "gen_canonical_servants.py", [], "从者 canonical MD 生成（双语/进度）"),
     ("servants_map", "rebuild_servants_id.py", [], "从者ID映射重建"),
     ("references", "gen_references.py", [], "从者资料/语音引用（ID，双语）"),
@@ -49,6 +50,10 @@ GACHA_STEP = ("gacha", "fetch_mooncell_gacha.py", [], "卡池(Mooncell, banner�
 STEP_ARGS = {
     # gen_canonical_servants.py 已移除 --changed；增量由内部 raw diff 处理
 }
+
+# 试译缓存步骤：默认只用人工/记忆库/已有缓存；设置 JP_TRANSLATION_AI=1 才允许同步时调用 AI。
+# 该步骤失败（含 AI 网络错误）不阻断主同步，保留缓存并回退日文。
+SOFT_STEPS = {"jp_translations"}
 
 # 预下载: 需要 /tmp 依赖的脚本所需基础文件
 PREREQ = {
@@ -100,9 +105,13 @@ def run_step(name, script, deps, desc, enabled=True):
     if not os.path.exists(script_path):
         print(f"  ✗ 脚本不存在: {script_path}")
         return False
+    extra_args = STEP_ARGS.get(name, [])
+    if name == "jp_translations":
+        ai_on = os.environ.get("JP_TRANSLATION_AI", "").strip().lower() in ("1", "true", "yes", "on")
+        extra_args = ["--apply"] + ([] if ai_on else ["--no-ai"])
     try:
         r = subprocess.run(
-            [sys.executable, script_path] + STEP_ARGS.get(name, []),
+            [sys.executable, script_path] + extra_args,
             cwd=WIKI, capture_output=True, text=True, timeout=1800)
         out = (r.stdout or "") + (r.stderr or "")
         # 只显示尾部关键信息
@@ -143,10 +152,10 @@ def main():
     print("\n" + "=" * 50)
     print("同步结果汇总:")
     for name, desc, ok in results:
-        status = "✅" if ok else ("⏭" if ok is None else "❌")
+        status = "✅" if ok else ("⏭" if ok is None else ("⚠" if name in SOFT_STEPS else "❌"))
         print(f"  {status} [{name}] {desc}")
 
-    failed = [r for r in results if r[2] is False]
+    failed = [r for r in results if r[2] is False and r[0] not in SOFT_STEPS]
     if failed:
         print(f"\n⚠ {len(failed)} 项失败: {', '.join(r[0] for r in failed)}")
         print("请检查上方对应脚本输出，修复后重跑（脚本幂等，可重复执行）")

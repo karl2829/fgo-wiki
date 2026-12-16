@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "servants": {
+  "106500": {
+   "fields": {
+    "servant:name": {
+     "cn": "罗德·罗格里斯",
+     "jp": "ロード・ログレス",
+     "jp_hash": "1342f8aeedb5b7c1c07f",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "106600": {
+   "fields": {
+    "servant:name": {
+     "cn": "雅克·德·莫莱",
+     "jp": "ジャック・ド・モレー",
+     "jp_hash": "9ca979246030af30e984",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "106700": {
+   "fields": {
+    "servant:name": {
+     "cn": "格蕾·莉莉",
+     "jp": "グレイ・リリィ",
+     "jp_hash": "6877fed64984d5d26124",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "205500": {
+   "fields": {
+    "servant:name": {
+     "cn": "乌尔德",
+     "jp": "ウルズ",
+     "jp_hash": "ef6697f34a7675aea3b7",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "205600": {
+   "fields": {
+    "servant:name": {
+     "cn": "小野小町",
+     "jp": "小野小町",
+     "jp_hash": "e0c2b2aa9fd113211c87",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "306300": {
+   "fields": {
+    "servant:name": {
+     "cn": "格蕾·莉莉",
+     "jp": "グレイ・リリィ",
+     "jp_hash": "6877fed64984d5d26124",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "306400": {
+   "fields": {
+    "servant:name": {
+     "cn": "得墨忒耳",
+     "jp": "デメテル",
+     "jp_hash": "9e597aa4b3a24fee70a4",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "405600": {
+   "fields": {
+    "servant:name": {
+     "cn": "希波吕忒",
+     "jp": "ヒッポリュテ",
+     "jp_hash": "f12f4d9026d76ee38274",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "405900": {
+   "fields": {
+    "servant:name": {
+     "cn": "莉莉丝",
+     "jp": "リリス",
+     "jp_hash": "08cfdaebe1d81d9c6d1e",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "406000": {
+   "fields": {
+    "servant:name": {
+     "cn": "玉藻艾莉亚",
+     "jp": "タマモアリア",
+     "jp_hash": "7eb8ee8f5231e5a82144",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "406100": {
+   "fields": {
+    "servant:name": {
+     "cn": "杂贺孙一",
+     "jp": "雑賀孫一",
+     "jp_hash": "584d4a99892fd82891c6",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "505600": {
+   "fields": {
+    "servant:name": {
+     "cn": "弗朗索瓦·普雷拉蒂",
+     "jp": "フランソワ・プレラーティ",
+     "jp_hash": "7bd465e4a7a827467ab6",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "505900": {
+   "fields": {
+    "servant:name": {
+     "cn": "花咲翁",
+     "jp": "花咲翁",
+     "jp_hash": "3b0d9b1f72440c494f76",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "506000": {
+   "fields": {
+    "servant:name": {
+     "cn": "比肖内",
+     "jp": "ビショーネ",
+     "jp_hash": "a8854c867a1e0e6040df",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "605200": {
+   "fields": {
+    "servant:name": {
+     "cn": "蛇女房",
+     "jp": "蛇女房",
+     "jp_hash": "1a1b7458755607c94770",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "605300": {
+   "fields": {
+    "servant:name": {
+     "cn": "哈桑·萨巴赫",
+     "jp": "ハサン・サッバーハ",
+     "jp_hash": "db70a408caaaf91a61fb",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "705300": {
+   "fields": {
+    "servant:name": {
+     "cn": "红阎魔",
+     "jp": "紅閻魔",
+     "jp_hash": "18b2a7aa3c3fb5f985ab",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "705400": {
+   "fields": {
+    "servant:name": {
+     "cn": "代达罗斯",
+     "jp": "ダイダロス",
+     "jp_hash": "6218056fa5981a59b3fe",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "705500": {
+   "fields": {
+    "servant:name": {
+     "cn": "松永久秀",
+     "jp": "松永久秀",
+     "jp_hash": "b0d484afc5fd00f4619c",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "1002000": {
+   "fields": {
+    "servant:name": {
+     "cn": "芙罗拉",
+     "jp": "フローラ",
+     "jp_hash": "9696490d6c51122658e9",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "1002200": {
+   "fields": {
+    "servant:name": {
+     "cn": "阿斯克拉波斯",
+     "jp": "アスカラポス",
+     "jp_hash": "9f89b876c9d99202e4ba",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "1102000": {
+   "fields": {
+    "servant:name": {
+     "cn": "约翰·拉克兰德",
+     "jp": "ジョン・ラックランド",
+     "jp_hash": "62c26564350e43513020",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "1102300": {
+   "fields": {
+    "servant:name": {
+     "cn": "Kingprotea Alter",
+     "jp": "キングプロテア・オルタ",
+     "jp_hash": "2a3eb0dc3502d5d65c1d",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "2301200": {
+   "fields": {
+    "servant:name": {
+     "cn": "Kingprotea",
+     "jp": "キングプロテア",
+     "jp_hash": "bc1d8d1ca3b613bf7870",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "2501700": {
+   "fields": {
+    "servant:name": {
+     "cn": "炸药利休",
+     "jp": "ダイナマイト利休",
+     "jp_hash": "33deb522adcab61da7da",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "2801300": {
+   "fields": {
+    "servant:name": {
+     "cn": "哈贝特洛特",
+     "jp": "ハベトロット",
+     "jp_hash": "819ef9afcd814f224961",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "2801400": {
+   "fields": {
+    "servant:name": {
+     "cn": "卑弥呼＆壹与",
+     "jp": "卑弥呼＆壱与",
+     "jp_hash": "b1871a3f6dc175f49d63",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  },
+  "9947530": {
+   "fields": {
+    "servant:name": {
+     "cn": "马里斯·卡尔迪亚斯",
+     "jp": "マリス・カルデアス",
+     "jp_hash": "3bedd85cf597c72c0778",
+     "method": "human",
+     "reviewed": true
+    }
+   }
+  }
+ },
+ "display": {
+  "アーツアップ": {
+   "cn": "技指令卡性能提升",
+   "method": "human",
+   "reviewed": true
+  },
+  "クイックアップ": {
+   "cn": "迅指令卡性能提升",
+   "method": "human",
+   "reviewed": true
+  },
+  "バスターアップ": {
+   "cn": "力指令卡性能提升",
+   "method": "human",
+   "reviewed": true
+  },
+  "NP獲得アップ：Quick": {
+   "cn": "宝具值获得量提升：迅指令卡",
+   "method": "human",
+   "reviewed": true
+  },
+  "クリティカル威力アップ：Buster": {
+   "cn": "暴击威力提升：力",
+   "method": "human",
+   "reviewed": true
+  },
+  "クリティカル発生率アップ：Buster": {
+   "cn": "暴击发生率提升：力",
+   "method": "human",
+   "reviewed": true
+  },
+  "毎ターンNP獲得〔水辺〕": {
+   "cn": "每回合获得宝具值〔水边〕",
+   "method": "human",
+   "reviewed": true
+  },
+  "毎ターンスター獲得〔水辺〕": {
+   "cn": "每回合获得暴击星〔水边〕",
+   "method": "human",
+   "reviewed": true
+  },
+  "被スター発生耐性アップ": {
+   "cn": "被暴击星发生率提升耐性",
+   "method": "human",
+   "reviewed": true
+  },
+  "被クリティカル発生耐性アップ": {
+   "cn": "被暴击发生率提升耐性",
+   "method": "human",
+   "reviewed": true
+  },
+  "被クリティカル発生耐性アップ〔対アーチャー〕": {
+   "cn": "被暴击发生率提升耐性〔对Archer〕",
+   "method": "human",
+   "reviewed": true
+  },
+  "被クリティカル発生耐性アップ〔対プリテンダー〕": {
+   "cn": "被暴击发生率提升耐性〔对Pretender〕",
+   "method": "human",
+   "reviewed": true
+  },
+  "被クリティカル発生耐性アップ〔対ライダー〕": {
+   "cn": "被暴击发生率提升耐性〔对Rider〕",
+   "method": "human",
+   "reviewed": true
+  },
+  "結界作成": {
+   "cn": "结界制作",
+   "method": "human",
+   "reviewed": true
+  },
+  "アタックプラス": {
+   "cn": "攻击力提升",
+   "method": "human",
+   "reviewed": true
+  }
+ }
+}

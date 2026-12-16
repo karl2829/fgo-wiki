@@ -37,6 +37,8 @@ except ImportError:
 sys.path.insert(0, str(WIKI))
 sys.path.insert(0, str(WIKI / "scripts"))
 import canonical_v2 as C  # noqa: E402
+from jp_translation import (has_translation, load_cache, load_manual,
+                            translate_jp_md)  # noqa: E402
 
 
 def load_generate():
@@ -65,6 +67,7 @@ def main() -> int:
     ids = a.ids or raw_ids()
     old_count = len(list(OUT.glob("*.md"))) if OUT.is_dir() else 0
     ok, fails = [], []
+    manual_tl, cache_tl = load_manual(), load_cache()
     for sid in ids:
         if sid in MANUAL:
             continue
@@ -79,9 +82,20 @@ def main() -> int:
             base = jp_data or cn_data or {}
             if int(base.get("collectionNo") or 0) <= 0:
                 continue                      # 未实装/数据挖掘占位
+            cn_md = jp_md = None
+            cn_translated = False
             try:
-                cn_md = gen.generate(cn_data) if cn_data else None
-                jp_md = gen.generate(jp_data) if jp_data else None
+                if cn_data:
+                    cn_md = gen.generate(cn_data)
+                if jp_data:
+                    jp_md = gen.generate(jp_data)
+                if not cn_data and jp_data and jp_md:
+                    if has_translation(sid, jp_data, manual=manual_tl, cache=cache_tl):
+                        # 在生成后的 JP MD 上替换展示文本：保留生成器的数值/函数配对，
+                        # 不使用译文 raw 重跑数值匹配。
+                        cn_md = translate_jp_md(jp_md, sid, jp_data,
+                                                manual=manual_tl, cache=cache_tl)
+                        cn_translated = True
             except Exception:
                 # raw 校验失败（少数新版字段缺失）：保留已有 canonical，不覆盖
                 out_path = OUT / f"{sid}.md"
@@ -89,7 +103,11 @@ def main() -> int:
                     ok.append(sid)
                     continue
                 raise
-            md = C.build(sid, cn_md, jp_md) if cn_md or jp_md else md
+            if not cn_md and not jp_md:
+                raise ValueError("canonical 为空")
+            md = C.build(sid, cn_md, jp_md,
+                         cn_official=bool(cn_data),
+                         cn_translated=bool(cn_translated))
             if not md:
                 raise ValueError("canonical 为空")
             ok.append(sid)

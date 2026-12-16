@@ -10,6 +10,7 @@
 """
 from __future__ import annotations
 
+import copy
 import datetime
 import importlib.util
 import json
@@ -32,6 +33,64 @@ except ImportError:
             sys.path.insert(0, cand)
 
 sys.path.insert(0, str(WIKI))
+sys.path.insert(0, str(WIKI / "scripts"))
+from jp_translation import (has_translation, load_cache, load_manual,  # noqa: E402
+                            load_raw, translate_jp_md, translated_raw)
+
+
+def _display_lookup(manual, cache) -> dict:
+    out = {}
+    for src in (cache.get("display") or {}, manual.get("display") or {}):
+        if not isinstance(src, dict):
+            continue
+        for k, v in src.items():
+            cn = v.get("cn") if isinstance(v, dict) else (v if isinstance(v, str) else "")
+            if cn:
+                out[str(k)] = str(cn)
+    return out
+
+
+def _fix_translated_model(tl, jp, display) -> None:
+    """恢复 name_jp/羁绊礼装原文，并把追加/职阶技能标签换成中文。"""
+    if not isinstance(tl, dict) or not isinstance(jp, dict):
+        return
+    _copy_name_jp(tl, jp)
+    if "bond" in jp and "bond" in tl:
+        # 羁绊礼装未纳入本次试译范围，保持原文，避免出现中文名 + 日文描述混排
+        tl["bond"] = copy.deepcopy(jp.get("bond") or {})
+    for key in ("append_skills", "class_skills"):
+        rows = tl.get(key)
+        if not isinstance(rows, list):
+            continue
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            lab = row.get("values_label")
+            if isinstance(lab, str) and lab in display:
+                row["values_label"] = display[lab]
+            for fn in row.get("funcs") or []:
+                if isinstance(fn, dict) and isinstance(fn.get("label"), str):
+                    fn["label"] = display.get(fn["label"], fn["label"])
+    # forms 内部已由 _copy_name_jp 递归；标签一般随主技能/宝具，无需重复
+
+
+def _copy_name_jp(tl, jp) -> None:
+    """把 CN_TL 模型里的 name_jp 还原为日服原文（试译只改主文本）。"""
+    if not isinstance(tl, dict) or not isinstance(jp, dict):
+        return
+    if "np" in tl and isinstance(tl["np"], dict) and isinstance(jp.get("np"), dict):
+        tl["np"]["name_jp"] = jp["np"].get("name_jp") or jp["np"].get("name", "")
+        tl["np"].setdefault("name", tl["np"].get("name", ""))
+    for key in ("skills", "append_skills", "class_skills"):
+        tl_list = tl.get(key)
+        jp_list = jp.get(key)
+        if isinstance(tl_list, list) and isinstance(jp_list, list) and len(tl_list) == len(jp_list):
+            for a, b in zip(tl_list, jp_list):
+                if isinstance(a, dict) and isinstance(b, dict):
+                    a["name_jp"] = b.get("name_jp") or b.get("name", "")
+    if isinstance(tl.get("forms"), list) and isinstance(jp.get("forms"), list):
+        for a, b in zip(tl["forms"], jp["forms"]):
+            _copy_name_jp(a, b)
 
 
 def load_module(name: str, path: Path):
@@ -58,7 +117,8 @@ def main() -> int:
     for region in ("CN", "JP"):
         for p in (WIKI / "raw" / "servants" / region).glob("*.json"):
             ids.add(p.stem)
-    items, stats, fails = {}, {"CN": 0, "JP": 0}, []
+    items, stats, fails = {}, {"CN": 0, "JP": 0, "CN_TL": 0}, []
+    manual_tl, cache_tl = load_manual(), load_cache()
     for sid in sorted(ids, key=lambda x: int(x) if x.isdigit() else 0):
         if sid in MANUAL_SERVANTS:
             continue
@@ -84,6 +144,24 @@ def main() -> int:
                 stats[region] += 1
             except Exception as e:  # noqa: BLE001
                 fails.append(f"{sid}/{region}: {type(e).__name__}: {str(e).splitlines()[0][:100]}")
+        if "CN" not in regions and "JP" in regions:
+            jp_raw = load_raw(sid, "JP")
+            if jp_raw and has_translation(sid, jp_raw, manual=manual_tl, cache=cache_tl):
+                try:
+                    jp_md = gen.generate(jp_raw)
+                    tl_md = translate_jp_md(jp_md, sid, jp_raw,
+                                            manual=manual_tl, cache=cache_tl)
+                    tl_raw, _hits = translated_raw(sid, jp_raw,
+                                                   manual=manual_tl, cache=cache_tl)
+                    tl_model = bd.parse_servant(sid, "JP", tl_md,
+                                                raw_data=tl_raw, translated=True)
+                    display = _display_lookup(manual_tl, cache_tl)
+                    _fix_translated_model(tl_model, regions["JP"], display)
+                    tl_model["translated"] = True
+                    regions["CN_TL"] = tl_model
+                    stats["CN_TL"] += 1
+                except Exception as e:  # noqa: BLE001
+                    fails.append(f"{sid}/CN_TL: {type(e).__name__}: {str(e).splitlines()[0][:100]}")
         if regions:
             items[sid] = {"regions": regions}
 
@@ -96,7 +174,7 @@ def main() -> int:
         "items": items,
     }
     print(f"{'✓' if not fails else '✗'} servant_cards: {len(items)} 位"
-          f"（CN {stats['CN']} / JP {stats['JP']}，失败 {len(fails)}）")
+          f"（CN {stats['CN']} / JP {stats['JP']} / CN_TL {stats['CN_TL']}，失败 {len(fails)}）")
     for f in fails[:8]:
         print("  !", f)
     OUT.parent.mkdir(parents=True, exist_ok=True)

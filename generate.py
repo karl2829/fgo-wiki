@@ -2290,6 +2290,14 @@ def mat_table(title, mats_dict, format_key=None, offset=0, show_total=True):
 # ── Main ──
 
 def generate(data):
+    # 部分新拉取的 JP raw 缺少这两个 ascensionAdd 字段（旧 API 导出有），
+    # 只是形态覆盖名映射；缺失时补空结构，避免整个生成器校验失败。
+    if isinstance(data, dict):
+        aa = data.get("ascensionAdd")
+        if isinstance(aa, dict):
+            for _k in ("overwriteSkillName", "overwriteSvtDetailName"):
+                if _k not in aa:
+                    aa[_k] = {"ascension": {}, "costume": {}}
     svt = NiceServant.model_validate(data)
     sid = svt.id
     # 国服未实装强化预览（data/servant_preview/{sid}.json，由 scripts/sync_preview.py 生成）

@@ -87,6 +87,13 @@ def load_servants():
                 info[sid] = (nm, cno)
             names.add(nm.casefold())
 
+    # canonical 从者标题也纳入正式名（含 JP-only 中文试译名）
+    svt_dir = os.path.join(WIKI, "entities", "servants")
+    if os.path.isdir(svt_dir):
+        for fn in os.listdir(svt_dir):
+            if fn.endswith(".md") and fn != "index.md":
+                _add_title_names(names, os.path.join(svt_dir, fn))
+
     # 礼装/御主衣服的正式名也算：别名不能和任何实体正式名重名
     for fn in ("ce_names.json", "ce_names_jp.json"):
         try:
