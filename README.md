@@ -67,7 +67,8 @@ fgo-wiki/
 | `servant_cno.json` | 内部 id → 图鉴编号 | 同上 |
 | `ce_names.json` | 礼装 id → 名称（含 1~2★）| 同上 |
 | `ce_regions.json` | 礼装 id → 国服/日服名称（羁绊礼装校验）| 同上 |
-| `servant_cards.json` | 从者卡模型（`regions.CN/JP` 两投影）| `scripts/gen_servant_cards.py` |
+| `servant_cards.json` | 从者卡模型（`regions.CN/JP` 两投影；JP-only 另有可选 `regions.CN_TL` 中文试译投影）| `scripts/gen_servant_cards.py` |
+| `jp_translation_cache.json` | JP-only 中文试译缓存的 raw 字段译文与展示补译（按 `jp_hash` 复用；已入库）| `scripts/gen_jp_translations.py` |
 | `strengthenings.json` | 待强化清单与日期 | `scripts/gen_strengthenings.py` |
 | `bond_ce.json` / `bond_bonus_svt.json` | 羁绊礼装 / 羁绊加成达标名单 | `scripts/gen_bond_ce.py` / `gen_bond_bonus_data.py` |
 | `traits.json` | 特性索引 + 每个特性的从者成员/职阶（`schema_version=1`）| `scripts/gen_trait_stats.py` |
@@ -88,7 +89,9 @@ fgo-wiki/
 | `scripts/gen_canonical_ce.py` | 礼装 MD（raw → 单文件双语/进度） |
 | `scripts/gen_canonical_events.py` | 活动 MD（raw → 单文件双语/档期） |
 | `scripts/gen_references.py` | 资料/语音 references（按 ID，中/日分段） |
-| `scripts/gen_servant_cards.py` | 从者卡机器契约 `data/servant_cards.json` |
+| `scripts/gen_servant_cards.py` | 从者卡机器契约 `data/servant_cards.json`（JP-only 额外生成 `CN_TL`） |
+| `scripts/gen_jp_translations.py` | JP-only 从者中文试译：人工/术语记忆库(官方 CN/JP 对齐)/离线 AI 补全 + 结构校验；默认 `--no-ai` 可重复同步，`JP_TRANSLATION_AI=1` 才在同步时调用 AI |
+| `scripts/jp_translation.py` | 试译基础设施：hash、人工覆盖(`overrides/jp_servant_translations.json`)、缓存、TM/术语、校验、MD/卡片展示替换 |
 | `scripts/gen_trait_stats.py` | 从者特性反向索引 MD + `index.md` + `data/traits.json` |
 | `scripts/gen_tokou_overview.py` | 特攻一览/万物特攻 MD + `data/tokou.json` |
 | `scripts/fetch_servants.py` | 国服从者增量拉取 |
