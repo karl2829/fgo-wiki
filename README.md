@@ -30,7 +30,7 @@ fgo-wiki/
 ├── assets/                # 出图素材库（classes/ cards/ stars/ skills/ items/ 入库，servants/ 本地缓存；见 assets/README.md）
 ├── scripts/               # 同步、生成、渲染脚本
 ├── card-render/           # 从者卡出图管线（pytakumi，附属子项目，规则见 card-render/RULES.md）
-├── rules/                 # 各实体类型的生成规则
+├── rules/                 # 各实体类型的生成规则（含 JP-only 试译规则 jp_translation.md）
 ├── overrides/             # 人工修正/核验名单（如 tokou_universal.json）
 ├── data/                  # 映射表、翻译表、同步状态
 ├── generate.py            # 从者渲染内核（raw → MD 文本；CLI 转 gen_canonical_servants）
@@ -91,7 +91,7 @@ fgo-wiki/
 | `scripts/gen_references.py` | 资料/语音 references（按 ID，中/日分段） |
 | `scripts/gen_servant_cards.py` | 从者卡机器契约 `data/servant_cards.json`（JP-only 额外生成 `CN_TL`） |
 | `scripts/gen_jp_translations.py` | JP-only 从者中文试译：人工/术语记忆库(官方 CN/JP 对齐)/离线 AI 补全 + 结构校验；默认 `--no-ai` 可重复同步，`JP_TRANSLATION_AI=1` 才在同步时调用 AI |
-| `scripts/jp_translation.py` | 试译基础设施：hash、人工覆盖(`overrides/jp_servant_translations.json`)、缓存、TM/术语、校验、MD/卡片展示替换 |
+| `scripts/jp_translation.py` | 试译基础设施：hash、人工覆盖(`overrides/jp_servant_translations.json`)、缓存、TM/术语、校验、MD/卡片展示替换（规则见 `rules/jp_translation.md`）|
 | `scripts/gen_trait_stats.py` | 从者特性反向索引 MD + `index.md` + `data/traits.json` |
 | `scripts/gen_tokou_overview.py` | 特攻一览/万物特攻 MD + `data/tokou.json` |
 | `scripts/fetch_servants.py` | 国服从者增量拉取 |

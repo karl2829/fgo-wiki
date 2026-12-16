@@ -165,6 +165,8 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 
 ## JP-only 从者中文试译（2026-12-16）
 
+> 完整规则、缓存字段与维护流程见 [`rules/jp_translation.md`](rules/jp_translation.md)。
+
 - 背景：日服先行但国服未实装的从者没有 CN raw；页面/卡片仍需要可读中文。试译**不改变**「国服实装」进度：`cn_released` 仍为 0，`国服实装` 仍为 ❌。
 - 分层：官方 CN raw（存在时直接使用，自动让位）> `overrides/jp_servant_translations.json`（人工/审核，优先）>
   `data/jp_translation_cache.json`（TM/AI 缓存，按当前 raw 文本 `jp_hash` 失效）> 日文回退。
@@ -174,9 +176,11 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
   结构不一致的译文不写入；人工/缓存 hash 与当前 raw 不匹配时不生效。
 - Canonical MD（`scripts/canonical_v2.py`）：
   `# 中文译名｜日文原名`；`- 中文名：…（日服试译，非官方）`；
-  技能/宝具/职阶/追加技能同时保留 `中文说明（日服试译）` 与 `日文说明`；资料/语音不纳入试译（不把日文标成中文）。
+  技能/宝具/职阶/追加技能同时保留 `中文说明（日服试译）` 与 `日文说明`；资料/语音不纳入试译（只保留 `### 日文` 原文段，不把日文标成中文）。
   试译状态显示 `国服实装 ❌ 未实装`，进度表仍按官方 CN 判断。
 - 卡片契约：`data/servant_cards.json` 对 JP-only 额外给出 `regions.CN_TL`（中文试译模型，带 `translated: true`），
   `regions.JP` 保持原文；下游以 `CN` 优先、缺失时 CN_TL 兜底，并保留 JP 原文查询。
 - 国服实装后：`gen_canonical_servants.py` 使用官方 CN MD，`gen_servant_cards.py` 生成 `CN` 且不生成 `CN_TL`；
   缓存中旧试译条目标记 `superseded` 保留（人工覆盖保留，清理函数可选）。
+- 数据校验/缓存细节：`data/jp_translation_cache.json` 的 `entries` 按「从者 ID → 稳定字段 key」保存 `jp`/`jp_hash`/`cn`/`method`，
+  `display` 保存展示残余行；`overrides/jp_servant_translations.json` 保存人工覆盖（优先于缓存/TM/AI），未通过结构校验不生效。
