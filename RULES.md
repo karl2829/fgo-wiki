@@ -11,6 +11,7 @@
 | `rules/mechanics.md` | 机制文档 (`entities/mechanics/`) | 13个子文档的详细生成规范 |
 | `rules/traits.md` | 特性反向索引 (`entities/traits/`) + `data/traits.json` | 成员判定、组合/补充、索引与契约 |
 | `rules/tokou.md` | 特攻 (`entities/tokou/`) + `data/tokou.json` | 技能/宝具特攻解析、目标集合、万物/多重特攻 |
+| `rules/jp_translation.md` | JP-only 从者中文试译（CN_TL）+ 缓存/人工覆盖 | 分层、字段 key、校验、canonical/card 投影 |
 
 ---
 
@@ -52,6 +53,7 @@
     *部分数据参考自 [Mooncell](https://fgo.wiki)，遵循 CC BY-NC-SA 4.0 协议*
     ```
 14. **特性/特攻以 raw 结构化字段为准**：特性成员按 `rules/traits.md`，特攻从技能/宝具 `functions` 判定，不解析展示文本（见 `rules/tokou.md`）；`data/traits.json`、`data/tokou.json` 为下游契约，必须由脚本生成、不手改；`万物特攻` 只认人工核对的 `overrides/tokou_universal.json`。
+15. **JP-only 中文试译按 `rules/jp_translation.md`**：只处理 JP raw 存在、CN raw 缺失的从者；人工 > TM/缓存 > 离线 AI > 日文回退；不改变 `cn_released`、不伪造 `regions.CN`、资料/语音不标中文；同步默认不调 AI。
 
 ---
 
