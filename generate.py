@@ -1584,10 +1584,15 @@ def _render_skill_parts(text, sk, used=None):
         # 精确指给了这一段；此时不要求名字逐字对上（「获得暴击星」vs「获得大量暴击星」）。
         # 「力指令卡的暴击星集中度提升」这种文案里带了「暴击星」但不是获得数量，
         # 不能因为关键词就认自己是 gainStar 段（戈耳工 · 巨怪蹂躏）。
-        if fn.get("funcType") in ("gainStar", "gainNp", "gainHp") and any(
-                k in part for k in ("暴击星", "宝具值", "生命值", "HP")) \
-                and "集中" not in part and "掉落率" not in part and "每回合" not in part \
-                and (fn.get("funcType") != "gainStar" or "获得" in part):
+        _ft_res = fn.get("funcType")
+        _res_hit = (
+            (_ft_res == "gainNp" and ("宝具值" in part or "NP" in part))
+            or (_ft_res == "gainStar" and ("暴击星" in part or "スター" in part))
+            or (_ft_res == "gainHp" and ("生命值" in part or "HP" in part))
+        )
+        if _res_hit and "集中" not in part and "掉落率" not in part and "每回合" not in part \
+                and not (("獲得量" in part or "获得量" in part)) \
+                and (_ft_res != "gainStar" or ("获得" in part or "獲得" in part)):
             _named = True
         _bare_part = _bare(part)
         if not _named and len(_bare_part) >= 3:

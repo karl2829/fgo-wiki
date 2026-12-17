@@ -6,7 +6,7 @@
 
 ## 1. 范围与硬边界
 
-- **对象**：`raw/servants/JP/<id>.json` 存在、`raw/servants/CN/<id>.json` 不存在，且 `collectionNo > 0` 的从者（当前 28 位）。
+- **对象**：`raw/servants/JP/<id>.json` 存在、`raw/servants/CN/<id>.json` 不存在，且 `collectionNo > 0` 的从者（当前 30 位）。
 - **不修改 raw**：`raw/` 只是数据源；试译只改展示/卡片投影与缓存。
 - **不改变国服进度**：`cn_released` / `国服实装` 仍由官方 CN raw 是否存在决定，试译一律不算已实装。
 - **官方 CN 优先**：一旦 CN raw 出现，`gen_servant_cards.py` 不再生成 `CN_TL`，canonical 使用官方 CN；缓存中旧条目保留并标

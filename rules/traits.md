@@ -8,7 +8,7 @@
 | 数据 | 来源 | 说明 |
 |---|---|---|
 | 从者特性 | `raw/servants/{CN,JP}/<内部ID>.json` 的 `traits`、`traitAdd`、`ascensionAdd.individuality.ascension/costume` | 任一形态拥有即算持有，并记录 `仅部分形态` 备注 |
-| 收录从者 | canonical 从者集合 `entities/servants/<内部ID>.md` | **487 位**；含 JP 先行；不含 `collectionNo <= 0` 的隐藏 raw 占位；含不可获得/NPC |
+| 收录从者 | canonical 从者集合 `entities/servants/<内部ID>.md` | **489 位**；含 JP 先行；不含 `collectionNo <= 0` 的隐藏 raw 占位；含不可获得/NPC |
 | 特性名/别名 | `generate.py` 的 `TRAIT_NAME_CN` 与 `scripts/gen_trait_stats.py` 的 `NAME_OVERRIDES` | 中文/日文等字段只取展示名，不另造别名 |
 | Mooncell 补充 | `scripts/gen_trait_stats.py::MOONCELL_SUPPLEMENT` | 只允许脚本内已核验的显式名单，并写明原因；不得按印象补人 |
 

@@ -308,6 +308,17 @@
      "reviewed": true
     }
    }
+  },
+  "306500": {
+   "fields": {
+    "servant:name": {
+     "cn": "贞德·Alter·Santa",
+     "jp": "ジャンヌ・ダルク・オルタ・サンタ",
+     "jp_hash": "6aba1eb7327d392e1efd",
+     "method": "human",
+     "reviewed": true
+    }
+   }
   }
  },
  "display": {

@@ -6,7 +6,7 @@
 ## 1. 数据源与判定总则
 
 - 主数据：`raw/servants/{CN,JP}/<内部ID>.json`；CN 优先，JP 只补 CN 没有的从者（`jp_only`）。
-- 收录范围与特性一致：canonical 从者集合（`entities/servants/<id>.md`，487 位），
+- 收录范围与特性一致：canonical 从者集合（`entities/servants/<id>.md`，489 位），
   不含 `collectionNo <= 0` 的隐藏 raw 占位；含 JP 先行与不可获得/NPC。
 - **只从技能（`skills`、`classPassive`、`appendPassive`）与宝具（`noblePhantasms`）的结构化 `functions` 判定，不解析从者 MD 的展示文本**；`extraPassive` 是活动加成，不算特攻。
   同一技能 `num` 取 `priority` 最高版本；多套技能/宝具全部保留；旧强化版本不计入当前态。
