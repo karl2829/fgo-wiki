@@ -3,6 +3,7 @@
 > 建立：2026-12-16。适用于「日服 raw 存在、国服 raw 不存在」的日服先行从者（JP-only）。
 > 本文是 `scripts/jp_translation.py` / `scripts/gen_jp_translations.py` 的契约说明；
 > 数据契约总表见 [`../SCHEMA.md`](../SCHEMA.md)，生成流程见 `scripts/sync_all.py`。
+> 跨仓库新从者上线流程（API 监控/新 ID/试译/人工修正/`daily_sync`/验证/提交边界）见 FGOUID 文档 `/home/user/fgo/FGOUID/docs/NEW-SERVANT-FLOW.md`。
 
 ## 1. 范围与硬边界
 
