@@ -2843,6 +2843,12 @@
     "collectionNo": 465,
     "className": "lancer"
   },
+  "306500": {
+    "name": "ジャンヌ・ダルク・オルタ・サンタ",
+    "name_jp": "ジャンヌ・ダルク・オルタ・サンタ",
+    "collectionNo": 488,
+    "className": "lancer"
+  },
   "405600": {
     "name": "ヒッポリュテ",
     "name_jp": "ヒッポリュテ",
@@ -2883,6 +2889,12 @@
     "name": "ビショーネ",
     "name_jp": "ビショーネ",
     "collectionNo": 477,
+    "className": "caster"
+  },
+  "506100": {
+    "name": "天草四郎〔サンタ〕",
+    "name_jp": "天草四郎〔サンタ〕",
+    "collectionNo": 489,
     "className": "caster"
   },
   "605200": {

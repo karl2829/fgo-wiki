@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T03:03:09+08:00",
+ "generated_at": "2026-12-17T17:10:07+08:00",
  "source": [
   "raw/servants/JP（形态以 JP 为准，CN 补缺）",
   "Mooncell 灵衣一览"
@@ -10,9 +10,9 @@
  "counts": {
   "servants": 67,
   "rows": 206,
-  "form_servants": 487,
-  "forms": 1613,
-  "costumes": 153
+  "form_servants": 489,
+  "forms": 1620,
+  "costumes": 154
  },
  "items": {
   "1000700": [
@@ -19308,6 +19308,83 @@
      "alignment": "混沌·夏",
      "attribute": "人",
      "traits": "混沌、夏、人、人属性、女性、持有灵衣之人、降临者"
+    }
+   ]
+  },
+  "306500": {
+   "name": "ジャンヌ・ダルク・オルタ・サンタ",
+   "cno": 488,
+   "region": "JP",
+   "forms": [
+    {
+     "key": "stage:1",
+     "kind": "stage",
+     "stage": 1,
+     "label": "战斗形象「第1阶段」",
+     "alignment": "混沌·善",
+     "attribute": "人",
+     "traits": "混沌、善、人、人属性、女性、持有灵衣之人、七骑士职阶、枪兵"
+    },
+    {
+     "key": "stage:2",
+     "kind": "stage",
+     "stage": 2,
+     "label": "战斗形象「第2阶段」",
+     "alignment": "混沌·善",
+     "attribute": "人",
+     "traits": "混沌、善、人、人属性、女性、持有灵衣之人、七骑士职阶、枪兵"
+    },
+    {
+     "key": "stage:3",
+     "kind": "stage",
+     "stage": 3,
+     "label": "战斗形象「第3阶段」",
+     "alignment": "混沌·善",
+     "attribute": "人",
+     "traits": "混沌、善、人、人属性、女性、持有灵衣之人、七骑士职阶、枪兵"
+    },
+    {
+     "key": "costume:306530",
+     "kind": "costume",
+     "costume_id": 306530,
+     "label": "战斗形象「灵衣306530」",
+     "alignment": "混沌·善",
+     "attribute": "人",
+     "traits": "混沌、善、人、人属性、女性、持有灵衣之人、七骑士职阶、枪兵"
+    }
+   ]
+  },
+  "506100": {
+   "name": "天草四郎〔サンタ〕",
+   "cno": 489,
+   "region": "JP",
+   "forms": [
+    {
+     "key": "stage:1",
+     "kind": "stage",
+     "stage": 1,
+     "label": "战斗形象「第1阶段」",
+     "alignment": "混沌·善",
+     "attribute": "人",
+     "traits": "混沌、善、人、人属性、男性、持有灵衣之人、七骑士职阶、魔术师"
+    },
+    {
+     "key": "stage:2",
+     "kind": "stage",
+     "stage": 2,
+     "label": "战斗形象「第2阶段」",
+     "alignment": "混沌·善",
+     "attribute": "人",
+     "traits": "混沌、善、人、人属性、男性、持有灵衣之人、七骑士职阶、魔术师"
+    },
+    {
+     "key": "stage:3",
+     "kind": "stage",
+     "stage": 3,
+     "label": "战斗形象「第3阶段」",
+     "alignment": "混沌·善",
+     "attribute": "人",
+     "traits": "混沌、善、人、人属性、男性、持有灵衣之人、七骑士职阶、魔术师"
     }
    ]
   }

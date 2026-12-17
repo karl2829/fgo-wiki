@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T20:46:39+08:00",
+ "generated_at": "2026-12-17T17:11:45+08:00",
  "source": [
   "raw/servants/CN",
   "raw/servants/JP",
@@ -8,14 +8,14 @@
   "overrides/tokou_universal.json"
  ],
  "desc": "特攻从者 + 技能/宝具来源 + 目标集合",
- "count": 226,
+ "count": 228,
  "counts": {
-  "servants": 226,
+  "servants": 228,
   "cn": 202,
-  "jp_only": 24,
-  "multiple": 71,
+  "jp_only": 26,
+  "multiple": 72,
   "universal": 32,
-  "targets": 88
+  "targets": 89
  },
  "items": {
   "800100": {
@@ -6377,6 +6377,62 @@
     "buffCurse",
     "attributeHuman"
    ]
+  },
+  "306500": {
+   "id": "306500",
+   "name": "ジャンヌ・ダルク・オルタ・サンタ",
+   "name_jp": "ジャンヌ・ダルク・オルタ・サンタ",
+   "collection_no": 488,
+   "class": "lancer",
+   "class_cn": "枪兵",
+   "class_rank": 2,
+   "jp_only": true,
+   "multiple": false,
+   "universal": false,
+   "universal_states": [],
+   "universal_note": "",
+   "attacks": [
+    {
+     "source": "np",
+     "title": "我が夢はここにありき",
+     "target_groups": [
+      "alignmentChaotic"
+     ]
+    }
+   ],
+   "target_groups": [
+    "alignmentChaotic"
+   ]
+  },
+  "506100": {
+   "id": "506100",
+   "name": "天草四郎〔サンタ〕",
+   "name_jp": "天草四郎〔サンタ〕",
+   "collection_no": 489,
+   "class": "caster",
+   "class_cn": "魔术师",
+   "class_rank": 4,
+   "jp_only": true,
+   "multiple": true,
+   "universal": false,
+   "universal_states": [],
+   "universal_note": "",
+   "attacks": [
+    {
+     "source": "np",
+     "title": "暗黒聖夜に祝福を！",
+     "target_groups": [
+      "alignmentLawful",
+      "alignmentGood",
+      "id:10062"
+     ]
+    }
+   ],
+   "target_groups": [
+    "alignmentLawful",
+    "alignmentGood",
+    "id:10062"
+   ]
   }
  },
  "targets": {
@@ -6384,7 +6440,7 @@
    "key": "alignmentChaotic",
    "name": "混沌",
    "kind": "trait",
-   "count": 190,
+   "count": 192,
    "servants": [
     {
      "id": "100500",
@@ -6897,6 +6953,16 @@
      "note": ""
     },
     {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
      "id": "400100",
      "collection_no": 23,
      "name": "歌果",
@@ -7250,6 +7316,16 @@
      "id": "506000",
      "collection_no": 477,
      "name": "ビショーネ",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
      "class": "caster",
      "class_cn": "魔术师",
      "class_rank": 4,
@@ -9582,7 +9658,7 @@
    "key": "alignmentGood",
    "name": "善",
    "kind": "trait",
-   "count": 221,
+   "count": 223,
    "servants": [
     {
      "id": "100100",
@@ -10435,6 +10511,16 @@
      "note": ""
     },
     {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
      "id": "400100",
      "collection_no": 23,
      "name": "歌果",
@@ -10998,6 +11084,16 @@
      "id": "505900",
      "collection_no": 462,
      "name": "花咲翁",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
      "class": "caster",
      "class_cn": "魔术师",
      "class_rank": 4,
@@ -16726,7 +16822,7 @@
    "key": "attributeHuman",
    "name": "人之力",
    "kind": "condition",
-   "count": 200,
+   "count": 202,
    "servants": [
     {
      "id": "100200",
@@ -17409,6 +17505,16 @@
      "note": ""
     },
     {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
      "id": "400600",
      "collection_no": 24,
      "name": "乔尔乔斯",
@@ -17956,6 +18062,16 @@
      "class_cn": "魔术师",
      "class_rank": 4,
      "jp_only": false,
+     "note": ""
+    },
+    {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
      "note": ""
     },
     {
@@ -23061,7 +23177,7 @@
    "key": "classCaster",
    "name": "魔术师",
    "kind": "condition",
-   "count": 54,
+   "count": 55,
    "servants": [
     {
      "id": "500100",
@@ -23602,6 +23718,16 @@
      "class_rank": 4,
      "jp_only": true,
      "note": ""
+    },
+    {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
     }
    ],
    "note": ""
@@ -23779,7 +23905,7 @@
    "key": "classLancer",
    "name": "枪兵",
    "kind": "condition",
-   "count": 56,
+   "count": 57,
    "servants": [
     {
      "id": "300100",
@@ -24335,6 +24461,16 @@
      "id": "306300",
      "collection_no": 473,
      "name": "グレイ・リリィ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
      "class": "lancer",
      "class_cn": "枪兵",
      "class_rank": 2,
@@ -31649,7 +31785,7 @@
    "key": "combo:attributeHuman|attributeStar",
    "name": "人之力或星之力",
    "kind": "condition",
-   "count": 236,
+   "count": 238,
    "servants": [
     {
      "id": "100200",
@@ -32432,6 +32568,16 @@
      "note": ""
     },
     {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
      "id": "400600",
      "collection_no": 24,
      "name": "乔尔乔斯",
@@ -33029,6 +33175,16 @@
      "class_cn": "魔术师",
      "class_rank": 4,
      "jp_only": false,
+     "note": ""
+    },
+    {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
      "note": ""
     },
     {
@@ -35524,7 +35680,7 @@
    "key": "combo:classArcher|classAssassin|classBerserker|classCaster|classLancer|classRider|classSaber",
    "name": "七骑士职阶",
    "kind": "condition",
-   "count": 370,
+   "count": 372,
    "servants": [
     {
      "id": "100100",
@@ -37197,6 +37353,16 @@
      "note": ""
     },
     {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
      "id": "400100",
      "collection_no": 23,
      "name": "歌果",
@@ -38250,6 +38416,16 @@
      "id": "506000",
      "collection_no": 477,
      "name": "ビショーネ",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
      "class": "caster",
      "class_cn": "魔术师",
      "class_rank": 4,
@@ -42227,7 +42403,7 @@
    "key": "combo:servant|undead",
    "name": "从者或死灵",
    "kind": "condition",
-   "count": 481,
+   "count": 483,
    "servants": [
     {
      "id": "100100",
@@ -43900,6 +44076,16 @@
      "note": ""
     },
     {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
      "id": "400100",
      "collection_no": 23,
      "name": "歌果",
@@ -44953,6 +45139,16 @@
      "id": "506000",
      "collection_no": 477,
      "name": "ビショーネ",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
      "class": "caster",
      "class_cn": "魔术师",
      "class_rank": 4,
@@ -49710,7 +49906,7 @@
    "key": "genderFemale",
    "name": "女性",
    "kind": "condition",
-   "count": 300,
+   "count": 301,
    "servants": [
     {
      "id": "100100",
@@ -50576,6 +50772,16 @@
      "id": "306300",
      "collection_no": 473,
      "name": "グレイ・リリィ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
      "class": "lancer",
      "class_cn": "枪兵",
      "class_rank": 2,
@@ -52719,7 +52925,7 @@
    "key": "genderMale",
    "name": "男性",
    "kind": "condition",
-   "count": 166,
+   "count": 167,
    "servants": [
     {
      "id": "100800",
@@ -53842,6 +54048,16 @@
      "note": ""
     },
     {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
      "id": "600100",
      "collection_no": 39,
      "name": "佐佐木小次郎",
@@ -54913,7 +55129,7 @@
    "key": "humanoid",
    "name": "人型",
    "kind": "trait",
-   "count": 474,
+   "count": 476,
    "servants": [
     {
      "id": "100100",
@@ -56556,6 +56772,16 @@
      "note": ""
     },
     {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
      "id": "400100",
      "collection_no": 23,
      "name": "歌果",
@@ -57609,6 +57835,16 @@
      "id": "506000",
      "collection_no": 477,
      "name": "ビショーネ",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
      "class": "caster",
      "class_cn": "魔术师",
      "class_rank": 4,
@@ -59657,6 +59893,14 @@
     }
    ],
    "note": ""
+  },
+  "id:10062": {
+   "key": "id:10062",
+   "name": "id:10062",
+   "kind": "unknown",
+   "count": 0,
+   "servants": [],
+   "note": "目标未核实；无固定从者列表"
   },
   "king": {
    "key": "king",
@@ -63591,7 +63835,7 @@
    "key": "saberface",
    "name": "阿尔托莉雅脸",
    "kind": "trait",
-   "count": 39,
+   "count": 40,
    "servants": [
     {
      "id": "100100",
@@ -63757,6 +64001,16 @@
      "id": "306300",
      "collection_no": 473,
      "name": "グレイ・リリィ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
      "class": "lancer",
      "class_cn": "枪兵",
      "class_rank": 2,
@@ -64109,7 +64363,7 @@
    "key": "servant",
    "name": "从者",
    "kind": "condition",
-   "count": 481,
+   "count": 483,
    "servants": [
     {
      "id": "100100",
@@ -65782,6 +66036,16 @@
      "note": ""
     },
     {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
      "id": "400100",
      "collection_no": 23,
      "name": "歌果",
@@ -66835,6 +67099,16 @@
      "id": "506000",
      "collection_no": 477,
      "name": "ビショーネ",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
      "class": "caster",
      "class_cn": "魔术师",
      "class_rank": 4,
@@ -73594,7 +73868,7 @@
    "key": "standardClassServant",
    "name": "七骑士的从者",
    "kind": "condition",
-   "count": 370,
+   "count": 372,
    "servants": [
     {
      "id": "100100",
@@ -75267,6 +75541,16 @@
      "note": ""
     },
     {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
      "id": "400100",
      "collection_no": 23,
      "name": "歌果",
@@ -76320,6 +76604,16 @@
      "id": "506000",
      "collection_no": 477,
      "name": "ビショーネ",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
      "class": "caster",
      "class_cn": "魔术师",
      "class_rank": 4,
@@ -77645,7 +77939,7 @@
    "key": "weakToEnumaElish",
    "name": "被EA特攻",
    "kind": "trait",
-   "count": 432,
+   "count": 434,
    "servants": [
     {
      "id": "100100",
@@ -79218,6 +79512,16 @@
      "note": ""
     },
     {
+     "id": "306500",
+     "collection_no": 488,
+     "name": "ジャンヌ・ダルク・オルタ・サンタ",
+     "class": "lancer",
+     "class_cn": "枪兵",
+     "class_rank": 2,
+     "jp_only": true,
+     "note": ""
+    },
+    {
      "id": "400100",
      "collection_no": 23,
      "name": "歌果",
@@ -80231,6 +80535,16 @@
      "id": "506000",
      "collection_no": 477,
      "name": "ビショーネ",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "506100",
+     "collection_no": 489,
+     "name": "天草四郎〔サンタ〕",
      "class": "caster",
      "class_cn": "魔术师",
      "class_rank": 4,

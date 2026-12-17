@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T22:55:14+08:00",
+ "generated_at": "2026-12-17T17:08:54+08:00",
  "entries": {
   "1002000": {
    "skills:2586550:name": {
@@ -2456,6 +2456,98 @@
     "method": "tm"
    }
   },
+  "306500": {
+   "skills:2736650:detail": {
+    "jp": "味方全体のQuickカード性能をアップ(3ターン)＆Artsカード性能をアップ(3ターン)＆無敵状態を付与(1回・3ターン)＆NPを増やす",
+    "jp_hash": "328e301bd613bafe74eb",
+    "cn": "己方全体的迅指令卡性能提升(3回合)＆技指令卡性能提升(3回合)＆付与无敌状态(1次·3回合)＆宝具值增加",
+    "method": "tm"
+   },
+   "skills:2737550:detail": {
+    "jp": "スターを大量獲得 ＋ 味方全体のクリティカル威力をアップ(3ターン)＆宝具威力をアップ(3ターン)＆毎ターンHP回復状態を付与(3ターン)",
+    "jp_hash": "7e9610995d2f5ba917da",
+    "cn": "获得大量暴击星 ＋ 己方全体的暴击威力提升(3回合)＆宝具威力提升(3回合)＆付与每回合生命值回复的状态(3回合)",
+    "method": "tm"
+   },
+   "classPassive:34551:name": {
+    "jp": "対魔力 A+",
+    "jp_hash": "aa249f528d04fa3945ea",
+    "cn": "对魔力 A+",
+    "method": "tm"
+   },
+   "classPassive:34551:detail": {
+    "jp": "自身の弱体耐性をアップ",
+    "jp_hash": "0923c80d2aa5e4223e88",
+    "cn": "自身的弱化耐性提升",
+    "method": "tm"
+   },
+   "classPassive:2735650:detail": {
+    "jp": "自身のクリティカル威力をアップ＆毎ターンスター3個獲得状態を付与",
+    "jp_hash": "f91b2da33409b9b7c773",
+    "cn": "自身的暴击威力提升＆每回合获得3个暴击星",
+    "method": "tm"
+   },
+   "appendPassive:3001000:name": {
+    "jp": "追撃技巧向上",
+    "jp_hash": "a5082d859ae80984e05a",
+    "cn": "追击技巧提升",
+    "method": "tm"
+   },
+   "appendPassive:3001000:detail": {
+    "jp": "自身のExtra Attackカードの性能を{{1:Value:m}}%アップする",
+    "jp_hash": "9997e1aa5f4f06acca69",
+    "cn": "自身的额外攻击指令卡性能提升{{1:Value:m}}%",
+    "method": "tm"
+   },
+   "appendPassive:3002000:name": {
+    "jp": "魔力装填",
+    "jp_hash": "23178c8434faca303cf2",
+    "cn": "魔力装填",
+    "method": "tm"
+   },
+   "appendPassive:3002000:detail": {
+    "jp": "自身のNPを{{1:Value:y}}%チャージした状態でバトルを開始する",
+    "jp_hash": "eaba4ae3f1d3d6072db1",
+    "cn": "自身以宝具值已达{{1:Value:y}}%的状态开始战斗",
+    "method": "tm"
+   },
+   "appendPassive:3011000:name": {
+    "jp": "対アヴェンジャー攻撃適性",
+    "jp_hash": "f6b0ba79c20027f39e09",
+    "cn": "对复仇者攻击适性",
+    "method": "tm"
+   },
+   "appendPassive:3011000:detail": {
+    "jp": "自身の〔アヴェンジャー〕クラスに対する攻撃力を{{1:Value:m}}%アップする",
+    "jp_hash": "b5a86ae9b7830c581e50",
+    "cn": "自身对〔复仇者〕职阶的攻击力提升{{1:Value:m}}%",
+    "method": "tm"
+   },
+   "appendPassive:3033000:name": {
+    "jp": "特撃技巧向上",
+    "jp_hash": "eabaf9313451bec622d6",
+    "cn": "特击技巧提升",
+    "method": "tm"
+   },
+   "appendPassive:3033000:detail": {
+    "jp": "自身のクリティカル威力を{{1:Value:m}}%アップする",
+    "jp_hash": "9d3927cb3def5c2d0058",
+    "cn": "自身的暴击威力提升{{1:Value:m}}%",
+    "method": "tm"
+   },
+   "appendPassive:3034000:name": {
+    "jp": "スキル再装填",
+    "jp_hash": "d6ec5629539a4506f225",
+    "cn": "技能再装填",
+    "method": "tm"
+   },
+   "appendPassive:3034000:detail": {
+    "jp": "自身に「スキル使用後に使用したスキルのチャージを1進める状態」を付与(1回<Lv.6～9だと2回、Lv.10だと3回、スキルごとに1回限り>)",
+    "jp_hash": "9a06a6493b11cd5befdd",
+    "cn": "付与自身「技能使用后所使用的技能充能时间减1状态」(1次<Lv.6～9的话为2次、Lv.10的话为3次,每个技能仅能触发1次>)",
+    "method": "tm"
+   }
+  },
   "405600": {
    "skills:2626450:name": {
     "jp": "テルメーの輝き B",
@@ -3499,6 +3591,92 @@
     "jp": "自身の〔ルーラー〕クラスに対する攻撃力を{{1:Value:m}}%アップする",
     "jp_hash": "0ee234aecc3569ebaac9",
     "cn": "自身对〔裁定者〕职阶的攻击力提升{{1:Value:m}}%",
+    "method": "tm"
+   },
+   "appendPassive:3033000:name": {
+    "jp": "特撃技巧向上",
+    "jp_hash": "eabaf9313451bec622d6",
+    "cn": "特击技巧提升",
+    "method": "tm"
+   },
+   "appendPassive:3033000:detail": {
+    "jp": "自身のクリティカル威力を{{1:Value:m}}%アップする",
+    "jp_hash": "9d3927cb3def5c2d0058",
+    "cn": "自身的暴击威力提升{{1:Value:m}}%",
+    "method": "tm"
+   },
+   "appendPassive:3034000:name": {
+    "jp": "スキル再装填",
+    "jp_hash": "d6ec5629539a4506f225",
+    "cn": "技能再装填",
+    "method": "tm"
+   },
+   "appendPassive:3034000:detail": {
+    "jp": "自身に「スキル使用後に使用したスキルのチャージを1進める状態」を付与(1回<Lv.6～9だと2回、Lv.10だと3回、スキルごとに1回限り>)",
+    "jp_hash": "9a06a6493b11cd5befdd",
+    "cn": "付与自身「技能使用后所使用的技能充能时间减1状态」(1次<Lv.6～9的话为2次、Lv.10的话为3次,每个技能仅能触发1次>)",
+    "method": "tm"
+   }
+  },
+  "506100": {
+   "skills:2742450:detail": {
+    "jp": "味方単体のスター集中度をアップ(3ターン)＆クリティカル威力をアップ(3ターン) ＋ スターを獲得 ＋ 自身のNPを増やす",
+    "jp_hash": "b6f413888e175bf0ed37",
+    "cn": "己方单体的暴击星集中度提升(3回合)＆暴击威力提升(3回合) ＋ 获得暴击星 ＋ 自身的宝具值增加",
+    "method": "tm"
+   },
+   "skills:2743650:detail": {
+    "jp": "敵全体の強化状態を解除＆クリティカル発生率をダウン(3ターン) ＋ 自身の攻撃力をアップ(3ターン)＆NP獲得量をアップ(3ターン)",
+    "jp_hash": "bc72bcee6c8c9a6cf2ea",
+    "cn": "解除敌方全体的强化状态＆暴击率下降(3回合) ＋ 自身的攻击力提升(3回合)＆宝具值获得量提升(3回合)",
+    "method": "tm"
+   },
+   "classPassive:80250:name": {
+    "jp": "道具作成 D",
+    "jp_hash": "0b508ad65e8ae8599d04",
+    "cn": "道具作成 D",
+    "method": "tm"
+   },
+   "classPassive:80250:detail": {
+    "jp": "自身の弱体付与成功率を少しアップ",
+    "jp_hash": "8f91735ac808545cf4cd",
+    "cn": "自身的弱化状态成功率小幅提升",
+    "method": "tm"
+   },
+   "appendPassive:3001000:name": {
+    "jp": "追撃技巧向上",
+    "jp_hash": "a5082d859ae80984e05a",
+    "cn": "追击技巧提升",
+    "method": "tm"
+   },
+   "appendPassive:3001000:detail": {
+    "jp": "自身のExtra Attackカードの性能を{{1:Value:m}}%アップする",
+    "jp_hash": "9997e1aa5f4f06acca69",
+    "cn": "自身的额外攻击指令卡性能提升{{1:Value:m}}%",
+    "method": "tm"
+   },
+   "appendPassive:3002000:name": {
+    "jp": "魔力装填",
+    "jp_hash": "23178c8434faca303cf2",
+    "cn": "魔力装填",
+    "method": "tm"
+   },
+   "appendPassive:3002000:detail": {
+    "jp": "自身のNPを{{1:Value:y}}%チャージした状態でバトルを開始する",
+    "jp_hash": "eaba4ae3f1d3d6072db1",
+    "cn": "自身以宝具值已达{{1:Value:y}}%的状态开始战斗",
+    "method": "tm"
+   },
+   "appendPassive:3007000:name": {
+    "jp": "対キャスター攻撃適性",
+    "jp_hash": "356001d190344296b3b4",
+    "cn": "对魔术师攻击适性",
+    "method": "tm"
+   },
+   "appendPassive:3007000:detail": {
+    "jp": "自身の〔キャスター〕クラスに対する攻撃力を{{1:Value:m}}%アップする",
+    "jp_hash": "80314b73b23e1090fbb3",
+    "cn": "自身对〔魔术师〕职阶的攻击力提升{{1:Value:m}}%",
     "method": "tm"
    },
    "appendPassive:3033000:name": {
