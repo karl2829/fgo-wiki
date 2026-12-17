@@ -30,8 +30,8 @@ class JpTranslationTest(unittest.TestCase):
     def test_cache_and_manual_are_valid_for_all_jp_only(self):
         import jp_translation as T
         ids = T.jp_only_ids()
-        self.assertEqual(len(ids), 28)
-        self.assertEqual(len(self.manual.get("servants") or {}), 28)
+        self.assertEqual(len(ids), 30)
+        self.assertEqual(len(self.manual.get("servants") or {}), 29)
         for sid in ids:
             jp = load_raw(sid, "JP")
             self.assertTrue(has_translation(sid, jp, self.manual, self.cache))
@@ -141,7 +141,7 @@ class JpTranslationTest(unittest.TestCase):
         tl_ids = sorted((sid for sid, it in items.items()
                          if "CN_TL" in (it.get("regions") or {})),
                         key=lambda x: int(x) if x.isdigit() else 0)
-        self.assertEqual(len(tl_ids), 28)
+        self.assertEqual(len(tl_ids), 30)
         for sid in tl_ids:
             regions = items[sid]["regions"]
             self.assertNotIn("CN", regions)

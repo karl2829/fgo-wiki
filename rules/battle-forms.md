@@ -23,6 +23,6 @@
 
 ## 校验
 
-- `python3 scripts/gen_machine_data.py --check` 通过；`ascension.json` 的 `forms` 覆盖 487 位 canonical 从者。
+- `python3 scripts/gen_machine_data.py --check` 通过；`ascension.json` 的 `forms` 覆盖 489 位 canonical 从者。
 - 2026-12 对 8 张羁绊加成礼装涉及的 9 个特性/属性页人工比对：除已知 Mooncell #413 错误外，
   Mooncell 持有名单与 Atlas raw JP 逐形态结果一致；34 条「部分条件时持有」的阶段/灵衣标签全部一致。

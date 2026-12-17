@@ -6,7 +6,7 @@
     带参数   = 只生成指定特性 MD（index/契约不重写）
 
 数据源: FGO_WIKI/raw/servants/{CN,JP}/*.json
-- 收录范围：canonical 从者（collectionNo > 0，CN 优先、JP 补缺；共 487 位）
+- 收录范围：canonical 从者（collectionNo > 0，CN 优先、JP 补缺；共 489 位）
 - 常规 trait: base + traitAdd + ascensionAdd.individuality.{ascension,costume}
 - 组合特性: alignment/gender/class/attribute 条件，任一形态满足即算
 - 部分灵基/灵衣才有：仅在基础形态不满足时标 `仅部分形态:...`
