@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """回归：日服 raw 的 NP/暴击星资源段必须绑定数值表（不能只出文字）。"""
+import json
 import os
 import sys
 import unittest
@@ -8,6 +9,7 @@ import unittest
 WIKI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if WIKI not in sys.path:
     sys.path.insert(0, WIKI)
+os.environ.setdefault("FGO_WIKI", WIKI)
 
 import generate  # noqa: E402
 
@@ -39,6 +41,73 @@ class TestResourceValues(unittest.TestCase):
                     popup="スター獲得", values=(30, 32, 34))
         out = generate.format_skill_detail(sk, "")
         self.assertIn("| 30 | 32 | 34 |", out)
+
+
+class TestSkillValueRegressions(unittest.TestCase):
+    """CN/JP 同源解析回归：托勒密多形态、奥伯龙延迟 NP 减少、No.488 日服新从者。"""
+
+    def _load(self, sid: str, region: str) -> dict:
+        with open(f"{WIKI}/raw/servants/{region}/{sid}.json", encoding="utf-8") as f:
+            return json.load(f)
+
+    def _skill_md(self, sid: str, region: str, num: int) -> str:
+        data = self._load(sid, region)
+        sk = [s for s in generate.get_current_skills(data["skills"]) if s.get("num") == num][0]
+        return generate.format_skill_detail(sk, "")
+
+    @staticmethod
+    def _next_block(md: str, label: str) -> str:
+        idx = md.index(label)
+        return md[idx:idx + 600]
+
+    def test_ptolemy_skill3_all_forms_both_regions(self):
+        for region, cast1, np_up, cast2 in (
+            ("CN", "自身变化为第3阶段形象", "宝具值增加", "宝具值获得量提升"),
+            ("JP", "自身を第3段階の姿に変貌させる", "NPを増やす", "NP獲得量をアップ"),
+        ):
+            md = self._skill_md("205000", region, 3)
+            # 两个形态各自都有再临/灵衣切换文字，但变身本身不带数值表
+            self.assertNotIn(f"{cast1}<宝具发生变化>\n\n| Lv.1", md)
+            self.assertIn(np_up, md)
+            block = self._next_block(md, np_up)
+            self.assertIn("| 20% | 21% | 22% | 23% | 24% | 25% | 26% | 27% | 28% | 30% |", block)
+            self.assertIn(cast2, md)
+            self.assertIn("| 300% | 320% | 340% | 360% | 380% | 400% | 420% | 440% | 460% | 500% |", md)
+            self.assertIn("| 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 20 |", md)
+        # 形态切换版本不是强化前（不能出现在旧版里）
+        data = self._load("205000", "CN")
+        sk3 = [s for s in generate.get_current_skills(data["skills"]) if s.get("num") == 3][0]
+        self.assertEqual(len(sk3.get("_form_versions") or []), 2)
+        self.assertEqual(sk3.get("_old_versions"), [])
+
+    def test_ptolemy_skill1_regain_hp_is_points_both_regions(self):
+        for region in ("CN", "JP"):
+            md = self._skill_md("205000", region, 1)
+            self.assertIn("| 500 | 550 | 600 | 650 | 700 | 750 | 800 | 850 | 900 | 1000 |", md)
+            self.assertNotIn("| 50% | 55% |", md)
+
+    def test_oberon_skill2_delayed_np_loss_and_np_gain_both_regions(self):
+        for region, np_gain, loss, star in (
+            ("CN", "宝具值增加", "宝具值减少", "获得暴击星"),
+            ("JP", "NPを増やす", "NPを減らす", "スター獲得"),
+        ):
+            md = self._skill_md("2800100", region, 2)
+            self.assertIn("| 30% | 32% | 34% | 36% | 38% | 40% | 42% | 44% | 46% | 50% |", md)
+            # 延迟 NP 减少段只出固定 20%，不能把后面的暴击星表绑上来
+            loss_to_star = md[md.index(loss):md.index(star)]
+            self.assertIn("20%", loss_to_star)
+            self.assertNotIn("| Lv.1 |", loss_to_star)
+            block = self._next_block(md, star)
+            self.assertIn("| 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 20 |", block)
+
+    def test_no488_jp_skills_values_and_no_01_percent_artifacts(self):
+        md2 = self._skill_md("306500", "JP", 2)
+        self.assertIn("| 30 | 32 | 34 | 36 | 38 | 40 | 42 | 44 | 46 | 50 |", md2)
+        self.assertIn("| 1000 | 1100 | 1200 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800 | 2000 |", md2)
+        self.assertNotIn("100% | 110%", md2)
+        md3 = self._skill_md("306500", "JP", 3)
+        self.assertNotIn("0.1%", md3)
+        self.assertIn("| 30% | 32% | 34% | 36% | 38% | 40% | 42% | 44% | 46% | 50% |", md3)
 
 
 if __name__ == "__main__":
