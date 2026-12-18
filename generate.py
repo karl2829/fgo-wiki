@@ -353,19 +353,21 @@ def get_func_values(fn, next_fn=None):
     field, divisor, unit = get_buff_rule(fn)
     svals = fn.get("svals", [])
     _raw_all = [int(sv.get("Value", 0) or 0) for sv in svals]
+
+    # Check for fixed_display override in buff_calc BEFORE internal-id filtering:
+    # 某些延迟状态 raw 只有内部状态 id，但规则表知道固定展示值（如 3709 宝具值减少 20%）。
+    buffs = fn.get("buffs", [])
+    if buffs:
+        bid = str(buffs[0].get("id", ""))
+        if bid in BUFF_CALC and BUFF_CALC[bid].get("fixed_display"):
+            return [BUFF_CALC[bid]["fixed_display"]], True, lambda v: str(v)
+
     # 按约定「值 >= 100000 是内部 id（特性/状态引用），不是展示数值」。
     # 注意：这里只按绝对值判定，不能按换算后大小判（场地/状态 id 常见 2038 量级，
     # 会被误判成 203.8%；真正该拦的是文本侧 —「…特性的状态」这类段落不出数值）。
     if any(v >= 100000 for v in _raw_all):
         return [], True, lambda v: ""
     _raw_all = None
-    
-    # Check for fixed_display override in buff_calc
-    buffs = fn.get("buffs", [])
-    if buffs:
-        bid = str(buffs[0].get("id", ""))
-        if bid in BUFF_CALC and BUFF_CALC[bid].get("fixed_display"):
-            return [BUFF_CALC[bid]["fixed_display"]], True, lambda v: str(v)
     
     # Check if this function is linked to next function (buff_calc has_link flag)
     has_link = False
@@ -545,13 +547,20 @@ def get_current_skills(skills):
         num = sk.get("num", 0)
         # 只有「存在更高 priority 且带 condQuestId 的强化后版本」时，低版本才算强化前。
         # condQuestId 记在强化后那份上；condQuestId 全为 0 的副本是形态切换
-        # （托勒密/梅柳齐娜），不能当强化前输出。
+        # （托勒密/梅柳齐娜/奥尔加玛丽），不能当强化前输出。
         me = sk.get("priority", 0)
         # best 取的是最高 priority，不存在「更高版本」，所以判据是「本版本或更高版本带 condQuestId」
         same_or_later = [s for s in all_by_num[num] if s.get("priority", 0) >= me]
         sk["_old_versions"] = [s for s in all_by_num[num]
                                if s.get("priority", 0) < me] if any(
             s.get("condQuestId") for s in same_or_later) else []
+        # 形态切换技能（同一 num 多份 raw 版本、condQuestId 全为 0、detail 按形态分段）：
+        # 每份版本的 functions 只管对应形态。交给 format_skill_detail 按形态分段渲染。
+        versions = sorted(all_by_num[num], key=lambda x: x.get("priority", 0))
+        markers = re.findall(r"【[^】]*(?:再临形象|阶段形象|灵基|段階の姿|段階の形態)[^】]*】", sk.get("detail") or "")
+        if (len(versions) > 1 and len(versions) == len(markers)
+                and all(not s.get("condQuestId") for s in versions)):
+            sk["_form_versions"] = versions
     return result
 
 
@@ -802,6 +811,9 @@ def match_func_to_segment(segment, funcs, used_indices):
         # 无 buff 的特殊函数类型：用中英文名做匹配关键字
         if not texts and ft in FUNCTYPE_KEYWORDS:
             texts.add(FUNCTYPE_KEYWORDS[ft])
+        if ft == "transformServant":
+            # 变身/换装段：popup 是「无/なし」，靠日文/中文关键词匹配
+            texts.update(("变化", "变貌", "換装", "换装", "変貌", "形象", "姿"))
         # 没有 buf 但仍有可读数值的函数（充能增减等），补上关键字
         if not texts and ft in ("hastenNpturn", "delayNpturn"):
             texts.add(FUNCTYPE_KEYWORDS[ft])
@@ -1072,11 +1084,15 @@ def _absorb_carried(funcs, used):
         ft = f.get("funcType")
         popup = f.get("funcPopupText") or ""
         vals = [v.get("Value") for v in f.get("svals", [])]
+        if ft == "transformServant":
+            # 变身后/换装宝具的 popup 是「无/なし」，数值是形态内部 id（>=100000），
+            # 仍需靠正文里的「变化为第N阶段形象」匹配，绝不能提前吸收。
+            continue
         # 壳函数：数值是内部状态 id（六位数），不是可用数值。
         # 但 popup 名有 4 字以上的（「攻击时追加效果」「毅力时发动」）是会被某段
         # 文本点名的真效果壳，不能预先吸收（但丁·七罪的刻印）。
         if vals and all(isinstance(v, (int, float)) and v >= 100000 for v in vals) \
-                and len(re.sub(r"[^\u4e00-\u9fff]", "", popup)) < 4:
+                and len(re.sub(r"\s+", "", popup)) < 4:
             names = " ".join(b.get("name") or "" for b in f.get("buffs", []))
             if "特性" not in popup and "特性" not in names:
                 used.add(i)
@@ -1151,10 +1167,10 @@ def format_skill_detail(sk, sk_icon=""):
     # 前面的段落只输出文本（无函数映射，标注"数值见游戏内"）。
     form_sections = []   # [(marker, text)]
     positions = []
-    mk = re.findall(r"【[^】]*(?:再临形象|阶段形象|灵基)[^】]*】", detail)
+    mk = re.findall(r"【[^】]*(?:再临形象|阶段形象|灵基|段階の姿|段階の形態)[^】]*】", detail)
     if mk:
         # 按标记切段
-        positions = [(m.start(), m.group(0)) for m in re.finditer(r"【[^】]*(?:再临形象|阶段形象|灵基)[^】]*】", detail)]
+        positions = [(m.start(), m.group(0)) for m in re.finditer(r"【[^】]*(?:再临形象|阶段形象|灵基|段階の姿|段階の形態)[^】]*】", detail)]
         # 有的 detail 前面还有【仅限…】之类的杂项标记，只认形态标记
         for i, (pos, marker) in enumerate(positions):
             start = pos + len(marker)
@@ -1171,6 +1187,17 @@ def format_skill_detail(sk, sk_icon=""):
         if head:
             lines.append(head)
             lines.append("")
+        form_versions = sk.get("_form_versions") or []
+        if len(form_versions) == len(form_sections):
+            for i, (marker, text) in enumerate(form_sections):
+                lines.append(f"> {marker}")
+                lines.append("")
+                fsk = dict(sk)
+                fsk["functions"] = form_versions[i].get("functions") or []
+                lines.extend(_render_skill_parts(text, fsk, set()))
+                lines.append("")
+            return "\n".join(lines)
+
         used = set()
 
         def _both_forms(text):
@@ -1414,14 +1441,24 @@ def _render_skill_parts(text, sk, used=None):
         # 直接改判到该资源函数。（如「〔新选组〕以外宝具值增加」被「付与〔新选组〕特性」抢走）
         _RES_WORDS = (
             # 「宝具威力提升」是威力 buff，不是 NP 增加——别被「宝具」二字骗了
-            (("宝具值",), ("增加", "提升", "上升"), "gainNp"),
-            (("暴击星",), ("获得", "掉落", "大量"), "gainStar"),
-            (("生命值", "HP"), ("回复", "恢复"), "gainHp"),
-            (("充能",), ("减少", "增加"), "hastenNpturn"),
+            (("宝具值", "NP"), ("增加", "提升", "上升", "増やす", "増加"), "gainNp"),
+            (("暴击星", "スター"), ("获得", "掉落", "大量", "獲得"), "gainStar"),
+            (("生命值", "HP"), ("回复", "恢复", "回復"), "gainHp"),
+            (("充能", "チャージ"), ("减少", "增加", "減らす", "増やす"), "hastenNpturn"),
         )
         cur_ft = (funcs[fi].get("funcType") or "") if fi is not None else ""
         for w1, w2, want in _RES_WORDS:
             if not (any(w in part for w in w1) and any(w in part for w in w2)):
+                continue
+            if want == "gainNp" and any(k in part for k in (
+                    "获得量", "獲得量", "获取", "宝具值减少", "NPを減らす", "NP減少",
+                    "毎ターン", "每回合", "状態")):
+                continue
+            if want == "gainStar" and any(k in part for k in (
+                    "毎ターン", "每回合", "状態", "集中", "発生率", "掉落率")):
+                continue
+            if want == "gainHp" and any(k in part for k in (
+                    "毎ターン", "每回合", "状態", "回復量", "回复量")):
                 continue
             if cur_ft == want:
                 break
@@ -1439,6 +1476,35 @@ def _render_skill_parts(text, sk, used=None):
             if alt:
                 fi = alt[0]
             break
+
+        # 语义硬规则（日文/中文通用）：
+        # 1) 宝具值减少/延迟 NP 减少 → 找 selfturnendFunction / 说明里写减少的函数
+        # 2) 技能充能推进/冷却减少 → shortenSkill，不要被「オーバーチャージ段階UP」抢走
+        # 3) 变化为第 N 阶段/变貌 → transformServant
+        _NP_LOSS = ("宝具值减少", "NPを減らす", "NP減少", "NPを減らす状態")
+        if any(k in part for k in _NP_LOSS):
+            _loss = [i for i, f in enumerate(funcs) if i not in used
+                     and any(any(k in ((b.get("detail") or "") + (b.get("name") or ""))
+                                 for k in _NP_LOSS) for b in (f.get("buffs") or []))]
+            if _loss:
+                fi = _loss[0]
+                fn = funcs[fi]
+                cur_ft = fn.get("funcType") or ""
+        if any(k in part for k in ("スキルチャージ", "技能充能", "技能冷却", "スキルターン")) \
+                and not any(k in part for k in ("チャージ段階", "充能阶段", "オーバーチャージ")):
+            _short = [i for i, f in enumerate(funcs) if i not in used
+                      and f.get("funcType") in ("shortenSkill", "shortenSkillPT")]
+            if _short:
+                fi = _short[0]
+                fn = funcs[fi]
+                cur_ft = fn.get("funcType") or ""
+        if any(k in part for k in ("变化为", "变貌", "変貌", "換装宝具", "换装宝具")):
+            _tr = [i for i, f in enumerate(funcs) if i not in used
+                   and f.get("funcType") == "transformServant"]
+            if _tr:
+                fi = _tr[0]
+                fn = funcs[fi]
+                cur_ft = fn.get("funcType") or ""
 
         # 文本本身是「付与「…」的状态」这类壳效果（内层细节写在别处）：只出文本，
         # 不配任何数值 —— 数据里对应的只是一个包装函数（Kazuradrop 皮克西之指）
@@ -1856,6 +1922,11 @@ def _render_skill_parts(text, sk, used=None):
         # 但只在「同组里另有数值不同的兄弟」时才吸收：真正的独立效果（近藤勇的
         # 「付与〔新选组〕特性」，全表同值）不能因为数值相同就被吞掉。
         # 特性类 addState 的数值是内部特性 id，本段只输出文本、不输出数值。
+        _has_fixed_display = bool(
+            (b0 := ((fn.get("buffs") or [{}])[0]).get("id", ""))
+            and str(b0) in BUFF_CALC
+            and BUFF_CALC[str(b0)].get("fixed_display")
+        )
         _is_feature_fn = bool(
             (ft in ("addState", "addStateShort")
              and any("特性" in (b.get("name") or "") + (b.get("detail") or "")
@@ -1868,7 +1939,9 @@ def _render_skill_parts(text, sk, used=None):
             # 内部状态 id（96xxxx 之类）：只对「壳函数」成立。buff 名能在文本里
             # 点名时（如〔强食〕〔献给世界树的活祭〕），它是真效果，文本也没写数值——
             # 但表头必须照样输出，否则说明行后面空一片。
-            or (raw_vals and all(isinstance(v, (int, float)) and v >= 100000 for v in raw_vals)))
+            or (raw_vals and all(isinstance(v, (int, float)) and v >= 100000 for v in raw_vals)
+                and not _has_fixed_display)
+        )
         if ft in ("addState", "addStateShort") and ft not in NO_VALUE_FUNCTYPES and not _is_feature_fn:
             popup = fn.get("funcPopupText") or ""
             _same_ft = [i for i in range(len(funcs)) if i != fi and funcs[i].get("funcType") == ft]
@@ -1992,6 +2065,9 @@ def _render_skill_parts(text, sk, used=None):
         elif ft in ("shortenSkill", "shortenSkillPT"):
             # 「技能冷却减少1回合」：数字已在文本里（1回合），数值是内部时长，不渲染
             pass
+        elif any(str(b.get("id")) == "227" for b in (fn.get("buffs") or [])):
+            # 宝具充能阶段提升/过量充能：数值是「1/2 阶段」，文本已写 (1段階/2段階)，不重复出 0.1%
+            pass
         elif ft in ("lossHp", "lossHpSafe") and vals and not re.search(r"\d", part):
             # 生命值消耗是点数（Value=500/3000），不是百分比 → 「500 HP」。
             # 文本已经写了具体数字（「生命值减少500」）时不重复输出。
@@ -2015,8 +2091,18 @@ def _render_skill_parts(text, sk, used=None):
                 _chunk = [part, "", "| Lv.1 | Lv.2 | Lv.3 | Lv.4 | Lv.5 | Lv.6 | Lv.7 | Lv.8 | Lv.9 | Lv.10 |",
                           "|---|---|---|---|---|---|---|---|---|---|",
                           "| " + " | ".join(str(int(v)) for v in _dm[:10]) + " |", ""]
+        elif ft in ("addState", "addStateShort") and vals \
+                and any(b.get("type") == "regainHp" for b in (fn.get("buffs") or [])):
+            # 每回合 HP 回复（regainHp）同样按 HP 点数显示：Value 500 → 500，不是 50%
+            _hp = [v * 10 for v in vals]
+            if is_fixed:
+                _chunk += [str(int(_hp[0])), "", ""]
+            else:
+                _chunk = [part, "", "| Lv.1 | Lv.2 | Lv.3 | Lv.4 | Lv.5 | Lv.6 | Lv.7 | Lv.8 | Lv.9 | Lv.10 |",
+                          "|---|---|---|---|---|---|---|---|---|---|",
+                          "| " + " | ".join(str(int(v)) for v in _hp[:10]) + " |", ""]
         elif ft == "gainHp" and vals and ("生命值" in _bare_part or "HP" in part) \
-                and ("回复" in _bare_part or "恢复" in _bare_part or "減少" in _bare_part):
+                and any(k in _bare_part for k in ("回复", "恢复", "回復", "減少")):
             # 生命值回复是点数（Value=1000/2500），不是百分比。
             # get_func_values 已按 divisor(10) 除过，这里 ×10 复原成真实点数。
             _hp = [v * 10 for v in vals]
