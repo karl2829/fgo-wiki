@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built_at": "2026-12-19",
+ "built_at": "2026-12-20",
  "source": "official",
  "events": [
   {
@@ -125,6 +125,17 @@
    "source": "official"
   },
   {
+   "id": "18642",
+   "kind": "event",
+   "title": "「第2部 终章_序」开幕",
+   "raw_title": "「第2部 终章_序」开幕！",
+   "start_at": "2026-12-03",
+   "end_at": "2026-12-20",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/79267d97a795c21d5f472065d7eb324e4d52a458.png",
+   "source": "official"
+  },
+  {
    "id": "18653",
    "kind": "maint",
    "title": "活动维护公告（2026年12月3日 14时）",
@@ -133,6 +144,17 @@
    "end_at": "2026-12-03",
    "detail_url": "",
    "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18654",
+   "kind": "event",
+   "title": "「冠位戴冠战：Caster」开幕",
+   "raw_title": "「冠位戴冠战：Caster」开幕！",
+   "start_at": "2026-12-03",
+   "end_at": "2026-12-10",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/8cadc820de8eb8951b18763736db4b75ee1c06d2.png",
    "source": "official"
   },
   {
@@ -191,17 +213,6 @@
    "source": "official"
   },
   {
-   "id": "18705",
-   "kind": "maint",
-   "title": "「第2部 终章」12月20日（周日）维护后开幕",
-   "raw_title": "【公告PV公开中！】「第2部 终章」12月20日（周日）维护后开幕！",
-   "start_at": "2026-12-12",
-   "end_at": "2026-12-20",
-   "detail_url": "",
-   "banner_url": "https://i0.hdslb.com/bfs/game/7e6d8e792b7a592c0db3e4472019991d86a31fe6.png",
-   "source": "official"
-  },
-  {
    "id": "18704",
    "kind": "event",
    "title": "「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～第1章~奏章IV篇～」举办",
@@ -221,6 +232,17 @@
    "end_at": "2026-12-20",
    "detail_url": "",
    "banner_url": "",
+   "source": "official"
+  },
+  {
+   "id": "18734",
+   "kind": "event",
+   "title": "「第2部 终章」开幕",
+   "raw_title": "「第2部 终章」开幕",
+   "start_at": "2026-12-20",
+   "end_at": "2026-12-31",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/47f0837d6cba2a4f34363c984181d3d1f66be70b.png",
    "source": "official"
   }
  ],
@@ -308,7 +330,7 @@
    "title": "第2部通关应援福袋召唤 第2弹",
    "raw_title": "【限时】「第2部通关应援福袋召唤 第2弹」！",
    "start_at": "2026-12-01",
-   "end_at": "",
+   "end_at": "2026-12-31",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/1ec968a1ca2e51936bd5fe9de25202a7d7e45e0c.png",
    "source": "official"
