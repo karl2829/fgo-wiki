@@ -62,7 +62,7 @@ class TestMaterialDropsBuild(unittest.TestCase):
         self.assertEqual([d["item_id"] for d in q["drops"]], [6512, 6516])
         self.assertEqual(payload["counts"], {
             "items": 3, "quests": 1, "drops": 2,
-            "categories": {"free": 1, "white_paper": 0, "crown": 0},
+            "categories": {"free": 1, "white_paper": 0, "crown": 0, "event": 0},
         })
         self.assertTrue(payload["items"]["6512"]["farmable"])
         self.assertEqual(payload["quests"][0]["enemies"], [])
@@ -142,6 +142,58 @@ class TestMaterialDropsBuild(unittest.TestCase):
         self.assertEqual(q["spot_jp"], "ロシアエリア")
         self.assertEqual(gmd.validate_payload(payload), [])
 
+    def test_select_current_event_wars_and_phases(self):
+        now = 1_800_000_000
+        events = [
+            {"id": 1, "type": "eventQuest", "warIds": [9001], "startedAt": now - 100,
+             "endedAt": now + 100},  # 当前活动
+            {"id": 2, "type": "eventQuest", "warIds": [9002], "startedAt": now + 100,
+             "endedAt": now + 200},  # 未来活动
+            {"id": 3, "type": "eventQuest", "warIds": [9003], "startedAt": now - 200,
+             "endedAt": now - 100},  # 历史活动
+            {"id": 4, "type": "eventQuest", "warIds": [9004], "startedAt": now - 100,
+             "endedAt": 1893423600},  # 永久哨兵（不归活动）
+            {"id": 5, "type": "combineCampaign", "warIds": [9005], "startedAt": now - 100,
+             "endedAt": now + 100},
+        ]
+        self.assertEqual(gmd.select_current_event_war_ids(events, now), [9001, 9002])
+        war = {"spots": [{"quests": [
+            {"id": 94165501, "type": "event", "afterClear": "repeatLast",
+             "consumeType": "ap", "closedAt": now + 100, "phases": [1]},
+            {"id": 94165502, "type": "event", "afterClear": "repeatLast",
+             "consumeType": "item", "closedAt": now + 100, "phases": [1]},  # 非 AP
+            {"id": 94165503, "type": "event", "afterClear": "close",
+             "consumeType": "ap", "closedAt": now + 100, "phases": [1]},      # 一次性剧情
+            {"id": 94165401, "type": "main", "afterClear": "repeatLast",
+             "consumeType": "ap", "closedAt": now + 100, "phases": [1]},      # 主线
+            {"id": 94165504, "type": "event", "afterClear": "repeatLast",
+             "consumeType": "ap", "closedAt": now - 1, "phases": [1]},        # 已关闭
+            {"id": 94165505, "type": "event", "afterClear": "repeatLast",
+             "consumeType": "ap", "closedAt": now + 100, "flags": ["notRetrievable"],
+             "phases": [1]},
+            {"id": 94165506, "type": "event", "afterClear": "repeatLast",
+             "consumeType": "apAndItem", "closedAt": now + 100, "phases": [2, 3]},
+        ]}]}
+        self.assertEqual(gmd.select_event_phases(war, now), [(94165501, 1), (94165506, 3)])
+
+    def test_event_category_roundtrip(self):
+        now = 1_800_000_000
+        phase = {
+            "name": "黒くつした集め 雪道の緊急往診", "type": "event",
+            "warLongName": "清麗の夜は仄かな淡雪のようで", "spotName": "雪道",
+            "consume": 30, "consumeType": "ap", "stages": [],
+            "drops": [{"type": "item", "objectId": 6535, "num": 1, "runs": 200,
+                       "dropCount": 50, "dropExpected": 0.25, "dropVariance": 0.1}],
+        }
+        payload = gmd.build_payload(
+            [], [_item(6535, "永远结冰")],
+            [("event", 94165501, 1, phase)], {})
+        self.assertEqual(payload["counts"]["categories"],
+                         {"free": 0, "white_paper": 0, "crown": 0, "event": 1})
+        self.assertEqual(payload["quests"][0]["category"], "event")
+        self.assertTrue(payload["items"]["6535"]["farmable"])
+        self.assertEqual(gmd.validate_payload(payload), [])
+
     def test_categories_enemies_and_farmable(self):
         cn = [
             _item(6512, "龙之牙", region="CN"),
@@ -180,7 +232,7 @@ class TestMaterialDropsBuild(unittest.TestCase):
         ]
         payload = gmd.build_payload(cn, jp, phase_items, spot_map)
         self.assertEqual(payload["counts"]["categories"],
-                         {"free": 1, "white_paper": 1, "crown": 1})
+                         {"free": 1, "white_paper": 1, "crown": 1, "event": 0})
         self.assertTrue(payload["items"]["6512"]["farmable"])
         self.assertTrue(payload["items"]["6534"]["farmable"])
         self.assertTrue(payload["items"]["55"]["farmable"])
@@ -209,7 +261,10 @@ class TestMaterialDropsBuild(unittest.TestCase):
         for bad in ("6999", "7999", "2"):
             self.assertFalse(payload["items"][bad]["farmable"], bad)
         cats = {q["category"] for q in payload["quests"]}
-        self.assertEqual(cats, {"free", "white_paper", "crown"})
+        self.assertTrue({"free", "white_paper", "crown"} <= cats <= {
+            "free", "white_paper", "crown", "event"})
+        self.assertEqual(set(payload["counts"]["categories"]),
+                         {"free", "white_paper", "crown", "event"})
         by_id = {q["quest_id"]: q for q in payload["quests"]}
         self.assertEqual(by_id[93040101]["category"], "white_paper")
         self.assertEqual(by_id[94145431]["category"], "crown")
