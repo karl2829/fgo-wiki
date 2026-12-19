@@ -341,12 +341,21 @@ def _preferred_item(cn: dict | None, jp: dict | None) -> dict | None:
     if not name:
         return None
     region = "CN" if src is cn else "JP"
+    def _int(key: str) -> int:
+        try:
+            return int(src.get(key) or jp_src.get(key) or 0)
+        except (TypeError, ValueError):
+            return 0
+
     return {
         "name": name,
         "name_jp": str(jp_src.get("name") or name),
         "name_region": region,
         "type": str(src.get("type") or jp_src.get("type") or ""),
         "icon": str(src.get("icon") or jp_src.get("icon") or ""),
+        "background": str(src.get("background") or jp_src.get("background") or ""),
+        "drop_priority": _int("dropPriority"),
+        "priority": _int("priority"),
     }
 
 
@@ -582,6 +591,14 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
     counts = payload.get("counts") or {}
     if counts.get("items") != len(items):
         errs.append("counts.items 不一致")
+    for key, row in items.items():
+        if not isinstance(row, dict):
+            continue
+        if not isinstance(row.get("background"), str):
+            errs.append(f"item {key} background 不是字符串")
+        for ik in ("drop_priority", "priority"):
+            if not isinstance(row.get(ik), int):
+                errs.append(f"item {key} {ik} 非法")
     if counts.get("quests") != len(quests):
         errs.append("counts.quests 不一致")
     if counts.get("drops") != total_drops:

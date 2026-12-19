@@ -14,8 +14,9 @@ if SCRIPTS not in sys.path:
 import gen_material_drops as gmd  # noqa: E402
 
 
-def _item(iid, name, type_="skillLvUp", icon="", region="JP"):
-    return {"id": iid, "name": name, "type": type_, "icon": icon or f"{region}/{iid}.png"}
+def _item(iid, name, type_="skillLvUp", icon="", region="JP", background="", drop_priority=0, priority=0):
+    return {"id": iid, "name": name, "type": type_, "icon": icon or f"{region}/{iid}.png",
+            "background": background, "dropPriority": drop_priority, "priority": priority}
 
 
 class TestMaterialDropsBuild(unittest.TestCase):
@@ -65,6 +66,9 @@ class TestMaterialDropsBuild(unittest.TestCase):
             "categories": {"free": 1, "white_paper": 0, "crown": 0, "event": 0},
         })
         self.assertTrue(payload["items"]["6512"]["farmable"])
+        self.assertEqual(payload["items"]["6512"]["background"], "")
+        self.assertEqual(payload["items"]["6512"]["drop_priority"], 0)
+        self.assertEqual(payload["items"]["6512"]["priority"], 0)
         self.assertEqual(payload["quests"][0]["enemies"], [])
         self.assertEqual(gmd.validate_payload(payload), [])
 
@@ -283,6 +287,11 @@ class TestMaterialDropsBuild(unittest.TestCase):
         self.assertEqual(by_id[94145431]["category"], "crown")
         self.assertEqual(by_id[94100501]["spot_cn"], "大洋洲南部区域")
         self.assertEqual(by_id[94145431]["spot_cn"], "迦勒底之门")
+        for iid in ("6512", "6001", "6548"):
+            it = payload["items"][iid]
+            self.assertIsInstance(it.get("background"), str)
+            self.assertIsInstance(it.get("drop_priority"), int)
+            self.assertIsInstance(it.get("priority"), int)
         for q in payload["quests"]:
             self.assertIsInstance(q.get("event_name_jp"), str)
             self.assertIsInstance(q.get("event_start_at"), int)
