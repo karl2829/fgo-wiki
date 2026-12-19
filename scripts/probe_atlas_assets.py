@@ -26,7 +26,7 @@ BASE = "https://static.atlasacademy.io/{region}/"
 OUT = Path.home() / "fgo-wiki/assets/ui/atlas"
 INDEX = OUT / "index.json"
 _open = urllib.request.build_opener(urllib.request.ProxyHandler({}))  # 绕开本机 mihomo
-UA = {"User-Agent": "mila-probe/1.0"}
+UA = {"User-Agent": "fgo-wiki-probe/1.0"}
 
 # 已知可取（2026-11 实测）：bundle 路径 + '/' + 精灵名 + '.png'
 SEED = [

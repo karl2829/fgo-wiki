@@ -853,7 +853,7 @@ def parse_forms(text: str) -> list[dict]:
 
 
 def _acq_path() -> Path:
-    """获取途径快照的位置（兼容 dsh / mila 两种运行身份）。"""
+    """获取途径快照的位置（按 FGO_WIKI / 本机 wiki 目录兼容不同运行身份）。"""
     cands = [
         Path(os.environ.get("FGO_WIKI", "")) / "raw" / "acquisition" / "servants.json",
         WIKI / "raw" / "acquisition" / "servants.json",
