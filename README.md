@@ -76,7 +76,7 @@ fgo-wiki/
 | `bond_ce.json` / `bond_bonus_svt.json` | 羁绊礼装 / 羁绊加成达标名单 | `scripts/gen_bond_ce.py` / `gen_bond_bonus_data.py` |
 | `traits.json` | 特性索引 + 每个特性的从者成员/职阶（`schema_version=1`）| `scripts/gen_trait_stats.py` |
 | `tokou.json` | 特攻从者 + 攻击来源 + 特攻目标集合（`schema_version=1`）| `scripts/gen_tokou_overview.py` |
-| `material_drops.json` | 道具 CN/JP 名称（CN 优先、`farmable` 标记）+ JP 常驻自由本/白纸化地球/常驻戴冠战掉落样本与敌人简略配置（`schema_version=1`，见 `rules/material_drops.md`）| `scripts/gen_material_drops.py` |
+| `material_drops.json` | 道具 CN/JP 名称（CN 优先、`farmable` 标记）+ JP 常驻自由本/白纸化地球/常驻戴冠战掉落样本、CN 地图地点与敌人简略配置（`schema_version=1`，见 `rules/material_drops.md`）| `scripts/gen_material_drops.py` |
 | `artifacts_meta.json` | 每个产物的条数/时间戳/哈希（对账用）| 各生成脚本 / `gen_machine_data.py` |
 
 规则：
