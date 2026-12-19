@@ -132,8 +132,8 @@
 ## 5. 生成流程与验证
 
 ```bash
-cd /home/user/fgo-wiki
-FGO_WIKI=/home/user/fgo-wiki python3 scripts/gen_tokou_overview.py
+cd ~/fgo-wiki
+FGO_WIKI=~/fgo-wiki python3 scripts/gen_tokou_overview.py
 ```
 
 - 生成 `entities/tokou/特攻一览.md`、`entities/tokou/万物特攻.md`、`data/tokou.json`。

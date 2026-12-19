@@ -3,7 +3,7 @@
 > 建立：2026-12-16。适用于「日服 raw 存在、国服 raw 不存在」的日服先行从者（JP-only）。
 > 本文是 `scripts/jp_translation.py` / `scripts/gen_jp_translations.py` 的契约说明；
 > 数据契约总表见 [`../SCHEMA.md`](../SCHEMA.md)，生成流程见 `scripts/sync_all.py`。
-> 跨仓库新从者上线流程（API 监控/新 ID/试译/人工修正/`daily_sync`/验证/提交边界）见 FGOUID 文档 `/home/user/fgo/FGOUID/docs/NEW-SERVANT-FLOW.md`。
+> 跨仓库新从者上线流程（API 监控/新 ID/试译/人工修正/`daily_sync`/验证/提交边界）见 FGOUID 文档 `~/fgo/FGOUID/docs/NEW-SERVANT-FLOW.md`。
 
 ## 1. 范围与硬边界
 
@@ -125,14 +125,14 @@ key 使用 raw 内部 ID，不用数组下标，避免 raw 字段顺序变化把
 常用命令：
 
 ```bash
-cd /home/user/fgo-wiki
+cd ~/fgo-wiki
 python3 scripts/gen_jp_translations.py --report                 # 看覆盖与残余（不调用 AI、不写缓存）
 python3 scripts/gen_jp_translations.py --report --no-ai
 python3 scripts/gen_jp_translations.py --apply --no-ai         # TM + 已有缓存，写缓存
 python3 scripts/gen_jp_translations.py --apply                 # 需要 OPENROUTER_API_KEY，可用 --sid 限定从者
 python3 scripts/gen_canonical_servants.py --ids <id>
 python3 scripts/gen_servant_cards.py
-FGO_WIKI=/home/user/fgo-wiki .venv/bin/python scripts/test_jp_translation.py
+FGO_WIKI=~/fgo-wiki .venv/bin/python scripts/test_jp_translation.py
 ```
 
 FGOUID 下游按 `tools/sync_all.py` / `tools/sync_from_wiki.py` / `tools/sync_cards_all.py` 同步；

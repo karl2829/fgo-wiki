@@ -10,7 +10,7 @@
 cd ~/fgo-wiki/card-render
 .venv/bin/python build_data.py <内部ID>                       # MD → data/<内部ID>.json（含立绘/图标同步）
 .venv/bin/python make_card.py <内部ID> -o out/card_x.png      # 渲染（--hero-only 只出从者区）
-bash /home/user/ops/publish_image.sh "$PWD/out/card_x.png"    # 发布 gen.karlhub.cn/<时间戳>_card_x.png
+bash ~/ops/publish_image.sh "$PWD/out/card_x.png"    # 发布 gen.karlhub.cn/<时间戳>_card_x.png
 ```
 
 `--no-art` 已废弃：立绘固定取 `assets/art_<id>.png`，参数仅为兼容旧命令保留。

@@ -106,8 +106,8 @@ CN 优先，JP 只补 CN 没有的从者（`jp_only`，带 `*` 标记）。同�
 ## 5. 生成流程与验证
 
 ```bash
-cd /home/user/fgo-wiki
-FGO_WIKI=/home/user/fgo-wiki python3 scripts/gen_trait_stats.py
+cd ~/fgo-wiki
+FGO_WIKI=~/fgo-wiki python3 scripts/gen_trait_stats.py
 ```
 
 - 生成 `entities/traits/特性：*.md`、`entities/traits/index.md`、`data/traits.json`。

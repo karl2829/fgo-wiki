@@ -63,18 +63,29 @@ def sig(d: dict) -> str:
     return hashlib.sha1(blob.encode("utf-8")).hexdigest()[:16]
 
 
-def _get(url: str, etag: str | None = None) -> tuple[int, bytes, dict]:
+def _get(url: str, etag: str | None = None, attempts: int = 3) -> tuple[int, bytes, dict]:
     headers = {"User-Agent": UA}
     if etag:
         headers["If-None-Match"] = etag
     req = urllib.request.Request(url, headers=headers)
-    try:
-        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-            return r.status, r.read(), {k.lower(): v for k, v in r.headers.items()}
-    except urllib.error.HTTPError as e:
-        if e.code == 304:
-            return 304, b"", {k.lower(): v for k, v in e.headers.items()}
-        raise
+    last: Exception | None = None
+    for i in range(1, max(1, int(attempts)) + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                return r.status, r.read(), {k.lower(): v for k, v in r.headers.items()}
+        except urllib.error.HTTPError as e:
+            if e.code == 304:
+                return 304, b"", {k.lower(): v for k, v in e.headers.items()}
+            last = e
+        except Exception as e:  # noqa: BLE001 - 网络错误/SSL EOF 重试
+            last = e
+        if i < attempts:
+            wait = min(20, 2 * i)
+            print(f"  ↻ 请求失败（{type(last).__name__}: {last}），{wait}s 后重试 {i}/{attempts}")
+            time.sleep(wait)
+    if last is not None:
+        raise last
+    raise RuntimeError("request failed without exception")
 
 
 def _load_state(path: str) -> dict:

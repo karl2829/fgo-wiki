@@ -9,7 +9,7 @@
 数据是定期同步的：国服新实装、日服先行、活动上线都会补进来，由同步脚本按状态记录只拉新增的部分。
 
 **新从者上线（跨仓库完整流程）**：API 监控 → 拉 JP raw → 中文试译/人工覆盖 → 通用数值解析回归 → FGOUID 落库/验证/发布，
-见 FGOUID 文档 `/home/user/fgo/FGOUID/docs/NEW-SERVANT-FLOW.md`。
+见 FGOUID 文档 `~/fgo/FGOUID/docs/NEW-SERVANT-FLOW.md`。
 
 ## 目录结构
 
