@@ -440,6 +440,7 @@ def build_payload(items_cn, items_jp, phase_items, cn_spot_map: dict[int, str] |
             if cat == "event" else 0,
             "event_end_at": int((event_info_by_quest or {}).get(qid, {}).get("ended_at") or 0)
             if cat == "event" else 0,
+            "recommend_lv": str(ph.get("recommendLv") or ""),
             "type": str(ph.get("type") or CATEGORY_TYPES[cat]),
             "flags": list(ph.get("flags") or []),
             "consume": int(ph.get("consume") or 0),
@@ -518,6 +519,8 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
             errs.append(f"quest {qid} spot_cn 不是字符串")
         if not isinstance(q.get("event_name_jp"), str):
             errs.append(f"quest {qid} event_name_jp 不是字符串")
+        if not isinstance(q.get("recommend_lv"), str):
+            errs.append(f"quest {qid} recommend_lv 不是字符串")
         for ek in ("event_start_at", "event_end_at"):
             if not isinstance(q.get(ek), int) or int(q.get(ek) or 0) < 0:
                 errs.append(f"quest {qid} {ek} 非法")
