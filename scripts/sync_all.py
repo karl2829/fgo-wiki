@@ -40,6 +40,7 @@ STEPS = [
      ["/tmp/cn_basic_event.json", "/tmp/jp_basic_event.json"], "活动 raw（CN+JP）"),
     ("events_canonical", "gen_canonical_events.py", [], "活动 canonical MD（raw 直出）"),
     ("items", "sync_items.py", [], "道具"),
+    ("material_drops", "gen_material_drops.py", [], "素材掉落契约（JP 自由本 + CN/JP 道具名）"),
     ("mystic_codes", "sync_mystic_codes.py", [], "御主礼装"),
     ("command_codes", "sync_command_codes.py", [], "指令纹章"),
     ("campaigns", "sync_campaigns.py", [], "特殊奖励时段(Campaign)"),
@@ -53,7 +54,7 @@ STEP_ARGS = {
 
 # 试译缓存步骤：默认只用人工/记忆库/已有缓存；设置 JP_TRANSLATION_AI=1 才允许同步时调用 AI。
 # 该步骤失败（含 AI 网络错误）不阻断主同步，保留缓存并回退日文。
-SOFT_STEPS = {"jp_translations"}
+SOFT_STEPS = {"jp_translations", "material_drops"}
 
 # 预下载: 需要 /tmp 依赖的脚本所需基础文件
 PREREQ = {
