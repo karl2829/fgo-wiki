@@ -15,6 +15,7 @@
      - 不收录 `冠位解放戦`/`冠位認定戦`（`afterClear="close"`，一次性）和限时批次（`closedAt` 已过/非永久哨兵）；不收录 `冠位名代戦` 等其他系统。
 - 只取 `NiceQuestPhase.drops[]` 中 `type="item"`、`dropExpected > 0`、`runs > 0` 的行；保留物品 ID、数量档位 `num`、样本次数、期望掉落次数/方差。
 - `consume_type` 允许 `ap`（普通自由本）与 `apAndItem`（白纸化地球/常驻戴冠战：AP + 风暴罐×1）；额外消耗保存在 `consume_items`（`[{item_id, amount}]`），普通 free quest 为空数组。
+- **地图地点 `spot_cn`**：生成时读取 CN `raw/atlas/nice_war.json`（`fetch_atlas_exports.py` 产出的 Atlas CN war spots）建立 quest → 中文 spot 映射；白纸化地球的 `大洋洲南部区域` 等地图坐标即来自该字段。普通 free / 白纸化按 spot 下的 quest 直接映射；冠位戴冠战 war 的 quest 在 CN war 的 spot 列表里挂空 spot，但该 war 只有一个非空 spot（`迦勒底之门`），映射时用这个唯一非空 spot；CN 尚未收录的 quest 置空字符串，消费端回退 `spot_jp`。
 - 不计算 `AP/个`、Top N 与样本门槛筛选；这些由消费端按展示口径计算（默认 `runs >= 100`）。
 
 ## 2. 素材名翻译与可刷取标记
@@ -59,6 +60,7 @@
       "quest_id": 93040101, "phase": 1, "category": "white_paper",
       "name_jp": "凍土の試練",
       "war_jp": "オーディール・コール", "spot_jp": "ロシアエリア",
+      "spot_cn": "俄罗斯区域",
       "type": "free", "flags": ["displayLoopmark"],
       "consume": 40, "consume_type": "apAndItem",
       "consume_items": [{"item_id": 49, "amount": 1}], "runs": 7564,
@@ -79,12 +81,13 @@
 - `quests[].runs` 取该 phase 掉落样本的最大 `runs`（用于概览，不参与逐物品排序）。
 - `quests[].enemies` 是**按 wave 分组的敌人简略配置**：外层按 `NiceQuestPhase.stages[]` 顺序，每个内层列表元素为 `{name, hp}`，`name` 来自 `stage.enemies[].svt.name`（JP 原文），`hp` 来自 `stage.enemies[].hp`；不保存等级/技能/特性。消费端从 JP 数据展示，卡面按 wave 输出「敌人 HP」。
 - 「其他掉落素材」不单独生成字段：消费端用同一 `quests[].drops` 中除查询素材之外的材料行（`skillLvUp`/`tdLvUp`，排除 QP）实时得到。
+- `quests[].spot_cn` 是 CN 地图地点（可能为空）；消费端显示位置时用 `spot_cn` 优先、空则回落 `spot_jp`，并与 CN `quest_names.war`（没有则 JP `war_jp`）拼成「章节 ｜ 地点」。
 - 字段名固定；变更字段需同步修改 fgo-wiki 生成器、FGOUID `tools/sync_material_drops.py` 和模块文档。
 - 生成脚本抓取网络失败、schema 不合法、条数异常时**不覆盖旧文件**并返回非零；保留旧契约等下次同步。
 
 ## 4. 抓取与缓存
 
-- 原料缓存放 `raw/atlas/`（gitignore）：
+- 原料缓存放 `raw/atlas/`（gitignore；其中 `nice_war.json` 为 `fetch_atlas_exports.py` 产出的 CN war 导出，生成器读取它建立 `spot_cn`）：
   - `material_drops_items_CN.json` / `material_drops_items_JP.json`
   - `material_drops_free_phases_JP.json`（普通 free quest 列表）
   - `material_drops_basic_war_JP.json`（发现戴冠战 war）
@@ -99,7 +102,7 @@
 
 - `data/material_drops.json` 存在且 `schema_version=1`；`counts.categories` 三类都存在且 `free`/`white_paper`/`crown` 均 >0。
 - `items` 中 CN 已收录素材名必须是 CN 名（例如 6512 应为「龙之牙」而不是「竜の牙」）；`items["6512"].farmable == true`，`items["6999"].farmable == false`（传承结晶）、`items["7999"].farmable == false`（圣杯）、`items["2"].farmable == false`（圣晶石）。
-- `quests` 中 `category ∈ {free, white_paper, crown}`；每个 `quest_id` 唯一（同一 quest 只收一个最新/常驻 phase）；每个 quest 都有 `enemies` 列表（允许某 wave 为空但结构存在）。
+- `quests` 中 `category ∈ {free, white_paper, crown}`；每个 `quest_id` 唯一（同一 quest 只收一个最新/常驻 phase）；每个 quest 都有 `enemies` 列表（允许某 wave 为空但结构存在）；`spot_cn` 为字符串（CN 未收录可为空）。白纸化示例 `94100501`（蛇龙的恶作剧）的 `spot_cn` 应为「大洋洲南部区域」。
 - 白纸化示例：`93040101`（凍土の試練）应存在且 `category="white_paper"`；常驻戴冠战示例：`94145431`（冠位研鑽戦〔セイバー〕Ⅰ）应存在且 `category="crown"`；两者都不应包含一次性/限时版本。
 - `drop_expected` 约等于 `drop_count / runs`；`num >= 1`；`consume_type ∈ {ap, apAndItem}`；`apAndItem` 的 `consume_items` 非空（当前为风暴罐 item_id=49 ×1）。
 - FGOUID 同步后 `item_names`、`material_drop_quests` 行数与契约一致；`fgo素材 龙之牙` 可出图；`fgo素材 圣晶石` 返回不可刷取提示。
