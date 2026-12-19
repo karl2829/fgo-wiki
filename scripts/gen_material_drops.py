@@ -48,6 +48,7 @@ URL_FREE_JP = "https://api.atlasacademy.io/basic/JP/quest/phase/search?type=free
 URL_QUEST_JP = "https://api.atlasacademy.io/nice/JP/quest/{qid}/{phase}"
 URL_BASIC_WAR_JP = "https://api.atlasacademy.io/export/JP/basic_war.json"
 URL_WAR_JP = "https://api.atlasacademy.io/nice/JP/war/{wid}"
+URL_WAR_CN = "https://api.atlasacademy.io/export/CN/nice_war.json"
 WHITE_PAPER_WAR_ID = 401
 # Atlas 对永久开放 quest 的 closedAt 使用 2029-12-31 哨兵（1893423600）；留出安全阈值。
 PERMANENT_CLOSED_AT = 1890000000
@@ -196,6 +197,47 @@ def select_crown_phases(nice_war: dict) -> list[tuple[int, int]]:
     return sorted(out)
 
 
+def build_cn_spot_map(cn_wars: list[dict]) -> dict[int, str]:
+    """从 CN nice_war spots 建 quest_id → 中文地图地点映射。
+
+    普通 free / 白纸化按 spot 下 quest 直接映射；冠位戴冠战 war 的 quest 在 CN war
+    中挂在空 spot 下，但该 war 只有一个非空 spot（如「迦勒底之门」），用该唯一 spot 补齐。
+    """
+    out: dict[int, str] = {}
+    for war in cn_wars or []:
+        if not isinstance(war, dict):
+            continue
+        label = str(war.get("longName") or "") + str(war.get("name") or "")
+        spots = [s for s in (war.get("spots") or []) if isinstance(s, dict)]
+        nonempty = []
+        for sname in (str(s.get("name") or "").strip() for s in spots):
+            if sname and sname not in nonempty:
+                nonempty.append(sname)
+        sole = nonempty[0] if len(nonempty) == 1 and "冠位戴冠" in label else ""
+        for spot in spots:
+            sname = str(spot.get("name") or "").strip()
+            for q in spot.get("quests") or []:
+                if not isinstance(q, dict):
+                    continue
+                try:
+                    qid = int(q.get("id") or 0)
+                except (TypeError, ValueError):
+                    continue
+                spot_name = sname or sole
+                if qid > 0 and spot_name:
+                    out[qid] = spot_name
+        for q in war.get("quests") or []:
+            if not isinstance(q, dict) or not sole:
+                continue
+            try:
+                qid = int(q.get("id") or 0)
+            except (TypeError, ValueError):
+                continue
+            if qid > 0:
+                out.setdefault(qid, sole)
+    return out
+
+
 def _extract_enemies(ph: dict) -> list[list[dict]]:
     """从 nice phase.stages[].enemies[] 提取 wave 级简略敌人（name/hp）。"""
     waves: list[list[dict]] = []
@@ -249,7 +291,7 @@ def _build_items(items_cn, items_jp) -> dict[str, dict]:
     return items
 
 
-def build_payload(items_cn, items_jp, phase_items) -> dict:
+def build_payload(items_cn, items_jp, phase_items, cn_spot_map: dict[int, str] | None = None) -> dict:
     """纯函数：由道具导出与 (category, quest_id, phase, nice_phase) 组合成契约。
 
     phase_items 也兼容旧的 3 元组 (quest_id, phase, nice_phase)（按 free 处理）。
@@ -320,6 +362,7 @@ def build_payload(items_cn, items_jp, phase_items) -> dict:
             "name_jp": str(ph.get("name") or ""),
             "war_jp": str(ph.get("warLongName") or ""),
             "spot_jp": str(ph.get("spotName") or ""),
+            "spot_cn": str((cn_spot_map or {}).get(qid, "")),
             "type": str(ph.get("type") or CATEGORY_TYPES[cat]),
             "flags": list(ph.get("flags") or []),
             "consume": int(ph.get("consume") or 0),
@@ -394,6 +437,8 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
         ctype = str(q.get("consume_type") or "")
         if ctype not in ("ap", "apAndItem"):
             errs.append(f"quest {qid} consume_type 非法：{ctype}")
+        if not isinstance(q.get("spot_cn"), str):
+            errs.append(f"quest {qid} spot_cn 不是字符串")
         if int(q.get("consume") or 0) <= 0:
             errs.append(f"quest {qid} consume 非法")
         citems = q.get("consume_items")
@@ -561,6 +606,8 @@ def main(argv=None) -> int:
 
     items_cn = _cached_json(RAW_DIR / "material_drops_items_CN.json", URL_ITEMS_CN, a.force)
     items_jp = _cached_json(RAW_DIR / "material_drops_items_JP.json", URL_ITEMS_JP, a.force)
+    cn_wars = _cached_json(RAW_DIR / "nice_war.json", URL_WAR_CN, a.force)
+    cn_spot_map = build_cn_spot_map(cn_wars)
     basic = _cached_json(RAW_DIR / "material_drops_free_phases_JP.json", URL_FREE_JP, a.force)
     free_targets = [("free", qid, phase) for qid, phase in select_latest_free_phases(basic)]
     white_targets, crown_targets = _discover_special_quests(a.force)
@@ -580,7 +627,7 @@ def main(argv=None) -> int:
     t0 = time.time()
     phase_items = _fetch_phases(targets, a.force)
     print(f"phase 抓取完成：{len(phase_items)} 个（{time.time() - t0:.1f}s）")
-    payload = build_payload(items_cn, items_jp, phase_items)
+    payload = build_payload(items_cn, items_jp, phase_items, cn_spot_map)
     errs = validate_payload(payload)
     if errs:
         print("✗ 契约校验失败：")

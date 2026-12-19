@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T14:01:04+08:00",
+ "generated_at": "2026-12-19T14:30:53+08:00",
  "source": {
   "drops": "https://api.atlasacademy.io/nice/JP/quest/{qid}/{phase}",
   "names": "https://api.atlasacademy.io/export/{CN,JP}/nice_item.json",
@@ -16044,6 +16044,7 @@
    "name_jp": "屋敷跡",
    "war_jp": "特異点F\n炎上汚染都市 冬木",
    "spot_jp": "未確認座標Ｘ－Ａ",
+   "spot_cn": "未确认坐标Ｘ－Ａ",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16104,6 +16105,7 @@
    "name_jp": "爆心地",
    "war_jp": "特異点F\n炎上汚染都市 冬木",
    "spot_jp": "未確認座標Ｘ－Ｂ",
+   "spot_cn": "未确认坐标Ｘ－Ｂ",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16182,6 +16184,7 @@
    "name_jp": "大橋",
    "war_jp": "特異点F\n炎上汚染都市 冬木",
    "spot_jp": "未確認座標Ｘ－Ｃ",
+   "spot_cn": "未确认坐标Ｘ－Ｃ",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16268,6 +16271,7 @@
    "name_jp": "紅く染まった港",
    "war_jp": "特異点F\n炎上汚染都市 冬木",
    "spot_jp": "未確認座標Ｘ－Ｄ",
+   "spot_cn": "未确认坐标Ｘ－Ｄ",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16358,6 +16362,7 @@
    "name_jp": "骸彷徨う教会",
    "war_jp": "特異点F\n炎上汚染都市 冬木",
    "spot_jp": "未確認座標Ｘ－Ｅ",
+   "spot_cn": "未确认坐标Ｘ－Ｅ",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16460,6 +16465,7 @@
    "name_jp": "焼け崩れた校舎",
    "war_jp": "特異点F\n炎上汚染都市 冬木",
    "spot_jp": "未確認座標Ｘ－Ｆ",
+   "spot_cn": "未确认坐标Ｘ－Ｆ",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16574,6 +16580,7 @@
    "name_jp": "燃え盛る森",
    "war_jp": "特異点F\n炎上汚染都市 冬木",
    "spot_jp": "未確認座標Ｘ－Ｇ",
+   "spot_cn": "未确认坐标Ｘ－Ｇ",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16668,6 +16675,7 @@
    "name_jp": "大空洞",
    "war_jp": "特異点F\n炎上汚染都市 冬木",
    "spot_jp": "変動座標点０号",
+   "spot_cn": "变动坐标点０号",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16778,6 +16786,7 @@
    "name_jp": "危険地帯",
    "war_jp": "特異点F\n炎上汚染都市 冬木",
    "spot_jp": "未確認座標Ｘ－Ｇ",
+   "spot_cn": "未确认坐标Ｘ－Ｇ",
    "type": "free",
    "flags": [],
    "consume": 15,
@@ -16826,6 +16835,7 @@
    "name_jp": "ジャンヌ生誕の地",
    "war_jp": "第一特異点\n邪竜百年戦争 オルレアン",
    "spot_jp": "ドンレミ",
+   "spot_cn": "栋雷米",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16912,6 +16922,7 @@
    "name_jp": "始まりの砦",
    "war_jp": "第一特異点\n邪竜百年戦争 オルレアン",
    "spot_jp": "ヴォークルール",
+   "spot_cn": "沃库勒尔",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17010,6 +17021,7 @@
    "name_jp": "ロワールの畔",
    "war_jp": "第一特異点\n邪竜百年戦争 オルレアン",
    "spot_jp": "ラ・シャリテ",
+   "spot_cn": "拉沙里泰",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17124,6 +17136,7 @@
    "name_jp": "太古の森",
    "war_jp": "第一特異点\n邪竜百年戦争 オルレアン",
    "spot_jp": "ジュラ",
+   "spot_cn": "汝拉",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17262,6 +17275,7 @@
    "name_jp": "死者の街",
    "war_jp": "第一特異点\n邪竜百年戦争 オルレアン",
    "spot_jp": "リヨン",
+   "spot_cn": "里昂",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17368,6 +17382,7 @@
    "name_jp": "刃物の町",
    "war_jp": "第一特異点\n邪竜百年戦争 オルレアン",
    "spot_jp": "ティエール",
+   "spot_cn": "蒂耶尔",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17470,6 +17485,7 @@
    "name_jp": "運命の砦",
    "war_jp": "第一特異点\n邪竜百年戦争 オルレアン",
    "spot_jp": "オルレアン",
+   "spot_cn": "奥尔良",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17600,6 +17616,7 @@
    "name_jp": "芸術の都",
    "war_jp": "第一特異点\n邪竜百年戦争 オルレアン",
    "spot_jp": "パリ",
+   "spot_cn": "巴黎",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17750,6 +17767,7 @@
    "name_jp": "地中海を臨む",
    "war_jp": "第一特異点\n邪竜百年戦争 オルレアン",
    "spot_jp": "マルセイユ",
+   "spot_cn": "马赛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17844,6 +17862,7 @@
    "name_jp": "ワインで乾杯",
    "war_jp": "第一特異点\n邪竜百年戦争 オルレアン",
    "spot_jp": "ボルドー",
+   "spot_cn": "波尔多",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17942,6 +17961,7 @@
    "name_jp": "街道の女王",
    "war_jp": "第二特異点\n永続狂気帝国 セプテム",
    "spot_jp": "アッピア街道",
+   "spot_cn": "亚壁街道",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18060,6 +18080,7 @@
    "name_jp": "ローマは一日にして成らず",
    "war_jp": "第二特異点\n永続狂気帝国 セプテム",
    "spot_jp": "ローマ",
+   "spot_cn": "罗马",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18146,6 +18167,7 @@
    "name_jp": "花の都",
    "war_jp": "第二特異点\n永続狂気帝国 セプテム",
    "spot_jp": "フロレンティア",
+   "spot_cn": "佛罗伦萨",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18248,6 +18270,7 @@
    "name_jp": "平原の真中",
    "war_jp": "第二特異点\n永続狂気帝国 セプテム",
    "spot_jp": "メディオラヌム",
+   "spot_cn": "梅迪奥兰",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18334,6 +18357,7 @@
    "name_jp": "いにしえの港",
    "war_jp": "第二特異点\n永続狂気帝国 セプテム",
    "spot_jp": "マッシリア",
+   "spot_cn": "马西利亚",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18440,6 +18464,7 @@
    "name_jp": "燻る戦火",
    "war_jp": "第二特異点\n永続狂気帝国 セプテム",
    "spot_jp": "ガリア",
+   "spot_cn": "高卢",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18574,6 +18599,7 @@
    "name_jp": "女神の洞窟",
    "war_jp": "第二特異点\n永続狂気帝国 セプテム",
    "spot_jp": "形ある島",
+   "spot_cn": "有形之岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18676,6 +18702,7 @@
    "name_jp": "ローマの地平",
    "war_jp": "第二特異点\n永続狂気帝国 セプテム",
    "spot_jp": "連合首都",
+   "spot_cn": "联军首都",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18806,6 +18833,7 @@
    "name_jp": "沸き立つ大地",
    "war_jp": "第二特異点\n永続狂気帝国 セプテム",
    "spot_jp": "エトナ火山",
+   "spot_cn": "埃特纳火山",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18884,6 +18912,7 @@
    "name_jp": "霧深き森",
    "war_jp": "第二特異点\n永続狂気帝国 セプテム",
    "spot_jp": "ブリタニア",
+   "spot_cn": "不列颠尼亚",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18982,6 +19011,7 @@
    "name_jp": "黒い森",
    "war_jp": "第二特異点\n永続狂気帝国 セプテム",
    "spot_jp": "ゲルマニア",
+   "spot_cn": "日耳曼尼亚",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19100,6 +19130,7 @@
    "name_jp": "私掠船団",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "海賊船",
+   "spot_cn": "海盗船",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19194,6 +19225,7 @@
    "name_jp": "海賊のアジト",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "海賊島",
+   "spot_cn": "海盗岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19312,6 +19344,7 @@
    "name_jp": "呪われし海賊たち",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "王の住まう島",
+   "spot_cn": "王者的居岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19416,6 +19449,7 @@
    "name_jp": "牡牛の迷宮",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "地図に記された島",
+   "spot_cn": "地图上标记的岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19534,6 +19568,7 @@
    "name_jp": "自由の海原",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "潮目の海",
+   "spot_cn": "潮眼之海",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19664,6 +19699,7 @@
    "name_jp": "竜たちの楽園",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "翼竜の島",
+   "spot_cn": "翼龙之岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19770,6 +19806,7 @@
    "name_jp": "さまよえる幽霊船",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "嵐の海域",
+   "spot_cn": "暴风雨海域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19860,6 +19897,7 @@
    "name_jp": "静かな入り江",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "群島",
+   "spot_cn": "群岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19998,6 +20036,7 @@
    "name_jp": "船の墓場",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "暗礁海域",
+   "spot_cn": "暗礁海域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20124,6 +20163,7 @@
    "name_jp": "人跡未踏の島",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "カルデラの島",
+   "spot_cn": "火山臼之岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20234,6 +20274,7 @@
    "name_jp": "秘密航路",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "豊かな海",
+   "spot_cn": "丰硕之海",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20356,6 +20397,7 @@
    "name_jp": "隠された島",
    "war_jp": "第三特異点\n封鎖終局四海 オケアノス",
    "spot_jp": "群島",
+   "spot_cn": "群岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20466,6 +20508,7 @@
    "name_jp": "霧と馬車とガス灯",
    "war_jp": "第四特異点\n死界魔霧都市 ロンドン",
    "spot_jp": "オールドストリート",
+   "spot_cn": "旧街",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20544,6 +20587,7 @@
    "name_jp": "貧民窟",
    "war_jp": "第四特異点\n死界魔霧都市 ロンドン",
    "spot_jp": "ホワイトチャペル",
+   "spot_cn": "白色教堂",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20662,6 +20706,7 @@
    "name_jp": "スクエアマイル",
    "war_jp": "第四特異点\n死界魔霧都市 ロンドン",
    "spot_jp": "シティ・オブ・ロンドン",
+   "spot_cn": "伦敦城",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20740,6 +20785,7 @@
    "name_jp": "魅惑の繁華街",
    "war_jp": "第四特異点\n死界魔霧都市 ロンドン",
    "spot_jp": "ソーホー",
+   "spot_cn": "苏活区",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20890,6 +20936,7 @@
    "name_jp": "スコットランドヤード",
    "war_jp": "第四特異点\n死界魔霧都市 ロンドン",
    "spot_jp": "ウェストミンスター",
+   "spot_cn": "威斯敏斯特",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21000,6 +21047,7 @@
    "name_jp": "王室の狩場",
    "war_jp": "第四特異点\n死界魔霧都市 ロンドン",
    "spot_jp": "リージェントパーク",
+   "spot_cn": "摄政公园",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21118,6 +21166,7 @@
    "name_jp": "癒しの井戸",
    "war_jp": "第四特異点\n死界魔霧都市 ロンドン",
    "spot_jp": "クラーケンウェル",
+   "spot_cn": "克勒肯维尔",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21260,6 +21309,7 @@
    "name_jp": "バラマーケット",
    "war_jp": "第四特異点\n死界魔霧都市 ロンドン",
    "spot_jp": "サザーク",
+   "spot_cn": "萨瑟克",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21386,6 +21436,7 @@
    "name_jp": "水晶宮の残影",
    "war_jp": "第四特異点\n死界魔霧都市 ロンドン",
    "spot_jp": "ハイドパーク",
+   "spot_cn": "海德公园",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21528,6 +21579,7 @@
    "name_jp": "聖なる山",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "ブラックヒルズ",
+   "spot_cn": "布拉克山",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21596,6 +21648,7 @@
    "name_jp": "大きな河床",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "リバートン",
+   "spot_cn": "里弗顿",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21714,6 +21767,7 @@
    "name_jp": "マイル・ハイ・シティ",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "デンバー",
+   "spot_cn": "丹佛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21828,6 +21882,7 @@
    "name_jp": "ニューシカゴ",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "デミング",
+   "spot_cn": "德明",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21930,6 +21985,7 @@
    "name_jp": "テキサス・レンジャー",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "ラボック",
+   "spot_cn": "拉伯克",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22032,6 +22088,7 @@
    "name_jp": "カウタウン・コロシアム",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "ダラス",
+   "spot_cn": "达拉斯",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22118,6 +22175,7 @@
    "name_jp": "ウィークス・アイランド",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "アレクサンドリア",
+   "spot_cn": "亚历山德里亚",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22228,6 +22286,7 @@
    "name_jp": "監獄島",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "アルカトラズ",
+   "spot_cn": "阿尔卡特拉斯岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22338,6 +22397,7 @@
    "name_jp": "監視砦",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "デモイン",
+   "spot_cn": "得梅因",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22448,6 +22508,7 @@
    "name_jp": "グレートプレーンズ",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "カーニー",
+   "spot_cn": "卡尼",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22550,6 +22611,7 @@
    "name_jp": "ハート・オブ・ディクシー",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "モントゴメリー",
+   "spot_cn": "蒙哥马利",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22652,6 +22714,7 @@
    "name_jp": "ゴールドラッシュ",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "シャーロット",
+   "spot_cn": "夏洛特",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22794,6 +22857,7 @@
    "name_jp": "特別行政区",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "ワシントン",
+   "spot_cn": "华盛顿",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22912,6 +22976,7 @@
    "name_jp": "ウィンディ・シティ",
    "war_jp": "第五特異点\n北米神話大戦 イ・プルーリバス・ウナム",
    "spot_jp": "シカゴ",
+   "spot_cn": "芝加哥",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23022,6 +23087,7 @@
    "name_jp": "神獣の庭",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "砂嵐の砂漠",
+   "spot_cn": "沙尘暴的沙漠",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23132,6 +23198,7 @@
    "name_jp": "灼熱の頂",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "明けの砂丘",
+   "spot_cn": "黎明的沙丘",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23234,6 +23301,7 @@
    "name_jp": "血沸き肉躍る狂宴",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "死の荒野",
+   "spot_cn": "死之荒野",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23328,6 +23396,7 @@
    "name_jp": "枯れ果てた山稜",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "東の村",
+   "spot_cn": "东之村",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23430,6 +23499,7 @@
    "name_jp": "遊撃騎士隊",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "円卓の砦",
+   "spot_cn": "圆桌要塞",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23556,6 +23626,7 @@
    "name_jp": "死を告げる天使",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "晩鐘廟",
+   "spot_cn": "晚钟庙",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23662,6 +23733,7 @@
    "name_jp": "無情の残影",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "西の村跡",
+   "spot_cn": "西之村遗迹",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23756,6 +23828,7 @@
    "name_jp": "巨人の穴倉",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "アトラス院",
+   "spot_cn": "阿特拉斯院",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23874,6 +23947,7 @@
    "name_jp": "夢幻の蜃気楼",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "隠れ村",
+   "spot_cn": "隐秘之村",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23970,6 +24044,7 @@
    "name_jp": "太陽王の居城",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "大神殿",
+   "spot_cn": "大神殿",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24076,6 +24151,7 @@
    "name_jp": "聖別の門",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "聖都正門",
+   "spot_cn": "圣都正门",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24160,6 +24236,7 @@
    "name_jp": "理想都市",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "聖都市街",
+   "spot_cn": "圣都市街",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24286,6 +24363,7 @@
    "name_jp": "千年王国",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "王城",
+   "spot_cn": "王城",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24384,6 +24462,7 @@
    "name_jp": "荒涼たる世界",
    "war_jp": "第六特異点\n神聖円卓領域 キャメロット",
    "spot_jp": "無の大地",
+   "spot_cn": "无之大地",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24514,6 +24593,7 @@
    "name_jp": "失われた都",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "廃都バビロン",
+   "spot_cn": "废都巴比伦",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24600,6 +24680,7 @@
    "name_jp": "戦禍の眺望",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "北の高台",
+   "spot_cn": "北之高台",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24698,6 +24779,7 @@
    "name_jp": "魔獣の住処",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "黒い杉の森",
+   "spot_cn": "黑色杉木林",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24804,6 +24886,7 @@
    "name_jp": "旅人の抜け道",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "高原",
+   "spot_cn": "高原",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24914,6 +24997,7 @@
    "name_jp": "川間の大地",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "湿原",
+   "spot_cn": "湿地",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25016,6 +25100,7 @@
    "name_jp": "ジャガー・パーク",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "ウル",
+   "spot_cn": "乌尔",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25134,6 +25219,7 @@
    "name_jp": "王権の地",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "エリドゥ",
+   "spot_cn": "埃里都",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25244,6 +25330,7 @@
    "name_jp": "母なる海",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "観測所",
+   "spot_cn": "观测所",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25350,6 +25437,7 @@
    "name_jp": "豊穣祈願",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "葦の原",
+   "spot_cn": "芦苇原",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25436,6 +25524,7 @@
    "name_jp": "冥界のとば口",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "クタ",
+   "spot_cn": "库撒",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25538,6 +25627,7 @@
    "name_jp": "魔獣戦線跡地",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "北壁",
+   "spot_cn": "北壁",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25640,6 +25730,7 @@
    "name_jp": "天と地の結び目",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "ニップル",
+   "spot_cn": "尼普尔",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25730,6 +25821,7 @@
    "name_jp": "震える霊峰",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "エビフ山",
+   "spot_cn": "艾比夫山",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25820,6 +25912,7 @@
    "name_jp": "胎動せし山",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "鮮血神殿",
+   "spot_cn": "鲜血神殿",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25912,6 +26005,7 @@
    "name_jp": "大江山盗賊団",
    "war_jp": "第七特異点\n絶対魔獣戦線 バビロニア",
    "spot_jp": "エビフ山",
+   "spot_cn": "艾比夫山",
    "type": "free",
    "flags": [],
    "consume": 21,
@@ -26004,6 +26098,7 @@
    "name_jp": "雑居ビル街",
    "war_jp": "亜種特異点Ⅰ\n悪性隔絶魔境 新宿",
    "spot_jp": "代々木ニ丁目",
+   "spot_cn": "代代木二丁目",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26078,6 +26173,7 @@
    "name_jp": "テリトリー",
    "war_jp": "亜種特異点Ⅰ\n悪性隔絶魔境 新宿",
    "spot_jp": "国道20号",
+   "spot_cn": "国道20号",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26176,6 +26272,7 @@
    "name_jp": "コンクリートダンジョン",
    "war_jp": "亜種特異点Ⅰ\n悪性隔絶魔境 新宿",
    "spot_jp": "新宿駅",
+   "spot_cn": "新宿站",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26278,6 +26375,7 @@
    "name_jp": "ホテル街",
    "war_jp": "亜種特異点Ⅰ\n悪性隔絶魔境 新宿",
    "spot_jp": "新宿四丁目",
+   "spot_cn": "新宿四丁目",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26376,6 +26474,7 @@
    "name_jp": "不夜城",
    "war_jp": "亜種特異点Ⅰ\n悪性隔絶魔境 新宿",
    "spot_jp": "歌舞伎町",
+   "spot_cn": "歌舞伎町",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26466,6 +26565,7 @@
    "name_jp": "ライフリングホール",
    "war_jp": "亜種特異点Ⅰ\n悪性隔絶魔境 新宿",
    "spot_jp": "バレルタワー",
+   "spot_cn": "枪身塔",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26552,6 +26652,7 @@
    "name_jp": "キリングパーティー",
    "war_jp": "亜種特異点Ⅰ\n悪性隔絶魔境 新宿",
    "spot_jp": "パーティー会場",
+   "spot_cn": "舞会会场",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26678,6 +26779,7 @@
    "name_jp": "ブリーチローダー",
    "war_jp": "亜種特異点Ⅰ\n悪性隔絶魔境 新宿",
    "spot_jp": "タワー最上階",
+   "spot_cn": "塔顶楼",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26768,6 +26870,7 @@
    "name_jp": "デモンズガーデン",
    "war_jp": "亜種特異点Ⅰ\n悪性隔絶魔境 新宿",
    "spot_jp": "新宿御苑",
+   "spot_cn": "新宿御苑",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26858,6 +26961,7 @@
    "name_jp": "レインボータウン",
    "war_jp": "亜種特異点Ⅰ\n悪性隔絶魔境 新宿",
    "spot_jp": "新宿二丁目",
+   "spot_cn": "新宿二丁目",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26984,6 +27088,7 @@
    "name_jp": "苔照らす野原",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "地底平原",
+   "spot_cn": "地底平原",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27086,6 +27191,7 @@
    "name_jp": "戦士の狩り場",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "野営地",
+   "spot_cn": "野营地",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27208,6 +27314,7 @@
    "name_jp": "アマゾネスの宴",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "川辺の町",
+   "spot_cn": "河边城市",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27334,6 +27441,7 @@
    "name_jp": "夢想の里",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "桃源郷",
+   "spot_cn": "桃源乡",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27444,6 +27552,7 @@
    "name_jp": "背徳の都",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "イース",
+   "spot_cn": "伊苏",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27538,6 +27647,7 @@
    "name_jp": "罪人捨て場",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "北の断崖",
+   "spot_cn": "北部断崖",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27628,6 +27738,7 @@
    "name_jp": "眠らぬ街",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "不夜城",
+   "spot_cn": "不夜城",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27718,6 +27829,7 @@
    "name_jp": "ジャングルハイキング",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "山裾の密林",
+   "spot_cn": "山脚密林",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27868,6 +27980,7 @@
    "name_jp": "ジャングルクルーズ",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "地底大河",
+   "spot_cn": "地底大河",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27994,6 +28107,7 @@
    "name_jp": "湖中楼閣",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "竜宮城",
+   "spot_cn": "龙宫城",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -28088,6 +28202,7 @@
    "name_jp": "黄金郷",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "エルドラド",
+   "spot_cn": "黄金国",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -28178,6 +28293,7 @@
    "name_jp": "ダイヤモンドの谷",
    "war_jp": "亜種特異点Ⅱ\n伝承地底世界 アガルタ",
    "spot_jp": "大地の裂け目",
+   "spot_cn": "大地裂隙",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -28288,6 +28404,7 @@
    "name_jp": "田園風景",
    "war_jp": "亜種並行世界\n屍山血河舞台 下総国",
    "spot_jp": "田んぼ",
+   "spot_cn": "农田",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -28400,6 +28517,7 @@
    "name_jp": "寂寂たる集落",
    "war_jp": "亜種並行世界\n屍山血河舞台 下総国",
    "spot_jp": "里",
+   "spot_cn": "村落",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -28520,6 +28638,7 @@
    "name_jp": "千手千眼",
    "war_jp": "亜種並行世界\n屍山血河舞台 下総国",
    "spot_jp": "庵",
+   "spot_cn": "草庵",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -28632,6 +28751,7 @@
    "name_jp": "栄枯盛衰",
    "war_jp": "亜種並行世界\n屍山血河舞台 下総国",
    "spot_jp": "城下町",
+   "spot_cn": "城下町",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -28716,6 +28836,7 @@
    "name_jp": "兵どもが夢の跡",
    "war_jp": "亜種並行世界\n屍山血河舞台 下総国",
    "spot_jp": "合戦場",
+   "spot_cn": "战役之地",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -28836,6 +28957,7 @@
    "name_jp": "貴船の城",
    "war_jp": "亜種並行世界\n屍山血河舞台 下総国",
    "spot_jp": "土気城",
+   "spot_cn": "土气城",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -28940,6 +29062,7 @@
    "name_jp": "名もなき霊峰",
    "war_jp": "亜種並行世界\n屍山血河舞台 下総国",
    "spot_jp": "裏山",
+   "spot_cn": "后山",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29052,6 +29175,7 @@
    "name_jp": "古戦場",
    "war_jp": "亜種並行世界\n屍山血河舞台 下総国",
    "spot_jp": "荒川の原",
+   "spot_cn": "荒川之原",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29156,6 +29280,7 @@
    "name_jp": "戦戦恐恐",
    "war_jp": "亜種並行世界\n屍山血河舞台 下総国",
    "spot_jp": "裏山",
+   "spot_cn": "后山",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29252,6 +29377,7 @@
    "name_jp": "ループステリトリー",
    "war_jp": "亜種特異点Ⅳ\n禁忌降臨庭園 セイレム",
    "spot_jp": "静寂な森",
+   "spot_cn": "寂静之森",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29339,6 +29465,7 @@
    "name_jp": "クロウズネスト",
    "war_jp": "亜種特異点Ⅳ\n禁忌降臨庭園 セイレム",
    "spot_jp": "カーター家",
+   "spot_cn": "卡特家",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29430,6 +29557,7 @@
    "name_jp": "コートルーム",
    "war_jp": "亜種特異点Ⅳ\n禁忌降臨庭園 セイレム",
    "spot_jp": "公会堂",
+   "spot_cn": "公众集会堂",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29509,6 +29637,7 @@
    "name_jp": "ダービーワーフ",
    "war_jp": "亜種特異点Ⅳ\n禁忌降臨庭園 セイレム",
    "spot_jp": "波止場",
+   "spot_cn": "码头",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29620,6 +29749,7 @@
    "name_jp": "セブンゲイブルズ",
    "war_jp": "亜種特異点Ⅳ\n禁忌降臨庭園 セイレム",
    "spot_jp": "郊外の屋敷",
+   "spot_cn": "郊外的宅邸",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29739,6 +29869,7 @@
    "name_jp": "アルケミックフィールド",
    "war_jp": "亜種特異点Ⅳ\n禁忌降臨庭園 セイレム",
    "spot_jp": "ウェイトリー家",
+   "spot_cn": "维特利家",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29842,6 +29973,7 @@
    "name_jp": "コモンズビュー",
    "war_jp": "亜種特異点Ⅳ\n禁忌降臨庭園 セイレム",
    "spot_jp": "牧草地",
+   "spot_cn": "牧草地",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29953,6 +30085,7 @@
    "name_jp": "エクスキューションサイト",
    "war_jp": "亜種特異点Ⅳ\n禁忌降臨庭園 セイレム",
    "spot_jp": "ガローの丘",
+   "spot_cn": "加罗丘陵",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30056,6 +30189,7 @@
    "name_jp": "セーフハウス",
    "war_jp": "亜種特異点Ⅳ\n禁忌降臨庭園 セイレム",
    "spot_jp": "隠れ家",
+   "spot_cn": "隐匿处",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30163,6 +30297,7 @@
    "name_jp": "ピューリティドメイン",
    "war_jp": "亜種特異点Ⅳ\n禁忌降臨庭園 セイレム",
    "spot_jp": "空き家",
+   "spot_cn": "空房",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30270,6 +30405,7 @@
    "name_jp": "ウィッチダンジョン",
    "war_jp": "亜種特異点Ⅳ\n禁忌降臨庭園 セイレム",
    "spot_jp": "留置所",
+   "spot_cn": "拘留所",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30381,6 +30517,7 @@
    "name_jp": "ルーシ高地",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "アンカーポイント",
+   "spot_cn": "锚点",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -30491,6 +30628,7 @@
    "name_jp": "獣の街",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "ヤガ・スモレンスク",
+   "spot_cn": "雅嘎·斯摩棱斯克",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -30585,6 +30723,7 @@
    "name_jp": "地下冷凍庫",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "風穴氷窟",
+   "spot_cn": "风穴冰窟",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -30687,6 +30826,7 @@
    "name_jp": "崖上の城塞",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "叛逆軍の砦",
+   "spot_cn": "反叛军的堡垒",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -30797,6 +30937,7 @@
    "name_jp": "梟の村",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "ヤガ・スィチョーフカ",
+   "spot_cn": "雅嘎·瑟乔夫卡",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -30899,6 +31040,7 @@
    "name_jp": "雪に沈む焼け跡",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "焼き払われた村",
+   "spot_cn": "烧光的村庄",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31001,6 +31143,7 @@
    "name_jp": "見捨てられた村",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "ヤガ・ヴャジマ",
+   "spot_cn": "雅嘎·维亚济马",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31103,6 +31246,7 @@
    "name_jp": "辺境の村",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "ヤガ・ジェメンスク",
+   "spot_cn": "雅嘎·杰缅斯克",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31213,6 +31357,7 @@
    "name_jp": "悴む教会",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "ヤガ・トゥーラ",
+   "spot_cn": "雅嘎·图拉",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31331,6 +31476,7 @@
    "name_jp": "巨象の足跡",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "潰れた村",
+   "spot_cn": "遭毁灭的村庄",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31441,6 +31587,7 @@
    "name_jp": "雪渓の城塞",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "大渓谷の砦",
+   "spot_cn": "大溪谷之堡垒",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31547,6 +31694,7 @@
    "name_jp": "眠れる都",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "ヤガ・モスクワ",
+   "spot_cn": "雅嘎·莫斯科",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31633,6 +31781,7 @@
    "name_jp": "裂けた凍土",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "大樹の根元",
+   "spot_cn": "大树根部",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31751,6 +31900,7 @@
    "name_jp": "牢獄跡",
    "war_jp": "Lostbelt No.1\n永久凍土帝国 アナスタシア",
    "spot_jp": "ヤガ・リャザン",
+   "spot_cn": "雅嘎·梁赞",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31857,6 +32007,7 @@
    "name_jp": "穏やかな雪原",
    "war_jp": "Lostbelt No.2\n無間氷焔世紀 ゲッテルデメルング",
    "spot_jp": "ランディングポイント",
+   "spot_cn": "登陆点",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31971,6 +32122,7 @@
    "name_jp": "銀世界",
    "war_jp": "Lostbelt No.2\n無間氷焔世紀 ゲッテルデメルング",
    "spot_jp": "薄氷の丘",
+   "spot_cn": "薄冰之丘",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32065,6 +32217,7 @@
    "name_jp": "炎と氷の狭間",
    "war_jp": "Lostbelt No.2\n無間氷焔世紀 ゲッテルデメルング",
    "spot_jp": "巨人の花園",
+   "spot_cn": "巨人的花园",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32151,6 +32304,7 @@
    "name_jp": "クローズドシェルター",
    "war_jp": "Lostbelt No.2\n無間氷焔世紀 ゲッテルデメルング",
    "spot_jp": "第23集落",
+   "spot_cn": "第23村落",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32261,6 +32415,7 @@
    "name_jp": "皇帝の寝床",
    "war_jp": "Lostbelt No.2\n無間氷焔世紀 ゲッテルデメルング",
    "spot_jp": "英雄の穴倉",
+   "spot_cn": "英雄的地窖",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32363,6 +32518,7 @@
    "name_jp": "氷の架け橋",
    "war_jp": "Lostbelt No.2\n無間氷焔世紀 ゲッテルデメルング",
    "spot_jp": "雪と氷の城",
+   "spot_cn": "雪与冰之城",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32449,6 +32605,7 @@
    "name_jp": "絶佳峡谷",
    "war_jp": "Lostbelt No.2\n無間氷焔世紀 ゲッテルデメルング",
    "spot_jp": "果てへと至る道",
+   "spot_cn": "通往尽头之路",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32547,6 +32704,7 @@
    "name_jp": "霜息吹く山脈",
    "war_jp": "Lostbelt No.2\n無間氷焔世紀 ゲッテルデメルング",
    "spot_jp": "炎の館",
+   "spot_cn": "炎之馆",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32657,6 +32815,7 @@
    "name_jp": "クローンシェルター",
    "war_jp": "Lostbelt No.2\n無間氷焔世紀 ゲッテルデメルング",
    "spot_jp": "第67集落",
+   "spot_cn": "第67村落",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32763,6 +32922,7 @@
    "name_jp": "限界領域",
    "war_jp": "Lostbelt No.2\n無間氷焔世紀 ゲッテルデメルング",
    "spot_jp": "北の境界",
+   "spot_cn": "北之境界",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32857,6 +33017,7 @@
    "name_jp": "死せる戦士たちの武器庫",
    "war_jp": "Lostbelt No.2\n無間氷焔世紀 ゲッテルデメルング",
    "spot_jp": "忘れられた神殿",
+   "spot_cn": "被遗忘的神殿",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32959,6 +33120,7 @@
    "name_jp": "収穫日和",
    "war_jp": "Lostbelt No.3\n人智統合真国 シン",
    "spot_jp": "シーディングポイント",
+   "spot_cn": "播种地",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33061,6 +33223,7 @@
    "name_jp": "凄凄切切",
    "war_jp": "Lostbelt No.3\n人智統合真国 シン",
    "spot_jp": "隣村",
+   "spot_cn": "邻村",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33167,6 +33330,7 @@
    "name_jp": "虎穴虎子",
    "war_jp": "Lostbelt No.3\n人智統合真国 シン",
    "spot_jp": "氷冷窟",
+   "spot_cn": "冰冷窟",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33265,6 +33429,7 @@
    "name_jp": "ヒナゲシの園",
    "war_jp": "Lostbelt No.3\n人智統合真国 シン",
    "spot_jp": "芥の陣幕",
+   "spot_cn": "芥之阵营",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33383,6 +33548,7 @@
    "name_jp": "仰天不愧",
    "war_jp": "Lostbelt No.3\n人智統合真国 シン",
    "spot_jp": "景陽原",
+   "spot_cn": "景阳原",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33493,6 +33659,7 @@
    "name_jp": "有朋遠来",
    "war_jp": "Lostbelt No.3\n人智統合真国 シン",
    "spot_jp": "山陽丘",
+   "spot_cn": "山阳丘",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33607,6 +33774,7 @@
    "name_jp": "青天白日",
    "war_jp": "Lostbelt No.3\n人智統合真国 シン",
    "spot_jp": "収容所",
+   "spot_cn": "收容所",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33709,6 +33877,7 @@
    "name_jp": "水紫山明",
    "war_jp": "Lostbelt No.3\n人智統合真国 シン",
    "spot_jp": "石泉峡",
+   "spot_cn": "石泉峡",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33819,6 +33988,7 @@
    "name_jp": "白黒分明",
    "war_jp": "Lostbelt No.3\n人智統合真国 シン",
    "spot_jp": "大坪峪",
+   "spot_cn": "大坪峪",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33929,6 +34099,7 @@
    "name_jp": "鳳鳴朝陽",
    "war_jp": "Lostbelt No.3\n人智統合真国 シン",
    "spot_jp": "咸陽",
+   "spot_cn": "咸阳",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34047,6 +34218,7 @@
    "name_jp": "地下鍛練場",
    "war_jp": "Lostbelt No.3\n人智統合真国 シン",
    "spot_jp": "八門洞",
+   "spot_cn": "八门洞",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34133,6 +34305,7 @@
    "name_jp": "修行の旅路",
    "war_jp": "Lostbelt No.4\n創世滅亡輪廻 ユガ・クシェートラ",
    "spot_jp": "イニシエートポイント",
+   "spot_cn": "起始点",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34239,6 +34412,7 @@
    "name_jp": "信心深き町",
    "war_jp": "Lostbelt No.4\n創世滅亡輪廻 ユガ・クシェートラ",
    "spot_jp": "ビーチュ",
+   "spot_cn": "比丘",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34357,6 +34531,7 @@
    "name_jp": "瞑想の岩屋",
    "war_jp": "Lostbelt No.4\n創世滅亡輪廻 ユガ・クシェートラ",
    "spot_jp": "隠遁窟",
+   "spot_cn": "隐遁窟",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34463,6 +34638,7 @@
    "name_jp": "悟りの頂",
    "war_jp": "Lostbelt No.4\n創世滅亡輪廻 ユガ・クシェートラ",
    "spot_jp": "北の霊峰",
+   "spot_cn": "北之灵峰",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34565,6 +34741,7 @@
    "name_jp": "祈りの広場",
    "war_jp": "Lostbelt No.4\n創世滅亡輪廻 ユガ・クシェートラ",
    "spot_jp": "西の断層",
+   "spot_cn": "西之断层",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34671,6 +34848,7 @@
    "name_jp": "壁の村",
    "war_jp": "Lostbelt No.4\n創世滅亡輪廻 ユガ・クシェートラ",
    "spot_jp": "ディーヴァール",
+   "spot_cn": "迪瓦尔",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34765,6 +34943,7 @@
    "name_jp": "悪魔の縄張り",
    "war_jp": "Lostbelt No.4\n創世滅亡輪廻 ユガ・クシェートラ",
    "spot_jp": "神の空岩跡",
+   "spot_cn": "神之空岩遗迹",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34867,6 +35046,7 @@
    "name_jp": "癒されし町",
    "war_jp": "Lostbelt No.4\n創世滅亡輪廻 ユガ・クシェートラ",
    "spot_jp": "南の町",
+   "spot_cn": "南之城镇",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34985,6 +35165,7 @@
    "name_jp": "大龍の寝床",
    "war_jp": "Lostbelt No.4\n創世滅亡輪廻 ユガ・クシェートラ",
    "spot_jp": "無窮の地",
+   "spot_cn": "无穷之地",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35079,6 +35260,7 @@
    "name_jp": "デーヴァローカ",
    "war_jp": "Lostbelt No.4\n創世滅亡輪廻 ユガ・クシェートラ",
    "spot_jp": "東の花園",
+   "spot_cn": "东之花园",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35173,6 +35355,7 @@
    "name_jp": "幻の海洋",
    "war_jp": "Lostbelt No.5\n神代巨神海洋 アトランティス",
    "spot_jp": "セーリングポイント",
+   "spot_cn": "起航点",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35275,6 +35458,7 @@
    "name_jp": "焚火の海辺",
    "war_jp": "Lostbelt No.5\n神代巨神海洋 アトランティス",
    "spot_jp": "ヘスティア島",
+   "spot_cn": "赫斯提亚岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35385,6 +35569,7 @@
    "name_jp": "三叉の野原",
    "war_jp": "Lostbelt No.5\n神代巨神海洋 アトランティス",
    "spot_jp": "ヘカテ島",
+   "spot_cn": "赫卡忒岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35487,6 +35672,7 @@
    "name_jp": "恐怖の荒野",
    "war_jp": "Lostbelt No.5\n神代巨神海洋 アトランティス",
    "spot_jp": "デイモス島",
+   "spot_cn": "戴摩斯岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35589,6 +35775,7 @@
    "name_jp": "正義の神殿",
    "war_jp": "Lostbelt No.5\n神代巨神海洋 アトランティス",
    "spot_jp": "アストライア島",
+   "spot_cn": "阿斯特赖亚岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35695,6 +35882,7 @@
    "name_jp": "母なる砂浜",
    "war_jp": "Lostbelt No.5\n神代巨神海洋 アトランティス",
    "spot_jp": "テティス島",
+   "spot_cn": "忒提斯岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35801,6 +35989,7 @@
    "name_jp": "争いの平原",
    "war_jp": "Lostbelt No.5\n神代巨神海洋 アトランティス",
    "spot_jp": "エリス島",
+   "spot_cn": "厄里斯岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35915,6 +36104,7 @@
    "name_jp": "神罰の荒海",
    "war_jp": "Lostbelt No.5\n神代巨神海洋 アトランティス",
    "spot_jp": "ネメシス島",
+   "spot_cn": "涅墨西斯岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36013,6 +36203,7 @@
    "name_jp": "死の祭壇",
    "war_jp": "Lostbelt No.5\n神代巨神海洋 アトランティス",
    "spot_jp": "タナトス島",
+   "spot_cn": "塔那托斯岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36115,6 +36306,7 @@
    "name_jp": "人知れぬ辺境",
    "war_jp": "Lostbelt No.5\n星間都市山脈 オリュンポス",
    "spot_jp": "グライディングポイント",
+   "spot_cn": "滑翔点",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36221,6 +36413,7 @@
    "name_jp": "大神殿を望む都",
    "war_jp": "Lostbelt No.5\n星間都市山脈 オリュンポス",
    "spot_jp": "星間都市西部",
+   "spot_cn": "星间都市西部",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36295,6 +36488,7 @@
    "name_jp": "大地と豊穣の都",
    "war_jp": "Lostbelt No.5\n星間都市山脈 オリュンポス",
    "spot_jp": "星間都市南部",
+   "spot_cn": "星间都市南部",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36405,6 +36599,7 @@
    "name_jp": "美と愛の都",
    "war_jp": "Lostbelt No.5\n星間都市山脈 オリュンポス",
    "spot_jp": "星間都市東部",
+   "spot_cn": "星间都市东部",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36523,6 +36718,7 @@
    "name_jp": "アンダー・フロント",
    "war_jp": "Lostbelt No.5\n星間都市山脈 オリュンポス",
    "spot_jp": "破神同盟基地",
+   "spot_cn": "破神同盟基地",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36629,6 +36825,7 @@
    "name_jp": "黎明の鍛冶場",
    "war_jp": "Lostbelt No.5\n星間都市山脈 オリュンポス",
    "spot_jp": "大工房",
+   "spot_cn": "大工房",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36735,6 +36932,7 @@
    "name_jp": "神の膝元",
    "war_jp": "Lostbelt No.5\n星間都市山脈 オリュンポス",
    "spot_jp": "祭壇街",
+   "spot_cn": "祭坛街",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36845,6 +37043,7 @@
    "name_jp": "神々の庭",
    "war_jp": "Lostbelt No.5\n星間都市山脈 オリュンポス",
    "spot_jp": "空中庭園",
+   "spot_cn": "空中庭园",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36943,6 +37142,7 @@
    "name_jp": "巨神の通り道",
    "war_jp": "Lostbelt No.5\n星間都市山脈 オリュンポス",
    "spot_jp": "機神回廊",
+   "spot_cn": "机神回廊",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37041,6 +37241,7 @@
    "name_jp": "神託の祭壇",
    "war_jp": "Lostbelt No.5\n星間都市山脈 オリュンポス",
    "spot_jp": "大祭壇",
+   "spot_cn": "大祭坛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37159,6 +37360,7 @@
    "name_jp": "シークレット・ハンガー",
    "war_jp": "Lostbelt No.5\n星間都市山脈 オリュンポス",
    "spot_jp": "地下機構帯・外周部",
+   "spot_cn": "地下机构带·外围",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37245,6 +37447,7 @@
    "name_jp": "侍従池領",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "七条四坊",
+   "spot_cn": "七条四坊",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37339,6 +37542,7 @@
    "name_jp": "西七条",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "七条二坊",
+   "spot_cn": "七条二坊",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37449,6 +37653,7 @@
    "name_jp": "引き回しの刑",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "六条大路",
+   "spot_cn": "六条大路",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37559,6 +37764,7 @@
    "name_jp": "中川のわたり",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "貴族邸",
+   "spot_cn": "贵族宅邸",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37661,6 +37867,7 @@
    "name_jp": "天子南面",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "朱雀門",
+   "spot_cn": "朱雀门",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37759,6 +37966,7 @@
    "name_jp": "宴の松原",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "平安宮",
+   "spot_cn": "平安宫",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37861,6 +38069,7 @@
    "name_jp": "千本通",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "朱雀大路",
+   "spot_cn": "朱雀大路",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37963,6 +38172,7 @@
    "name_jp": "狐のほら穴",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "稲荷神社",
+   "spot_cn": "稻荷神社",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38069,6 +38279,7 @@
    "name_jp": "百鬼夜行",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "大宮大路",
+   "spot_cn": "大宫大路",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38163,6 +38374,7 @@
    "name_jp": "一条邸",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "頼光の屋敷",
+   "spot_cn": "赖光的宅邸",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38265,6 +38477,7 @@
    "name_jp": "出会い橋",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "五条の橋",
+   "spot_cn": "五条大桥",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38359,6 +38572,7 @@
    "name_jp": "鬼の棲み処",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "大江山",
+   "spot_cn": "大江山",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38453,6 +38667,7 @@
    "name_jp": "鬼の遊び場",
    "war_jp": "地獄界曼荼羅 平安京",
    "spot_jp": "三条三坊",
+   "spot_cn": "三条三坊",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38551,6 +38766,7 @@
    "name_jp": "忘れじの砂浜",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "霧の海岸",
+   "spot_cn": "雾之海岸",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38665,6 +38881,7 @@
    "name_jp": "名なしの森",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "コーンウォールの村",
+   "spot_cn": "康沃尔之村",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38775,6 +38992,7 @@
    "name_jp": "トゥインクルカテドラル",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "ソールズベリー",
+   "spot_cn": "索尔兹伯里",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38893,6 +39111,7 @@
    "name_jp": "フェアリーズオークション",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "グロスター",
+   "spot_cn": "格洛斯特",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38987,6 +39206,7 @@
    "name_jp": "願いの淵",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "涙の河",
+   "spot_cn": "泪之河",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39089,6 +39309,7 @@
    "name_jp": "鉄の街、煤の海",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "ノリッジ",
+   "spot_cn": "诺里奇",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39187,6 +39408,7 @@
    "name_jp": "赦免の城",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "キャメロット",
+   "spot_cn": "卡美洛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39301,6 +39523,7 @@
    "name_jp": "希望の廃都",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "ロンディニウム",
+   "spot_cn": "伦蒂尼恩",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39403,6 +39626,7 @@
    "name_jp": "弱肉強食",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "マンチェスター",
+   "spot_cn": "曼彻斯特",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39509,6 +39733,7 @@
    "name_jp": "境界の森",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "湖水地方",
+   "spot_cn": "湖区",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39627,6 +39852,7 @@
    "name_jp": "大地の果て",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "果ての海岸",
+   "spot_cn": "尽头海岸",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39757,6 +39983,7 @@
    "name_jp": "雨の都",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "オークニー",
+   "spot_cn": "奥克尼",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39887,6 +40114,7 @@
    "name_jp": "スイーツキッチン",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "エディンバラ",
+   "spot_cn": "爱丁堡",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39997,6 +40225,7 @@
    "name_jp": "カルネージシアター",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "ニュー・ダーリントン",
+   "spot_cn": "新达灵顿",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40107,6 +40336,7 @@
    "name_jp": "レストランストリート",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "オックスフォード",
+   "spot_cn": "牛津",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40209,6 +40439,7 @@
    "name_jp": "ドーバーハウス",
    "war_jp": "Lostbelt No.6\n妖精円卓領域 アヴァロン・ル・フェ",
    "spot_jp": "ドーバーハウス",
+   "spot_cn": "多佛宅邸",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40327,6 +40558,7 @@
    "name_jp": "陣地作成",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "狭間の街",
+   "spot_cn": "边界城镇",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40429,6 +40661,7 @@
    "name_jp": "愚者の分かれ道",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "暁の平原",
+   "spot_cn": "破晓平原",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40531,6 +40764,7 @@
    "name_jp": "三界分立",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "中つ森",
+   "spot_cn": "中部森林",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40637,6 +40871,7 @@
    "name_jp": "隠者の逃げ道",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "薄暮れの森",
+   "spot_cn": "黄昏之森",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40747,6 +40982,7 @@
    "name_jp": "要害の砦",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "天嶮山脈",
+   "spot_cn": "天崄山脉",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40845,6 +41081,7 @@
    "name_jp": "遍歴の都",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "王道界域拠点",
+   "spot_cn": "王道界域据点",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40955,6 +41192,7 @@
    "name_jp": "月光大砲増幅装置",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "クサンテンの塔",
+   "spot_cn": "克桑滕之塔",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41057,6 +41295,7 @@
    "name_jp": "傀儡の根城",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "アツァガウク砦",
+   "spot_cn": "阿查果克堡垒",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41159,6 +41398,7 @@
    "name_jp": "柔らかな残響",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "湖畔の平原",
+   "spot_cn": "湖畔平原",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41277,6 +41517,7 @@
    "name_jp": "一夜要塞",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "シルミウム",
+   "spot_cn": "锡尔米乌姆",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41371,6 +41612,7 @@
    "name_jp": "贖罪の都",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "復権界域拠点",
+   "spot_cn": "复权界域据点",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41469,6 +41711,7 @@
    "name_jp": "空赤き大地",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "門前の平原",
+   "spot_cn": "门前平原",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41583,6 +41826,7 @@
    "name_jp": "真紅の絢爛と漆黒の狂気",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "復讐界域拠点",
+   "spot_cn": "复仇界域据点",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41689,6 +41933,7 @@
    "name_jp": "失落の滝",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "ライヘンバッハ",
+   "spot_cn": "莱辛巴赫",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41791,6 +42036,7 @@
    "name_jp": "未確認領域",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "果ての荒野",
+   "spot_cn": "止境荒野",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41909,6 +42155,7 @@
    "name_jp": "外壁補修中",
    "war_jp": "死想顕現界域 トラオム",
    "spot_jp": "ヨウィヌス砦",
+   "spot_cn": "约维努斯堡垒",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42011,6 +42258,7 @@
    "name_jp": "七つの洞窟",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "チコモストク",
+   "spot_cn": "奇科莫斯托克",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42117,6 +42365,7 @@
    "name_jp": "星詠みの丘",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "角のような岩山",
+   "spot_cn": "角形岩山",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42223,6 +42472,7 @@
    "name_jp": "大いなる太陽の恵み",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "トウモロコシ畑",
+   "spot_cn": "玉米地",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42349,6 +42599,7 @@
    "name_jp": "終わりなき河",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "トラトラウキ",
+   "spot_cn": "特拉特拉乌基",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42443,6 +42694,7 @@
    "name_jp": "実りある大平原",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "大平原",
+   "spot_cn": "大平原",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42553,6 +42805,7 @@
    "name_jp": "黄金都市",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "チチェン・イツァー",
+   "spot_cn": "奇琴伊察",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42655,6 +42908,7 @@
    "name_jp": "ジャガーフォース",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "クラッシュポイント",
+   "spot_cn": "坠机点",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42765,6 +43019,7 @@
    "name_jp": "刃と風の谷",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "イスタウキ",
+   "spot_cn": "伊斯塔乌基",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42879,6 +43134,7 @@
    "name_jp": "血と鳥の湖",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "メヒコシティ",
+   "spot_cn": "墨西哥城",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42997,6 +43253,7 @@
    "name_jp": "神話の王国",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "カーンの廃墟",
+   "spot_cn": "卡恩的废墟",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43103,6 +43360,7 @@
    "name_jp": "銀河砂丘",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "ソソアウワキ",
+   "spot_cn": "索索亚乌基",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43181,6 +43439,7 @@
    "name_jp": "歌うイルゥイカ・アトル",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "メツィティトラン",
+   "spot_cn": "梅兹蒂特兰",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43291,6 +43550,7 @@
    "name_jp": "太陽なき地底山脈",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "ヤヤウキ",
+   "spot_cn": "亚亚乌基",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43409,6 +43669,7 @@
    "name_jp": "水の廃都",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "カラクムル",
+   "spot_cn": "卡拉克穆尔",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43507,6 +43768,7 @@
    "name_jp": "コウモリの宮殿",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "ティカル遺跡",
+   "spot_cn": "蒂卡尔遗迹",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43633,6 +43895,7 @@
    "name_jp": "神の肉",
    "war_jp": "Lostbelt No.7\n黄金樹海紀行 ナウイ・ミクトラン",
    "spot_jp": "焼きモロコシ畑",
+   "spot_cn": "烤玉米地",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43731,6 +43994,7 @@
    "name_jp": "凍土の試練",
    "war_jp": "オーディール・コール",
    "spot_jp": "ロシアエリア",
+   "spot_cn": "俄罗斯区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43796,6 +44060,7 @@
    "name_jp": "悪夢のカボチャ",
    "war_jp": "オーディール・コール",
    "spot_jp": "東欧エリア",
+   "spot_cn": "东欧区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43835,6 +44100,7 @@
    "name_jp": "常夏の休暇",
    "war_jp": "オーディール・コール",
    "spot_jp": "ハワイエリア",
+   "spot_cn": "夏威夷区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43914,6 +44180,7 @@
    "name_jp": "荒野の歓楽",
    "war_jp": "オーディール・コール",
    "spot_jp": "アメリカ西部エリア",
+   "spot_cn": "美洲西部区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43997,6 +44264,7 @@
    "name_jp": "大堡礁の卵",
    "war_jp": "オーディール・コール",
    "spot_jp": "オセアニア北部エリア",
+   "spot_cn": "大洋洲北部区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44084,6 +44352,7 @@
    "name_jp": "隔離施設",
    "war_jp": "奏章Ⅰ 虚数羅針内界 ペーパームーン",
    "spot_jp": "修理部郊外",
+   "spot_cn": "修理部郊外",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44194,6 +44463,7 @@
    "name_jp": "救命救急講習",
    "war_jp": "奏章Ⅰ 虚数羅針内界 ペーパームーン",
    "spot_jp": "修理部本部",
+   "spot_cn": "修理部本部",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44288,6 +44558,7 @@
    "name_jp": "中央教会",
    "war_jp": "奏章Ⅰ 虚数羅針内界 ペーパームーン",
    "spot_jp": "警防部本部",
+   "spot_cn": "警防部本部",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44406,6 +44677,7 @@
    "name_jp": "マテリアルファーム",
    "war_jp": "奏章Ⅰ 虚数羅針内界 ペーパームーン",
    "spot_jp": "生産部農地",
+   "spot_cn": "生产部农地",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44496,6 +44768,7 @@
    "name_jp": "警備訓練プログラム",
    "war_jp": "奏章Ⅰ 虚数羅針内界 ペーパームーン",
    "spot_jp": "警防部広場",
+   "spot_cn": "警防部广场",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44598,6 +44871,7 @@
    "name_jp": "バトルキッチン",
    "war_jp": "奏章Ⅰ 虚数羅針内界 ペーパームーン",
    "spot_jp": "維持部本部",
+   "spot_cn": "维持部本部",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44708,6 +44982,7 @@
    "name_jp": "アンダーコンストラクション",
    "war_jp": "奏章Ⅰ 虚数羅針内界 ペーパームーン",
    "spot_jp": "外周部",
+   "spot_cn": "外围部",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44826,6 +45101,7 @@
    "name_jp": "ガレージエリア",
    "war_jp": "奏章Ⅰ 虚数羅針内界 ペーパームーン",
    "spot_jp": "移送部本部",
+   "spot_cn": "转运部本部",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44936,6 +45212,7 @@
    "name_jp": "屋台ストリート",
    "war_jp": "奏章Ⅰ 虚数羅針内界 ペーパームーン",
    "spot_jp": "維持部モール",
+   "spot_cn": "维持部商业街",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45046,6 +45323,7 @@
    "name_jp": "デバッギング",
    "war_jp": "奏章Ⅰ 虚数羅針内界 ペーパームーン",
    "spot_jp": "構築部本部",
+   "spot_cn": "构筑部本部",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45132,6 +45410,7 @@
    "name_jp": "ビッグストレージ",
    "war_jp": "奏章Ⅰ 虚数羅針内界 ペーパームーン",
    "spot_jp": "生産部本部",
+   "spot_cn": "生产部本部",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45242,6 +45521,7 @@
    "name_jp": "かいもの帰り",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "繁華街",
+   "spot_cn": "闹市区",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45340,6 +45620,7 @@
    "name_jp": "ないしょの待ち合わせ",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "自宅",
+   "spot_cn": "自家",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45434,6 +45715,7 @@
    "name_jp": "しずかな放課後",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "学校",
+   "spot_cn": "学校",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45520,6 +45802,7 @@
    "name_jp": "ななふしぎ調査",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "学校",
+   "spot_cn": "学校",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45638,6 +45921,7 @@
    "name_jp": "とつぜんの呼び出し",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "学校",
+   "spot_cn": "学校",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45732,6 +46016,7 @@
    "name_jp": "いのこり特訓",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "学校",
+   "spot_cn": "学校",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45842,6 +46127,7 @@
    "name_jp": "いつもの通い道",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "通学路",
+   "spot_cn": "上学路",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45940,6 +46226,7 @@
    "name_jp": "たびだちの駅",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "東京駅",
+   "spot_cn": "东京站",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46046,6 +46333,7 @@
    "name_jp": "であいの交差点",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "西新宿",
+   "spot_cn": "西新宿",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46148,6 +46436,7 @@
    "name_jp": "たたずむ摩天楼",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "西新宿",
+   "spot_cn": "西新宿",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46254,6 +46543,7 @@
    "name_jp": "あいにくの空模様",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "お台場",
+   "spot_cn": "御台场",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46348,6 +46638,7 @@
    "name_jp": "バードウォッチング",
    "war_jp": "奏章Ⅱ 不可逆廃棄孔 イド",
    "spot_jp": "新宿御苑",
+   "spot_cn": "新宿御苑",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46430,6 +46721,7 @@
    "name_jp": "トップ・オブ・ザ・ムーン",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "ブルジュ・ハリファ",
+   "spot_cn": "哈利法塔",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46548,6 +46840,7 @@
    "name_jp": "ムーン・ストリート",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "ダウンタウン",
+   "spot_cn": "市中心",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46666,6 +46959,7 @@
    "name_jp": "コンピューティング・シティ",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "オフィス街",
+   "spot_cn": "商务区",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46784,6 +47078,7 @@
    "name_jp": "ラグジュアリー・ビュッフェ",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "マリオンホテル",
+   "spot_cn": "马里昂酒店",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46910,6 +47205,7 @@
    "name_jp": "ワームズ・サンドボックス",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "砂上航路",
+   "spot_cn": "沙上航线",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47004,6 +47300,7 @@
    "name_jp": "ムーン・ウォーキング",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "オールド・ドバイ",
+   "spot_cn": "旧迪拜",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47114,6 +47411,7 @@
    "name_jp": "マシーナリー・タウン",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "機械工場",
+   "spot_cn": "机械工厂",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47228,6 +47526,7 @@
    "name_jp": "ムーン・ショッピング",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "コヤン・モール",
+   "spot_cn": "高扬购物中心",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47346,6 +47645,7 @@
    "name_jp": "ムーン・クルージング",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "クリークハーバー",
+   "spot_cn": "迪拜云溪港",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47472,6 +47772,7 @@
    "name_jp": "スター・ピッキング",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "ユニットビーチ",
+   "spot_cn": "单元海滩",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47566,6 +47867,7 @@
    "name_jp": "ケーキテーブル・ガーデン",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "クレーター中心部",
+   "spot_cn": "环形山中心区",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47688,6 +47990,7 @@
    "name_jp": "ファンタズム・パレード",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "？？？",
+   "spot_cn": "？？？",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47790,6 +48093,7 @@
    "name_jp": "ムーンバス・アイランド",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "パーム・ジュメイラ",
+   "spot_cn": "朱美拉棕榈岛",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47904,6 +48208,7 @@
    "name_jp": "ムーン・ドバイ・ファウンテン",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "噴水広場",
+   "spot_cn": "喷泉广场",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47990,6 +48295,7 @@
    "name_jp": "セレブリティ・ボート",
    "war_jp": "奏章Ⅲ 新霊長後継戦 アーキタイプ・インセプション",
    "spot_jp": "特別航路",
+   "spot_cn": "特别航路",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48084,6 +48390,7 @@
    "name_jp": "悪しきは罰せよ",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "大法廷",
+   "spot_cn": "大法庭",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48178,6 +48485,7 @@
    "name_jp": "色情に染まる街",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "色欲区",
+   "spot_cn": "色欲区",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48280,6 +48588,7 @@
    "name_jp": "住めば都のグラナート",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "グラナート",
+   "spot_cn": "格拉纳托",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48398,6 +48707,7 @@
    "name_jp": "禁じられた果実の園",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "暴食区",
+   "spot_cn": "暴食区",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48524,6 +48834,7 @@
    "name_jp": "亡者の群がる河",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "アケローン河",
+   "spot_cn": "阿刻戎河",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48642,6 +48953,7 @@
    "name_jp": "愛に溺れた罪人たち",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "色欲圏の街",
+   "spot_cn": "色欲圈的城市",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48760,6 +49072,7 @@
    "name_jp": "獄犬の縄張り",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "暴食圏の城塞",
+   "spot_cn": "暴食圈的要塞",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48854,6 +49167,7 @@
    "name_jp": "可憐な強欲城主",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "強欲圏の城塞",
+   "spot_cn": "贪婪圈的要塞",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48972,6 +49286,7 @@
    "name_jp": "憤怒の集う死沼",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "ステュクス沼",
+   "spot_cn": "斯堤克斯沼泽",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49074,6 +49389,7 @@
    "name_jp": "魅惑の絶対支配",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "暴力圏の街",
+   "spot_cn": "暴力圈的城市",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49208,6 +49524,7 @@
    "name_jp": "渦巻く悪意の応酬",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "罪人の戦場",
+   "spot_cn": "罪人的战场",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49334,6 +49651,7 @@
    "name_jp": "氷原に轟く嘆き",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "永遠の氷牢",
+   "spot_cn": "永恒的冰狱",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49452,6 +49770,7 @@
    "name_jp": "悔悟の祈り",
    "war_jp": "奏章Ⅳ 人類裁決法廷 トリニティ・メタトロニオス",
    "spot_jp": "憤怒区",
+   "spot_cn": "愤怒区",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49554,6 +49873,7 @@
    "name_jp": "邪竜の残影",
    "war_jp": "？？？編 郷愁永巡刻盤 パスト・カルデア",
    "spot_jp": "第一特異点",
+   "spot_cn": "",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49672,6 +49992,7 @@
    "name_jp": "永久に続く帝国",
    "war_jp": "？？？編 郷愁永巡刻盤 パスト・カルデア",
    "spot_jp": "第二特異点",
+   "spot_cn": "",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49798,6 +50119,7 @@
    "name_jp": "封鎖された海域",
    "war_jp": "？？？編 郷愁永巡刻盤 パスト・カルデア",
    "spot_jp": "第三特異点",
+   "spot_cn": "",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49924,6 +50246,7 @@
    "name_jp": "魔霧に覆われし都",
    "war_jp": "？？？編 郷愁永巡刻盤 パスト・カルデア",
    "spot_jp": "第四特異点",
+   "spot_cn": "",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50042,6 +50365,7 @@
    "name_jp": "神話息づく大地",
    "war_jp": "？？？編 郷愁永巡刻盤 パスト・カルデア",
    "spot_jp": "第五特異点",
+   "spot_cn": "",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50136,6 +50460,7 @@
    "name_jp": "聖地の争い",
    "war_jp": "？？？編 郷愁永巡刻盤 パスト・カルデア",
    "spot_jp": "第六特異点",
+   "spot_cn": "",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50262,6 +50587,7 @@
    "name_jp": "母なる海の仔",
    "war_jp": "？？？編 郷愁永巡刻盤 パスト・カルデア",
    "spot_jp": "第七特異点",
+   "spot_cn": "",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50380,6 +50706,7 @@
    "name_jp": "終点の神殿",
    "war_jp": "？？？編 郷愁永巡刻盤 パスト・カルデア",
    "spot_jp": "終局特異点",
+   "spot_cn": "",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50474,6 +50801,7 @@
    "name_jp": "恐竜たちの楽園",
    "war_jp": "？？？編 郷愁永巡刻盤 パスト・カルデア",
    "spot_jp": "カルデア",
+   "spot_cn": "",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50560,6 +50888,7 @@
    "name_jp": "原初の海",
    "war_jp": "？？？編 郷愁永巡刻盤 パスト・カルデア",
    "spot_jp": "カルデア",
+   "spot_cn": "",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50646,6 +50975,7 @@
    "name_jp": "残された神話",
    "war_jp": "オーディール・コール",
    "spot_jp": "北欧エリア",
+   "spot_cn": "北欧区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50711,6 +51041,7 @@
    "name_jp": "高貴なる海賊",
    "war_jp": "オーディール・コール",
    "spot_jp": "カリブ海エリア",
+   "spot_cn": "加勒比海区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50750,6 +51081,7 @@
    "name_jp": "天下の飛将軍",
    "war_jp": "オーディール・コール",
    "spot_jp": "東アジアエリア",
+   "spot_cn": "东亚区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50815,6 +51147,7 @@
    "name_jp": "蘇る太古のロマン",
    "war_jp": "オーディール・コール",
    "spot_jp": "アメリカ南部エリア",
+   "spot_cn": "美洲南部区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50894,6 +51227,7 @@
    "name_jp": "神秘主義者と魂の故郷",
    "war_jp": "オーディール・コール",
    "spot_jp": "南アジアエリア",
+   "spot_cn": "南亚区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50969,6 +51303,7 @@
    "name_jp": "荒野に芽吹く王の花",
    "war_jp": "オーディール・コール",
    "spot_jp": "アフリカ南部エリア",
+   "spot_cn": "非洲南部区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51016,6 +51351,7 @@
    "name_jp": "光糸導く迷宮",
    "war_jp": "オーディール・コール",
    "spot_jp": "北大西洋エリア",
+   "spot_cn": "北大西洋区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51083,6 +51419,7 @@
    "name_jp": "久遠の微笑",
    "war_jp": "オーディール・コール",
    "spot_jp": "北大西洋エリア",
+   "spot_cn": "北大西洋区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51128,6 +51465,7 @@
    "name_jp": "常夏即売会場",
    "war_jp": "オーディール・コール",
    "spot_jp": "ハワイエリア",
+   "spot_cn": "夏威夷区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51199,6 +51537,7 @@
    "name_jp": "女神像を求めて",
    "war_jp": "オーディール・コール",
    "spot_jp": "アメリカ東部エリア",
+   "spot_cn": "美洲东部区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51238,6 +51577,7 @@
    "name_jp": "蛇竜のいたずら",
    "war_jp": "オーディール・コール",
    "spot_jp": "オセアニア南部エリア",
+   "spot_cn": "大洋洲南部区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51309,6 +51649,7 @@
    "name_jp": "復活の黄金都市",
    "war_jp": "オーディール・コール",
    "spot_jp": "西アフリカエリア",
+   "spot_cn": "西非区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51356,6 +51697,7 @@
    "name_jp": "賞金稼ぎに幾光年",
    "war_jp": "オーディール・コール",
    "spot_jp": "アラビアエリア",
+   "spot_cn": "阿拉伯区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51431,6 +51773,7 @@
    "name_jp": "月光採掘場",
    "war_jp": "オーディール・コール",
    "spot_jp": "アラビアエリア",
+   "spot_cn": "阿拉伯区域",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51492,6 +51835,7 @@
    "name_jp": "冠位研鑽戦〔セイバー〕 Ⅰ",
    "war_jp": "冠位戴冠戦\nセイバー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -51724,6 +52068,7 @@
    "name_jp": "冠位研鑽戦〔セイバー〕 Ⅱ",
    "war_jp": "冠位戴冠戦\nセイバー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -51956,6 +52301,7 @@
    "name_jp": "冠位研鑽戦〔セイバー〕 Ⅲ",
    "war_jp": "冠位戴冠戦\nセイバー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -52196,6 +52542,7 @@
    "name_jp": "冠位研鑽戦〔セイバー〕 Ⅳ",
    "war_jp": "冠位戴冠戦\nセイバー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -52436,6 +52783,7 @@
    "name_jp": "冠位研鑽戦〔セイバー〕 Ⅴ",
    "war_jp": "冠位戴冠戦\nセイバー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -52676,6 +53024,7 @@
    "name_jp": "冠位研鑽戦〔セイバー〕 Ⅵ",
    "war_jp": "冠位戴冠戦\nセイバー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -52916,6 +53265,7 @@
    "name_jp": "冠位研鑽戦〔セイバー〕 Ⅶ",
    "war_jp": "冠位戴冠戦\nセイバー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -53164,6 +53514,7 @@
    "name_jp": "冠位研鑽戦〔バーサーカー〕 Ⅰ",
    "war_jp": "冠位戴冠戦\nバーサーカー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -53372,6 +53723,7 @@
    "name_jp": "冠位研鑽戦〔バーサーカー〕 Ⅱ",
    "war_jp": "冠位戴冠戦\nバーサーカー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -53588,6 +53940,7 @@
    "name_jp": "冠位研鑽戦〔バーサーカー〕 Ⅲ",
    "war_jp": "冠位戴冠戦\nバーサーカー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -53804,6 +54157,7 @@
    "name_jp": "冠位研鑽戦〔バーサーカー〕 Ⅳ",
    "war_jp": "冠位戴冠戦\nバーサーカー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -54020,6 +54374,7 @@
    "name_jp": "冠位研鑽戦〔バーサーカー〕 Ⅴ",
    "war_jp": "冠位戴冠戦\nバーサーカー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -54236,6 +54591,7 @@
    "name_jp": "冠位研鑽戦〔バーサーカー〕 Ⅵ",
    "war_jp": "冠位戴冠戦\nバーサーカー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -54452,6 +54808,7 @@
    "name_jp": "冠位研鑽戦〔バーサーカー〕 Ⅶ",
    "war_jp": "冠位戴冠戦\nバーサーカー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -54668,6 +55025,7 @@
    "name_jp": "冠位研鑽戦〔ランサー〕 Ⅰ",
    "war_jp": "冠位戴冠戦\nランサー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -54884,6 +55242,7 @@
    "name_jp": "冠位研鑽戦〔ランサー〕 Ⅱ",
    "war_jp": "冠位戴冠戦\nランサー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -55108,6 +55467,7 @@
    "name_jp": "冠位研鑽戦〔ランサー〕 Ⅲ",
    "war_jp": "冠位戴冠戦\nランサー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -55332,6 +55692,7 @@
    "name_jp": "冠位研鑽戦〔ランサー〕 Ⅳ",
    "war_jp": "冠位戴冠戦\nランサー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -55556,6 +55917,7 @@
    "name_jp": "冠位研鑽戦〔ランサー〕 Ⅴ",
    "war_jp": "冠位戴冠戦\nランサー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -55780,6 +56142,7 @@
    "name_jp": "冠位研鑽戦〔ランサー〕 Ⅵ",
    "war_jp": "冠位戴冠戦\nランサー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -56004,6 +56367,7 @@
    "name_jp": "冠位研鑽戦〔ランサー〕 Ⅶ",
    "war_jp": "冠位戴冠戦\nランサー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -56228,6 +56592,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 火Ⅰ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -56556,6 +56921,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 火Ⅱ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -56884,6 +57250,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 火Ⅲ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -57220,6 +57587,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 火Ⅳ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -57556,6 +57924,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 火Ⅴ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -57892,6 +58261,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 火Ⅵ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -58228,6 +58598,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 火Ⅶ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -58564,6 +58935,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 地Ⅰ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -58900,6 +59272,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 地Ⅱ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -59244,6 +59617,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 地Ⅲ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -59588,6 +59962,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 地Ⅳ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -59932,6 +60307,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 地Ⅴ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -60276,6 +60652,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 地Ⅵ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -60620,6 +60997,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅠ〕 地Ⅶ",
    "war_jp": "冠位戴冠戦\nエクストラⅠ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -60964,6 +61342,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 風Ⅰ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -61284,6 +61663,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 風Ⅱ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -61620,6 +62000,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 風Ⅲ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -61956,6 +62337,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 風Ⅳ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -62292,6 +62674,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 風Ⅴ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -62628,6 +63011,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 風Ⅵ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -62964,6 +63348,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 風Ⅶ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -63300,6 +63685,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 水Ⅰ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -63636,6 +64022,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 水Ⅱ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -63980,6 +64367,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 水Ⅲ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -64324,6 +64712,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 水Ⅳ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -64668,6 +65057,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 水Ⅴ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -65012,6 +65402,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 水Ⅵ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -65356,6 +65747,7 @@
    "name_jp": "冠位研鑽戦〔エクストラⅡ〕 水Ⅶ",
    "war_jp": "冠位戴冠戦\nエクストラⅡ",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -65700,6 +66092,7 @@
    "name_jp": "冠位研鑽戦〔ライダー〕 Ⅰ",
    "war_jp": "冠位戴冠戦\nライダー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -65928,6 +66321,7 @@
    "name_jp": "冠位研鑽戦〔ライダー〕 Ⅱ",
    "war_jp": "冠位戴冠戦\nライダー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -66164,6 +66558,7 @@
    "name_jp": "冠位研鑽戦〔ライダー〕 Ⅲ",
    "war_jp": "冠位戴冠戦\nライダー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -66400,6 +66795,7 @@
    "name_jp": "冠位研鑽戦〔ライダー〕 Ⅳ",
    "war_jp": "冠位戴冠戦\nライダー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -66636,6 +67032,7 @@
    "name_jp": "冠位研鑽戦〔ライダー〕 Ⅴ",
    "war_jp": "冠位戴冠戦\nライダー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -66872,6 +67269,7 @@
    "name_jp": "冠位研鑽戦〔ライダー〕 Ⅵ",
    "war_jp": "冠位戴冠戦\nライダー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -67108,6 +67506,7 @@
    "name_jp": "冠位研鑽戦〔ライダー〕 Ⅶ",
    "war_jp": "冠位戴冠戦\nライダー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -67344,6 +67743,7 @@
    "name_jp": "冠位研鑽戦〔アサシン〕 Ⅰ",
    "war_jp": "冠位戴冠戦\nアサシン",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -67552,6 +67952,7 @@
    "name_jp": "冠位研鑽戦〔アサシン〕 Ⅱ",
    "war_jp": "冠位戴冠戦\nアサシン",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -67768,6 +68169,7 @@
    "name_jp": "冠位研鑽戦〔アサシン〕 Ⅲ",
    "war_jp": "冠位戴冠戦\nアサシン",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -67984,6 +68386,7 @@
    "name_jp": "冠位研鑽戦〔アサシン〕 Ⅳ",
    "war_jp": "冠位戴冠戦\nアサシン",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -68200,6 +68603,7 @@
    "name_jp": "冠位研鑽戦〔アサシン〕 Ⅴ",
    "war_jp": "冠位戴冠戦\nアサシン",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -68416,6 +68820,7 @@
    "name_jp": "冠位研鑽戦〔アサシン〕 Ⅵ",
    "war_jp": "冠位戴冠戦\nアサシン",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -68632,6 +69037,7 @@
    "name_jp": "冠位研鑽戦〔アサシン〕 Ⅶ",
    "war_jp": "冠位戴冠戦\nアサシン",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -68848,6 +69254,7 @@
    "name_jp": "冠位研鑽戦〔アーチャー〕 Ⅰ",
    "war_jp": "冠位戴冠戦\nアーチャー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -69056,6 +69463,7 @@
    "name_jp": "冠位研鑽戦〔アーチャー〕 Ⅱ",
    "war_jp": "冠位戴冠戦\nアーチャー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -69272,6 +69680,7 @@
    "name_jp": "冠位研鑽戦〔アーチャー〕 Ⅲ",
    "war_jp": "冠位戴冠戦\nアーチャー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -69480,6 +69889,7 @@
    "name_jp": "冠位研鑽戦〔アーチャー〕 Ⅳ",
    "war_jp": "冠位戴冠戦\nアーチャー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -69696,6 +70106,7 @@
    "name_jp": "冠位研鑽戦〔アーチャー〕 Ⅴ",
    "war_jp": "冠位戴冠戦\nアーチャー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -69912,6 +70323,7 @@
    "name_jp": "冠位研鑽戦〔アーチャー〕 Ⅵ",
    "war_jp": "冠位戴冠戦\nアーチャー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -70128,6 +70540,7 @@
    "name_jp": "冠位研鑽戦〔アーチャー〕 Ⅶ",
    "war_jp": "冠位戴冠戦\nアーチャー",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -70344,6 +70757,7 @@
    "name_jp": "冠位研鑽戦〔キャスター〕 Ⅰ",
    "war_jp": "冠位戴冠戦\nキャスター",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -70556,6 +70970,7 @@
    "name_jp": "冠位研鑽戦〔キャスター〕 Ⅱ",
    "war_jp": "冠位戴冠戦\nキャスター",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -70776,6 +71191,7 @@
    "name_jp": "冠位研鑽戦〔キャスター〕 Ⅲ",
    "war_jp": "冠位戴冠戦\nキャスター",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -70996,6 +71412,7 @@
    "name_jp": "冠位研鑽戦〔キャスター〕 Ⅳ",
    "war_jp": "冠位戴冠戦\nキャスター",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -71208,6 +71625,7 @@
    "name_jp": "冠位研鑽戦〔キャスター〕 Ⅴ",
    "war_jp": "冠位戴冠戦\nキャスター",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -71428,6 +71846,7 @@
    "name_jp": "冠位研鑽戦〔キャスター〕 Ⅵ",
    "war_jp": "冠位戴冠戦\nキャスター",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -71648,6 +72067,7 @@
    "name_jp": "冠位研鑽戦〔キャスター〕 Ⅶ",
    "war_jp": "冠位戴冠戦\nキャスター",
    "spot_jp": "カルデアゲート",
+   "spot_cn": "迦勒底之门",
    "type": "event",
    "flags": [
     "noDisplayRemain",
