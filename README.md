@@ -125,8 +125,10 @@ fgo-wiki/
 cd <本仓库>
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-# 纯本地回归（不联网）：
-FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops scripts.test_generate_resources
+# 纯本地回归（不依赖 raw）：
+FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops
+# 从者资源值回归（需要 raw/ 下已有从者数据）：
+FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_generate_resources
 # 契约/数据产物校验（不联网）：
 FGO_WIKI="$PWD" .venv/bin/python scripts/gen_material_drops.py --check
 ```
