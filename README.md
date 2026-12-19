@@ -76,6 +76,7 @@ fgo-wiki/
 | `bond_ce.json` / `bond_bonus_svt.json` | 羁绊礼装 / 羁绊加成达标名单 | `scripts/gen_bond_ce.py` / `gen_bond_bonus_data.py` |
 | `traits.json` | 特性索引 + 每个特性的从者成员/职阶（`schema_version=1`）| `scripts/gen_trait_stats.py` |
 | `tokou.json` | 特攻从者 + 攻击来源 + 特攻目标集合（`schema_version=1`）| `scripts/gen_tokou_overview.py` |
+| `material_drops.json` | 道具 CN/JP 名称（CN 优先）+ JP 常驻自由本 phase 掉落样本（`schema_version=1`，见 `rules/material_drops.md`）| `scripts/gen_material_drops.py` |
 | `artifacts_meta.json` | 每个产物的条数/时间戳/哈希（对账用）| 各生成脚本 / `gen_machine_data.py` |
 
 规则：
@@ -106,6 +107,7 @@ fgo-wiki/
 | `scripts/sync_command_codes.py` | 指令纹章 |
 | `scripts/sync_mystic_codes.py` | 御主礼装 |
 | `scripts/sync_items.py` | 道具 |
+| `scripts/gen_material_drops.py` | 素材掉落契约（Atlas JP 自由本 phase + CN/JP 道具名，生成 `data/material_drops.json`）|
 | `scripts/sync_campaigns.py` | 特殊奖励时段（CN 已公告 + JP 未来一年预估） |
 | `scripts/render_skill_card.py` | 技能卡图片渲染（Pillow） |
 | `scripts/render_noble_phantasm.py` | 宝具图渲染 |
