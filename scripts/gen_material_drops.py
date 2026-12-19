@@ -8,7 +8,7 @@
       - free：普通常驻自由本（basic free 列表，每个 quest 最新 phase）
       - white_paper：白纸化地球常驻自由本（nice war 401 的 spots，afterClear=repeatLast 且永久 open）
       - crown：常驻冠位戴冠战（各冠位戴冠戦 war 中「冠位研鑽戦」repeatLast 永久版本）
-      - event：当前和未来日服限时活动本（basic_event 中未结束/未开始且非永久哨兵；war 内 event repeatLast 的 AP 任务）
+      - event：日服最近一年（含当前/未来）限时活动本（basic_event 中 end >= now-365d 且非永久哨兵；war 内 event repeatLast 的 AP 任务）
   * 敌人简略：从 nice phase.stages[].enemies[] 提取 wave → {name, hp}
   * 道具名：Atlas ``export/CN/nice_item.json`` 优先，CN 没有该道具才回退 JP 名
   * farmable：只对出现在收录副本 drops 中的道具置 true（圣晶石/圣杯/传承结晶等为 false）
@@ -52,6 +52,7 @@ URL_WAR_JP = "https://api.atlasacademy.io/nice/JP/war/{wid}"
 URL_WAR_CN = "https://api.atlasacademy.io/export/CN/nice_war.json"
 URL_BASIC_EVENT_JP = "https://api.atlasacademy.io/export/JP/basic_event.json"
 WHITE_PAPER_WAR_ID = 401
+EVENT_LOOKBACK_SECONDS = 365 * 86400
 # Atlas 对永久开放 quest 的 closedAt 使用 2029-12-31 哨兵（1893423600）；留出安全阈值。
 PERMANENT_CLOSED_AT = 1890000000
 CATEGORIES = ("free", "white_paper", "crown", "event")
@@ -199,9 +200,14 @@ def select_crown_phases(nice_war: dict) -> list[tuple[int, int]]:
     return sorted(out)
 
 
-def select_current_event_war_ids(basic_events, now: int) -> list[int]:
-    """当前/未来日服限时活动 war：eventQuest 有 warIds，非永久哨兵，且未结束或未开始。"""
-    out: list[int] = []
+def select_event_war_infos(basic_events, now: int) -> dict[int, dict]:
+    """最近一年（含当前/未来）日服限时活动 war → {war_id: {event_id,event_name,started_at,ended_at}}。
+
+    条件：basic_event type=eventQuest、warIds 非空、endedAt 早于永久哨兵、endedAt >= now - 365 天。
+    源数据中的更早活动/永久主线/幕间/冠位名代战等不归入 event。
+    """
+    out: dict[int, dict] = {}
+    cutoff = now - EVENT_LOOKBACK_SECONDS
     for e in basic_events or []:
         if not isinstance(e, dict) or str(e.get("type") or "") != "eventQuest":
             continue
@@ -216,21 +222,31 @@ def select_current_event_war_ids(basic_events, now: int) -> list[int]:
         if start <= 0 or end <= 0:
             continue
         if end >= PERMANENT_CLOSED_AT:
-            continue  # 永久开放的主线/幕间/常驻活动系统
-        if not (end > now or start > now):
-            continue  # 历史活动不收录
+            continue
+        if end < cutoff:
+            continue
+        try:
+            event_id = int(e.get("id") or 0)
+        except (TypeError, ValueError):
+            event_id = 0
+        info = {
+            "event_id": event_id,
+            "event_name": str(e.get("name") or ""),
+            "started_at": start,
+            "ended_at": end,
+        }
         for wid in war_ids:
             try:
                 v = int(wid)
             except (TypeError, ValueError):
                 continue
-            if v > 0 and v not in out:
-                out.append(v)
-    return sorted(out)
+            if v > 0 and (v not in out or start > out[v]["started_at"]):
+                out[v] = info
+    return out
 
 
-def select_event_phases(nice_war: dict, now: int) -> list[tuple[int, int]]:
-    """当前/未来活动 war 中的可重复 AP 活动任务（排除剧情/一次性/道具消耗任务）。"""
+def select_event_phases(nice_war: dict, now: int | None = None) -> list[tuple[int, int]]:
+    """活动 war 中的可重复 AP 活动任务（排除剧情/一次性/道具消耗任务；不按 closedAt 排除已结束活动）。"""
     out: set[tuple[int, int]] = set()
     for q in _iter_war_quests(nice_war):
         if str(q.get("type") or "") != "event":
@@ -241,12 +257,6 @@ def select_event_phases(nice_war: dict, now: int) -> list[tuple[int, int]]:
             continue
         flags = set(q.get("flags") or [])
         if flags & {"notRetrievable", "forceToNoDrop"}:
-            continue
-        try:
-            closed = int(q.get("closedAt") or 0)
-        except (TypeError, ValueError):
-            closed = 0
-        if closed and closed <= now:
             continue
         try:
             qid = int(q.get("id") or 0)
@@ -351,7 +361,8 @@ def _build_items(items_cn, items_jp) -> dict[str, dict]:
     return items
 
 
-def build_payload(items_cn, items_jp, phase_items, cn_spot_map: dict[int, str] | None = None) -> dict:
+def build_payload(items_cn, items_jp, phase_items, cn_spot_map: dict[int, str] | None = None,
+                  event_info_by_quest: dict[int, dict] | None = None) -> dict:
     """纯函数：由道具导出与 (category, quest_id, phase, nice_phase) 组合成契约。
 
     phase_items 也兼容旧的 3 元组 (quest_id, phase, nice_phase)（按 free 处理）。
@@ -423,6 +434,12 @@ def build_payload(items_cn, items_jp, phase_items, cn_spot_map: dict[int, str] |
             "war_jp": str(ph.get("warLongName") or ""),
             "spot_jp": str(ph.get("spotName") or ""),
             "spot_cn": str((cn_spot_map or {}).get(qid, "")),
+            "event_name_jp": str((event_info_by_quest or {}).get(qid, {}).get("event_name") or "")
+            if cat == "event" else "",
+            "event_start_at": int((event_info_by_quest or {}).get(qid, {}).get("started_at") or 0)
+            if cat == "event" else 0,
+            "event_end_at": int((event_info_by_quest or {}).get(qid, {}).get("ended_at") or 0)
+            if cat == "event" else 0,
             "type": str(ph.get("type") or CATEGORY_TYPES[cat]),
             "flags": list(ph.get("flags") or []),
             "consume": int(ph.get("consume") or 0),
@@ -499,6 +516,11 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
             errs.append(f"quest {qid} consume_type 非法：{ctype}")
         if not isinstance(q.get("spot_cn"), str):
             errs.append(f"quest {qid} spot_cn 不是字符串")
+        if not isinstance(q.get("event_name_jp"), str):
+            errs.append(f"quest {qid} event_name_jp 不是字符串")
+        for ek in ("event_start_at", "event_end_at"):
+            if not isinstance(q.get(ek), int) or int(q.get(ek) or 0) < 0:
+                errs.append(f"quest {qid} {ek} 非法")
         if int(q.get("consume") or 0) <= 0:
             errs.append(f"quest {qid} consume 非法")
         citems = q.get("consume_items")
@@ -570,8 +592,9 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
 
 
 def _discover_special_quests(force: bool, now: int | None = None) -> tuple[
-        list[tuple[str, int, int]], list[tuple[str, int, int]], list[tuple[str, int, int]]]:
-    """发现白纸化/常驻戴冠战/当前未来活动，返回 (white, crown, event) 目标元组。"""
+        list[tuple[str, int, int]], list[tuple[str, int, int]],
+        list[tuple[str, int, int]], dict[int, dict]]:
+    """发现白纸化/常驻戴冠战/近一年活动，返回 (white, crown, event, event_info_by_quest)。"""
     now = int(now if now is not None else time.time())
     basic_wars = _cached_json(
         RAW_DIR / "material_drops_basic_war_JP.json", URL_BASIC_WAR_JP, force)
@@ -600,7 +623,8 @@ def _discover_special_quests(force: bool, now: int | None = None) -> tuple[
     basic_events = _cached_json(
         RAW_DIR / "material_drops_basic_event_JP.json", URL_BASIC_EVENT_JP, force)
     event: list[tuple[str, int, int]] = []
-    for wid in select_current_event_war_ids(basic_events, now):
+    event_info_by_quest: dict[int, dict] = {}
+    for wid, info in sorted(select_event_war_infos(basic_events, now).items()):
         try:
             war = _cached_json(
                 RAW_DIR / f"material_drops_war_JP_{wid}.json",
@@ -609,9 +633,10 @@ def _discover_special_quests(force: bool, now: int | None = None) -> tuple[
             if e.code == 404:
                 continue  # 未来活动 war 尚未可查
             raise
-        for qid, phase in select_event_phases(war, now):
+        for qid, phase in select_event_phases(war):
             event.append(("event", qid, phase))
-    return white, crown, event
+            event_info_by_quest[qid] = info
+    return white, crown, event, event_info_by_quest
 
 
 def _fetch_phases(targets: list[tuple[str, int, int]], force: bool) -> list[tuple[str, int, int, dict]]:
@@ -687,7 +712,7 @@ def main(argv=None) -> int:
     basic = _cached_json(RAW_DIR / "material_drops_free_phases_JP.json", URL_FREE_JP, a.force)
     free_targets = [("free", qid, phase) for qid, phase in select_latest_free_phases(basic)]
     now = int(time.time())
-    white_targets, crown_targets, event_targets = _discover_special_quests(a.force, now)
+    white_targets, crown_targets, event_targets, event_info_by_quest = _discover_special_quests(a.force, now)
     targets = free_targets + white_targets + crown_targets + event_targets
     # 防重：同一 quest 只出现一次（后续若 basic free 也收录白纸化/戴冠战，优先保留更具体类别）
     seen: set[int] = set()
@@ -700,12 +725,12 @@ def main(argv=None) -> int:
         dedup.append(t)
     targets = dedup
     print(f"收录副本 quest：自由本 {len(free_targets)}、白纸化 {len(white_targets)}、"
-          f"常驻戴冠战 {len(crown_targets)}、当前/未来活动 {len(event_targets)}，"
+          f"常驻戴冠战 {len(crown_targets)}、近一年活动 {len(event_targets)}，"
           f"共 {len(targets)}；抓取 phase 掉落…")
     t0 = time.time()
     phase_items = _fetch_phases(targets, a.force)
     print(f"phase 抓取完成：{len(phase_items)} 个（{time.time() - t0:.1f}s）")
-    payload = build_payload(items_cn, items_jp, phase_items, cn_spot_map)
+    payload = build_payload(items_cn, items_jp, phase_items, cn_spot_map, event_info_by_quest)
     errs = validate_payload(payload)
     if errs:
         print("✗ 契约校验失败：")

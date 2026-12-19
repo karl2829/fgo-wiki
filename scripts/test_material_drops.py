@@ -142,21 +142,25 @@ class TestMaterialDropsBuild(unittest.TestCase):
         self.assertEqual(q["spot_jp"], "ロシアエリア")
         self.assertEqual(gmd.validate_payload(payload), [])
 
-    def test_select_current_event_wars_and_phases(self):
+    def test_select_event_wars_and_phases(self):
         now = 1_800_000_000
         events = [
             {"id": 1, "type": "eventQuest", "warIds": [9001], "startedAt": now - 100,
              "endedAt": now + 100},  # 当前活动
             {"id": 2, "type": "eventQuest", "warIds": [9002], "startedAt": now + 100,
              "endedAt": now + 200},  # 未来活动
-            {"id": 3, "type": "eventQuest", "warIds": [9003], "startedAt": now - 200,
-             "endedAt": now - 100},  # 历史活动
+            {"id": 6, "type": "eventQuest", "warIds": [9006], "startedAt": now - 200 * 86400,
+             "endedAt": now - 100 * 86400},  # 近一年内已结束（应收录）
+            {"id": 3, "type": "eventQuest", "warIds": [9003], "startedAt": now - 400 * 86400,
+             "endedAt": now - 366 * 86400},  # 超过 365 天历史（不收录）
             {"id": 4, "type": "eventQuest", "warIds": [9004], "startedAt": now - 100,
              "endedAt": 1893423600},  # 永久哨兵（不归活动）
             {"id": 5, "type": "combineCampaign", "warIds": [9005], "startedAt": now - 100,
              "endedAt": now + 100},
         ]
-        self.assertEqual(gmd.select_current_event_war_ids(events, now), [9001, 9002])
+        infos = gmd.select_event_war_infos(events, now)
+        self.assertEqual(set(infos), {9001, 9002, 9006})
+        self.assertEqual(infos[9006]["event_name"], "")
         war = {"spots": [{"quests": [
             {"id": 94165501, "type": "event", "afterClear": "repeatLast",
              "consumeType": "ap", "closedAt": now + 100, "phases": [1]},
@@ -167,14 +171,15 @@ class TestMaterialDropsBuild(unittest.TestCase):
             {"id": 94165401, "type": "main", "afterClear": "repeatLast",
              "consumeType": "ap", "closedAt": now + 100, "phases": [1]},      # 主线
             {"id": 94165504, "type": "event", "afterClear": "repeatLast",
-             "consumeType": "ap", "closedAt": now - 1, "phases": [1]},        # 已关闭
+             "consumeType": "ap", "closedAt": now - 1, "phases": [1]},        # 已关闭但仍属近一年活动
             {"id": 94165505, "type": "event", "afterClear": "repeatLast",
              "consumeType": "ap", "closedAt": now + 100, "flags": ["notRetrievable"],
              "phases": [1]},
             {"id": 94165506, "type": "event", "afterClear": "repeatLast",
              "consumeType": "apAndItem", "closedAt": now + 100, "phases": [2, 3]},
         ]}]}
-        self.assertEqual(gmd.select_event_phases(war, now), [(94165501, 1), (94165506, 3)])
+        self.assertEqual(gmd.select_event_phases(war), [
+            (94165501, 1), (94165504, 1), (94165506, 3)])
 
     def test_event_category_roundtrip(self):
         now = 1_800_000_000
@@ -187,10 +192,16 @@ class TestMaterialDropsBuild(unittest.TestCase):
         }
         payload = gmd.build_payload(
             [], [_item(6535, "永远结冰")],
-            [("event", 94165501, 1, phase)], {})
+            [("event", 94165501, 1, phase)], {},
+            {94165501: {"event_name": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
+                        "started_at": 1781229600, "ended_at": 1782417599}})
         self.assertEqual(payload["counts"]["categories"],
                          {"free": 0, "white_paper": 0, "crown": 0, "event": 1})
         self.assertEqual(payload["quests"][0]["category"], "event")
+        self.assertEqual(payload["quests"][0]["event_name_jp"],
+                         "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～")
+        self.assertEqual(payload["quests"][0]["event_start_at"], 1781229600)
+        self.assertEqual(payload["quests"][0]["event_end_at"], 1782417599)
         self.assertTrue(payload["items"]["6535"]["farmable"])
         self.assertEqual(gmd.validate_payload(payload), [])
 
@@ -270,6 +281,14 @@ class TestMaterialDropsBuild(unittest.TestCase):
         self.assertEqual(by_id[94145431]["category"], "crown")
         self.assertEqual(by_id[94100501]["spot_cn"], "大洋洲南部区域")
         self.assertEqual(by_id[94145431]["spot_cn"], "迦勒底之门")
+        for q in payload["quests"]:
+            self.assertIsInstance(q.get("event_name_jp"), str)
+            self.assertIsInstance(q.get("event_start_at"), int)
+            self.assertIsInstance(q.get("event_end_at"), int)
+            if q["category"] == "event":
+                self.assertTrue(q["event_name_jp"])
+                self.assertGreater(q["event_start_at"], 0)
+                self.assertGreater(q["event_end_at"], q["event_start_at"])
         for q in payload["quests"]:
             self.assertIsInstance(q.get("enemies"), list)
 
