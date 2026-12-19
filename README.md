@@ -117,6 +117,23 @@ fgo-wiki/
 | `card-render/build_data.py` | 从者卡数据管线（raw → 内存 MD → JSON + 资产） |
 | `card-render/make_card.py` | 从者卡渲染（pytakumi，2200px 宽） |
 
+## 维护者本地环境
+
+本仓库的同步/生成脚本和回归测试使用 Python 3.10+；`.venv/bin/python` 是文档示例里用的解释器。
+
+```bash
+cd <本仓库>
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+# 纯本地回归（不联网）：
+FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops scripts.test_generate_resources
+# 契约/数据产物校验（不联网）：
+FGO_WIKI="$PWD" .venv/bin/python scripts/gen_material_drops.py --check
+```
+
+- `raw/`、`cache/`、`.venv/` 不入库；新环境先用 `scripts/sync_all.py` 拉取（或从备份恢复 raw）。
+- 维护者完整流程见 FGOUID `docs/MAINTENANCE.md` 与 `docs/RELEASE.md`。
+
 ## 从者卡出图
 
 `card-render/` 是从者卡渲染管线，数据取自本仓库 raw（CN/JP）+ `generate.py` 的内存 MD；
