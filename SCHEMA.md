@@ -158,7 +158,7 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 | `data/traits.json` | 特性索引 + 每个特性的从者成员/职阶（`schema_version=1`，见 `rules/traits.md`）|
 | `data/tokou.json` | 特攻从者 + 攻击来源 + 目标集合（`schema_version=1`，见 `rules/tokou.md`）|
 | `data/gacha_ids.json` / `quests.json` / `shops.json` | 卡池 ID / 关卡名 / 商店名 |
-| `data/material_drops.json` | 道具 CN 名称优先 + JP 常驻自由本掉落样本（`schema_version=1`，见 `rules/material_drops.md`）|
+| `data/material_drops.json` | 道具 CN 名称优先（含 `farmable`）+ JP 常驻自由本/白纸化/常驻戴冠战掉落与敌人简略配置（`schema_version=1`，见 `rules/material_drops.md`）|
 | `data/artifacts_meta.json` | 产物条数/时间戳/哈希（对账） |
 
 `data/*.json` 由脚本生成，不手改；契约变更必须同步 FGOUID 消费端与模块文档。
@@ -169,8 +169,8 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 > 完整生成规则、字段与验收见 [`rules/material_drops.md`](rules/material_drops.md)。
 
 - 用途：FGOUID `fgo素材 <素材名>` 的本地素材→常驻自由本高效率索引；FGOUID 运行期不联网查掉落。
-- 数据来源：Atlas `nice/JP/quest/{quest_id}/{phase}` 的 `drops`（Rayshift 玩家样本），只取 `type=free` 且每个 quest 最新 phase；物品名取 Atlas `export/CN/nice_item.json`，CN 无此道具时回退 JP 名并记录 `name_region=JP`。
-- 结构：`schema_version=1`、`generated_at`、`source`（drop_region/name_region）、`counts`、`items`（id → name/name_jp/name_region/type/icon）、`quests`（quest 级名称/AP/phase/drops）。
+- 数据来源：Atlas `nice/JP/quest/{quest_id}/{phase}` 的 `drops`（Rayshift 玩家样本）与 `stages`（敌人简略配置）；收录普通常驻自由本（`cat=free`）、白纸化地球常驻自由本（`cat=white_paper`，war 401 且 `afterClear=repeatLast`）和常驻冠位戴冠战（`cat=crown`，冠位研鑽戦永久版本）；每个 quest 只取最新/常驻 phase。物品名取 Atlas `export/CN/nice_item.json`，CN 无此道具时回退 JP 名并记录 `name_region=JP`；只有出现在收录副本掉落中的道具 `farmable=true`。
+- 结构：`schema_version=1`、`generated_at`、`source`、`counts`（含 `categories`）、`items`（id → name/name_jp/name_region/type/icon/farmable）、`quests`（quest 级 category/名称/AP/phase/`enemies`/drops）。敌人配置按 wave 存 `{name, hp}`（JP 原文）；「其他掉落素材」由消费端从同一 drops 取非查询道具。
 - 约定：不手改；生成器失败保留旧文件；`artifacts_meta.json` 记录 count/counts/generated_at/sha256。
 
 ## JP-only 从者中文试译（2026-12-16）
