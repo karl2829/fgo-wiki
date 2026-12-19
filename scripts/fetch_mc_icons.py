@@ -25,7 +25,7 @@ OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))  # 绕过�
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (mila-fgo)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (fgo-wiki)"})
     with OPENER.open(req, timeout=30) as r:
         return r.read()
 
