@@ -60,7 +60,12 @@ class TestMaterialDropsBuild(unittest.TestCase):
         self.assertEqual(q["quest_id"], 93000001)
         self.assertEqual(q["phase"], 3)
         self.assertEqual([d["item_id"] for d in q["drops"]], [6512, 6516])
-        self.assertEqual(payload["counts"], {"items": 3, "quests": 1, "drops": 2})
+        self.assertEqual(payload["counts"], {
+            "items": 3, "quests": 1, "drops": 2,
+            "categories": {"free": 1, "white_paper": 0, "crown": 0},
+        })
+        self.assertTrue(payload["items"]["6512"]["farmable"])
+        self.assertEqual(payload["quests"][0]["enemies"], [])
         self.assertEqual(gmd.validate_payload(payload), [])
 
     def test_non_free_and_empty_drops_skipped(self):
@@ -78,6 +83,83 @@ class TestMaterialDropsBuild(unittest.TestCase):
         self.assertEqual(payload["quests"], [])
         self.assertEqual(payload["counts"]["quests"], 0)
 
+    def test_select_white_paper_and_crown_phases(self):
+        white_war = {"spots": [{"quests": [
+            {"id": 93040101, "type": "free", "afterClear": "repeatLast",
+             "closedAt": 1893423600, "phases": [1], "flags": ["displayLoopmark"]},
+            {"id": 93040150, "type": "free", "afterClear": "close",
+             "closedAt": 1893423600, "phases": [1]},          # 一次性高难
+            {"id": 94086401, "type": "free", "afterClear": "close",
+             "closedAt": 1893423600, "phases": [1, 2]},       # 奥尔加玛丽关卡
+            {"id": 93040102, "type": "free", "afterClear": "repeatLast",
+             "closedAt": 1700000000, "phases": [1]},          # 限时/已关闭
+            {"id": 94086620, "type": "free", "afterClear": "repeatLast",
+             "closedAt": 1893423600, "phases": [1],
+             "flags": ["notRetrievable"]},                    # 不可重刷
+        ]}]}
+        self.assertEqual(gmd.select_white_paper_phases(white_war), [(93040101, 1)])
+        crown_war = {"spots": [{"quests": [
+            {"id": 94145431, "type": "event", "name": "冠位研鑽戦〔セイバー〕Ⅰ",
+             "afterClear": "repeatLast", "closedAt": 1893423600, "phases": [1]},
+            {"id": 94145401, "type": "event", "name": "冠位研鑽戦〔セイバー〕Ⅰ",
+             "afterClear": "repeatLast", "closedAt": 1796788799, "phases": [1]},
+            {"id": 94145400, "type": "event", "name": "冠位解放戦〔セイバー〕",
+             "afterClear": "close", "closedAt": 1893423600, "phases": [1]},
+            {"id": 94163702, "type": "event", "name": "冠位名代 迎撃戦Ⅰ",
+             "afterClear": "repeatLast", "closedAt": 1893423600, "phases": [1]},
+        ]}]}
+        self.assertEqual(gmd.select_crown_phases(crown_war), [(94145431, 1)])
+
+    def test_categories_enemies_and_farmable(self):
+        cn = [
+            _item(6512, "龙之牙", region="CN"),
+            _item(6534, "遗灵盒", region="CN"),
+            _item(55, "星冠结晶〔剑士〕", region="CN"),
+            _item(6999, "传承结晶", region="CN"),
+            _item(7999, "圣杯", type_="tdLvUp", region="CN"),
+            _item(2, "圣晶石", type_="stone", region="CN"),
+        ]
+        jp = [dict(x, **{"name": "JP" + x["name"]}) for x in cn]
+        phase_items = [
+            ("free", 93000306, 3, {
+                "name": "竜たちの楽園", "type": "free", "consume": 14, "consumeType": "ap",
+                "stages": [
+                    {"enemies": [{"svt": {"name": "ワイバーン"}, "hp": 9071},
+                                 {"svt": {"name": "ワイバーン"}, "hp": 9071}]},
+                    {"enemies": [{"svt": {"name": "ドラゴン"}, "hp": 22116}]},
+                ],
+                "drops": [{"type": "item", "objectId": 6512, "num": 1, "runs": 100,
+                           "dropCount": 50, "dropExpected": 0.5, "dropVariance": 0.2}],
+            }),
+            ("white_paper", 93040101, 1, {
+                "name": "凍土の試練", "type": "free", "consume": 40, "consumeType": "ap",
+                "stages": [{"enemies": [{"svt": {"name": "ラズルシャーチ"}, "hp": 108774}]}],
+                "drops": [{"type": "item", "objectId": 6534, "num": 1, "runs": 100,
+                           "dropCount": 40, "dropExpected": 0.4, "dropVariance": 0.1}],
+            }),
+            ("crown", 94145431, 1, {
+                "name": "冠位研鑽戦〔セイバー〕Ⅰ", "type": "event",
+                "consume": 40, "consumeType": "ap",
+                "stages": [{"enemies": [{"svt": {"name": "宮本武蔵"}, "hp": 352130}]}],
+                "drops": [{"type": "item", "objectId": 55, "num": 2, "runs": 100,
+                           "dropCount": 50, "dropExpected": 0.5, "dropVariance": 0.1}],
+            }),
+        ]
+        payload = gmd.build_payload(cn, jp, phase_items)
+        self.assertEqual(payload["counts"]["categories"],
+                         {"free": 1, "white_paper": 1, "crown": 1})
+        self.assertTrue(payload["items"]["6512"]["farmable"])
+        self.assertTrue(payload["items"]["6534"]["farmable"])
+        self.assertTrue(payload["items"]["55"]["farmable"])
+        for iid in ("6999", "7999", "2"):
+            self.assertFalse(payload["items"][iid]["farmable"], iid)
+        qs = {q["quest_id"]: q for q in payload["quests"]}
+        self.assertEqual(qs[93040101]["category"], "white_paper")
+        self.assertEqual(qs[94145431]["category"], "crown")
+        self.assertEqual(qs[93000306]["enemies"][0][0], {"name": "ワイバーン", "hp": 9071})
+        self.assertEqual(qs[93040101]["enemies"][0][0]["name"], "ラズルシャーチ")
+        self.assertEqual(gmd.validate_payload(payload), [])
+
     def test_contract_file_uses_cn_names(self):
         path = Path(WIKI) / "data" / "material_drops.json"
         if not path.is_file():
@@ -88,8 +170,16 @@ class TestMaterialDropsBuild(unittest.TestCase):
         self.assertIsNotNone(item)
         self.assertEqual(item["name"], "龙之牙")
         self.assertEqual(item["name_region"], "CN")
+        self.assertTrue(item["farmable"])
+        for bad in ("6999", "7999", "2"):
+            self.assertFalse(payload["items"][bad]["farmable"], bad)
+        cats = {q["category"] for q in payload["quests"]}
+        self.assertEqual(cats, {"free", "white_paper", "crown"})
+        by_id = {q["quest_id"]: q for q in payload["quests"]}
+        self.assertEqual(by_id[93040101]["category"], "white_paper")
+        self.assertEqual(by_id[94145431]["category"], "crown")
         for q in payload["quests"]:
-            self.assertEqual(q["type"], "free")
+            self.assertIsInstance(q.get("enemies"), list)
 
 
 if __name__ == "__main__":

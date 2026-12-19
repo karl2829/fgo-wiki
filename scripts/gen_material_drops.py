@@ -2,11 +2,16 @@
 # -*- coding: utf-8 -*-
 """生成素材掉落契约 ``data/material_drops.json``。
 
-数据范围（2026-12-19 决策）：
-  * 掉落样本：Atlas Academy API /nice/JP/quest/{quest_id}/{phase}（日服常驻自由本）
-  * 副本范围：``type=free``；每个 quest 只取最新 phase（与关卡配置卡默认一致）
+数据范围（2026-12-19 扩展决策）：
+  * 掉落样本：Atlas Academy API /nice/JP/quest/{quest_id}/{phase}（日服）
+  * 副本范围：
+      - free：普通常驻自由本（basic free 列表，每个 quest 最新 phase）
+      - white_paper：白纸化地球常驻自由本（nice war 401 的 spots，afterClear=repeatLast 且永久 open）
+      - crown：常驻冠位戴冠战（各冠位戴冠戦 war 中「冠位研鑽戦」repeatLast 永久版本）
+  * 敌人简略：从 nice phase.stages[].enemies[] 提取 wave → {name, hp}
   * 道具名：Atlas ``export/CN/nice_item.json`` 优先，CN 没有该道具才回退 JP 名
-  * 契约只保存原始样本与名称，AP/个与 Top N 由 FGOUID 计算
+  * farmable：只对出现在收录副本 drops 中的道具置 true（圣晶石/圣杯/传承结晶等为 false）
+  * 契约只保存原始样本/名称/敌人配置，AP/个、Top N 与“其他掉落”由 FGOUID 计算
 
 用法：
   python3 scripts/gen_material_drops.py            # 使用 20 小时 raw 缓存
@@ -41,6 +46,13 @@ URL_ITEMS_CN = "https://api.atlasacademy.io/export/CN/nice_item.json"
 URL_ITEMS_JP = "https://api.atlasacademy.io/export/JP/nice_item.json"
 URL_FREE_JP = "https://api.atlasacademy.io/basic/JP/quest/phase/search?type=free"
 URL_QUEST_JP = "https://api.atlasacademy.io/nice/JP/quest/{qid}/{phase}"
+URL_BASIC_WAR_JP = "https://api.atlasacademy.io/export/JP/basic_war.json"
+URL_WAR_JP = "https://api.atlasacademy.io/nice/JP/war/{wid}"
+WHITE_PAPER_WAR_ID = 401
+# Atlas 对永久开放 quest 的 closedAt 使用 2029-12-31 哨兵（1893423600）；留出安全阈值。
+PERMANENT_CLOSED_AT = 1890000000
+CATEGORIES = ("free", "white_paper", "crown")
+CATEGORY_TYPES = {"free": "free", "white_paper": "free", "crown": "event"}
 
 
 def _now() -> str:
@@ -107,6 +119,106 @@ def select_latest_free_phases(basic_rows: list[dict]) -> list[tuple[int, int]]:
     return sorted((qid, max(phases)) for qid, phases in by_id.items() if phases)
 
 
+def _iter_war_quests(war: dict):
+    if not isinstance(war, dict):
+        return
+    for q in war.get("quests") or []:
+        if isinstance(q, dict):
+            yield q
+    for spot in war.get("spots") or []:
+        if not isinstance(spot, dict):
+            continue
+        for q in spot.get("quests") or []:
+            if isinstance(q, dict):
+                yield q
+
+
+def _quest_latest_phase(q: dict) -> int:
+    phases = []
+    for p in q.get("phases") or []:
+        try:
+            v = int(p)
+        except (TypeError, ValueError):
+            continue
+        if v > 0:
+            phases.append(v)
+    return max(phases) if phases else 1
+
+
+def _is_permanent_quest(q: dict) -> bool:
+    """常驻/永久哨兵 closedAt；限时活动 quest 的 closedAt 会早于哨兵。"""
+    try:
+        return int(q.get("closedAt") or 0) >= PERMANENT_CLOSED_AT
+    except (TypeError, ValueError):
+        return False
+
+
+def select_white_paper_phases(nice_war: dict) -> list[tuple[int, int]]:
+    """白纸化地球（war 401）中可重复刷取的常驻 free quest。"""
+    out: set[tuple[int, int]] = set()
+    for q in _iter_war_quests(nice_war):
+        if str(q.get("type") or "") != "free":
+            continue
+        if str(q.get("afterClear") or "") != "repeatLast":
+            continue  # 一次性高难关 / 奥尔加玛丽主线关卡
+        flags = set(q.get("flags") or [])
+        if flags & {"notRetrievable", "forceToNoDrop"}:
+            continue
+        if not _is_permanent_quest(q):
+            continue
+        try:
+            qid = int(q.get("id") or 0)
+        except (TypeError, ValueError):
+            continue
+        if qid > 0:
+            out.add((qid, _quest_latest_phase(q)))
+    return sorted(out)
+
+
+def select_crown_phases(nice_war: dict) -> list[tuple[int, int]]:
+    """冠位戴冠戦中常驻可刷的「冠位研鑽戦」quest（排除限时批次/一次性解放·認定战）。"""
+    out: set[tuple[int, int]] = set()
+    for q in _iter_war_quests(nice_war):
+        if str(q.get("type") or "") != "event":
+            continue
+        if "冠位研鑽戦" not in str(q.get("name") or ""):
+            continue
+        if str(q.get("afterClear") or "") != "repeatLast":
+            continue
+        if not _is_permanent_quest(q):
+            continue
+        try:
+            qid = int(q.get("id") or 0)
+        except (TypeError, ValueError):
+            continue
+        if qid > 0:
+            out.add((qid, _quest_latest_phase(q)))
+    return sorted(out)
+
+
+def _extract_enemies(ph: dict) -> list[list[dict]]:
+    """从 nice phase.stages[].enemies[] 提取 wave 级简略敌人（name/hp）。"""
+    waves: list[list[dict]] = []
+    for stage in ph.get("stages") or []:
+        if not isinstance(stage, dict):
+            continue
+        wave: list[dict] = []
+        for e in stage.get("enemies") or []:
+            if not isinstance(e, dict):
+                continue
+            svt = e.get("svt") or {}
+            name = str(svt.get("name") or e.get("name") or "")
+            try:
+                hp = int(e.get("hp") or 0)
+            except (TypeError, ValueError):
+                hp = 0
+            if name or hp:
+                wave.append({"name": name, "hp": hp})
+        if wave:
+            waves.append(wave)
+    return waves
+
+
 def _preferred_item(cn: dict | None, jp: dict | None) -> dict | None:
     """道具展示名：CN 已有则 CNC；CN 没有才回退 JP。"""
     src = cn if (cn and cn.get("name")) else jp
@@ -138,13 +250,30 @@ def _build_items(items_cn, items_jp) -> dict[str, dict]:
 
 
 def build_payload(items_cn, items_jp, phase_items) -> dict:
-    """纯函数：由道具导出与 (quest_id, phase, nice_phase) 组合成契约。"""
+    """纯函数：由道具导出与 (category, quest_id, phase, nice_phase) 组合成契约。
+
+    phase_items 也兼容旧的 3 元组 (quest_id, phase, nice_phase)（按 free 处理）。
+    """
     items = _build_items(items_cn, items_jp)
+    norm = []
+    for row in phase_items or []:
+        if not isinstance(row, (tuple, list)):
+            continue
+        if len(row) == 4:
+            cat, qid, phase, ph = row
+        elif len(row) == 3:
+            cat, (qid, phase, ph) = "free", row
+        else:
+            continue
+        if cat not in CATEGORIES:
+            raise ValueError(f"未知副本类别：{cat}")
+        norm.append((str(cat), int(qid), int(phase), ph))
+    norm.sort(key=lambda x: (x[1], x[2]))
     quests: list[dict] = []
-    for qid, phase, ph in sorted(phase_items or [], key=lambda x: (int(x[0]), int(x[1]))):
+    for cat, qid, phase, ph in norm:
         if not isinstance(ph, dict):
             continue
-        if str(ph.get("type") or "") != "free":
+        if str(ph.get("type") or "") != CATEGORY_TYPES[cat]:
             continue
         drops = []
         for d in ph.get("drops") or []:
@@ -172,23 +301,46 @@ def build_payload(items_cn, items_jp, phase_items) -> dict:
         if not drops:
             continue
         drops.sort(key=lambda x: x["item_id"])
+        consume_items = []
+        for c in ph.get("consumeItem") or []:
+            if not isinstance(c, dict):
+                continue
+            it = c.get("item") or {}
+            try:
+                ciid = int(it.get("id") or 0)
+                amount = int(c.get("amount") or 0)
+            except (TypeError, ValueError):
+                continue
+            if ciid > 0 and amount > 0:
+                consume_items.append({"item_id": ciid, "amount": amount})
         quests.append({
-            "quest_id": int(qid),
-            "phase": int(phase),
+            "quest_id": qid,
+            "phase": phase,
+            "category": cat,
             "name_jp": str(ph.get("name") or ""),
             "war_jp": str(ph.get("warLongName") or ""),
             "spot_jp": str(ph.get("spotName") or ""),
-            "type": "free",
+            "type": str(ph.get("type") or CATEGORY_TYPES[cat]),
             "flags": list(ph.get("flags") or []),
             "consume": int(ph.get("consume") or 0),
             "consume_type": str(ph.get("consumeType") or ""),
+            "consume_items": consume_items,
             "runs": max([x["runs"] for x in drops] or [0]),
+            "enemies": _extract_enemies(ph),
             "drops": drops,
         })
+    drop_ids = {d["item_id"] for q in quests for d in q["drops"]}
+    for key, row in items.items():
+        try:
+            row["farmable"] = int(key) in drop_ids
+        except (TypeError, ValueError):
+            row["farmable"] = False
+    cat_counts = {c: sum(1 for q in quests if q["category"] == c) for c in CATEGORIES}
     counts = {
         "items": len(items),
         "quests": len(quests),
         "drops": sum(len(q["drops"]) for q in quests),
+        "categories": cat_counts,
     }
     return {
         "schema_version": SCHEMA_VERSION,
@@ -198,6 +350,7 @@ def build_payload(items_cn, items_jp, phase_items) -> dict:
             "names": "https://api.atlasacademy.io/export/{CN,JP}/nice_item.json",
             "drop_region": "JP",
             "name_region": "CN优先/JP兜底",
+            "categories": "free（普通常驻自由本）/ white_paper（白纸化地球常驻自由本）/ crown（常驻冠位戴冠战·冠位研鑽戦）",
         },
         "counts": counts,
         "items": items,
@@ -219,6 +372,8 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
         errs.append("quests 为空")
     seen_quests: set[int] = set()
     total_drops = 0
+    drop_ids: set[int] = set()
+    cat_counts = {c: 0 for c in CATEGORIES}
     for q in quests:
         if not isinstance(q, dict):
             errs.append("quests 含非对象")
@@ -229,12 +384,38 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
         if qid in seen_quests:
             errs.append(f"重复 quest_id：{qid}")
         seen_quests.add(qid)
-        if q.get("type") != "free":
-            errs.append(f"quest {qid} 非 free")
-        if not str(q.get("consume_type") or "") == "ap":
-            errs.append(f"quest {qid} consume_type 非 ap")
+        cat = str(q.get("category") or "")
+        if cat not in CATEGORIES:
+            errs.append(f"quest {qid} category 非法：{cat}")
+        else:
+            cat_counts[cat] += 1
+            if str(q.get("type") or "") != CATEGORY_TYPES[cat]:
+                errs.append(f"quest {qid} type 与 category 不匹配：{q.get('type')}/{cat}")
+        ctype = str(q.get("consume_type") or "")
+        if ctype not in ("ap", "apAndItem"):
+            errs.append(f"quest {qid} consume_type 非法：{ctype}")
         if int(q.get("consume") or 0) <= 0:
             errs.append(f"quest {qid} consume 非法")
+        citems = q.get("consume_items")
+        if not isinstance(citems, list):
+            errs.append(f"quest {qid} consume_items 不是列表")
+        elif ctype == "apAndItem":
+            if not citems:
+                errs.append(f"quest {qid} apAndItem 缺少 consume_items")
+            for ci in citems:
+                if not isinstance(ci, dict) or int(ci.get("item_id") or 0) <= 0 or int(ci.get("amount") or 0) <= 0:
+                    errs.append(f"quest {qid} consume_items 条目非法")
+        enemies = q.get("enemies")
+        if not isinstance(enemies, list):
+            errs.append(f"quest {qid} enemies 不是列表")
+        else:
+            for wave in enemies:
+                if not isinstance(wave, list):
+                    errs.append(f"quest {qid} enemies 存在非 wave 列表")
+                    continue
+                for e in wave:
+                    if not isinstance(e, dict) or "name" not in e or "hp" not in e:
+                        errs.append(f"quest {qid} enemies 条目格式错误")
         drops = q.get("drops") or []
         total_drops += len(drops)
         for d in drops:
@@ -242,6 +423,7 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
                 errs.append(f"quest {qid} drops 含非对象")
                 continue
             iid = int(d.get("item_id") or 0)
+            drop_ids.add(iid)
             if str(iid) not in items:
                 errs.append(f"quest {qid} 掉落道具 {iid} 不在 items")
             try:
@@ -255,6 +437,18 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
                     errs.append(f"quest {qid} drop_expected 与 drop_count/runs 偏差过大：{iid}")
             except (TypeError, ValueError, ZeroDivisionError):
                 errs.append(f"quest {qid} 掉落字段非数值：{iid}")
+    for key, row in items.items():
+        if not isinstance(row, dict):
+            errs.append(f"道具 {key} 非对象")
+            continue
+        if "farmable" not in row or not isinstance(row.get("farmable"), bool):
+            errs.append(f"道具 {key} 缺少 bool farmable")
+        else:
+            try:
+                if row["farmable"] != (int(key) in drop_ids):
+                    errs.append(f"道具 {key} farmable 与掉落不一致")
+            except (TypeError, ValueError):
+                errs.append(f"道具 key 非整数：{key}")
     counts = payload.get("counts") or {}
     if counts.get("items") != len(items):
         errs.append("counts.items 不一致")
@@ -262,25 +456,57 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
         errs.append("counts.quests 不一致")
     if counts.get("drops") != total_drops:
         errs.append("counts.drops 不一致")
+    if counts.get("categories") != cat_counts:
+        errs.append(f"counts.categories 不一致：{counts.get('categories')} != {cat_counts}")
     if strict and not errs:
         # 注：CN 名称优先由构建规则保证；这里只检查关键契约不变量。
         pass
     return errs
 
 
-def _fetch_phases(pairs: list[tuple[int, int]], force: bool) -> list[tuple[int, int, dict]]:
+def _discover_special_quests(force: bool) -> tuple[list[tuple[str, int, int]], list[tuple[str, int, int]]]:
+    """发现白纸化地球常驻 free quest 与常驻冠位戴冠战，返回 (white, crown) 目标元组。"""
+    basic_wars = _cached_json(
+        RAW_DIR / "material_drops_basic_war_JP.json", URL_BASIC_WAR_JP, force)
+    white_war = _cached_json(
+        RAW_DIR / "material_drops_war401_JP.json",
+        URL_WAR_JP.format(wid=WHITE_PAPER_WAR_ID), force)
+    white = [("white_paper", qid, phase) for qid, phase in select_white_paper_phases(white_war)]
+    crown: list[tuple[str, int, int]] = []
+    for w in basic_wars or []:
+        if not isinstance(w, dict):
+            continue
+        label = str(w.get("longName") or "") + str(w.get("name") or "")
+        if "冠位戴冠戦" not in label:
+            continue
+        try:
+            wid = int(w.get("id") or 0)
+        except (TypeError, ValueError):
+            continue
+        if wid <= 0:
+            continue
+        war = _cached_json(
+            RAW_DIR / f"material_drops_war_JP_{wid}.json",
+            URL_WAR_JP.format(wid=wid), force)
+        for qid, phase in select_crown_phases(war):
+            crown.append(("crown", qid, phase))
+    return white, crown
+
+
+def _fetch_phases(targets: list[tuple[str, int, int]], force: bool) -> list[tuple[str, int, int, dict]]:
     PHASE_DIR.mkdir(parents=True, exist_ok=True)
 
-    def one(pair):
-        qid, phase = pair
+    def one(target):
+        cat, qid, phase = target
         path = PHASE_DIR / f"{qid}_{phase}.json"
-        return qid, phase, _cached_json(path, URL_QUEST_JP.format(qid=qid, phase=phase), force)
+        return cat, qid, phase, _cached_json(
+            path, URL_QUEST_JP.format(qid=qid, phase=phase), force)
 
     out = []
     workers = max(1, min(8, int(os.environ.get("MATERIAL_DROPS_WORKERS", "6"))))
     errors = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
-        futs = [ex.submit(one, p) for p in pairs]
+        futs = [ex.submit(one, t) for t in targets]
         for fut in concurrent.futures.as_completed(futs):
             try:
                 out.append(fut.result())
@@ -289,7 +515,7 @@ def _fetch_phases(pairs: list[tuple[int, int]], force: bool) -> list[tuple[int, 
     if errors:
         # 任何必需 phase 抓取失败都中止，避免生成缺关卡的半截契约
         raise RuntimeError(f"{len(errors)} 个 quest phase 抓取失败；首个：{errors[0]}")
-    out.sort(key=lambda x: (x[0], x[1]))
+    out.sort(key=lambda x: (x[1], x[2]))
     return out
 
 
@@ -336,10 +562,23 @@ def main(argv=None) -> int:
     items_cn = _cached_json(RAW_DIR / "material_drops_items_CN.json", URL_ITEMS_CN, a.force)
     items_jp = _cached_json(RAW_DIR / "material_drops_items_JP.json", URL_ITEMS_JP, a.force)
     basic = _cached_json(RAW_DIR / "material_drops_free_phases_JP.json", URL_FREE_JP, a.force)
-    pairs = select_latest_free_phases(basic)
-    print(f"JP 自由本 quest {len(pairs)} 个；抓取最新 phase 掉落…")
+    free_targets = [("free", qid, phase) for qid, phase in select_latest_free_phases(basic)]
+    white_targets, crown_targets = _discover_special_quests(a.force)
+    targets = free_targets + white_targets + crown_targets
+    # 防重：同一 quest 只出现一次（后续若 basic free 也收录白纸化/戴冠战，优先保留更具体类别）
+    seen: set[int] = set()
+    dedup: list[tuple[str, int, int]] = []
+    for t in targets:
+        qid = int(t[1])
+        if qid in seen:
+            continue
+        seen.add(qid)
+        dedup.append(t)
+    targets = dedup
+    print(f"常驻副本 quest：自由本 {len(free_targets)}、白纸化 {len(white_targets)}、"
+          f"常驻戴冠战 {len(crown_targets)}，共 {len(targets)}；抓取 phase 掉落…")
     t0 = time.time()
-    phase_items = _fetch_phases(pairs, a.force)
+    phase_items = _fetch_phases(targets, a.force)
     print(f"phase 抓取完成：{len(phase_items)} 个（{time.time() - t0:.1f}s）")
     payload = build_payload(items_cn, items_jp, phase_items)
     errs = validate_payload(payload)
