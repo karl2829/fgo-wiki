@@ -110,6 +110,38 @@ class TestMaterialDropsBuild(unittest.TestCase):
         ]}]}
         self.assertEqual(gmd.select_crown_phases(crown_war), [(94145431, 1)])
 
+    def test_cn_spot_map_and_spot_cn_field(self):
+        wars = [
+            {"id": 401, "longName": "Ordeal Call", "spots": [
+                {"name": "", "quests": [{"id": 4000100}]},
+                {"name": "俄罗斯区域", "quests": [{"id": 93040101}]},
+                {"name": "大洋洲南部区域", "quests": [{"id": 94100501}]},
+            ]},
+            {"id": 8396, "longName": "冠位戴冠战\n剑士", "spots": [
+                {"name": "迦勒底之门", "quests": []},
+                {"name": "", "quests": [{"id": 94145431}]},
+            ]},
+        ]
+        mp = gmd.build_cn_spot_map(wars)
+        self.assertEqual(mp[93040101], "俄罗斯区域")
+        self.assertEqual(mp[94100501], "大洋洲南部区域")
+        self.assertEqual(mp[94145431], "迦勒底之门")
+        self.assertNotIn(4000100, mp)
+        phase = {
+            "name": "凍土の試練", "type": "free", "consume": 40, "consumeType": "ap",
+            "warLongName": "オーディール・コール", "spotName": "ロシアエリア",
+            "stages": [], "drops": [{"type": "item", "objectId": 1, "num": 1,
+                                    "runs": 100, "dropCount": 50,
+                                    "dropExpected": 0.5, "dropVariance": 0.1}],
+        }
+        payload = gmd.build_payload(
+            [_item(1, "量子")], [_item(1, "QP")],
+            [("white_paper", 93040101, 1, phase)], mp)
+        q = payload["quests"][0]
+        self.assertEqual(q["spot_cn"], "俄罗斯区域")
+        self.assertEqual(q["spot_jp"], "ロシアエリア")
+        self.assertEqual(gmd.validate_payload(payload), [])
+
     def test_categories_enemies_and_farmable(self):
         cn = [
             _item(6512, "龙之牙", region="CN"),
@@ -120,6 +152,7 @@ class TestMaterialDropsBuild(unittest.TestCase):
             _item(2, "圣晶石", type_="stone", region="CN"),
         ]
         jp = [dict(x, **{"name": "JP" + x["name"]}) for x in cn]
+        spot_map = {93040101: "俄罗斯区域", 94145431: "迦勒底之门"}
         phase_items = [
             ("free", 93000306, 3, {
                 "name": "竜たちの楽園", "type": "free", "consume": 14, "consumeType": "ap",
@@ -145,7 +178,7 @@ class TestMaterialDropsBuild(unittest.TestCase):
                            "dropCount": 50, "dropExpected": 0.5, "dropVariance": 0.1}],
             }),
         ]
-        payload = gmd.build_payload(cn, jp, phase_items)
+        payload = gmd.build_payload(cn, jp, phase_items, spot_map)
         self.assertEqual(payload["counts"]["categories"],
                          {"free": 1, "white_paper": 1, "crown": 1})
         self.assertTrue(payload["items"]["6512"]["farmable"])
@@ -155,7 +188,9 @@ class TestMaterialDropsBuild(unittest.TestCase):
             self.assertFalse(payload["items"][iid]["farmable"], iid)
         qs = {q["quest_id"]: q for q in payload["quests"]}
         self.assertEqual(qs[93040101]["category"], "white_paper")
+        self.assertEqual(qs[93040101]["spot_cn"], "俄罗斯区域")
         self.assertEqual(qs[94145431]["category"], "crown")
+        self.assertEqual(qs[94145431]["spot_cn"], "迦勒底之门")
         self.assertEqual(qs[93000306]["enemies"][0][0], {"name": "ワイバーン", "hp": 9071})
         self.assertEqual(qs[93040101]["enemies"][0][0]["name"], "ラズルシャーチ")
         self.assertEqual(gmd.validate_payload(payload), [])
@@ -178,6 +213,8 @@ class TestMaterialDropsBuild(unittest.TestCase):
         by_id = {q["quest_id"]: q for q in payload["quests"]}
         self.assertEqual(by_id[93040101]["category"], "white_paper")
         self.assertEqual(by_id[94145431]["category"], "crown")
+        self.assertEqual(by_id[94100501]["spot_cn"], "大洋洲南部区域")
+        self.assertEqual(by_id[94145431]["spot_cn"], "迦勒底之门")
         for q in payload["quests"]:
             self.assertIsInstance(q.get("enemies"), list)
 
