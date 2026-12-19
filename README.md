@@ -11,6 +11,9 @@
 **新从者上线（跨仓库完整流程）**：API 监控 → 拉 JP raw → 中文试译/人工覆盖 → 通用数值解析回归 → FGOUID 落库/验证/发布，
 见 FGOUID 文档 `~/fgo/FGOUID/docs/NEW-SERVANT-FLOW.md`。
 
+> 维护者/AI 必须先读 `AGENTS.md`（强制约束）与 FGOUID `docs/DEV-WORKFLOW.md`；
+> 数据与契约改动按“文档/契约 → 代码+测试 → 独立 data 提交”的顺序进行。
+
 ### 敏感信息门禁
 
 本仓库和 FGOUID 都会自动检查误提交的主机/账号/密钥/本机路径：
