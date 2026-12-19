@@ -57,6 +57,7 @@
     "6512": {
       "name": "龙之牙", "name_jp": "竜の牙", "name_region": "CN",
       "type": "skillLvUp", "icon": "https://static.atlasacademy.io/CN/Items/6512.png",
+      "background": "bronze", "drop_priority": 8200, "priority": 202,
       "farmable": true
     }
   },
@@ -90,6 +91,7 @@
 - 「其他掉落素材」不单独生成字段：消费端用同一 `quests[].drops` 中除查询素材之外的材料行（`skillLvUp`/`tdLvUp`，排除 QP）实时得到。
 - `quests[].spot_cn` 是 CN 地图地点（可能为空）；消费端显示位置时用 `spot_cn` 优先、空则回落 `spot_jp`，并与 CN `quest_names.war`（没有则 JP `war_jp`）拼成「章节 ｜ 地点」。
 - `quests[].recommend_lv` 是日服副本的推荐等级原文（取 Atlas nice phase `recommendLv`，如 `90++`、`90★★`；缺失为空字符串），消费端在卡片/文字里展示「推荐等级」；不参与 `AP/个` 效率排序。
+- `items[].background` / `items[].drop_priority` / `items[].priority` 取首选道具源（CN 存在用 CN，否则 JP）的 Atlas `background` / `dropPriority` / `priority`，供消费端按与 `fgo阵容配置` 相同的掉落展示顺序排序（特殊道具 → 金/银/铜材料 → 秘石/魔石/辉石 → 金/银棋子 → 狗粮 → 其他 → 量子；同类按 `dropPriority` 降序、`priority` 降序）；缺字段用空字符串/0。
 - 字段名固定；变更字段需同步修改 fgo-wiki 生成器、FGOUID `tools/sync_material_drops.py` 和模块文档。
 - `event` quest 的 `name_jp/war_jp/spot_jp` 是日服原文，`spot_cn` 仅在 CN `nice_war` 已有该活动/地点时非空；消费端回退 JP 原文并标注「日服近一年活动参考」；`event_name_jp` 为活动名（basic_event.name），`event_start_at/event_end_at` 为活动起止 Unix 时间戳，消费端按 JP 时间显示日期。
 - 生成脚本抓取网络失败、schema 不合法、条数异常时**不覆盖旧文件**并返回非零；保留旧契约等下次同步。
@@ -110,7 +112,7 @@
 
 ## 5. 验收
 
-- `data/material_drops.json` 存在且 `schema_version=1`；`counts.categories` 有 `free`/`white_paper`/`crown`/`event` 四类，前三类 >0，`event` 有最近一年/未来活动时 >0（可为 0）；每个 quest 有字符串 `recommend_lv`（可为空）。
+- `data/material_drops.json` 存在且 `schema_version=1`；`counts.categories` 有 `free`/`white_paper`/`crown`/`event` 四类，前三类 >0，`event` 最近一年/未来活动时 >0（可为 0）；每个 quest 有字符串 `recommend_lv`（可为空）；每个 item 有字符串 `background`、整数 `drop_priority`/`priority`。
 - `items` 中 CN 已收录素材名必须是 CN 名（例如 6512 应为「龙之牙」而不是「竜の牙」）；`items["6512"].farmable == true`，`items["6999"].farmable == false`（传承结晶）、`items["7999"].farmable == false`（圣杯）、`items["2"].farmable == false`（圣晶石）。
 - `quests` 中 `category ∈ {free, white_paper, crown, event}`；每个 `quest_id` 唯一（同一 quest 只收一个最新/常驻 phase）；每个 quest 都有 `enemies` 列表（允许某 wave 为空但结构存在）；`spot_cn` 为字符串（CN 未收录可为空）。白纸化示例 `94100501`（蛇龙的恶作剧）的 `spot_cn` 应为「大洋洲南部区域」；近一年活动示例（若在生成时刻 365 天窗口内）：2026-06-12～06-26 war 9201 的 `94157610`（お手伝い 道案内）应为 `category="event"`、`event_name_jp` 为 `夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～`，`event_start_at`/`event_end_at` 为对应时间戳。
 - 白纸化示例：`93040101`（凍土の試練）应存在且 `category="white_paper"`；常驻戴冠战示例：`94145431`（冠位研鑽戦〔セイバー〕Ⅰ）应存在且 `category="crown"`；两者都不应包含一次性/限时版本。

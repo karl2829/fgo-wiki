@@ -170,7 +170,7 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 
 - 用途：FGOUID `fgo素材 <素材名>` 的本地素材→常驻自由本高效率索引；FGOUID 运行期不联网查掉落。
 - 数据来源：Atlas `nice/JP/quest/{quest_id}/{phase}` 的 `drops`（Rayshift 玩家样本）与 `stages`（敌人简略配置）；收录普通常驻自由本（`cat=free`）、白纸化地球常驻自由本（`cat=white_paper`，war 401 且 `afterClear=repeatLast`）和常驻冠位戴冠战（`cat=crown`，冠位研鑽戦永久版本）；每个 quest 只取最新/常驻 phase。物品名取 Atlas `export/CN/nice_item.json`，CN 无此道具时回退 JP 名并记录 `name_region=JP`；只有出现在收录副本掉落中的道具 `farmable=true`。
-- 结构：`schema_version=1`、`generated_at`、`source`、`counts`（含 `categories`：free/white_paper/crown/event）、`items`（id → name/name_jp/name_region/type/icon/farmable）、`quests`（quest 级 category/名称/AP/`consume_type`/`consume_items`/phase/`enemies`/`spot_cn`/`recommend_lv`/drops）。普通 free 为 `consume_type=ap`；白纸化与常驻戴冠战为 `apAndItem` + `consume_items=[{item_id:49, amount:1}]`（风暴罐×1）。推荐等级存 `recommend_lv`（Atlas `recommendLv` 原文，可为空）；敌人配置按 wave 存 `{name, hp}`（JP 原文）；`spot_cn` 是 CN 地图地点（来自 CN nice_war spots；冠位戴冠战使用该 war 唯一非空 spot），空时消费端回落 `spot_jp`；「其他掉落素材」由消费端从同一 drops 取非查询道具。
+- 结构：`schema_version=1`、`generated_at`、`source`、`counts`（含 `categories`：free/white_paper/crown/event）、`items`（id → name/name_jp/name_region/type/icon/background/drop_priority/priority/farmable）、`quests`（quest 级 category/名称/AP/`consume_type`/`consume_items`/phase/`enemies`/`spot_cn`/`event_*`/`recommend_lv`/drops）。普通 free 为 `consume_type=ap`；白纸化与常驻戴冠战为 `apAndItem` + `consume_items=[{item_id:49, amount:1}]`（风暴罐×1）。推荐等级存 `recommend_lv`（Atlas `recommendLv` 原文，可为空）；敌人配置按 wave 存 `{name, hp}`（JP 原文）；`spot_cn` 是 CN 地图地点（来自 CN nice_war spots；冠位戴冠战使用该 war 唯一非空 spot），空时消费端回落 `spot_jp`；「其他掉落素材」由消费端从同一 drops 取非查询道具。
 - 约定：不手改；生成器失败保留旧文件；`artifacts_meta.json` 记录 count/counts/generated_at/sha256。
 
 ## JP-only 从者中文试译（2026-12-16）
