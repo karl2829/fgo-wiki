@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T15:30:06+08:00",
+ "generated_at": "2026-12-19T16:09:20+08:00",
  "source": {
   "drops": "https://api.atlasacademy.io/nice/JP/quest/{qid}/{phase}",
   "names": "https://api.atlasacademy.io/export/{CN,JP}/nice_item.json",
@@ -16049,6 +16049,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "1",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16113,6 +16114,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "2",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16195,6 +16197,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "2",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16285,6 +16288,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "4",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16379,6 +16383,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "6",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16485,6 +16490,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "8",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16603,6 +16609,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "40",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16701,6 +16708,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "10",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16815,6 +16823,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "40",
    "type": "free",
    "flags": [],
    "consume": 15,
@@ -16867,6 +16876,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "10",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -16957,6 +16967,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "10",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17059,6 +17070,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "10",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17177,6 +17189,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "12",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17319,6 +17332,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "12",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17429,6 +17443,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "12",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17535,6 +17550,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "14",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17669,6 +17685,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "30",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17823,6 +17840,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "12",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -17921,6 +17939,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "12",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18023,6 +18042,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "16",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18145,6 +18165,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "16",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18235,6 +18256,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "16",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18341,6 +18363,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "16",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18431,6 +18454,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "16",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18541,6 +18565,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "18",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18679,6 +18704,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "18",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18785,6 +18811,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "20",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -18919,6 +18946,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "16",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19001,6 +19029,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "20",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19103,6 +19132,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "40",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19225,6 +19255,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "28",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19323,6 +19354,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "30",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19445,6 +19477,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "32",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19553,6 +19586,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "32",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19675,6 +19709,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "36",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19809,6 +19844,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "38",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -19919,6 +19955,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "40",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20013,6 +20050,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "42",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20155,6 +20193,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "50",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20285,6 +20324,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "54",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20399,6 +20439,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "60",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20525,6 +20566,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "46",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20639,6 +20681,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "42",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20721,6 +20764,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "42",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20843,6 +20887,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "42",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -20925,6 +20970,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "44",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21079,6 +21125,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "44",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21193,6 +21240,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "44",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21315,6 +21363,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "60",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21461,6 +21510,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "64",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21591,6 +21641,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "68",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21737,6 +21788,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "52",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21809,6 +21861,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "52",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -21931,6 +21984,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "52",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22049,6 +22103,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "54",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22155,6 +22210,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "60",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22261,6 +22317,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "54",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22351,6 +22408,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "60",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22465,6 +22523,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "56",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22579,6 +22638,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "56",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22693,6 +22753,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "60",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22799,6 +22860,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "58",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -22905,6 +22967,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "70",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23051,6 +23114,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "73",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23173,6 +23237,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23287,6 +23352,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "62",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23401,6 +23467,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "62",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23507,6 +23574,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "64",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23605,6 +23673,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "64",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23711,6 +23780,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "66",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23841,6 +23911,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "66",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -23951,6 +24022,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "66",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24049,6 +24121,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "68",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24171,6 +24244,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24271,6 +24345,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "84",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24381,6 +24456,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "70",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24469,6 +24545,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "70",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24599,6 +24676,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24701,6 +24779,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24835,6 +24914,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -24925,6 +25005,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25027,6 +25108,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25137,6 +25219,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25251,6 +25334,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25357,6 +25441,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25479,6 +25564,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25593,6 +25679,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25703,6 +25790,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25793,6 +25881,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -25899,6 +25988,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26005,6 +26095,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26099,6 +26190,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26193,6 +26285,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26289,6 +26382,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [],
    "consume": 21,
@@ -26385,6 +26479,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26463,6 +26558,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26565,6 +26661,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26671,6 +26768,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26773,6 +26871,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26867,6 +26966,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -26957,6 +27057,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27087,6 +27188,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27181,6 +27283,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27275,6 +27378,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27405,6 +27509,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27511,6 +27616,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27637,6 +27743,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27767,6 +27874,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27881,6 +27989,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -27979,6 +28088,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -28073,6 +28183,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -28167,6 +28278,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -28321,6 +28433,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -28451,6 +28564,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -28549,6 +28663,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -28643,6 +28758,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -28757,6 +28873,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -28873,6 +28990,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -28997,6 +29115,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29113,6 +29232,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29201,6 +29321,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29325,6 +29446,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29433,6 +29555,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29549,6 +29672,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29657,6 +29781,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29757,6 +29882,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29848,6 +29974,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -29943,6 +30070,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30026,6 +30154,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30141,6 +30270,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30264,6 +30394,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30371,6 +30502,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30486,6 +30618,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30593,6 +30726,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30704,6 +30838,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30815,6 +30950,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "noDisplayRemain",
@@ -30930,6 +31066,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31044,6 +31181,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31142,6 +31280,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31248,6 +31387,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31362,6 +31502,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31468,6 +31609,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31574,6 +31716,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31680,6 +31823,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31794,6 +31938,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -31916,6 +32061,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32030,6 +32176,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32140,6 +32287,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32230,6 +32378,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32352,6 +32501,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32462,6 +32612,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32580,6 +32731,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32678,6 +32830,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32768,6 +32921,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32882,6 +33036,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -32988,6 +33143,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33078,6 +33234,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33180,6 +33337,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33294,6 +33452,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33404,6 +33563,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33502,6 +33662,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33608,6 +33769,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33714,6 +33876,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33824,6 +33987,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -33926,6 +34090,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34048,6 +34213,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34162,6 +34328,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34280,6 +34447,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34386,6 +34554,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34500,6 +34669,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34614,6 +34784,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34736,6 +34907,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34826,6 +34998,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -34936,6 +35109,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "72",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35058,6 +35232,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35168,6 +35343,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35274,6 +35450,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35384,6 +35561,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35482,6 +35660,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35588,6 +35767,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35710,6 +35890,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35808,6 +35989,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -35906,6 +36088,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36012,6 +36195,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36126,6 +36310,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36232,6 +36417,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36338,6 +36524,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36448,6 +36635,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36558,6 +36746,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36676,6 +36865,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36778,6 +36968,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36884,6 +37075,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -36994,6 +37186,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37072,6 +37265,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37186,6 +37380,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37308,6 +37503,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37418,6 +37614,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37528,6 +37725,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37642,6 +37840,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37744,6 +37943,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37846,6 +38046,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -37968,6 +38169,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38058,6 +38260,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38156,6 +38359,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "75",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38270,6 +38474,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "75",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38384,6 +38589,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38490,6 +38696,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38592,6 +38799,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "77",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38698,6 +38906,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "77",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38804,6 +39013,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -38914,6 +39124,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39012,6 +39223,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "79",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39118,6 +39330,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "79",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39216,6 +39429,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39314,6 +39528,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39416,6 +39631,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39534,6 +39750,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39648,6 +39865,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39770,6 +39988,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39868,6 +40087,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -39974,6 +40194,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40076,6 +40297,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40194,6 +40416,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40300,6 +40523,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40410,6 +40634,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40532,6 +40757,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40666,6 +40892,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40800,6 +41027,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -40914,6 +41142,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41028,6 +41257,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "84",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41134,6 +41364,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "84",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41256,6 +41487,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41362,6 +41594,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41468,6 +41701,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41578,6 +41812,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41692,6 +41927,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41794,6 +42030,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -41908,6 +42145,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42014,6 +42252,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42120,6 +42359,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42242,6 +42482,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42340,6 +42581,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42442,6 +42684,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42560,6 +42803,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42670,6 +42914,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42776,6 +43021,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "84",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -42898,6 +43144,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "84",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43004,6 +43251,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43114,6 +43362,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43224,6 +43473,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "74",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43354,6 +43604,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43452,6 +43703,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43566,6 +43818,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43672,6 +43925,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43786,6 +44040,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -43904,6 +44159,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44026,6 +44282,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44136,6 +44393,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44218,6 +44476,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44332,6 +44591,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44454,6 +44714,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44556,6 +44817,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "84",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44686,6 +44948,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44788,6 +45051,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44857,6 +45121,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44900,6 +45165,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -44983,6 +45249,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45070,6 +45337,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45161,6 +45429,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "75",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45275,6 +45544,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "75",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45373,6 +45643,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "75",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45495,6 +45766,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "77",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45589,6 +45861,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "77",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45695,6 +45968,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "77",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45809,6 +46083,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "79",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -45931,6 +46206,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "79",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46045,6 +46321,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "81",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46159,6 +46436,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "81",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46249,6 +46527,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "83",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46363,6 +46642,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "75",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46465,6 +46745,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46563,6 +46844,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46653,6 +46935,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46775,6 +47058,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "79",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46873,6 +47157,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -46987,6 +47272,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47089,6 +47375,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47199,6 +47486,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "77",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47305,6 +47593,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "81",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47415,6 +47704,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47513,6 +47803,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "83",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47599,6 +47890,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47721,6 +48013,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47843,6 +48136,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -47965,6 +48259,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "75",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48095,6 +48390,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "77",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48193,6 +48489,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48307,6 +48604,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "79",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48425,6 +48723,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48547,6 +48846,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48677,6 +48977,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48775,6 +49076,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -48901,6 +49203,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49007,6 +49310,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "81",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49125,6 +49429,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "83",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49215,6 +49520,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "83",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49313,6 +49619,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "83",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49411,6 +49718,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "77",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49517,6 +49825,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49639,6 +49948,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "75",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49769,6 +50079,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "75",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -49891,6 +50202,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50013,6 +50325,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50111,6 +50424,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "81",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50233,6 +50547,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "79",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50339,6 +50654,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "81",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50477,6 +50793,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50607,6 +50924,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "83",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50729,6 +51047,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50835,6 +51154,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "75",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -50957,6 +51277,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "76",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51087,6 +51408,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "77",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51217,6 +51539,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "78",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51339,6 +51662,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "79",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51437,6 +51761,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "80",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51567,6 +51892,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "81",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51689,6 +52015,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "82",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51787,6 +52114,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "83",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51877,6 +52205,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "83",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -51967,6 +52296,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52036,6 +52366,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52079,6 +52410,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52148,6 +52480,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52231,6 +52564,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90★",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52310,6 +52644,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52361,6 +52696,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52432,6 +52768,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90★",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52481,6 +52818,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52556,6 +52894,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52599,6 +52938,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90★★",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52674,6 +53014,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52725,6 +53066,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90++",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52804,6 +53146,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "90★★",
    "type": "free",
    "flags": [
     "displayLoopmark"
@@ -52869,6 +53212,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -53105,6 +53449,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -53341,6 +53686,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -53585,6 +53931,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -53829,6 +54176,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -54073,6 +54421,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -54317,6 +54666,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -54569,6 +54919,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -54781,6 +55132,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -55001,6 +55353,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -55221,6 +55574,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -55441,6 +55795,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -55661,6 +56016,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -55881,6 +56237,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -56101,6 +56458,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -56321,6 +56679,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -56549,6 +56908,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -56777,6 +57137,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -57005,6 +57366,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -57233,6 +57595,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -57461,6 +57824,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -57689,6 +58053,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -58021,6 +58386,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -58353,6 +58719,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -58693,6 +59060,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -59033,6 +59401,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -59373,6 +59742,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -59713,6 +60083,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -60053,6 +60424,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -60393,6 +60765,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -60741,6 +61114,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -61089,6 +61463,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -61437,6 +61812,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -61785,6 +62161,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -62133,6 +62510,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -62481,6 +62859,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -62805,6 +63184,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -63145,6 +63525,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -63485,6 +63866,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -63825,6 +64207,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -64165,6 +64548,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -64505,6 +64889,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -64845,6 +65230,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -65185,6 +65571,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -65533,6 +65920,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -65881,6 +66269,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -66229,6 +66618,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -66577,6 +66967,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -66925,6 +67316,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -67273,6 +67665,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -67505,6 +67898,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -67745,6 +68139,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -67985,6 +68380,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -68225,6 +68621,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -68465,6 +68862,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -68705,6 +69103,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -68945,6 +69344,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -69157,6 +69557,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -69377,6 +69778,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -69597,6 +69999,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -69817,6 +70220,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -70037,6 +70441,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -70257,6 +70662,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -70477,6 +70883,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -70689,6 +71096,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -70909,6 +71317,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -71121,6 +71530,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -71341,6 +71751,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -71561,6 +71972,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -71781,6 +72193,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -72001,6 +72414,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -72217,6 +72631,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -72441,6 +72856,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -72665,6 +73081,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100+++",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -72881,6 +73298,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -73105,6 +73523,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -73329,6 +73748,7 @@
    "event_name_jp": "",
    "event_start_at": 0,
    "event_end_at": 0,
+   "recommend_lv": "100★★★",
    "type": "event",
    "flags": [
     "noDisplayRemain",
@@ -73553,6 +73973,7 @@
    "event_name_jp": "カルデアン・フロラリア\nあなたの花が咲く頃に",
    "event_start_at": 1769158800,
    "event_end_at": 1770955199,
+   "recommend_lv": "20",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -73691,6 +74112,7 @@
    "event_name_jp": "カルデアン・フロラリア\nあなたの花が咲く頃に",
    "event_start_at": 1769158800,
    "event_end_at": 1770955199,
+   "recommend_lv": "40",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -73829,6 +74251,7 @@
    "event_name_jp": "カルデアン・フロラリア\nあなたの花が咲く頃に",
    "event_start_at": 1769158800,
    "event_end_at": 1770955199,
+   "recommend_lv": "60",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -73983,6 +74406,7 @@
    "event_name_jp": "カルデアン・フロラリア\nあなたの花が咲く頃に",
    "event_start_at": 1769158800,
    "event_end_at": 1770955199,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -74153,6 +74577,7 @@
    "event_name_jp": "カルデアン・フロラリア\nあなたの花が咲く頃に",
    "event_start_at": 1769158800,
    "event_end_at": 1770955199,
+   "recommend_lv": "75",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -74315,6 +74740,7 @@
    "event_name_jp": "カルデアン・フロラリア\nあなたの花が咲く頃に",
    "event_start_at": 1769158800,
    "event_end_at": 1770955199,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -74477,6 +74903,7 @@
    "event_name_jp": "カルデアン・フロラリア\nあなたの花が咲く頃に",
    "event_start_at": 1769158800,
    "event_end_at": 1770955199,
+   "recommend_lv": "85",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -74639,6 +75066,7 @@
    "event_name_jp": "カルデアン・フロラリア\nあなたの花が咲く頃に",
    "event_start_at": 1769158800,
    "event_end_at": 1770955199,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -74785,6 +75213,7 @@
    "event_name_jp": "カルデアン・フロラリア\nあなたの花が咲く頃に",
    "event_start_at": 1769158800,
    "event_end_at": 1770955199,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -74959,6 +75388,7 @@
    "event_name_jp": "カルデアン・フロラリア\nあなたの花が咲く頃に",
    "event_start_at": 1769158800,
    "event_end_at": 1770955199,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -75125,6 +75555,7 @@
    "event_name_jp": "アフタータイム・バレンタイン2026 \n～お母さんチョコの謎～",
    "event_start_at": 1770973200,
    "event_end_at": 1772769599,
+   "recommend_lv": "20",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -75263,6 +75694,7 @@
    "event_name_jp": "アフタータイム・バレンタイン2026 \n～お母さんチョコの謎～",
    "event_start_at": 1770973200,
    "event_end_at": 1772769599,
+   "recommend_lv": "40",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -75425,6 +75857,7 @@
    "event_name_jp": "アフタータイム・バレンタイン2026 \n～お母さんチョコの謎～",
    "event_start_at": 1770973200,
    "event_end_at": 1772769599,
+   "recommend_lv": "60",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -75587,6 +76020,7 @@
    "event_name_jp": "アフタータイム・バレンタイン2026 \n～お母さんチョコの謎～",
    "event_start_at": 1770973200,
    "event_end_at": 1772769599,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -75749,6 +76183,7 @@
    "event_name_jp": "アフタータイム・バレンタイン2026 \n～お母さんチョコの謎～",
    "event_start_at": 1770973200,
    "event_end_at": 1772769599,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -75919,6 +76354,7 @@
    "event_name_jp": "アフタータイム・バレンタイン2026 \n～お母さんチョコの謎～",
    "event_start_at": 1770973200,
    "event_end_at": 1772769599,
+   "recommend_lv": "85",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -76081,6 +76517,7 @@
    "event_name_jp": "アフタータイム・バレンタイン2026 \n～お母さんチョコの謎～",
    "event_start_at": 1770973200,
    "event_end_at": 1772769599,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -76235,6 +76672,7 @@
    "event_name_jp": "アフタータイム・バレンタイン2026 \n～お母さんチョコの謎～",
    "event_start_at": 1770973200,
    "event_end_at": 1772769599,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -76393,6 +76831,7 @@
    "event_name_jp": "アフタータイム・バレンタイン2026 \n～お母さんチョコの謎～",
    "event_start_at": 1770973200,
    "event_end_at": 1772769599,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -76555,6 +76994,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -76685,6 +77125,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -76823,6 +77264,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -76961,6 +77403,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -77099,6 +77542,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -77237,6 +77681,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -77375,6 +77820,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -77505,6 +77951,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -77643,6 +78090,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -77781,6 +78229,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -77935,6 +78384,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -78081,6 +78531,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "40",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -78227,6 +78678,7 @@
    "event_name_jp": "復刻:水怪クライシス 無垢なる者たちの浮島 ライト版",
    "event_start_at": 1773910800,
    "event_end_at": 1775707199,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -78373,6 +78825,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "15",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -78479,6 +78932,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "25",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -78585,6 +79039,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "40",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -78691,6 +79146,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "60",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -78821,6 +79277,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -78935,6 +79392,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -79057,6 +79515,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -79179,6 +79638,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -79301,6 +79761,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -79423,6 +79884,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -79545,6 +80007,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -79667,6 +80130,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -79801,6 +80265,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -79919,6 +80384,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -80021,6 +80487,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "40",
    "type": "event",
    "flags": [
     "raid",
@@ -80173,6 +80640,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "raid",
@@ -80325,6 +80793,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "raid",
@@ -80485,6 +80954,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "raid",
@@ -80645,6 +81115,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "raid",
@@ -80805,6 +81276,7 @@
    "event_name_jp": "剽滅十字前線 アンティオキア",
    "event_start_at": 1777114800,
    "event_end_at": 1778903999,
+   "recommend_lv": "90+++",
    "type": "event",
    "flags": [
     "raid",
@@ -80965,6 +81437,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -81111,6 +81584,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -81241,6 +81715,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -81387,6 +81862,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -81525,6 +82001,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -81671,6 +82148,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -81833,6 +82311,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -81971,6 +82450,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -82125,6 +82605,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -82279,6 +82760,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "40",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -82425,6 +82907,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -82571,6 +83054,7 @@
    "event_name_jp": "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～",
    "event_start_at": 1781226000,
    "event_end_at": 1782446399,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -82725,6 +83209,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -82839,6 +83324,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -82977,6 +83463,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -83107,6 +83594,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -83229,6 +83717,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -83351,6 +83840,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -83481,6 +83971,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -83595,6 +84086,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -83717,6 +84209,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -83839,6 +84332,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -83953,6 +84447,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -84091,6 +84586,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -84213,6 +84709,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -84335,6 +84832,7 @@
    "event_name_jp": "春の終わりに君を待つ",
    "event_start_at": 1782903600,
    "event_end_at": 1784692799,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -84493,6 +84991,7 @@
    "event_name_jp": "カルデア南海大決戦！ ～マジムンアイランドに謎の巨人の影を見た～",
    "event_start_at": 1786532400,
    "event_end_at": 1788321599,
+   "recommend_lv": "15",
    "type": "event",
    "flags": [
     "displayLoopmark",
@@ -84632,6 +85131,7 @@
    "event_name_jp": "カルデア南海大決戦！ ～マジムンアイランドに謎の巨人の影を見た～",
    "event_start_at": 1786532400,
    "event_end_at": 1788321599,
+   "recommend_lv": "25",
    "type": "event",
    "flags": [
     "displayLoopmark",
@@ -84787,6 +85287,7 @@
    "event_name_jp": "カルデア南海大決戦！ ～マジムンアイランドに謎の巨人の影を見た～",
    "event_start_at": 1786532400,
    "event_end_at": 1788321599,
+   "recommend_lv": "40",
    "type": "event",
    "flags": [
     "displayLoopmark",
@@ -84918,6 +85419,7 @@
    "event_name_jp": "カルデア南海大決戦！ ～マジムンアイランドに謎の巨人の影を見た～",
    "event_start_at": 1786532400,
    "event_end_at": 1788321599,
+   "recommend_lv": "50",
    "type": "event",
    "flags": [
     "displayLoopmark",
@@ -85089,6 +85591,7 @@
    "event_name_jp": "カルデア南海大決戦！ ～マジムンアイランドに謎の巨人の影を見た～",
    "event_start_at": 1786532400,
    "event_end_at": 1788321599,
+   "recommend_lv": "60",
    "type": "event",
    "flags": [
     "displayLoopmark",
@@ -85244,6 +85747,7 @@
    "event_name_jp": "カルデア南海大決戦！ ～マジムンアイランドに謎の巨人の影を見た～",
    "event_start_at": 1786532400,
    "event_end_at": 1788321599,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark",
@@ -85391,6 +85895,7 @@
    "event_name_jp": "カルデア南海大決戦！ ～マジムンアイランドに謎の巨人の影を見た～",
    "event_start_at": 1786532400,
    "event_end_at": 1788321599,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark",
@@ -85546,6 +86051,7 @@
    "event_name_jp": "カルデア南海大決戦！ ～マジムンアイランドに謎の巨人の影を見た～",
    "event_start_at": 1786532400,
    "event_end_at": 1788321599,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark",
@@ -85709,6 +86215,7 @@
    "event_name_jp": "カルデア南海大決戦！ ～マジムンアイランドに謎の巨人の影を見た～",
    "event_start_at": 1786532400,
    "event_end_at": 1788321599,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark",
@@ -85856,6 +86363,7 @@
    "event_name_jp": "カルデア南海大決戦！ ～マジムンアイランドに謎の巨人の影を見た～",
    "event_start_at": 1786532400,
    "event_end_at": 1788321599,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "displayLoopmark",
@@ -86015,6 +86523,7 @@
    "event_name_jp": "くたばれ！ パンプキンファーム・スローター",
    "event_start_at": 1789556400,
    "event_end_at": 1791345599,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [],
    "consume": 40,
@@ -86175,6 +86684,7 @@
    "event_name_jp": "くたばれ！ パンプキンファーム・スローター",
    "event_start_at": 1789556400,
    "event_end_at": 1791345599,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [],
    "consume": 40,
@@ -86359,6 +86869,7 @@
    "event_name_jp": "くたばれ！ パンプキンファーム・スローター",
    "event_start_at": 1789556400,
    "event_end_at": 1791345599,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [],
    "consume": 40,
@@ -86519,6 +87030,7 @@
    "event_name_jp": "くたばれ！ パンプキンファーム・スローター",
    "event_start_at": 1789556400,
    "event_end_at": 1791345599,
+   "recommend_lv": "75",
    "type": "event",
    "flags": [],
    "consume": 40,
@@ -86679,6 +87191,7 @@
    "event_name_jp": "くたばれ！ パンプキンファーム・スローター",
    "event_start_at": 1789556400,
    "event_end_at": 1791345599,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [],
    "consume": 40,
@@ -86839,6 +87352,7 @@
    "event_name_jp": "くたばれ！ パンプキンファーム・スローター",
    "event_start_at": 1789556400,
    "event_end_at": 1791345599,
+   "recommend_lv": "85",
    "type": "event",
    "flags": [],
    "consume": 40,
@@ -86991,6 +87505,7 @@
    "event_name_jp": "くたばれ！ パンプキンファーム・スローター",
    "event_start_at": 1789556400,
    "event_end_at": 1791345599,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [],
    "consume": 40,
@@ -87135,6 +87650,7 @@
    "event_name_jp": "くたばれ！ パンプキンファーム・スローター",
    "event_start_at": 1789556400,
    "event_end_at": 1791345599,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [],
    "consume": 40,
@@ -87279,6 +87795,7 @@
    "event_name_jp": "くたばれ！ パンプキンファーム・スローター",
    "event_start_at": 1789556400,
    "event_end_at": 1791345599,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [],
    "consume": 40,
@@ -87443,6 +87960,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "15",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -87557,6 +88075,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "25",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -87671,6 +88190,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "40",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -87785,6 +88305,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "50",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -87915,6 +88436,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "60",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -88029,6 +88551,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -88143,6 +88666,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "75",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -88265,6 +88789,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -88399,6 +88924,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "85",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -88533,6 +89059,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -88675,6 +89202,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -88821,6 +89349,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -88947,6 +89476,7 @@
    "event_name_jp": "復刻版:盈月剣風帖",
    "event_start_at": 1791968400,
    "event_end_at": 1793764799,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "dropFirstTimeOnly",
@@ -89030,6 +89560,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -89184,6 +89715,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -89354,6 +89886,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -89524,6 +90057,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "75",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -89694,6 +90228,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "80",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -89864,6 +90399,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "85",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -90034,6 +90570,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -90188,6 +90725,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -90430,6 +90968,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -90604,6 +91143,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "raid",
@@ -90728,6 +91268,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "raid",
@@ -90860,6 +91401,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "raid",
@@ -91024,6 +91566,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "raid",
@@ -91188,6 +91731,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90+++",
    "type": "event",
    "flags": [
     "raid",
@@ -91376,6 +91920,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90+++",
    "type": "event",
    "flags": [
     "raid",
@@ -91564,6 +92109,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "raid",
@@ -91680,6 +92226,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90+++",
    "type": "event",
    "flags": [
     "raid",
@@ -91868,6 +92415,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90+++",
    "type": "event",
    "flags": [
     "raid",
@@ -92068,6 +92616,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "raid",
@@ -92208,6 +92757,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "raid",
@@ -92372,6 +92922,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "raid",
@@ -92536,6 +93087,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "raid",
@@ -92740,6 +93292,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90+++",
    "type": "event",
    "flags": [
     "raid",
@@ -92944,6 +93497,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "raid",
@@ -93088,6 +93642,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90+++",
    "type": "event",
    "flags": [
     "raid",
@@ -93280,6 +93835,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "raid",
@@ -93432,6 +93988,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90",
    "type": "event",
    "flags": [
     "raid",
@@ -93568,6 +94125,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90+",
    "type": "event",
    "flags": [
     "raid",
@@ -93712,6 +94270,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90++",
    "type": "event",
    "flags": [
     "raid",
@@ -93864,6 +94423,7 @@
    "event_name_jp": "真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！\n～史上最低の爆弾娘～",
    "event_start_at": 1794394800,
    "event_end_at": 1796183999,
+   "recommend_lv": "90+++",
    "type": "event",
    "flags": [
     "raid",
@@ -94016,6 +94576,7 @@
    "event_name_jp": "清麗の夜は仄かな淡雪のようで",
    "event_start_at": 1797498000,
    "event_end_at": 1798689599,
+   "recommend_lv": "20",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -94130,6 +94691,7 @@
    "event_name_jp": "清麗の夜は仄かな淡雪のようで",
    "event_start_at": 1797498000,
    "event_end_at": 1798689599,
+   "recommend_lv": "40",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -94268,6 +94830,7 @@
    "event_name_jp": "清麗の夜は仄かな淡雪のようで",
    "event_start_at": 1797498000,
    "event_end_at": 1798689599,
+   "recommend_lv": "60",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -94398,6 +94961,7 @@
    "event_name_jp": "清麗の夜は仄かな淡雪のようで",
    "event_start_at": 1797498000,
    "event_end_at": 1798689599,
+   "recommend_lv": "70",
    "type": "event",
    "flags": [
     "displayLoopmark"
@@ -94536,6 +95100,7 @@
    "event_name_jp": "清麗の夜は仄かな淡雪のようで",
    "event_start_at": 1797498000,
    "event_end_at": 1798689599,
+   "recommend_lv": "75",
    "type": "event",
    "flags": [
     "displayLoopmark"

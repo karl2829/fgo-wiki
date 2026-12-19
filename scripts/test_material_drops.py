@@ -186,6 +186,7 @@ class TestMaterialDropsBuild(unittest.TestCase):
         phase = {
             "name": "黒くつした集め 雪道の緊急往診", "type": "event",
             "warLongName": "清麗の夜は仄かな淡雪のようで", "spotName": "雪道",
+            "recommendLv": "90++",
             "consume": 30, "consumeType": "ap", "stages": [],
             "drops": [{"type": "item", "objectId": 6535, "num": 1, "runs": 200,
                        "dropCount": 50, "dropExpected": 0.25, "dropVariance": 0.1}],
@@ -202,6 +203,7 @@ class TestMaterialDropsBuild(unittest.TestCase):
                          "夏予習版:雀のお宿の活動日誌～閻魔亭繁盛記～")
         self.assertEqual(payload["quests"][0]["event_start_at"], 1781229600)
         self.assertEqual(payload["quests"][0]["event_end_at"], 1782417599)
+        self.assertEqual(payload["quests"][0]["recommend_lv"], "90++")
         self.assertTrue(payload["items"]["6535"]["farmable"])
         self.assertEqual(gmd.validate_payload(payload), [])
 
@@ -285,6 +287,7 @@ class TestMaterialDropsBuild(unittest.TestCase):
             self.assertIsInstance(q.get("event_name_jp"), str)
             self.assertIsInstance(q.get("event_start_at"), int)
             self.assertIsInstance(q.get("event_end_at"), int)
+            self.assertIsInstance(q.get("recommend_lv"), str)
             if q["category"] == "event":
                 self.assertTrue(q["event_name_jp"])
                 self.assertGreater(q["event_start_at"], 0)
