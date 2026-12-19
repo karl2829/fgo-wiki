@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T19:45:22+08:00",
+ "generated_at": "2026-12-19T20:02:59+08:00",
  "source": {
   "drops": "https://api.atlasacademy.io/nice/JP/quest/{qid}/{phase}",
   "names": "https://api.atlasacademy.io/export/{CN,JP}/nice_item.json",

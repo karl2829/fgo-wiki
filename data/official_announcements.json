@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built_at": "2026-12-17",
+ "built_at": "2026-12-19",
  "source": "official",
  "events": [
   {
@@ -210,6 +210,17 @@
    "end_at": "2026-12-20",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/faa73ce8bb12ce944ff1e42822e5d527937176c0.png",
+   "source": "official"
+  },
+  {
+   "id": "18733",
+   "kind": "maint",
+   "title": "活动维护公告（2026年12月20日 11时）",
+   "raw_title": "活动维护公告（2026年12月20日 11时）",
+   "start_at": "2026-12-20",
+   "end_at": "2026-12-20",
+   "detail_url": "",
+   "banner_url": "",
    "source": "official"
   }
  ],
