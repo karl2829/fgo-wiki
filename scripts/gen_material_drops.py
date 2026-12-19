@@ -8,6 +8,7 @@
       - free：普通常驻自由本（basic free 列表，每个 quest 最新 phase）
       - white_paper：白纸化地球常驻自由本（nice war 401 的 spots，afterClear=repeatLast 且永久 open）
       - crown：常驻冠位戴冠战（各冠位戴冠戦 war 中「冠位研鑽戦」repeatLast 永久版本）
+      - event：当前和未来日服限时活动本（basic_event 中未结束/未开始且非永久哨兵；war 内 event repeatLast 的 AP 任务）
   * 敌人简略：从 nice phase.stages[].enemies[] 提取 wave → {name, hp}
   * 道具名：Atlas ``export/CN/nice_item.json`` 优先，CN 没有该道具才回退 JP 名
   * farmable：只对出现在收录副本 drops 中的道具置 true（圣晶石/圣杯/传承结晶等为 false）
@@ -49,11 +50,12 @@ URL_QUEST_JP = "https://api.atlasacademy.io/nice/JP/quest/{qid}/{phase}"
 URL_BASIC_WAR_JP = "https://api.atlasacademy.io/export/JP/basic_war.json"
 URL_WAR_JP = "https://api.atlasacademy.io/nice/JP/war/{wid}"
 URL_WAR_CN = "https://api.atlasacademy.io/export/CN/nice_war.json"
+URL_BASIC_EVENT_JP = "https://api.atlasacademy.io/export/JP/basic_event.json"
 WHITE_PAPER_WAR_ID = 401
 # Atlas 对永久开放 quest 的 closedAt 使用 2029-12-31 哨兵（1893423600）；留出安全阈值。
 PERMANENT_CLOSED_AT = 1890000000
-CATEGORIES = ("free", "white_paper", "crown")
-CATEGORY_TYPES = {"free": "free", "white_paper": "free", "crown": "event"}
+CATEGORIES = ("free", "white_paper", "crown", "event")
+CATEGORY_TYPES = {"free": "free", "white_paper": "free", "crown": "event", "event": "event"}
 
 
 def _now() -> str:
@@ -187,6 +189,64 @@ def select_crown_phases(nice_war: dict) -> list[tuple[int, int]]:
         if str(q.get("afterClear") or "") != "repeatLast":
             continue
         if not _is_permanent_quest(q):
+            continue
+        try:
+            qid = int(q.get("id") or 0)
+        except (TypeError, ValueError):
+            continue
+        if qid > 0:
+            out.add((qid, _quest_latest_phase(q)))
+    return sorted(out)
+
+
+def select_current_event_war_ids(basic_events, now: int) -> list[int]:
+    """当前/未来日服限时活动 war：eventQuest 有 warIds，非永久哨兵，且未结束或未开始。"""
+    out: list[int] = []
+    for e in basic_events or []:
+        if not isinstance(e, dict) or str(e.get("type") or "") != "eventQuest":
+            continue
+        war_ids = e.get("warIds") or []
+        if not war_ids:
+            continue
+        try:
+            start = int(e.get("startedAt") or 0)
+            end = int(e.get("endedAt") or 0)
+        except (TypeError, ValueError):
+            continue
+        if start <= 0 or end <= 0:
+            continue
+        if end >= PERMANENT_CLOSED_AT:
+            continue  # 永久开放的主线/幕间/常驻活动系统
+        if not (end > now or start > now):
+            continue  # 历史活动不收录
+        for wid in war_ids:
+            try:
+                v = int(wid)
+            except (TypeError, ValueError):
+                continue
+            if v > 0 and v not in out:
+                out.append(v)
+    return sorted(out)
+
+
+def select_event_phases(nice_war: dict, now: int) -> list[tuple[int, int]]:
+    """当前/未来活动 war 中的可重复 AP 活动任务（排除剧情/一次性/道具消耗任务）。"""
+    out: set[tuple[int, int]] = set()
+    for q in _iter_war_quests(nice_war):
+        if str(q.get("type") or "") != "event":
+            continue
+        if str(q.get("afterClear") or "") != "repeatLast":
+            continue
+        if str(q.get("consumeType") or "") not in ("ap", "apAndItem"):
+            continue
+        flags = set(q.get("flags") or [])
+        if flags & {"notRetrievable", "forceToNoDrop"}:
+            continue
+        try:
+            closed = int(q.get("closedAt") or 0)
+        except (TypeError, ValueError):
+            closed = 0
+        if closed and closed <= now:
             continue
         try:
             qid = int(q.get("id") or 0)
@@ -393,7 +453,7 @@ def build_payload(items_cn, items_jp, phase_items, cn_spot_map: dict[int, str] |
             "names": "https://api.atlasacademy.io/export/{CN,JP}/nice_item.json",
             "drop_region": "JP",
             "name_region": "CN优先/JP兜底",
-            "categories": "free（普通常驻自由本）/ white_paper（白纸化地球常驻自由本）/ crown（常驻冠位戴冠战·冠位研鑽戦）",
+            "categories": "free（普通常驻自由本）/ white_paper（白纸化地球常驻自由本）/ crown（常驻冠位戴冠战·冠位研鑽戦）/ event（当前与未来日服限时活动本）",
         },
         "counts": counts,
         "items": items,
@@ -509,8 +569,10 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
     return errs
 
 
-def _discover_special_quests(force: bool) -> tuple[list[tuple[str, int, int]], list[tuple[str, int, int]]]:
-    """发现白纸化地球常驻 free quest 与常驻冠位戴冠战，返回 (white, crown) 目标元组。"""
+def _discover_special_quests(force: bool, now: int | None = None) -> tuple[
+        list[tuple[str, int, int]], list[tuple[str, int, int]], list[tuple[str, int, int]]]:
+    """发现白纸化/常驻戴冠战/当前未来活动，返回 (white, crown, event) 目标元组。"""
+    now = int(now if now is not None else time.time())
     basic_wars = _cached_json(
         RAW_DIR / "material_drops_basic_war_JP.json", URL_BASIC_WAR_JP, force)
     white_war = _cached_json(
@@ -535,7 +597,21 @@ def _discover_special_quests(force: bool) -> tuple[list[tuple[str, int, int]], l
             URL_WAR_JP.format(wid=wid), force)
         for qid, phase in select_crown_phases(war):
             crown.append(("crown", qid, phase))
-    return white, crown
+    basic_events = _cached_json(
+        RAW_DIR / "material_drops_basic_event_JP.json", URL_BASIC_EVENT_JP, force)
+    event: list[tuple[str, int, int]] = []
+    for wid in select_current_event_war_ids(basic_events, now):
+        try:
+            war = _cached_json(
+                RAW_DIR / f"material_drops_war_JP_{wid}.json",
+                URL_WAR_JP.format(wid=wid), force)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                continue  # 未来活动 war 尚未可查
+            raise
+        for qid, phase in select_event_phases(war, now):
+            event.append(("event", qid, phase))
+    return white, crown, event
 
 
 def _fetch_phases(targets: list[tuple[str, int, int]], force: bool) -> list[tuple[str, int, int, dict]]:
@@ -610,8 +686,9 @@ def main(argv=None) -> int:
     cn_spot_map = build_cn_spot_map(cn_wars)
     basic = _cached_json(RAW_DIR / "material_drops_free_phases_JP.json", URL_FREE_JP, a.force)
     free_targets = [("free", qid, phase) for qid, phase in select_latest_free_phases(basic)]
-    white_targets, crown_targets = _discover_special_quests(a.force)
-    targets = free_targets + white_targets + crown_targets
+    now = int(time.time())
+    white_targets, crown_targets, event_targets = _discover_special_quests(a.force, now)
+    targets = free_targets + white_targets + crown_targets + event_targets
     # 防重：同一 quest 只出现一次（后续若 basic free 也收录白纸化/戴冠战，优先保留更具体类别）
     seen: set[int] = set()
     dedup: list[tuple[str, int, int]] = []
@@ -622,8 +699,9 @@ def main(argv=None) -> int:
         seen.add(qid)
         dedup.append(t)
     targets = dedup
-    print(f"常驻副本 quest：自由本 {len(free_targets)}、白纸化 {len(white_targets)}、"
-          f"常驻戴冠战 {len(crown_targets)}，共 {len(targets)}；抓取 phase 掉落…")
+    print(f"收录副本 quest：自由本 {len(free_targets)}、白纸化 {len(white_targets)}、"
+          f"常驻戴冠战 {len(crown_targets)}、当前/未来活动 {len(event_targets)}，"
+          f"共 {len(targets)}；抓取 phase 掉落…")
     t0 = time.time()
     phase_items = _fetch_phases(targets, a.force)
     print(f"phase 抓取完成：{len(phase_items)} 个（{time.time() - t0:.1f}s）")
@@ -634,13 +712,17 @@ def main(argv=None) -> int:
         for e in errs[:20]:
             print("  !", e)
         return 1
-    # 条数骤降保护：保留旧产物，等人工/下次重跑
-    if old and old.get("counts"):
-        old_counts = old.get("counts") or {}
-        for key in ("quests", "drops"):
-            old_n = int(old_counts.get(key) or 0)
-            new_n = int(payload["counts"].get(key) or 0)
-            if old_n and new_n < old_n * 0.9 and not a.force:
+    # 条数骤降保护：只比较常驻三类；活动结束/新增不触发保护
+    def _perm_counts(pl: dict) -> tuple[int, int]:
+        qs = [q for q in (pl.get("quests") or [])
+              if q.get("category") in ("free", "white_paper", "crown")]
+        return len(qs), sum(len(q.get("drops") or []) for q in qs)
+
+    if old and old.get("quests") and not a.force:
+        old_q, old_d = _perm_counts(old)
+        new_q, new_d = _perm_counts(payload)
+        for key, old_n, new_n in (("常驻quests", old_q, new_q), ("常驻drops", old_d, new_d)):
+            if old_n and new_n < old_n * 0.9:
                 print(f"✗ {key} 条数骤降：{old_n} → {new_n}（保留旧产物；确认后用 --force）")
                 return 1
     tmp = out_path.with_suffix(".json.tmp")

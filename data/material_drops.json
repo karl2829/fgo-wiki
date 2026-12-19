@@ -1,21 +1,22 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T14:30:53+08:00",
+ "generated_at": "2026-12-19T15:04:53+08:00",
  "source": {
   "drops": "https://api.atlasacademy.io/nice/JP/quest/{qid}/{phase}",
   "names": "https://api.atlasacademy.io/export/{CN,JP}/nice_item.json",
   "drop_region": "JP",
   "name_region": "CN优先/JP兜底",
-  "categories": "free（普通常驻自由本）/ white_paper（白纸化地球常驻自由本）/ crown（常驻冠位戴冠战·冠位研鑽戦）"
+  "categories": "free（普通常驻自由本）/ white_paper（白纸化地球常驻自由本）/ crown（常驻冠位戴冠战·冠位研鑽戦）/ event（当前与未来日服限时活动本）"
  },
  "counts": {
   "items": 2002,
-  "quests": 420,
-  "drops": 4192,
+  "quests": 425,
+  "drops": 4233,
   "categories": {
    "free": 324,
    "white_paper": 19,
-   "crown": 77
+   "crown": 77,
+   "event": 5
   }
  },
  "items": {
@@ -15225,7 +15226,7 @@
    "name_region": "JP",
    "type": "eventItem",
    "icon": "https://static.atlasacademy.io/JP/Items/94165401.png",
-   "farmable": false
+   "farmable": true
   },
   "94165402": {
    "name": "シェイドクッキー",
@@ -15233,7 +15234,7 @@
    "name_region": "JP",
    "type": "eventItem",
    "icon": "https://static.atlasacademy.io/JP/Items/94165402.png",
-   "farmable": false
+   "farmable": true
   },
   "94165403": {
    "name": "ゴシックベル",
@@ -15241,7 +15242,7 @@
    "name_region": "JP",
    "type": "eventItem",
    "icon": "https://static.atlasacademy.io/JP/Items/94165403.png",
-   "farmable": false
+   "farmable": true
   },
   "94165404": {
    "name": "ステンドケーキ",
@@ -15257,7 +15258,7 @@
    "name_region": "JP",
    "type": "eventItem",
    "icon": "https://static.atlasacademy.io/JP/Items/94165405.png",
-   "farmable": false
+   "farmable": true
   },
   "94165406": {
    "name": "クリスマス2026交換券",
@@ -72278,6 +72279,649 @@
      "drop_count": 8063,
      "drop_expected": 0.7738746520779345,
      "drop_variance": 0.17500947209595064
+    }
+   ]
+  },
+  {
+   "quest_id": 94165501,
+   "phase": 1,
+   "category": "event",
+   "name_jp": "黒くつした集め 雪道の緊急往診",
+   "war_jp": "清麗の夜は仄かな淡雪のようで",
+   "spot_jp": "カルデアゲート",
+   "spot_cn": "",
+   "type": "event",
+   "flags": [
+    "displayLoopmark"
+   ],
+   "consume": 30,
+   "consume_type": "ap",
+   "consume_items": [],
+   "runs": 91,
+   "enemies": [
+    [
+     {
+      "name": "クリスマスハンド",
+      "hp": 5794
+     },
+     {
+      "name": "クリスマスハンド",
+      "hp": 5986
+     },
+     {
+      "name": "クリスマスハンド",
+      "hp": 8174
+     }
+    ],
+    [
+     {
+      "name": "クリスマスハンド",
+      "hp": 6195
+     },
+     {
+      "name": "クリスマスハンド",
+      "hp": 10250
+     },
+     {
+      "name": "クリスマスハンド",
+      "hp": 10520
+     }
+    ],
+    [
+     {
+      "name": "クリスマスハンド",
+      "hp": 8465
+     },
+     {
+      "name": "シャルル＝アンリ・サンソン",
+      "hp": 33320
+     },
+     {
+      "name": "クリスマスハンド",
+      "hp": 11105
+     }
+    ]
+   ],
+   "drops": [
+    {
+     "item_id": 6006,
+     "num": 1,
+     "runs": 91,
+     "drop_count": 20,
+     "drop_expected": 0.21978021978021978,
+     "drop_variance": 0.1956043956043956
+    },
+    {
+     "item_id": 6535,
+     "num": 1,
+     "runs": 91,
+     "drop_count": 14,
+     "drop_expected": 0.15384615384615385,
+     "drop_variance": 0.13162393162393163
+    },
+    {
+     "item_id": 7006,
+     "num": 1,
+     "runs": 91,
+     "drop_count": 7,
+     "drop_expected": 0.07692307692307693,
+     "drop_variance": 0.07179487179487179
+    },
+    {
+     "item_id": 94165401,
+     "num": 3,
+     "runs": 91,
+     "drop_count": 641,
+     "drop_expected": 7.043956043956044,
+     "drop_variance": 3.6647130647130646
+    },
+    {
+     "item_id": 94165402,
+     "num": 3,
+     "runs": 91,
+     "drop_count": 151,
+     "drop_expected": 1.6593406593406594,
+     "drop_variance": 1.5382173382173383
+    },
+    {
+     "item_id": 94165405,
+     "num": 4,
+     "runs": 91,
+     "drop_count": 411,
+     "drop_expected": 4.516483516483516,
+     "drop_variance": 1.6302808302808303
+    }
+   ]
+  },
+  {
+   "quest_id": 94165502,
+   "phase": 1,
+   "category": "event",
+   "name_jp": "黒くつした集め 輝きすぎるイルミネーション",
+   "war_jp": "清麗の夜は仄かな淡雪のようで",
+   "spot_jp": "カルデアゲート",
+   "spot_cn": "",
+   "type": "event",
+   "flags": [
+    "displayLoopmark"
+   ],
+   "consume": 35,
+   "consume_type": "ap",
+   "consume_items": [],
+   "runs": 100,
+   "enemies": [
+    [
+     {
+      "name": "ヘルタースケルター",
+      "hp": 11561
+     },
+     {
+      "name": "ヘルタースケルター",
+      "hp": 11830
+     },
+     {
+      "name": "ヘルタースケルター",
+      "hp": 16100
+     }
+    ],
+    [
+     {
+      "name": "ヘルタースケルター",
+      "hp": 14576
+     },
+     {
+      "name": "ヘルタースケルター",
+      "hp": 19341
+     },
+     {
+      "name": "ヘルタースケルター",
+      "hp": 19883
+     }
+    ],
+    [
+     {
+      "name": "ヘルタースケルター",
+      "hp": 15829
+     },
+     {
+      "name": "ヘルタースケルター",
+      "hp": 21136
+     },
+     {
+      "name": "ニコラ・テスラ",
+      "hp": 68845
+     }
+    ]
+   ],
+   "drops": [
+    {
+     "item_id": 6002,
+     "num": 1,
+     "runs": 100,
+     "drop_count": 14,
+     "drop_expected": 0.14,
+     "drop_variance": 0.12161616161616162
+    },
+    {
+     "item_id": 6102,
+     "num": 1,
+     "runs": 100,
+     "drop_count": 12,
+     "drop_expected": 0.12,
+     "drop_variance": 0.10666666666666667
+    },
+    {
+     "item_id": 6510,
+     "num": 1,
+     "runs": 100,
+     "drop_count": 25,
+     "drop_expected": 0.25,
+     "drop_variance": 0.20959595959595959
+    },
+    {
+     "item_id": 7002,
+     "num": 1,
+     "runs": 100,
+     "drop_count": 12,
+     "drop_expected": 0.12,
+     "drop_variance": 0.10666666666666667
+    },
+    {
+     "item_id": 94165402,
+     "num": 3,
+     "runs": 100,
+     "drop_count": 889,
+     "drop_expected": 8.89,
+     "drop_variance": 2.886767676767677
+    },
+    {
+     "item_id": 94165403,
+     "num": 3,
+     "runs": 100,
+     "drop_count": 167,
+     "drop_expected": 1.67,
+     "drop_variance": 1.1728282828282828
+    },
+    {
+     "item_id": 94165405,
+     "num": 3,
+     "runs": 100,
+     "drop_count": 398,
+     "drop_expected": 3.98,
+     "drop_variance": 2.848080808080808
+    },
+    {
+     "item_id": 94165405,
+     "num": 4,
+     "runs": 100,
+     "drop_count": 249,
+     "drop_expected": 2.49,
+     "drop_variance": 0.25242424242424244
+    },
+    {
+     "item_id": 94165405,
+     "num": 5,
+     "runs": 100,
+     "drop_count": 54,
+     "drop_expected": 0.54,
+     "drop_variance": 0.2509090909090909
+    }
+   ]
+  },
+  {
+   "quest_id": 94165503,
+   "phase": 1,
+   "category": "event",
+   "name_jp": "黒くつした集め 奇跡宿りし雪景色の彫刻展",
+   "war_jp": "清麗の夜は仄かな淡雪のようで",
+   "spot_jp": "カルデアゲート",
+   "spot_cn": "",
+   "type": "event",
+   "flags": [
+    "displayLoopmark"
+   ],
+   "consume": 40,
+   "consume_type": "ap",
+   "consume_items": [],
+   "runs": 176,
+   "enemies": [
+    [
+     {
+      "name": "竜牙兵",
+      "hp": 14705
+     },
+     {
+      "name": "竜牙兵",
+      "hp": 15192
+     },
+     {
+      "name": "カリ",
+      "hp": 20837
+     }
+    ],
+    [
+     {
+      "name": "竜牙兵",
+      "hp": 23592
+     },
+     {
+      "name": "カリ",
+      "hp": 22764
+     },
+     {
+      "name": "カリ・サンガ",
+      "hp": 51972
+     }
+    ],
+    [
+     {
+      "name": "カリ",
+      "hp": 23942
+     },
+     {
+      "name": "竜牙兵",
+      "hp": 25427
+     },
+     {
+      "name": "ガラテア",
+      "hp": 100454
+     }
+    ]
+   ],
+   "drops": [
+    {
+     "item_id": 6007,
+     "num": 1,
+     "runs": 176,
+     "drop_count": 55,
+     "drop_expected": 0.3125,
+     "drop_variance": 0.2960714285714286
+    },
+    {
+     "item_id": 6107,
+     "num": 1,
+     "runs": 176,
+     "drop_count": 28,
+     "drop_expected": 0.1590909090909091,
+     "drop_variance": 0.13454545454545455
+    },
+    {
+     "item_id": 6541,
+     "num": 1,
+     "runs": 176,
+     "drop_count": 65,
+     "drop_expected": 0.3693181818181818,
+     "drop_variance": 0.2913961038961039
+    },
+    {
+     "item_id": 7007,
+     "num": 1,
+     "runs": 176,
+     "drop_count": 33,
+     "drop_expected": 0.1875,
+     "drop_variance": 0.15321428571428572
+    },
+    {
+     "item_id": 94165401,
+     "num": 3,
+     "runs": 176,
+     "drop_count": 340,
+     "drop_expected": 1.9318181818181819,
+     "drop_variance": 1.7324675324675325
+    },
+    {
+     "item_id": 94165403,
+     "num": 3,
+     "runs": 176,
+     "drop_count": 1741,
+     "drop_expected": 9.892045454545455,
+     "drop_variance": 3.605422077922078
+    },
+    {
+     "item_id": 94165405,
+     "num": 3,
+     "runs": 176,
+     "drop_count": 1390,
+     "drop_expected": 7.8977272727272725,
+     "drop_variance": 4.4809090909090905
+    },
+    {
+     "item_id": 94165405,
+     "num": 4,
+     "runs": 176,
+     "drop_count": 352,
+     "drop_expected": 2.0,
+     "drop_variance": 0.0
+    }
+   ]
+  },
+  {
+   "quest_id": 94165504,
+   "phase": 1,
+   "category": "event",
+   "name_jp": "黒くつした集め 愛のランドマークツリー",
+   "war_jp": "清麗の夜は仄かな淡雪のようで",
+   "spot_jp": "カルデアゲート",
+   "spot_cn": "",
+   "type": "event",
+   "flags": [
+    "displayLoopmark"
+   ],
+   "consume": 40,
+   "consume_type": "ap",
+   "consume_items": [],
+   "runs": 2789,
+   "enemies": [
+    [
+     {
+      "name": "トナカイマン",
+      "hp": 20223
+     },
+     {
+      "name": "トナカイマン",
+      "hp": 20932
+     },
+     {
+      "name": "お手伝い人形",
+      "hp": 28444
+     }
+    ],
+    [
+     {
+      "name": "トナカイマン",
+      "hp": 21652
+     },
+     {
+      "name": "ワルキューレ",
+      "hp": 42504
+     },
+     {
+      "name": "お手伝い人形",
+      "hp": 29199
+     }
+    ],
+    [
+     {
+      "name": "お手伝い人形",
+      "hp": 29390
+     },
+     {
+      "name": "ラーマ",
+      "hp": 120461
+     },
+     {
+      "name": "トナカイマン",
+      "hp": 35189
+     }
+    ]
+   ],
+   "drops": [
+    {
+     "item_id": 6001,
+     "num": 1,
+     "runs": 2789,
+     "drop_count": 666,
+     "drop_expected": 0.23879526712083185,
+     "drop_variance": 0.21914001151274246
+    },
+    {
+     "item_id": 6101,
+     "num": 1,
+     "runs": 2789,
+     "drop_count": 623,
+     "drop_expected": 0.22337755467909645,
+     "drop_variance": 0.20367137138985758
+    },
+    {
+     "item_id": 6536,
+     "num": 1,
+     "runs": 2789,
+     "drop_count": 1378,
+     "drop_expected": 0.4940839010397992,
+     "drop_variance": 0.37559267731964013
+    },
+    {
+     "item_id": 7001,
+     "num": 1,
+     "runs": 2789,
+     "drop_count": 604,
+     "drop_expected": 0.2165650770885622,
+     "drop_variance": 0.16972549979860416
+    },
+    {
+     "item_id": 94165401,
+     "num": 3,
+     "runs": 2789,
+     "drop_count": 16721,
+     "drop_expected": 5.995338831122266,
+     "drop_variance": 2.025444549786438
+    },
+    {
+     "item_id": 94165402,
+     "num": 3,
+     "runs": 2789,
+     "drop_count": 16622,
+     "drop_expected": 5.959842237361062,
+     "drop_variance": 1.9818874930360255
+    },
+    {
+     "item_id": 94165403,
+     "num": 3,
+     "runs": 2789,
+     "drop_count": 16842,
+     "drop_expected": 6.038723556830405,
+     "drop_variance": 1.9834353858903573
+    },
+    {
+     "item_id": 94165405,
+     "num": 3,
+     "runs": 2789,
+     "drop_count": 27881,
+     "drop_expected": 9.996773036930799,
+     "drop_variance": 4.257880544236865
+    },
+    {
+     "item_id": 94165405,
+     "num": 4,
+     "runs": 2789,
+     "drop_count": 2789,
+     "drop_expected": 1.0,
+     "drop_variance": 0.0
+    }
+   ]
+  },
+  {
+   "quest_id": 94165505,
+   "phase": 1,
+   "category": "event",
+   "name_jp": "黒くつした集め 一族総出のクリスマスパレード",
+   "war_jp": "清麗の夜は仄かな淡雪のようで",
+   "spot_jp": "カルデアゲート",
+   "spot_cn": "",
+   "type": "event",
+   "flags": [
+    "displayLoopmark"
+   ],
+   "consume": 40,
+   "consume_type": "ap",
+   "consume_items": [],
+   "runs": 1007,
+   "enemies": [
+    [
+     {
+      "name": "近代兵",
+      "hp": 18470
+     },
+     {
+      "name": "近代兵",
+      "hp": 19084
+     },
+     {
+      "name": "屍兵",
+      "hp": 26126
+     }
+    ],
+    [
+     {
+      "name": "近代兵",
+      "hp": 28460
+     },
+     {
+      "name": "オリュンポス兵",
+      "hp": 64801
+     },
+     {
+      "name": "屍兵",
+      "hp": 29641
+     }
+    ],
+    [
+     {
+      "name": "屍兵",
+      "hp": 29986
+     },
+     {
+      "name": "黄飛虎",
+      "hp": 125582
+     },
+     {
+      "name": "近代兵",
+      "hp": 31844
+     }
+    ]
+   ],
+   "drops": [
+    {
+     "item_id": 6004,
+     "num": 1,
+     "runs": 1007,
+     "drop_count": 182,
+     "drop_expected": 0.1807348560079444,
+     "drop_variance": 0.18599031432063035
+    },
+    {
+     "item_id": 6104,
+     "num": 1,
+     "runs": 1007,
+     "drop_count": 170,
+     "drop_expected": 0.16881827209533268,
+     "drop_variance": 0.14045814487454616
+    },
+    {
+     "item_id": 6546,
+     "num": 1,
+     "runs": 1007,
+     "drop_count": 182,
+     "drop_expected": 0.1807348560079444,
+     "drop_variance": 0.14821695447967606
+    },
+    {
+     "item_id": 6551,
+     "num": 1,
+     "runs": 1007,
+     "drop_count": 580,
+     "drop_expected": 0.5759682224428997,
+     "drop_variance": 0.4750879035617477
+    },
+    {
+     "item_id": 7104,
+     "num": 1,
+     "runs": 1007,
+     "drop_count": 169,
+     "drop_expected": 0.16782522343594836,
+     "drop_variance": 0.13979874477070053
+    },
+    {
+     "item_id": 94165401,
+     "num": 3,
+     "runs": 1007,
+     "drop_count": 14446,
+     "drop_expected": 14.34558093346574,
+     "drop_variance": 3.6140535140695054
+    },
+    {
+     "item_id": 94165402,
+     "num": 3,
+     "runs": 1007,
+     "drop_count": 2918,
+     "drop_expected": 2.8977159880834162,
+     "drop_variance": 1.777797959018481
+    },
+    {
+     "item_id": 94165405,
+     "num": 3,
+     "runs": 1007,
+     "drop_count": 10946,
+     "drop_expected": 10.869910625620655,
+     "drop_variance": 3.648069872719986
+    },
+    {
+     "item_id": 94165405,
+     "num": 4,
+     "runs": 1007,
+     "drop_count": 532,
+     "drop_expected": 0.5283018867924528,
+     "drop_variance": 0.24944671593083012
     }
    ]
   }
