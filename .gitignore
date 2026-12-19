@@ -69,3 +69,13 @@ card-render/.git-old/
 
 # 素材库 L2：从者大素材（本地缓存，可 fetch_assets.py 重新拉取）
 assets/servants/
+
+# 敏感信息/凭据通用排除（本地配置放仓库外）
+.env.*
+!.env.example
+id_rsa*
+id_ed25519*
+cookies*
+*.cookie
+credential*
+secret*

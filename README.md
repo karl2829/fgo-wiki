@@ -11,6 +11,23 @@
 **新从者上线（跨仓库完整流程）**：API 监控 → 拉 JP raw → 中文试译/人工覆盖 → 通用数值解析回归 → FGOUID 落库/验证/发布，
 见 FGOUID 文档 `~/fgo/FGOUID/docs/NEW-SERVANT-FLOW.md`。
 
+### 敏感信息门禁
+
+本仓库和 FGOUID 都会自动检查误提交的主机/账号/密钥/本机路径：
+
+```bash
+cd <本仓库>
+git config core.hooksPath .githooks                      # 每台机器安装一次 pre-commit
+.venv/bin/python scripts/check_sensitive.py              # 当前树
+.venv/bin/python scripts/check_sensitive.py --staged     # 暂存区
+.venv/bin/python scripts/check_sensitive.py --history    # 历史复核（发布前/CI）
+```
+
+- 规则只报告 `文件:行 [规则]`，不回显值；合成测试值在 `ALLOW_SYNTHETIC_IDS` 维护。
+- 凭据/主机/本机路径不要写进仓库；维护者配置放仓库外（如 `~/.config/fgouid/`），文档用占位符。
+- `.github/workflows/sensitive-guard.yml` 在 push/PR 执行同一检查；建议同时在 GitHub 开启 Secret scanning / Push protection。
+- 该脚本是兜底，不替代 GitHub 原生保护与人工 review。
+
 ## 目录结构
 
 ```
