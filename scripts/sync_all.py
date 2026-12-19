@@ -65,6 +65,13 @@ PREREQ = {
 }
 
 
+def _attempts() -> int:
+    try:
+        return max(1, min(5, int(os.environ.get("FGO_SYNC_ATTEMPTS", "3"))))
+    except (TypeError, ValueError):
+        return 3
+
+
 def download(url, dest, timeout=300):
     import urllib.request
     if os.path.exists(dest):
@@ -74,17 +81,25 @@ def download(url, dest, timeout=300):
             return True
     print(f"  ↓ 下载 {url} → {dest}")
     req = urllib.request.Request(url, headers={"User-Agent": "fgo-wiki/1.0"})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            data = resp.read()
-        os.makedirs(os.path.dirname(dest), exist_ok=True)
-        with open(dest, "wb") as f:
-            f.write(data)
-        print(f"  ✓ {dest} ({len(data)/1024/1024:.1f}MB)")
-        return True
-    except Exception as e:
-        print(f"  ✗ 下载失败 {url}: {e}")
-        return False
+    attempts = _attempts()
+    last = None
+    for i in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                data = resp.read()
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            with open(dest, "wb") as f:
+                f.write(data)
+            print(f"  ✓ {dest} ({len(data)/1024/1024:.1f}MB)")
+            return True
+        except Exception as e:
+            last = e
+            if i < attempts:
+                wait = min(20, 3 * i)
+                print(f"  ↻ 下载失败（{type(e).__name__}: {e}），{wait}s 后重试 {i}/{attempts}")
+                time.sleep(wait)
+    print(f"  ✗ 下载失败 {url}: {last}")
+    return False
 
 
 def run_step(name, script, deps, desc, enabled=True):
@@ -110,23 +125,43 @@ def run_step(name, script, deps, desc, enabled=True):
     if name == "jp_translations":
         ai_on = os.environ.get("JP_TRANSLATION_AI", "").strip().lower() in ("1", "true", "yes", "on")
         extra_args = ["--apply"] + ([] if ai_on else ["--no-ai"])
-    try:
-        r = subprocess.run(
-            [sys.executable, script_path] + extra_args,
-            cwd=WIKI, capture_output=True, text=True, timeout=1800)
-        out = (r.stdout or "") + (r.stderr or "")
-        # 只显示尾部关键信息
-        lines = [l for l in out.splitlines() if l.strip()]
-        tail = "\n".join(lines[-8:])
-        print(f"  退出码: {r.returncode}")
-        print(f"  --- 尾部输出 ---\n{tail}")
-        return r.returncode == 0
-    except subprocess.TimeoutExpired:
-        print(f"  ✗ 超时(30min)")
-        return False
-    except Exception as e:
-        print(f"  ✗ 运行异常: {e}")
-        return False
+    attempts = _attempts()
+    for attempt in range(1, attempts + 1):
+        try:
+            r = subprocess.run(
+                [sys.executable, script_path] + extra_args,
+                cwd=WIKI, capture_output=True, text=True, timeout=1800)
+            out = (r.stdout or "") + (r.stderr or "")
+            # 只显示尾部关键信息
+            lines = [l for l in out.splitlines() if l.strip()]
+            tail = "\n".join(lines[-8:])
+            print(f"  退出码: {r.returncode}")
+            print(f"  --- 尾部输出 ---\n{tail}")
+            if r.returncode == 0:
+                return True
+            if attempt < attempts:
+                wait = min(20, 3 * attempt)
+                print(f"  ↻ 失败，{wait}s 后重试 {attempt + 1}/{attempts}")
+                time.sleep(wait)
+                continue
+            return False
+        except subprocess.TimeoutExpired:
+            print(f"  ✗ 超时(30min)")
+            if attempt < attempts:
+                wait = min(20, 3 * attempt)
+                print(f"  ↻ 超时，{wait}s 后重试 {attempt + 1}/{attempts}")
+                time.sleep(wait)
+                continue
+            return False
+        except Exception as e:
+            print(f"  ✗ 运行异常: {e}")
+            if attempt < attempts:
+                wait = min(20, 3 * attempt)
+                print(f"  ↻ 运行异常，{wait}s 后重试 {attempt + 1}/{attempts}")
+                time.sleep(wait)
+                continue
+            return False
+    return False
 
 
 def main():

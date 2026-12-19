@@ -21,10 +21,10 @@
 ## 3. 生成流程
 
 ```bash
-cd /home/user/fgo-wiki/card-render
-FGO_WIKI=/home/user/fgo-wiki .venv/bin/python build_data.py <内部ID>   # → data/<内部ID>.json（含资产下载）
-FGO_WIKI=/home/user/fgo-wiki .venv/bin/python make_card.py <内部ID> -o out/x.png --no-art
-bash /home/user/ops/publish_image.sh "$PWD/out/x.png"               # → https://gen.karlhub.cn/<时间戳>_x.png
+cd ~/fgo-wiki/card-render
+FGO_WIKI=~/fgo-wiki .venv/bin/python build_data.py <内部ID>   # → data/<内部ID>.json（含资产下载）
+FGO_WIKI=~/fgo-wiki .venv/bin/python make_card.py <内部ID> -o out/x.png --no-art
+bash ~/ops/publish_image.sh "$PWD/out/x.png"               # → https://gen.karlhub.cn/<时间戳>_x.png
 ```
 
 > 日常唯一入口仍是 `scripts/gen_servant_cards.py`（raw → 契约）；`build_data.py` 只是单从者排版调试工具。

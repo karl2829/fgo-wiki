@@ -11,7 +11,7 @@ from urllib.parse import unquote
 
 WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_GACHA = os.path.join(WIKI, "raw/gacha/gacha_raw.json")
-CACHE = "/home/user/.hermes/cache/web/fgo.wiki-8375a12bfb.md"
+CACHE = os.path.expanduser("~/.hermes/cache/web/fgo.wiki-8375a12bfb.md")
 
 raw_gacha = json.load(open(RAW_GACHA))
 if not os.path.exists(CACHE):

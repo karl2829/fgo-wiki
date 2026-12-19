@@ -1,5 +1,5 @@
 import json, glob, re, os, sys
-WIKI = "/home/user/fgo-wiki"
+WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 sys.path.insert(0, WIKI)
 import generate as gen
 

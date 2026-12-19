@@ -35,7 +35,7 @@ try:
     import fgo_api_types  # noqa: F401
 except ImportError:
     for _cand in (os.environ.get("FGO_DEPS"), os.path.expanduser("~/fgo/.deps"),
-                  "/home/user/fgo/.deps"):
+                  os.path.expanduser("~/fgo/.deps")):
         if _cand and Path(_cand).is_dir() and _cand not in sys.path:
             sys.path.insert(0, _cand)
 
