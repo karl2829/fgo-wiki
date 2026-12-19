@@ -14,6 +14,7 @@
   3. `crown`：常驻冠位戴冠战（`冠位研鑽戦`）。从 Atlas `basic_war` 中找出 `冠位戴冠戦` 各职阶 war，在 `nice/JP/war/{war_id}` 的 quests 中只收录 `type="event"`、名称含 `冠位研鑽戦`、`afterClear="repeatLast"`、`closedAt` 为永久哨兵的常驻版本。
      - 不收录 `冠位解放戦`/`冠位認定戦`（`afterClear="close"`，一次性）和限时批次（`closedAt` 已过/非永久哨兵）；不收录 `冠位名代戦` 等其他系统。
 - 只取 `NiceQuestPhase.drops[]` 中 `type="item"`、`dropExpected > 0`、`runs > 0` 的行；保留物品 ID、数量档位 `num`、样本次数、期望掉落次数/方差。
+- `consume_type` 允许 `ap`（普通自由本）与 `apAndItem`（白纸化地球/常驻戴冠战：AP + 风暴罐×1）；额外消耗保存在 `consume_items`（`[{item_id, amount}]`），普通 free quest 为空数组。
 - 不计算 `AP/个`、Top N 与样本门槛筛选；这些由消费端按展示口径计算（默认 `runs >= 100`）。
 
 ## 2. 素材名翻译与可刷取标记
@@ -59,7 +60,8 @@
       "name_jp": "凍土の試練",
       "war_jp": "オーディール・コール", "spot_jp": "ロシアエリア",
       "type": "free", "flags": ["displayLoopmark"],
-      "consume": 40, "consume_type": "ap", "runs": 7564,
+      "consume": 40, "consume_type": "apAndItem",
+      "consume_items": [{"item_id": 49, "amount": 1}], "runs": 7564,
       "enemies": [
         [{"name": "ラズルシャーチ", "hp": 108774}, {"name": "クリチャーチ", "hp": 127143}],
         [{"name": "殺戮猟兵", "hp": 146573}, {"name": "殺戮猟兵", "hp": 237564}, {"name": "殺戮猟兵", "hp": 537564}]
@@ -99,5 +101,5 @@
 - `items` 中 CN 已收录素材名必须是 CN 名（例如 6512 应为「龙之牙」而不是「竜の牙」）；`items["6512"].farmable == true`，`items["6999"].farmable == false`（传承结晶）、`items["7999"].farmable == false`（圣杯）、`items["2"].farmable == false`（圣晶石）。
 - `quests` 中 `category ∈ {free, white_paper, crown}`；每个 `quest_id` 唯一（同一 quest 只收一个最新/常驻 phase）；每个 quest 都有 `enemies` 列表（允许某 wave 为空但结构存在）。
 - 白纸化示例：`93040101`（凍土の試練）应存在且 `category="white_paper"`；常驻戴冠战示例：`94145431`（冠位研鑽戦〔セイバー〕Ⅰ）应存在且 `category="crown"`；两者都不应包含一次性/限时版本。
-- `drop_expected` 约等于 `drop_count / runs`；`num >= 1`；`consume_type=ap`。
+- `drop_expected` 约等于 `drop_count / runs`；`num >= 1`；`consume_type ∈ {ap, apAndItem}`；`apAndItem` 的 `consume_items` 非空（当前为风暴罐 item_id=49 ×1）。
 - FGOUID 同步后 `item_names`、`material_drop_quests` 行数与契约一致；`fgo素材 龙之牙` 可出图；`fgo素材 圣晶石` 返回不可刷取提示。
