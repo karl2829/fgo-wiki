@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T20:01:05+08:00",
+ "generated_at": "2026-12-20T20:03:08+08:00",
  "source": [
   "raw/atlas/nice_gacha.json"
  ],
  "desc": "游戏 gachaId → 名称/类型/时间/UP 名单（CN）",
- "count": 3962,
+ "count": 3963,
  "counts": {
-  "gachas": 3962,
+  "gachas": 3963,
   "with_featured": 1578
  },
  "items": {
@@ -523,6 +523,13 @@
    "name": "剧情召唤",
    "type": "stone",
    "opened_at": 1786478400,
+   "closed_at": 1798214399,
+   "featured": []
+  },
+  "500140": {
+   "name": "剧情召唤",
+   "type": "stone",
+   "opened_at": 1798214400,
    "closed_at": 2145888000,
    "featured": []
   },

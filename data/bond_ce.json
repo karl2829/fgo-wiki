@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T20:01:05+08:00",
+ "generated_at": "2026-12-20T20:03:08+08:00",
  "source": [
   "raw/atlas/basic_equip.json"
  ],
  "desc": "羁绊礼装 id → 归属从者（bondEquipOwner）",
- "count": 448,
+ "count": 449,
  "counts": {
-  "ces": 448
+  "ces": 449
  },
  "items": {
   "9300010": {
@@ -1801,6 +1801,10 @@
   "9311660": {
    "svt_id": "2801200",
    "name": "回归王之伟业"
+  },
+  "9311670": {
+   "svt_id": "800100",
+   "name": "向着约定的未来"
   }
  }
 }

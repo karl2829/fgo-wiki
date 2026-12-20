@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T20:02:38+08:00",
+ "generated_at": "2026-12-20T20:04:37+08:00",
  "source": [
   "raw/servants/CN",
   "raw/servants/JP",
@@ -11,7 +11,7 @@
  "counts": {
   "traits": 89,
   "servants": 489,
-  "jp_only": 30
+  "jp_only": 29
  },
  "items": {
   "zeroStarServant": {
@@ -2350,7 +2350,7 @@
    "aliases": [],
    "kind": "combo",
    "count": 118,
-   "jp_only": 9,
+   "jp_only": 8,
    "servants": [
     {
      "id": "101300",
@@ -3515,11 +3515,11 @@
     {
      "id": "9947530",
      "collection_no": 460,
-     "name": "マリス・カルデアス",
+     "name": "马里斯·迦勒底亚斯",
      "class": "beastVII",
      "class_cn": "BeastⅦ",
      "class_rank": 21,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -12160,7 +12160,7 @@
    "aliases": [],
    "kind": "regular",
    "count": 15,
-   "jp_only": 2,
+   "jp_only": 1,
    "servants": [
     {
      "id": "104000",
@@ -12295,11 +12295,11 @@
     {
      "id": "9947530",
      "collection_no": 460,
-     "name": "マリス・カルデアス",
+     "name": "马里斯·迦勒底亚斯",
      "class": "beastVII",
      "class_cn": "BeastⅦ",
      "class_rank": 21,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -13202,7 +13202,7 @@
    "aliases": [],
    "kind": "combo",
    "count": 223,
-   "jp_only": 16,
+   "jp_only": 15,
    "servants": [
     {
      "id": "100100",
@@ -15377,11 +15377,11 @@
     {
      "id": "9947530",
      "collection_no": 460,
-     "name": "マリス・カルデアス",
+     "name": "马里斯·迦勒底亚斯",
      "class": "beastVII",
      "class_cn": "BeastⅦ",
      "class_rank": 21,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -31424,7 +31424,7 @@
    "aliases": [],
    "kind": "regular",
    "count": 88,
-   "jp_only": 9,
+   "jp_only": 8,
    "servants": [
     {
      "id": "102800",
@@ -32259,11 +32259,11 @@
     {
      "id": "9947530",
      "collection_no": 460,
-     "name": "マリス・カルデアス",
+     "name": "马里斯·迦勒底亚斯",
      "class": "beastVII",
      "class_cn": "BeastⅦ",
      "class_rank": 21,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -45794,7 +45794,7 @@
    "aliases": [],
    "kind": "regular",
    "count": 15,
-   "jp_only": 4,
+   "jp_only": 3,
    "servants": [
     {
      "id": "205400",
@@ -45919,11 +45919,11 @@
     {
      "id": "9947530",
      "collection_no": 460,
-     "name": "マリス・カルデアス",
+     "name": "马里斯·迦勒底亚斯",
      "class": "beastVII",
      "class_cn": "BeastⅦ",
      "class_rank": 21,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -46574,7 +46574,7 @@
    "aliases": [],
    "kind": "regular",
    "count": 2,
-   "jp_only": 1,
+   "jp_only": 0,
    "servants": [
     {
      "id": "9943610",
@@ -46589,11 +46589,11 @@
     {
      "id": "9947530",
      "collection_no": 460,
-     "name": "マリス・カルデアス",
+     "name": "马里斯·迦勒底亚斯",
      "class": "beastVII",
      "class_cn": "BeastⅦ",
      "class_rank": 21,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     }
    ]

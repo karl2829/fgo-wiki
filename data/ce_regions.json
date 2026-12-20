@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T20:01:06+08:00",
+ "generated_at": "2026-12-20T20:03:09+08:00",
  "source": [
   "raw/craft-essences/CN",
   "raw/craft-essences/JP"
@@ -9,7 +9,7 @@
  "count": 2741,
  "counts": {
   "ces": 2741,
-  "cn": 2546,
+  "cn": 2547,
   "jp": 2730
  },
  "items": {
@@ -4637,6 +4637,10 @@
   "9311660": {
    "name_cn": "回归王之伟业",
    "name_jp": "王に還る偉業"
+  },
+  "9311670": {
+   "name_cn": "向着约定的未来",
+   "name_jp": "約束の未来へ"
   },
   "9311710": {
    "name_cn": "访问者",
@@ -10188,9 +10192,6 @@
   },
   "9310550": {
    "name_jp": "Servant Art Chronicle"
-  },
-  "9311670": {
-   "name_jp": "約束の未来へ"
   },
   "9311680": {
    "name_jp": "刻の終わり"

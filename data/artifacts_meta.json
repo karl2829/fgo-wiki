@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T20:02:45+08:00",
+ "generated_at": "2026-12-20T20:04:44+08:00",
  "artifacts": {
   "ascension.json": {
    "count": 67,
@@ -11,103 +11,103 @@
     "forms": 1620,
     "costumes": 154
    },
-   "generated_at": "2026-12-19T20:01:02+08:00",
-   "sha256": "794c029729644a86"
+   "generated_at": "2026-12-20T20:03:04+08:00",
+   "sha256": "33b88524b6d27561"
   },
   "servant_cno.json": {
    "count": 489,
    "counts": {
     "servants": 489
    },
-   "generated_at": "2026-12-19T20:01:05+08:00",
-   "sha256": "c2660d9c1833a686"
+   "generated_at": "2026-12-20T20:03:07+08:00",
+   "sha256": "9ad399087d89206c"
   },
   "ce_names.json": {
-   "count": 2546,
+   "count": 2547,
    "counts": {
-    "ces": 2546
+    "ces": 2547
    },
-   "generated_at": "2026-12-19T20:01:05+08:00",
-   "sha256": "0103932d967e359e"
+   "generated_at": "2026-12-20T20:03:08+08:00",
+   "sha256": "ae7b0f6ba9732d49"
   },
   "bond_ce.json": {
-   "count": 448,
+   "count": 449,
    "counts": {
-    "ces": 448
+    "ces": 449
    },
-   "generated_at": "2026-12-19T20:01:05+08:00",
-   "sha256": "d4ce57750abf059d"
+   "generated_at": "2026-12-20T20:03:08+08:00",
+   "sha256": "67c0152c0f48e22b"
   },
   "gacha_ids.json": {
-   "count": 3962,
+   "count": 3963,
    "counts": {
-    "gachas": 3962,
+    "gachas": 3963,
     "with_featured": 1578
    },
-   "generated_at": "2026-12-19T20:01:05+08:00",
-   "sha256": "ea0c42a472036e37"
+   "generated_at": "2026-12-20T20:03:08+08:00",
+   "sha256": "b87fda42269f8bc1"
   },
   "quests.json": {
-   "count": 15353,
+   "count": 15431,
    "counts": {
-    "quests": 15353,
-    "wars": 231
+    "quests": 15431,
+    "wars": 232
    },
-   "generated_at": "2026-12-19T20:01:06+08:00",
-   "sha256": "db67bbfd0d275ccc"
+   "generated_at": "2026-12-20T20:03:08+08:00",
+   "sha256": "ac836fbb6ce11da6"
   },
   "shops.json": {
    "count": 4671,
    "counts": {
     "shops": 4671
    },
-   "generated_at": "2026-12-19T20:01:06+08:00",
-   "sha256": "98966e727844ad7b"
+   "generated_at": "2026-12-20T20:03:08+08:00",
+   "sha256": "6791b579b68b2031"
   },
   "ce_regions.json": {
    "count": 2741,
    "counts": {
     "ces": 2741,
-    "cn": 2546,
+    "cn": 2547,
     "jp": 2730
    },
-   "generated_at": "2026-12-19T20:01:06+08:00",
-   "sha256": "20b97eef27c934f2"
+   "generated_at": "2026-12-20T20:03:09+08:00",
+   "sha256": "66e26799a80fb99b"
   },
   "bond_bonus_svt.json": {
    "count": 8,
    "counts": {
     "ces": 8,
-    "svts": 849
+    "svts": 851
    },
-   "generated_at": "2026-12-19T20:01:13+08:00"
+   "generated_at": "2026-12-20T20:03:16+08:00"
   },
   "strengthenings.json": {
    "count": 49,
    "counts": {
     "servants": 49,
-    "scanned": 459,
+    "scanned": 460,
     "rows": 49
    },
-   "generated_at": "2026-12-19T20:02:45+08:00"
+   "generated_at": "2026-12-20T20:04:44+08:00"
   },
   "servant_cards.json": {
    "count": 488,
    "counts": {
-    "CN": 458,
+    "CN": 459,
     "JP": 488,
-    "CN_TL": 30
+    "CN_TL": 29
    },
-   "generated_at": "2026-12-19T20:02:35+08:00"
+   "generated_at": "2026-12-20T20:04:34+08:00"
   },
   "traits.json": {
    "count": 89,
    "counts": {
     "traits": 89,
     "servants": 489,
-    "jp_only": 30
+    "jp_only": 29
    },
-   "generated_at": "2026-12-19T20:02:38+08:00"
+   "generated_at": "2026-12-20T20:04:37+08:00"
   },
   "tokou.json": {
    "count": 228,
@@ -119,23 +119,23 @@
     "universal": 32,
     "targets": 89
    },
-   "generated_at": "2026-12-19T20:02:42+08:00"
+   "generated_at": "2026-12-20T20:04:41+08:00"
   },
   "material_drops.json": {
-   "count": 565,
+   "count": 567,
    "counts": {
     "items": 2002,
-    "quests": 565,
-    "drops": 5753,
+    "quests": 567,
+    "drops": 5770,
     "categories": {
      "free": 324,
      "white_paper": 19,
      "crown": 77,
-     "event": 145
+     "event": 147
     }
    },
-   "generated_at": "2026-12-19T20:02:59+08:00",
-   "sha256": "2babcb273558f551"
+   "generated_at": "2026-12-20T20:08:49+08:00",
+   "sha256": "84dab6c281696037"
   }
  }
 }

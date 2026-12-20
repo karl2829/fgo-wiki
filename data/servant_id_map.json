@@ -2753,6 +2753,12 @@
     "collectionNo": 443,
     "className": "uOlgaMarieStellarCollection"
   },
+  "9947530": {
+    "name": "马里斯·迦勒底亚斯",
+    "name_jp": "马里斯·迦勒底亚斯",
+    "collectionNo": 460,
+    "className": "beastVII"
+  },
   "1002000": {
     "name": "フローラ",
     "name_jp": "フローラ",
@@ -2926,11 +2932,5 @@
     "name_jp": "松永久秀",
     "collectionNo": 486,
     "className": "berserker"
-  },
-  "9947530": {
-    "name": "マリス・カルデアス",
-    "name_jp": "マリス・カルデアス",
-    "collectionNo": 460,
-    "className": "beastVII"
   }
 }

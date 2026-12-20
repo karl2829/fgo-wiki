@@ -1,7 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T17:30:59+08:00",
+ "generated_at": "2026-12-20T20:01:24+08:00",
  "entries": {
+  "9947530": {
+   "classPassive:970814:name": {
+    "jp": "結界作成",
+    "jp_hash": "f3dd07b89902bfc400a9",
+    "cn": "结界作成",
+    "method": "ai",
+    "superseded": true
+   }
+  },
   "1002000": {
    "skills:2586550:name": {
     "jp": "孕りの花 A",
@@ -4612,14 +4621,6 @@
     "jp_hash": "9a06a6493b11cd5befdd",
     "cn": "付与自身「技能使用后所使用的技能充能时间减1状态」(1次<Lv.6～9的话为2次、Lv.10的话为3次,每个技能仅能触发1次>)",
     "method": "tm"
-   }
-  },
-  "9947530": {
-   "classPassive:970814:name": {
-    "jp": "結界作成",
-    "jp_hash": "f3dd07b89902bfc400a9",
-    "cn": "结界作成",
-    "method": "ai"
    }
   }
  },
