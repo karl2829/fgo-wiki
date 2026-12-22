@@ -30,6 +30,7 @@ WIKI = os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki"))
 RAW_SERVANTS = os.path.join(WIKI, "raw", "servants")
 RAW_CE = os.path.join(WIKI, "raw", "craft-essences")
 RAW_ATLAS = os.path.join(WIKI, "raw", "atlas")
+OVERRIDES_DIR = os.path.join(WIKI, "overrides")
 DATA_DIR = os.path.join(WIKI, "data")
 META = os.path.join(DATA_DIR, "artifacts_meta.json")
 SCHEMA_VERSION = 1
@@ -479,10 +480,39 @@ def gen_bond_ce() -> dict | None:
 
 
 # ── 产物：游戏 gachaId → 卡池 ───────────────────────────────
+def load_gacha_available() -> dict[int, list[int]]:
+    """特殊池「池内可获得从者」人工补录：{gachaId: [svtId]}。
+
+    数据源 ``overrides/gacha_available.json``，口径见 ``rules/gacha.md``。
+    空数组/非法条目跳过，不覆盖 Atlas 的 ``featured``（UP 名单）。
+    """
+    path = os.path.join(OVERRIDES_DIR, "gacha_available.json")
+    if not os.path.exists(path):
+        return {}
+    out: dict[int, list[int]] = {}
+    for key, ids in (_load_json(path) or {}).items():
+        try:
+            gid = int(key)
+        except (TypeError, ValueError):
+            continue
+        if not isinstance(ids, list) or not ids:
+            continue
+        vals = set()
+        for x in ids:
+            try:
+                vals.add(int(x))
+            except (TypeError, ValueError):
+                continue
+        if vals:
+            out[gid] = sorted(vals)
+    return out
+
+
 def gen_gacha_ids() -> dict | None:
     path = os.path.join(RAW_ATLAS, "nice_gacha.json")
     if not os.path.exists(path):
         return None
+    available = load_gacha_available()
     items: dict[str, dict] = {}
     for g in _load_json(path) or []:
         try:
@@ -492,21 +522,26 @@ def gen_gacha_ids() -> dict | None:
         name = str(g.get("name") or "").strip()
         if not gid or not name:
             continue
-        items[str(gid)] = {
+        item = {
             "name": name,
             "type": g.get("type") or "",
             "opened_at": int(g.get("openedAt") or 0),
             "closed_at": int(g.get("closedAt") or 0),
             "featured": [int(x) for x in (g.get("featuredSvtIds") or [])],
         }
+        if gid in available:
+            item["available"] = available[gid]
+        items[str(gid)] = item
     return {
         "schema_version": SCHEMA_VERSION,
         "generated_at": _now(),
-        "source": ["raw/atlas/nice_gacha.json"],
-        "desc": "游戏 gachaId → 名称/类型/时间/UP 名单（CN）",
+        "source": ["raw/atlas/nice_gacha.json",
+                   "overrides/gacha_available.json"],
+        "desc": "游戏 gachaId → 名称/类型/时间/UP 名单/特殊池可获得从者（CN）",
         "count": len(items),
         "counts": {"gachas": len(items),
-                   "with_featured": sum(1 for v in items.values() if v["featured"])},
+                   "with_featured": sum(1 for v in items.values() if v["featured"]),
+                   "with_available": sum(1 for v in items.values() if v.get("available"))},
         "items": items,
     }
 
@@ -624,6 +659,19 @@ def validate(name: str, payload: dict, prev: dict, force: bool) -> list[str]:
             for row in v:
                 if not {"asc", "alignment", "attribute", "traits"} <= set(row):
                     errs.append(f"{name}: {k} 灵基行缺字段 {row}")
+                    break
+        elif name == "gacha_ids":
+            for gid, item in list(items.items())[:5000]:
+                if not isinstance(item, dict):
+                    errs.append(f"{name}: {gid} 不是对象")
+                    break
+                av = item.get("available")
+                if av is not None and (not isinstance(av, list) or not av):
+                    errs.append(f"{name}: {gid} 的 available 必须是非空数组")
+                    break
+                if av is not None and any(not isinstance(x, int) or isinstance(x, bool)
+                                          for x in av):
+                    errs.append(f"{name}: {gid} 的 available 含非整数")
                     break
         elif not v:
             errs.append(f"{name}: {k} 值为空")
