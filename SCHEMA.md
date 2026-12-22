@@ -157,7 +157,8 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 | `data/bond_ce.json` / `bond_bonus_svt.json` | 羁绊礼装 / 加成达标名单 |
 | `data/traits.json` | 特性索引 + 每个特性的从者成员/职阶（`schema_version=1`，见 `rules/traits.md`）|
 | `data/tokou.json` | 特攻从者 + 攻击来源 + 目标集合（`schema_version=1`，见 `rules/tokou.md`）|
-| `data/gacha_ids.json` / `quests.json` / `shops.json` | 卡池 ID / 关卡名 / 商店名 |
+| `data/gacha_ids.json` | 卡池 ID → 名称/货币类型/时间/`featured`（UP 从者）/可选 `available`（特殊池官方召唤对象从者，见 `rules/gacha.md`）|
+| `quests.json` / `shops.json` | 关卡名 / 商店名 |
 | `data/material_drops.json` | 道具 CN 名称优先（含 `farmable`）+ JP 常驻自由本/白纸化/常驻戴冠战/最近一年（含当前与未来）活动本掉落与敌人简略配置（`schema_version=1`，见 `rules/material_drops.md`）|
 | `data/artifacts_meta.json` | 产物条数/时间戳/哈希（对账） |
 

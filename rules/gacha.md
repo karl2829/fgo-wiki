@@ -1,0 +1,33 @@
+# 卡池契约（`data/gacha_ids.json`）
+
+`data/gacha_ids.json` 给下游 FGOUID 提供卡池名称、类型、时间和从者名单。
+生成脚本：`scripts/gen_machine_data.py::gen_gacha_ids`。
+输入：`raw/atlas/nice_gacha.json`（Atlas CN 导出）+ `overrides/gacha_available.json`。
+
+## 字段
+
+`items[gachaId]`：
+
+| 字段 | 说明 |
+|---|---|
+| `name` | 国服卡池名（Atlas 原文） |
+| `type` | 货币/付费类型：`stone` / `chargeStone` / `friendPoint`；**不是**内容分类 |
+| `opened_at` / `closed_at` | 开池/关池时间（Unix 秒） |
+| `featured` | Atlas `featuredSvtIds`：**UP 从者**名单（概率提升对象） |
+| `available` | 可选。官方公告「召唤对象从者」明确列出的**池内可获得从者**（含 4★/3★）；仅特殊池补录。不是 UP 名单，不改变 `featured`。未补录的条目不写该字段（消费端默认空） |
+
+`available` 的口径：
+
+- 只收官方公告【召唤对象从者】一栏**逐一列名**的从者，按内部从者 ID 存完整名单（含 4★/3★）；
+- 公告用「所有★3（R）从者」等概括、未逐一列名的通用低星不展开；
+- 官方明确排除的从者不写入（如英灵极点排除 4★ BB/玛修）；
+- 特殊池的 `featured` 保持 Atlas 的 `[]`（官方说明从者不是推荐召唤对象），`available` 与 `featured` 分开表达；
+- 同一期按日程替换的卡池若官方说明「从者召唤对象共通」，各 `gachaId` 写同一份名单。
+
+## 维护方式
+
+- 2026 年特殊池先补在 `overrides/gacha_available.json`：`{gachaId: [从者ID, ...]}`；
+- 名单来自国服官方公告（B 站公告正文）与 Mooncell 卡池页 `推荐召唤从者` 的交叉核对；
+- 新增特殊池/复刻时只改 upstream `overrides/gacha_available.json`，再跑
+  `python3 scripts/gen_machine_data.py` 生成 `data/gacha_ids.json`；
+- 下游 FGOUID 的 `gacha_names.available` 由 `tools/sync_gacha_ids.py` 同步，不手改数据库。
