@@ -356,6 +356,9 @@ def _preferred_item(cn: dict | None, jp: dict | None) -> dict | None:
         "background": str(src.get("background") or jp_src.get("background") or ""),
         "drop_priority": _int("dropPriority"),
         "priority": _int("priority"),
+        # 官方道具开启/到期时间（Atlas startedAt/endedAt）：供消费端过滤已过期限时道具
+        "started_at": _int("startedAt"),
+        "ended_at": _int("endedAt"),
     }
 
 
@@ -598,6 +601,9 @@ def validate_payload(payload: dict, strict: bool = True) -> list[str]:
             errs.append(f"item {key} background 不是字符串")
         for ik in ("drop_priority", "priority"):
             if not isinstance(row.get(ik), int):
+                errs.append(f"item {key} {ik} 非法")
+        for ik in ("started_at", "ended_at"):
+            if not isinstance(row.get(ik), int) or int(row.get(ik) or 0) < 0:
                 errs.append(f"item {key} {ik} 非法")
     if counts.get("quests") != len(quests):
         errs.append("counts.quests 不一致")
