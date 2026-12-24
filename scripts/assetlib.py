@@ -3,11 +3,13 @@
 
 设计：本地优先，缺失自动补（下载到 ~/fgo-wiki/assets/ 对应目录），返回本地绝对路径。
 
-    from assetlib import class_icon, card_icon, star, skill_icon, item_icon, servant_art, servant_face, np_card, bond_ce
+    from assetlib import class_icon, card_icon, star, skill_icon, item_icon, master_face, master_figure, servant_art, servant_face, np_card, bond_ce
 
     class_icon("saber", rarity=5)     # → Path('~/fgo-wiki/assets/classes/saber_gold.png')
     skill_icon("skill_00300")         # → assets/skills/skill_00300.png（缺则从 Atlas 拉）
     item_icon(6512)                   # → assets/items/6512.png
+    master_face("equip00001")         # → assets/masters/face_equip00001.png（主角头像）
+    master_figure("equip00001")       # → assets/masters/figure_equip00001.png（主角人物像）
     servant_art(100100)               # → assets/servants/art_100100.png（L2 缓存）
 
 约定（与 RULES.md 第 7 条一致）：请求间隔 0.5s，UA=fgo-wiki-updater，404 返回 None 不抛异常。
@@ -16,6 +18,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.request
@@ -79,6 +82,31 @@ def card_icon(kind: str) -> Path | None:
 def star(n: int) -> Path | None:
     p = A / "stars" / f"{int(n)}star.png"
     return p if p.exists() else None
+
+
+def _master_asset(folder: str, kind: str, asset_id: str) -> Path | None:
+    asset_id = str(asset_id or "").strip()
+    if not re.fullmatch(r"(?:equip|image)\d{5}", asset_id):
+        return None
+    if folder == "MasterFigure" and not asset_id.startswith("equip"):
+        return None
+    p = A / "masters" / f"{kind}_{asset_id}.png"
+    if p.exists():
+        return p
+    for region in ("CN", "JP"):
+        if _download(f"{ATLAS}/{region}/{folder}/{asset_id}.png", p):
+            return p
+    return None
+
+
+def master_face(asset_id: str) -> Path | None:
+    """主角（藤丸立香）头像：asset_id 如 equip00001（男）/ equip00002（女）/ image00181。"""
+    return _master_asset("MasterFace", "face", asset_id)
+
+
+def master_figure(asset_id: str) -> Path | None:
+    """主角（藤丸立香）人物像：asset_id 如 equip00001（男）/ equip00002（女）。"""
+    return _master_asset("MasterFigure", "figure", asset_id)
 
 
 def skill_icon(icon_name: str) -> Path | None:
@@ -169,4 +197,5 @@ def bond_ce(sid: int | str) -> Path | None:
 
 
 __all__ = ["class_icon", "card_icon", "star", "skill_icon", "item_icon",
+           "master_face", "master_figure",
            "servant_art", "servant_face", "np_card", "bond_ce"]

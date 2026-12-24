@@ -50,7 +50,7 @@ fgo-wiki/
 │   └── tokou/             # 特攻一览 + 万物特攻（技能/宝具解析）
 ├── references/            # 资料/语音（按内部 ID）与技能引用（按技能名），均一文件内中/日两段
 ├── raw/                   # 原始 API JSON（不入库，可重新拉取）
-├── assets/                # 出图素材库（classes/ cards/ stars/ skills/ items/ 入库，servants/ 本地缓存；见 assets/README.md）
+├── assets/                # 出图素材库（classes/ cards/ stars/ skills/ items/ masters/ 入库，servants/ 本地缓存；见 assets/README.md）
 ├── scripts/               # 同步、生成、渲染脚本
 ├── card-render/           # 从者卡出图管线（pytakumi，附属子项目，规则见 card-render/RULES.md）
 ├── rules/                 # 各实体类型的生成规则（含 JP-only 试译规则 jp_translation.md）
@@ -135,7 +135,7 @@ fgo-wiki/
 | `scripts/render_skill_card.py` | 技能卡图片渲染（Pillow） |
 | `scripts/render_noble_phantasm.py` | 宝具图渲染 |
 | `scripts/rebuild_servants_id.py` | 从者 ID 映射重建 |
-| `scripts/fetch_assets.py` | 素材库拉取（图标/技能/道具/从者素材，本地优先） |
+| `scripts/fetch_assets.py` | 素材库拉取（图标/技能/道具/主角头像与人物像/从者素材，本地优先） |
 | `scripts/audit_servants.py` | 从者 raw 审计（字段完整性抽查） |
 | `card-render/build_data.py` | 从者卡数据管线（raw → 内存 MD → JSON + 资产） |
 | `card-render/make_card.py` | 从者卡渲染（pytakumi，2200px 宽） |
