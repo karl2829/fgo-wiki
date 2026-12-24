@@ -2,12 +2,13 @@
 """素材库统一拉取器 —— fgo-wiki 自己的出图素材，尽量不依赖外部 CDN。
 
 素材分层（设计原则：小的进 git，大的本地缓存）：
-  L1 图标层（入 git，十几 MB）
+  L1 图标层（入 git，约 60MB）
       assets/classes/   职阶图标   {class}_{gold|silver|bronze}.png
       assets/cards/     指令卡图标 quick/arts/buster/extra/np.png
       assets/stars/     星级       1star..5star.png
       assets/skills/    Atlas 技能图标 skill_XXXXX.png
       assets/items/     Atlas 道具图标 {item_id}.png
+      assets/masters/   主角头像/人物像 face_{equip|image}XXXXX.png / figure_equipXXXXX.png
   L2 从者层（不入 git，本地缓存，~300MB）
       assets/servants/art_{id}.png        立绘（满破优先）
       assets/servants/face_{id}_{asc}.png 头像
@@ -19,6 +20,7 @@
     ./.venv/bin/python scripts/fetch_assets.py --icons          # L1 三类基础图标
     ./.venv/bin/python scripts/fetch_assets.py --skills         # MD 引用的技能图标
     ./.venv/bin/python scripts/fetch_assets.py --items          # MD 引用的道具图标
+    ./.venv/bin/python scripts/fetch_assets.py --masters        # 主角头像/人物像（Atlas）
     ./.venv/bin/python scripts/fetch_assets.py --servant 100100 # 单个从者素材
     ./.venv/bin/python scripts/fetch_assets.py --all-servants   # 全部（约 300MB，慢）
     ./.venv/bin/python scripts/fetch_assets.py --report         # 只统计缺口，不下载
@@ -46,6 +48,13 @@ INTERVAL = 0.5
 TIMEOUT = 30
 
 ATLAS = "https://static.atlasacademy.io"
+
+# 主角（藤丸立香）素材目录：Atlas 资源路径 → 本地前缀；id 清单从
+# assets/ui/AssetStorage_JP.txt（已入库的官方清单）读取，新增御主礼装会自动补。
+MASTER_KINDS = {
+    "MasterFace": ("face", ("equip", "image")),
+    "MasterFigure": ("figure", ("equip",)),
+}
 
 # 职阶名 → Atlas class id（图标命名统一用名字，只有兜底下载时才需要 id）
 CLASS_IDS = {
@@ -75,6 +84,26 @@ def save(dest: Path, data: bytes | None) -> bool:
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_bytes(data)
     return True
+
+
+def _master_asset_ids() -> dict[str, list[str]]:
+    """从 assets/ui/AssetStorage_JP.txt 读取主角素材名（MasterFace/MasterFigure）。"""
+    out: dict[str, list[str]] = {folder: [] for folder in MASTER_KINDS}
+    p = A / "ui" / "AssetStorage_JP.txt"
+    if not p.is_file():
+        return out
+    for line in p.read_text(encoding="utf-8", errors="ignore").splitlines():
+        parts = line.split(",")
+        if len(parts) < 5:
+            continue
+        path = parts[-1]
+        for folder, (_kind, prefixes) in MASTER_KINDS.items():
+            if path.startswith(folder + "/"):
+                name = path.split("/", 1)[1]
+                if any(name.startswith(pre) for pre in prefixes) and name not in out[folder]:
+                    out[folder].append(name)
+                break
+    return out
 
 
 def _md_files() -> list[Path]:
@@ -244,6 +273,32 @@ def fetch_servant(sid: str) -> tuple[int, list[str]]:
     return ok, fail
 
 
+def fetch_masters() -> tuple[int, list[str]]:
+    """主角（藤丸立香）头像 MasterFace 与人物像 MasterFigure：Atlas CN 优先，缺则 JP。"""
+    ids = _master_asset_ids()
+    total = sum(len(v) for v in ids.values())
+    print(f"主角素材：清单 {total} 张（头像 {len(ids['MasterFace'])} + 人物像 {len(ids['MasterFigure'])}）")
+    out = A / "masters"
+    out.mkdir(parents=True, exist_ok=True)
+    ok, fail = 0, []
+    for folder, (kind, _prefixes) in MASTER_KINDS.items():
+        for name in ids[folder]:
+            dest = out / f"{kind}_{name}.png"
+            if dest.exists():
+                continue
+            saved = False
+            for region in ("CN", "JP"):
+                if save(dest, get(f"{ATLAS}/{region}/{folder}/{name}.png")):
+                    ok += 1
+                    saved = True
+                    break
+                time.sleep(INTERVAL)
+            if not saved:
+                fail.append(dest.name)
+            time.sleep(INTERVAL)
+    return ok, fail
+
+
 def report() -> None:
     def cnt(p: Path) -> int:
         return len(list(p.glob("*.png"))) if p.exists() else 0
@@ -251,8 +306,18 @@ def report() -> None:
     skills = _referenced("SkillIcons", r"SkillIcons/([a-z0-9_]+\.png)")
     items = _referenced("Items", r"Items/(\d+\.png)", skip=("index.md",))
     print("素材库现状")
+    mids = _master_asset_ids()
+    face_need, fig_need = len(mids["MasterFace"]), len(mids["MasterFigure"])
+    face_have = len(list((A / "masters").glob("face_*.png"))) if (A / "masters").exists() else 0
+    fig_have = len(list((A / "masters").glob("figure_*.png"))) if (A / "masters").exists() else 0
+    master_need, master_have = face_need + fig_need, face_have + fig_have
     for sub, need in (("classes", 44), ("cards", 3), ("stars", 5), ("skills", len(skills)),
-                      ("items", len(items)), ("servants", None)):
+                      ("items", len(items)), ("masters", master_need), ("servants", None)):
+        if sub == "masters":
+            have = master_have
+            print(f"  {sub:<10} 已有 {have:>5} / 需要 {need:<5} 缺口 {max(need - have, 0)}"
+                  f"  （头像 {face_have}/{face_need}，人物像 {fig_have}/{fig_need}）")
+            continue
         have = cnt(A / sub)
         if need is None:
             print(f"  {sub:<10} 已有 {have:>5}  （按需缓存，不入 git）")
@@ -265,12 +330,14 @@ def main() -> int:
     ap.add_argument("--icons", action="store_true", help="职阶/指令卡/星级基础图标")
     ap.add_argument("--skills", action="store_true", help="MD 引用的技能图标")
     ap.add_argument("--items", action="store_true", help="MD 引用的道具图标")
+    ap.add_argument("--masters", action="store_true", help="主角头像/人物像（Atlas MasterFace/MasterFigure）")
     ap.add_argument("--servant", action="append", default=[], help="从者内部 ID，可重复")
     ap.add_argument("--all-servants", action="store_true", help="全部从者（约 300MB）")
     ap.add_argument("--report", action="store_true", help="只统计缺口")
     args = ap.parse_args()
 
-    if args.report or not any([args.icons, args.skills, args.items, args.servant, args.all_servants]):
+    if args.report or not any([args.icons, args.skills, args.items, args.masters,
+                              args.servant, args.all_servants]):
         report()
         return 0
 
@@ -283,6 +350,9 @@ def main() -> int:
     if args.items:
         ok, fail = fetch_items()
         print(f"道具图标：新增 {ok}，失败 {len(fail)} {fail[:5]}")
+    if args.masters:
+        ok, fail = fetch_masters()
+        print(f"主角素材：新增 {ok}，失败 {len(fail)} {fail[:5]}")
 
     sids = list(args.servant)
     if args.all_servants:
