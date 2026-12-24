@@ -82,9 +82,10 @@
 | 星级 | `assets/stars/{1..5}star.png` | 无 |
 | 技能图标 | `assets/skills/{icon_name}.png` | Atlas `SkillIcons/{icon_name}.png` |
 | 道具图标 | `assets/items/{item_id}.png` | Atlas `Items/{item_id}.png` |
+| 主角头像/人物像 | `assets/masters/face_{equip\|image}XXXXX.png`、`figure_equipXXXXX.png` | Atlas `MasterFace/`、`MasterFigure/`（CN 优先，JP 兜底） |
 | 从者立绘/头像/宝具卡图/羁绊礼装 | `assets/servants/`（本地缓存，不入库） | Atlas `CharaGraph` / `Faces` / `Servants/Commands` / `Items` |
 
-- 批量获取：`scripts/fetch_assets.py`（`--icons/--skills/--items/--servant ID/--all-servants`）
+- 批量获取：`scripts/fetch_assets.py`（`--icons/--skills/--items/--masters/--servant ID/--all-servants`）；主角素材清单取自 `assets/ui/AssetStorage_JP.txt` 的 `MasterFace/`、`MasterFigure/`
 - MD 内图标引用已改相对路径（`../../../assets/...`），不再写 CDN
 - `cdn.jsdelivr.net/gh/karl2829/fgo-images` **已弃用**，不要新增引用；卡池 banner 是唯一例外（待本地化）
 
@@ -197,4 +198,4 @@ fgo-wiki/
 
 ---
 
-> 最后更新：2026-12-15 | 维护者：Mila | 规则变更：无区服 canonical 收尾、references 按 ID 双语、生成器不再写 CN/JP 目录、特性/特攻规则与机器契约
+> 最后更新：2026-12-24 | 维护者：Mila | 规则变更：素材库新增主角头像/人物像 `assets/masters/`（Atlas `MasterFace`/`MasterFigure`，优先本地）
