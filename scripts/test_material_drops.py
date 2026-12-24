@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """素材掉落契约生成规则回归（纯函数，不联网）。"""
+import json
 import os
 import sys
 import unittest
@@ -14,9 +15,11 @@ if SCRIPTS not in sys.path:
 import gen_material_drops as gmd  # noqa: E402
 
 
-def _item(iid, name, type_="skillLvUp", icon="", region="JP", background="", drop_priority=0, priority=0):
+def _item(iid, name, type_="skillLvUp", icon="", region="JP", background="", drop_priority=0, priority=0,
+          started_at=0, ended_at=0):
     return {"id": iid, "name": name, "type": type_, "icon": icon or f"{region}/{iid}.png",
-            "background": background, "dropPriority": drop_priority, "priority": priority}
+            "background": background, "dropPriority": drop_priority, "priority": priority,
+            "startedAt": started_at, "endedAt": ended_at}
 
 
 class TestMaterialDropsBuild(unittest.TestCase):
@@ -69,8 +72,37 @@ class TestMaterialDropsBuild(unittest.TestCase):
         self.assertEqual(payload["items"]["6512"]["background"], "")
         self.assertEqual(payload["items"]["6512"]["drop_priority"], 0)
         self.assertEqual(payload["items"]["6512"]["priority"], 0)
+        self.assertEqual(payload["items"]["6512"]["started_at"], 0)
+        self.assertEqual(payload["items"]["6512"]["ended_at"], 0)
         self.assertEqual(payload["quests"][0]["enemies"], [])
         self.assertEqual(gmd.validate_payload(payload), [])
+
+    def test_item_expiry_fields_cn_preferred_and_jp_fallback(self):
+        cn = [_item(94054401, "灵脉石", type_="continueItem", region="CN",
+                    started_at=100, ended_at=200)]
+        jp = [_item(94054401, "霊脈石", type_="continueItem", region="JP",
+                    started_at=90, ended_at=190),
+              _item(94065501, "JP only", type_="skillLvUp", region="JP",
+                    started_at=300, ended_at=400)]
+        phase = {
+            "name": "测试", "type": "free", "consume": 3, "consumeType": "ap",
+            "stages": [], "drops": [{"type": "item", "objectId": 94054401, "num": 1,
+                                      "runs": 100, "dropCount": 50,
+                                      "dropExpected": 0.5, "dropVariance": 0.1}],
+        }
+        payload = gmd.build_payload(cn, jp, [(1, 1, phase)])
+        it = payload["items"]["94054401"]
+        self.assertEqual(it["name"], "灵脉石")
+        self.assertEqual(it["started_at"], 100)
+        self.assertEqual(it["ended_at"], 200)
+        jp_it = payload["items"]["94065501"]
+        self.assertEqual(jp_it["name_region"], "JP")
+        self.assertEqual(jp_it["started_at"], 300)
+        self.assertEqual(jp_it["ended_at"], 400)
+        self.assertEqual(gmd.validate_payload(payload), [])
+        bad = json.loads(json.dumps(payload))
+        bad["items"]["94054401"]["ended_at"] = "200"
+        self.assertTrue(any("ended_at" in e for e in gmd.validate_payload(bad)))
 
     def test_non_free_and_empty_drops_skipped(self):
         phase_items = [
@@ -292,6 +324,8 @@ class TestMaterialDropsBuild(unittest.TestCase):
             self.assertIsInstance(it.get("background"), str)
             self.assertIsInstance(it.get("drop_priority"), int)
             self.assertIsInstance(it.get("priority"), int)
+            self.assertIsInstance(it.get("started_at"), int)
+            self.assertIsInstance(it.get("ended_at"), int)
         for q in payload["quests"]:
             self.assertIsInstance(q.get("event_name_jp"), str)
             self.assertIsInstance(q.get("event_start_at"), int)
