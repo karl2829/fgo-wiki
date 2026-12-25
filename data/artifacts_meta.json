@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T20:25:08+08:00",
+ "generated_at": "2026-12-25T20:49:35+08:00",
  "artifacts": {
   "ascension.json": {
    "count": 67,
@@ -137,6 +137,19 @@
    },
    "generated_at": "2026-12-25T20:29:15+08:00",
    "sha256": "d56f72a40ff35930"
+  },
+  "servant_materials.json": {
+   "count": 489,
+   "counts": {
+    "servants": 489,
+    "with_ascension": 476,
+    "with_skill": 477,
+    "with_append_skill": 477,
+    "cn_fields": 1343,
+    "jp_fields": 87
+   },
+   "generated_at": "2026-12-25T20:49:35+08:00",
+   "sha256": "53a566ee9c6a84d3"
   }
  }
 }
