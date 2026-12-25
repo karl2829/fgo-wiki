@@ -152,12 +152,15 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 # 纯本地回归（不依赖 raw）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops
+# 从者素材需求契约回归（示例从者需要 raw/）：
+FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_servant_materials
 # 从者资源值回归（需要 raw/ 下已有从者数据）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_generate_resources
 # 卡池可获得从者契约回归（需要 raw/ 与 overrides/）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_gacha_ids
 # 契约/数据产物校验（不联网）：
 FGO_WIKI="$PWD" .venv/bin/python scripts/gen_material_drops.py --check
+FGO_WIKI="$PWD" .venv/bin/python scripts/gen_servant_materials.py --check
 ```
 
 - `raw/`、`cache/`、`.venv/` 不入库；新环境先用 `scripts/sync_all.py` 拉取（或从备份恢复 raw）。
