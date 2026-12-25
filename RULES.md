@@ -5,6 +5,7 @@
 | 规则文件 | 适用范围 | 核心内容 |
 |---------|---------|---------|
 | `rules/servant.md` | 从者 MD (`entities/servants/`) | 技能10列表格、NP/OC各5列表格、效果解析、材料表 |
+| `rules/servant_materials.md` | 素材需求机器契约 (`data/servant_materials.json`) | 灵基再临/技能/追加技能素材阶段、QP、CN 优先/JP 回退、总计口径 |
 | `rules/craft_essence.md` | 礼装 MD (`entities/craft_essences/`) | 效果渲染、材料表、立绘 |
 | `rules/war.md` | War MD (`entities/wars/`) | 主线/自由关卡、敌人配置、掉落 |
 | `rules/event.md` | 活动 MD (`entities/events/`) | 时间、商店、抽奖、加成从者、礼装 |
