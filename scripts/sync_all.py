@@ -33,6 +33,7 @@ STEPS = [
     ("data_artifacts", "gen_machine_data.py", [], "机器契约数据（下游用）"),
     ("bond_svt", "gen_bond_bonus_data.py", [], "羁绊加成达标名单（Mooncell 校订）"),
     ("cards_all", "gen_servant_cards.py", [], "从者卡机器契约（CN/JP 单文件）"),
+    ("servant_materials", "gen_servant_materials.py", [], "从者素材需求契约（灵基/技能/追加）"),
     ("traits", "gen_trait_stats.py", [], "特性反向索引 + data/traits.json"),
     ("tokou", "gen_tokou_overview.py", [], "特攻一览/万物特攻 + data/tokou.json"),
     ("strengthenings", "gen_strengthenings.py", [], "待强化清单"),

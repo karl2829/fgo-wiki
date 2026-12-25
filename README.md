@@ -94,6 +94,7 @@ fgo-wiki/
 | `ce_names.json` | 礼装 id → 名称（含 1~2★）| 同上 |
 | `ce_regions.json` | 礼装 id → 国服/日服名称（羁绊礼装校验）| 同上 |
 | `servant_cards.json` | 从者卡模型（`regions.CN/JP` 两投影；JP-only 另有可选 `regions.CN_TL` 中文试译投影）| `scripts/gen_servant_cards.py` |
+| `servant_materials.json` | 从者素材需求：灵基再临/技能强化/追加技能强化的阶段 QP 与道具（逐字段 CN 优先、JP 回退；`schema_version=1`，见 `rules/servant_materials.md`）| `scripts/gen_servant_materials.py` |
 | `jp_translation_cache.json` | JP-only 中文试译缓存的 raw 字段译文与展示补译（按 `jp_hash` 复用；已入库）| `scripts/gen_jp_translations.py` |
 | `strengthenings.json` | 待强化清单与日期 | `scripts/gen_strengthenings.py` |
 | `bond_ce.json` / `bond_bonus_svt.json` | 羁绊礼装 / 羁绊加成达标名单 | `scripts/gen_bond_ce.py` / `gen_bond_bonus_data.py` |
@@ -117,6 +118,7 @@ fgo-wiki/
 | `scripts/gen_canonical_events.py` | 活动 MD（raw → 单文件双语/档期） |
 | `scripts/gen_references.py` | 资料/语音 references（按 ID，中/日分段） |
 | `scripts/gen_servant_cards.py` | 从者卡机器契约 `data/servant_cards.json`（JP-only 额外生成 `CN_TL`） |
+| `scripts/gen_servant_materials.py` | 从者素材需求契约 `data/servant_materials.json`（灵基再临/技能/追加技能阶段 + QP） |
 | `scripts/gen_jp_translations.py` | JP-only 从者中文试译：人工/术语记忆库(官方 CN/JP 对齐)/离线 AI 补全 + 结构校验；默认 `--no-ai` 可重复同步，`JP_TRANSLATION_AI=1` 才在同步时调用 AI |
 | `scripts/jp_translation.py` | 试译基础设施：hash、人工覆盖(`overrides/jp_servant_translations.json`)、缓存、TM/术语、校验、MD/卡片展示替换（规则见 `rules/jp_translation.md`）|
 | `scripts/gen_trait_stats.py` | 从者特性反向索引 MD + `index.md` + `data/traits.json` |
@@ -150,12 +152,15 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 # 纯本地回归（不依赖 raw）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops
+# 从者素材需求契约回归（示例从者需要 raw/）：
+FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_servant_materials
 # 从者资源值回归（需要 raw/ 下已有从者数据）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_generate_resources
 # 卡池可获得从者契约回归（需要 raw/ 与 overrides/）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_gacha_ids
 # 契约/数据产物校验（不联网）：
 FGO_WIKI="$PWD" .venv/bin/python scripts/gen_material_drops.py --check
+FGO_WIKI="$PWD" .venv/bin/python scripts/gen_servant_materials.py --check
 ```
 
 - `raw/`、`cache/`、`.venv/` 不入库；新环境先用 `scripts/sync_all.py` 拉取（或从备份恢复 raw）。

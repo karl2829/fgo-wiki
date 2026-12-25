@@ -147,6 +147,7 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 | 文件 | 内容 |
 |---|---|
 | `data/servant_cards.json` | 从者卡模型，`items[id].regions.CN/JP` 两个投影；JP-only 另有可选 `regions.CN_TL` 中文试译投影（`translated: true`，不伪造 `regions.CN`）；玛修手工注入 |
+| `data/servant_materials.json` | 从者素材需求（灵基再临/技能强化/追加技能强化）：每阶段 `qp` + `items[]`；逐字段 CN 优先/JP 回退（`schema_version=1`，见 `rules/servant_materials.md`）|
 | `data/jp_translation_cache.json` | JP-only 试译缓存（`entries` 为 raw 稳定字段，`display` 为展示补译；人工覆盖文件独立且优先）|
 | `data/servant_cno.json` | 内部 ID → 图鉴编号 |
 | `data/ce_names.json` | 礼装 ID → 名称（含 1~2★） |
@@ -173,6 +174,16 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 - 数据来源：Atlas `nice/JP/quest/{quest_id}/{phase}` 的 `drops`（Rayshift 玩家样本）与 `stages`（敌人简略配置）；收录普通常驻自由本（`cat=free`）、白纸化地球常驻自由本（`cat=white_paper`，war 401 且 `afterClear=repeatLast`）和常驻冠位戴冠战（`cat=crown`，冠位研鑽戦永久版本）；每个 quest 只取最新/常驻 phase。物品名取 Atlas `export/CN/nice_item.json`，CN 无此道具时回退 JP 名并记录 `name_region=JP`；只有出现在收录副本掉落中的道具 `farmable=true`。
 - 结构：`schema_version=1`、`generated_at`、`source`、`counts`（含 `categories`：free/white_paper/crown/event）、`items`（id → name/name_jp/name_region/type/icon/background/drop_priority/priority/farmable）、`quests`（quest 级 category/名称/AP/`consume_type`/`consume_items`/phase/`enemies`/`spot_cn`/`event_*`/`recommend_lv`/drops）。普通 free 为 `consume_type=ap`；白纸化与常驻戴冠战为 `apAndItem` + `consume_items=[{item_id:49, amount:1}]`（风暴罐×1）。推荐等级存 `recommend_lv`（Atlas `recommendLv` 原文，可为空）；敌人配置按 wave 存 `{name, hp}`（JP 原文）；`spot_cn` 是 CN 地图地点（来自 CN nice_war spots；冠位戴冠战使用该 war 唯一非空 spot），空时消费端回落 `spot_jp`；「其他掉落素材」由消费端从同一 drops 取非查询道具。
 - 约定：不手改；生成器失败保留旧文件；`artifacts_meta.json` 记录 count/counts/generated_at/sha256。
+
+## 从者素材需求契约（`data/servant_materials.json`，2026-12-25）
+
+> 完整生成规则、字段与验收见 [`rules/servant_materials.md`](rules/servant_materials.md)。
+
+- 用途：FGOUID 公共查询 `fgo从者素材` / `fgo<从者>素材` 与个人规划 `fgo从者素材规划` / `fgo<从者>素材规划` 的本地素材需求源。
+- 数据来源：`raw/servants/{CN,JP}` 的 `ascensionMaterials` / `skillMaterials` / `appendSkillMaterials`；只收录 `collectionNo > 0` 的从者。
+- 口径：逐字段 CN 优先、缺失/为空时 JP 回退；阶段保持 raw 的 0–3（灵基）与 1–9（技能/追加技能）；每阶段保存 `qp` 与 `items[{id, amount, name_jp}]`；技能/追加素材表均为**单个技能**口径，下游 `再临与技能总计` 才按 `skill_count` 汇总；追加不乘 `append_skill_count`。
+- 结构：`schema_version=1`、`generated_at`、`source`、`count`、`counts`（`servants`/`with_ascension`/`with_skill`/`with_append_skill`/`cn_fields`/`jp_fields`）、`items`（从者 ID → `servant_id`/`skill_count`/`append_skill_count`/`ascension`/`skill`/`append_skill`，每项含 `region`/`stages`）。
+- 约定：不手改；生成器失败或条数骤降超过 10% 时保留旧文件；`artifacts_meta.json` 记录 count/counts/generated_at/sha256。
 
 ## JP-only 从者中文试译（2026-12-16）
 
