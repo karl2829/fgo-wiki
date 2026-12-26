@@ -477,7 +477,7 @@ def format_rate(v):
 
 
 def get_oc_values(fn, ft):
-    """Extract OC values from function — handles Value, Correction, and Rate."""
+    """Extract OC values from function — handles Value, Value2, Correction, and Rate."""
     # Check Correction mode (damage functions: damageNp/damageNpIndividual)
     oc_corrs = []
     for k in ["svals", "svals2", "svals3", "svals4", "svals5"]:
@@ -522,9 +522,13 @@ def get_oc_values(fn, ft):
     if len(oc_rates) >= 5 and len(set(oc_rates)) > 1:
         return [format_rate(r) for r in oc_rates], "rate"
 
-    # No varying OC — return first value as fixed
-    if oc_corrs and len(oc_corrs) >= 1:
+    # No varying OC — return first non-zero value as fixed.
+    # Correction 全 0 只是占位（damageNpIndividualSum 的固定特攻倍率在 Value2，
+    # 如宫本武藏 1500 → 150%）；不能把占位的 0 当成「固定值: 0%」。
+    if any(v for v in oc_corrs):
         return [format_val(oc_corrs[0], ft)] if format_val(oc_corrs[0], ft) else [], "fixed"
+    if any(v for v in oc_v2):
+        return [format_val(oc_v2[0], ft)] if format_val(oc_v2[0], ft) else [], "fixed"
     if oc_vals and len(oc_vals) >= 1:
         return [format_val(oc_vals[0], ft)] if format_val(oc_vals[0], ft) else [], "fixed"
     if oc_rates and len(oc_rates) >= 1:

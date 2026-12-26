@@ -35,6 +35,9 @@
 ### 特攻 OC 标签
 - 特攻的 `<Over Charge时特攻威力提升>` 标签仅在 OC 值有变化时显示
 - OC 值全相等（固定值）→ 不显示该标签，避免描述与数值矛盾
+- `damageNpIndividualSum` 的固定特攻倍率在 `Value2`（如宫本武藏 1500 → 固定值 150%）；
+  `Correction` 全为 0 只是占位，不能输出「固定值: 0%」
+- 状态数量计数型特攻（`Correction` 非 0，如每层 10%）沿用 `Correction` 固定值，不改成 `Value2`
 
 ### 效果解析规则
 1. `detail` 字段按 `＋` / `＆` 分割为独立效果描述
@@ -50,7 +53,7 @@
 
 | funcType | NP等级值 (Lv.1-5) | OC值 (OC1-5) |
 |----------|------------------|--------------|
-| damageNp / damageNpIndividual | `svals[0-4].Value` | `svals[0-5].Correction`（优先）|
+| damageNp / damageNpIndividual / damageNpIndividualSum | `svals[0-4].Value` | `svals[0-5].Correction`（优先）、`Value2`（固定/OC 特攻倍率）|
 | gainNp | `svals[0-4].Value` / 100 | `svals[0-5].Value` / 100 |
 | addState 概率型 | `svals[0-4].Rate` / 10 | `svals[0-5].Rate` / 10 |
 | 其他 | `svals[0-4].Value` / 10 | `svals[0-5].Value` / 10 |
@@ -58,8 +61,9 @@
 ### OC 检测顺序（`get_oc_values()`）
 1. **Correction 模式**：`svals[0-5][0].Correction` 5个值不全相等
 2. **Value 模式**：`svals[0-5][0].Value` 5个值不全相等
-3. **Rate 模式**：`svals[0-5][0].Rate` 5个值不全相等（概率型效果如技能封印）
-4. 均不命中 → 取第一个值为固定值，不生成 OC 表
+3. **Value2 模式**：`svals[0-5][0].Value2` 5个值不全相等（`damageNpIndividualSum` 特攻倍率）
+4. **Rate 模式**：`svals[0-5][0].Rate` 5个值不全相等（概率型效果如技能封印）
+5. 均不命中 → 依次取非零的 Correction、Value2、Value 首值作为固定值；全为 0 则不生成固定值
 
 ### 强化前内容展示
 
