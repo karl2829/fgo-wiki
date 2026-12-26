@@ -110,5 +110,37 @@ class TestSkillValueRegressions(unittest.TestCase):
         self.assertIn("| 30% | 32% | 34% | 36% | 38% | 40% | 42% | 44% | 46% | 50% |", md3)
 
 
+class TestNpSpecialAttackValues(unittest.TestCase):
+    """宝具特攻数值：固定/OC 特攻取 Value2，状态计数特攻保留 Correction。"""
+
+    def _current_np_md(self, sid: str, region: str) -> str:
+        with open(f"{WIKI}/raw/servants/{region}/{sid}.json", encoding="utf-8") as f:
+            data = json.load(f)
+        nps = data["noblePhantasms"]
+        np = max(nps, key=lambda n: int(n.get("priority") or 0))
+        return generate.format_np_new(np, True)
+
+    def test_musashi_saber_fixed_special_attack_is_150_percent(self):
+        for region, target in (
+            ("CN", "对〔他人格〕〔月之癌〕特攻"),
+            ("JP", "对〔アルターエゴ〕〔ムーンキャンサー〕特攻"),
+        ):
+            md = self._current_np_md("101700", region)
+            self.assertIn(target, md)
+            self.assertIn("固定值: 150%", md)
+            self.assertNotIn("固定值: 0%", md)
+            self.assertNotIn("Over Charge时特攻威力提升", md)
+
+    def test_state_stack_special_attack_keeps_correction_fixed(self):
+        md = self._current_np_md("1101700", "CN")
+        self.assertIn("对〔灼伤〕特攻", md)
+        self.assertIn("固定值: 10%", md)
+
+    def test_oc_special_attack_keeps_value2_curve(self):
+        md = self._current_np_md("203400", "CN")
+        self.assertIn("对〔回避状态(除无法解除的状态)〕特攻<Over Charge时特攻威力提升>", md)
+        self.assertIn("| 200% | 212.5% | 225% | 237.5% | 250% |", md)
+
+
 if __name__ == "__main__":
     unittest.main()
