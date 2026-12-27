@@ -56,7 +56,7 @@
 | damageNp / damageNpIndividual / damageNpIndividualSum | `svals[0-4].Value` | `svals[0-5].Correction`（优先）、`Value2`（固定/OC 特攻倍率）|
 | gainNp | `svals[0-4].Value` / 100 | `svals[0-5].Value` / 100 |
 | addState 概率型 | `svals[0-4].Rate` / 10 | `svals[0-5].Rate` / 10 |
-| 充能阶段提升（`upChagetd`） | `Value` 原值 + 「级」（如 `1级`） | 同左 |
+| 充能阶段提升（`upChagetd`） | `Value` 原值整数，不带 `%` | 同左 |
 | 充能减少/增加（`delayNpturn` / `hastenNpturn`） | `Value` 原值整数，不带 `%` | 同左 |
 | 其他 | `svals[0-4].Value` / 10 | `svals[0-5].Value` / 10 |
 

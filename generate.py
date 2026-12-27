@@ -728,8 +728,8 @@ def format_val(v, func_type="", buff_type=""):
             return str(v)
     if buff_type == "upChagetd":
         if isinstance(v, float) and not v.is_integer():
-            return f"{v:g}级"
-        return f"{int(v)}级"
+            return f"{v:g}"
+        return str(int(v))
     if func_type in (NiceFuncType.delayNpturn, NiceFuncType.hastenNpturn):
         if isinstance(v, float) and not v.is_integer():
             return f"{v:g}"

@@ -141,13 +141,13 @@ class TestNpSpecialAttackValues(unittest.TestCase):
         self.assertIn("对〔回避状态(除无法解除的状态)〕特攻<Over Charge时特攻威力提升>", md)
         self.assertIn("| 200% | 212.5% | 225% | 237.5% | 250% |", md)
 
-    def test_charge_stage_up_is_level_not_percent(self):
+    def test_charge_stage_up_is_integer_not_percent(self):
         # 摩根/莱妮丝：充能阶段提升 1 级不能被 /10 显示成 0.1%
         for sid in ("704000", "403200"):
             for region in ("CN", "JP"):
                 md = self._current_np_md(sid, region)
                 self.assertNotIn("0.1%", md)
-                self.assertIn("固定值: 1级", md)
+                self.assertIn("固定值: 1", md)
 
     def test_charge_down_is_integer_not_percent(self):
         for region in ("CN", "JP"):
