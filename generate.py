@@ -478,6 +478,11 @@ def format_rate(v):
 
 def get_oc_values(fn, ft):
     """Extract OC values from function — handles Value, Value2, Correction, and Rate."""
+    buff_type = _effect_buff_type(fn)
+
+    def _fmt(v):
+        return format_val(v, ft, buff_type)
+
     # Check Correction mode (damage functions: damageNp/damageNpIndividual)
     oc_corrs = []
     for k in ["svals", "svals2", "svals3", "svals4", "svals5"]:
@@ -487,7 +492,7 @@ def get_oc_values(fn, ft):
             if c is not None:
                 oc_corrs.append(c)
     if len(oc_corrs) >= 5 and len(set(oc_corrs)) > 1:
-        return [format_val(c, ft) for c in oc_corrs if format_val(c, ft) is not None], "correction"
+        return [_fmt(c) for c in oc_corrs if _fmt(c) is not None], "correction"
 
     # Check Value mode (gainNp etc.)
     oc_vals = []
@@ -498,7 +503,7 @@ def get_oc_values(fn, ft):
             if v is not None:
                 oc_vals.append(v)
     if len(oc_vals) >= 5 and len(set(oc_vals)) > 1:
-        return [format_val(v, ft) for v in oc_vals if format_val(v, ft) is not None], "value"
+        return [_fmt(v) for v in oc_vals if _fmt(v) is not None], "value"
 
     # Check Value2 mode (damageNpIndividualSum 特攻 OC values live in Value2 of svals1-5)
     oc_v2 = []
@@ -509,7 +514,7 @@ def get_oc_values(fn, ft):
             if v2 is not None:
                 oc_v2.append(v2)
     if len(oc_v2) >= 5 and len(set(oc_v2)) > 1:
-        return [format_val(v2, ft) for v2 in oc_v2 if format_val(v2, ft) is not None], "value2"
+        return [_fmt(v2) for v2 in oc_v2 if _fmt(v2) is not None], "value2"
 
     # Check Rate mode (addState probability effects — 技能封印 etc.)
     oc_rates = []
@@ -526,11 +531,11 @@ def get_oc_values(fn, ft):
     # Correction 全 0 只是占位（damageNpIndividualSum 的固定特攻倍率在 Value2，
     # 如宫本武藏 1500 → 150%）；不能把占位的 0 当成「固定值: 0%」。
     if any(v for v in oc_corrs):
-        return [format_val(oc_corrs[0], ft)] if format_val(oc_corrs[0], ft) else [], "fixed"
+        return [_fmt(oc_corrs[0])] if _fmt(oc_corrs[0]) else [], "fixed"
     if any(v for v in oc_v2):
-        return [format_val(oc_v2[0], ft)] if format_val(oc_v2[0], ft) else [], "fixed"
+        return [_fmt(oc_v2[0])] if _fmt(oc_v2[0]) else [], "fixed"
     if oc_vals and len(oc_vals) >= 1:
-        return [format_val(oc_vals[0], ft)] if format_val(oc_vals[0], ft) else [], "fixed"
+        return [_fmt(oc_vals[0])] if _fmt(oc_vals[0]) else [], "fixed"
     if oc_rates and len(oc_rates) >= 1:
         return [format_rate(oc_rates[0])], "fixed"
     return [], "none"
@@ -703,8 +708,17 @@ def format_cool_down(cd):
     return "→".join(transitions)
 
 
-def format_val(v, func_type=""):
-    """Backward-compat: format a value by funcType (no buff_calc)."""
+def _effect_buff_type(fn):
+    buffs = fn.get("buffs") or []
+    return str(buffs[0].get("type") or "") if buffs else ""
+
+
+def format_val(v, func_type="", buff_type=""):
+    """Backward-compat: format a value by funcType/buff type (no buff_calc).
+
+    充能阶段提升（upChagetd）的 Value 是「第几级」而不是百分比；
+    充能减少/增加（delayNpturn/hastenNpturn）的 Value 是格数，二者都不能 /10。
+    """
     if v is None:
         return None
     if isinstance(v, str):
@@ -712,6 +726,14 @@ def format_val(v, func_type=""):
             v = int(v)
         except ValueError:
             return str(v)
+    if buff_type == "upChagetd":
+        if isinstance(v, float) and not v.is_integer():
+            return f"{v:g}级"
+        return f"{int(v)}级"
+    if func_type in (NiceFuncType.delayNpturn, NiceFuncType.hastenNpturn):
+        if isinstance(v, float) and not v.is_integer():
+            return f"{v:g}"
+        return str(int(v))
     div = 100 if func_type in (NiceFuncType.gainNp, NiceFuncType.lossNp) else (0 if func_type == NiceFuncType.gainStar else 10)
     if div == 0:
         return str(v)
@@ -2203,7 +2225,8 @@ def format_np_new(np_data, is_current=False):
 
         vals = [s.get("Value") for s in svals]
         numeric = [v for v in vals if v is not None and isinstance(v, (int, float))]
-        formatted = [format_val(v, ft) for v in numeric]
+        buff_type = _effect_buff_type(fn)
+        formatted = [format_val(v, ft, buff_type) for v in numeric]
         formatted = [f for f in formatted if f is not None]
 
         # Rate values (probability-based effects)
