@@ -73,23 +73,9 @@
 
 ## 通用技术规范
 
-### 素材库优先（2026-11 定）
+### 数据与渲染边界
 
-**出图一律先读本地 `assets/`，缺失才回退下载**；索引与分层见 `assets/README.md`。
-
-| 素材 | 本地路径 | 兜底来源 |
-|---|---|---|
-| 职阶图标 | `assets/classes/{职阶}_{gold\|silver\|bronze}.png` | 无（fgo-images 已弃用） |
-| 指令卡 | `assets/cards/{quick,arts,buster}.png` | Atlas `Servants/Commands/icon_card_*.png` |
-| 星级 | `assets/stars/{1..5}star.png` | 无 |
-| 技能图标 | `assets/skills/{icon_name}.png` | Atlas `SkillIcons/{icon_name}.png` |
-| 道具图标 | `assets/items/{item_id}.png` | Atlas `Items/{item_id}.png` |
-| 主角头像/人物像 | `assets/masters/face_{equip\|image}XXXXX.png`、`figure_equipXXXXX.png` | Atlas `MasterFace/`、`MasterFigure/`（CN 优先，JP 兜底） |
-| 从者立绘/头像/宝具卡图/羁绊礼装 | `assets/servants/`（本地缓存，不入库） | Atlas `CharaGraph` / `Faces` / `Servants/Commands` / `Items` |
-
-- 批量获取：`scripts/fetch_assets.py`（`--icons/--skills/--items/--masters/--servant ID/--all-servants`）；主角素材清单取自 `assets/ui/AssetStorage_JP.txt` 的 `MasterFace/`、`MasterFigure/`
-- MD 内图标引用已改相对路径（`../../../assets/...`），不再写 CDN
-- `cdn.jsdelivr.net/gh/karl2829/fgo-images` **已弃用**，不要新增引用；卡池 banner 是唯一例外（待本地化）
+本仓库只维护数据、MD 与 `data/*.json` 契约；卡片/技能卡等出图与素材库由 FGOUID 维护，不在本仓库生成。
 
 ### 格式化函数签名
 ```python
@@ -134,9 +120,7 @@ fgo-wiki/
 ├── references/              # lore/voices：{id}.md 内中/日两段
 ├── raw/                     # 原始 API JSON（gitignore，可重新拉取）
 │   └── {类型}/{CN,JP}/{id}.json  # 仅原始抓取缓存，不是实体维度
-├── assets/                  # 出图素材（classes/ 职阶图标、external/ 网图索引）
-├── scripts/                 # 同步、生成、审计脚本
-├── card-render/             # 从者卡出图管线（pytakumi，规则见 card-render/RULES.md）
+├── scripts/                 # 同步、生成、审计、契约脚本
 ├── references/              # 从者语音、资料、技能引用
 ├── data/                    # 映射表、翻译表、同步状态
 ├── rules/                   # 各实体类型的生成规则
@@ -200,4 +184,4 @@ fgo-wiki/
 
 ---
 
-> 最后更新：2026-12-24 | 维护者：Mila | 规则变更：素材库新增主角头像/人物像 `assets/masters/`（Atlas `MasterFace`/`MasterFigure`，优先本地）
+> 最后更新：2026-12-28 | 维护者：Mila | 规则变更：移除渲染/素材库说明，Wiki 只维护数据与契约（渲染由 FGOUID 维护）

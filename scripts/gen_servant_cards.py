@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """从者卡机器契约（单文件、CN/JP 两个投影）。
 
-来源：raw CN/JP → generate.py 渲染旧版 MD（内存）→ card-render 解析器 → JSON。
+来源：raw CN/JP → generate.py 生成 MD（内存）→ scripts/servant_card_parser.py → JSON。
 不再依赖 entities/servants/{CN,JP} 目录。
 
 产物：data/servant_cards.json
@@ -20,7 +20,6 @@ import sys
 from pathlib import Path
 
 WIKI = Path(os.path.expanduser(os.environ.get("FGO_WIKI", "~/fgo-wiki")))
-CR = WIKI / "card-render"
 OUT = WIKI / "data" / "servant_cards.json"
 SCHEMA_VERSION = 1
 MANUAL_SERVANTS = {"800100"}
@@ -183,9 +182,8 @@ def load_module(name: str, path: Path):
 def main() -> int:
     gen = load_module("fgo_generate", WIKI / "generate.py")
     gen.WIKI = str(WIKI)
-    bd = load_module("fgo_build_data", CR / "build_data.py")
+    bd = load_module("fgo_servant_card_parser", WIKI / "scripts" / "servant_card_parser.py")
     bd.WIKI = WIKI
-    bd.ASSETS = CR / "assets"
 
     old = {}
     if OUT.is_file():
@@ -264,7 +262,7 @@ def main() -> int:
     payload = {
         "schema_version": SCHEMA_VERSION,
         "generated_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
-        "source": ["raw/servants", "generate.py", "card-render/build_data.py"],
+        "source": ["raw/servants", "generate.py", "scripts/servant_card_parser.py"],
         "count": len(items),
         "counts": stats,
         "items": items,

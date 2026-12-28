@@ -30,9 +30,8 @@ ALLOW_EMAIL_DOMAINS = {"example.com", "example.org", "users.noreply.github.com"}
 IMAGE_TLDS = {"png", "jpg", "jpeg", "webp", "gif", "svg", "ttf", "otf", "woff", "woff2"}
 
 SKIP_PREFIXES = (
-    "data/cache/", "assets/", "card/", "raw/", "out/", ".venv/", "node_modules/",
-    "__pycache__/", ".pytest_cache/", "card-render/out/", "card-render/assets/",
-    "card-render/data/", "card-render/.venv/",
+    "data/cache/", "card/", "raw/", "out/", ".venv/", "node_modules/",
+    "__pycache__/", ".pytest_cache/",
 )
 SKIP_FILES = {"data/fgo.db", "package-lock.json", "data/cache"}
 HISTORY_SKIP_PREFIXES = SKIP_PREFIXES + ("data/", "entities/", "references/", "raw/")
