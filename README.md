@@ -107,6 +107,7 @@ fgo-wiki/
 
 规则：
 - 各产物由对应生成脚本产出，并登记到 `sync_all.py` 按顺序执行；`artifacts_meta.json` 由生成脚本 / `gen_machine_data.py` 更新；
+- 每日同步由 `scripts/daily_sync.py` 负责：20:00 运行 `sync_all.py` 并把 `entities/data/references` 提交为 `data: 每日同步 YYYY-MM-DD`、推送 `main`；FGOUID 只消费已推送的 `main`（`HEAD == origin/main` 且数据路径干净）；失败标记/告警/补跑见脚本 docstring 与 FGOUID `docs/MAINTENANCE.md`；
 - 条数比上次少 10% 以上视为异常（抓空保护），需 `--force` 才覆盖；
 - `raw/` 只是本地缓存，**不作为契约**；契约只看 `data/*.json`。
 
@@ -115,6 +116,7 @@ fgo-wiki/
 | 脚本 | 作用 |
 |------|------|
 | `scripts/sync_all.py` | 一键同步入口（raw → canonical → data 契约；默认跳过卡池，`--with-gacha` 开启） |
+| `scripts/daily_sync.py` | 每日 20:00 同步 + 仅提交推送 `entities/data/references` 到 `main`；失败补偿 `--retry-if-failed`（20:05/20:10/20:15/20:20）；FGOUID 只读取已推送的 `main` |
 | `scripts/gen_canonical_servants.py` | 从者 MD（raw → 单文件双语/进度） |
 | `scripts/gen_canonical_ce.py` | 礼装 MD（raw → 单文件双语/进度） |
 | `scripts/gen_canonical_events.py` | 活动 MD（raw → 单文件双语/档期） |
@@ -156,6 +158,7 @@ python3 -m venv .venv
 # 纯本地回归（不依赖 raw）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_official_announcements
+FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_daily_sync
 # 从者素材需求契约回归（示例从者需要 raw/）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_servant_materials
 # 从者资源值回归（需要 raw/ 下已有从者数据）：
