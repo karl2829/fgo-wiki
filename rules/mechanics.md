@@ -15,6 +15,7 @@ entities/mechanics/
 ├── servant_ascension_skill.md  # 从者养成系统
 ├── enemy_ai.md                 # 敌方 AI 与行动模式
 ├── class_affinity.md           # 职阶/阵营克制
+├── gacha_probability.md        # 抽卡概率与保底规则
 └── constants.md                # 游戏常数汇总
 ```
 
@@ -105,7 +106,12 @@ entities/mechanics/
 - 兽阶从者双向克制表
 - 克制叠加计算（乘法）
 
-### 13. constants.md
+### 13. gacha_probability.md
+- 基础概率、UP 概率、10 连=11 抽、4★/3★ 保底、330 抽确定召唤、福袋/友情点
+- 全局版本规则，不按卡池存概率；数值契约 `data/gacha_probability.json`
+- 未公开项必须标注；更新时同步人读页与 JSON
+
+### 14. constants.md
 - 基础数值：星级基础属性、成长曲线、COST 表
 - 伤害上限：单次/单卡/总计
 - NP 上限：200/300/500%
