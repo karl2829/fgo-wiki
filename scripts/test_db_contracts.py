@@ -125,5 +125,85 @@ class TestEventsGacha(unittest.TestCase):
             self.assertEqual(eg["counts"], {"events": 1, "gacha": 1})
 
 
+class TestBaseAndMystic(unittest.TestCase):
+    def test_servants_base_alias_filter(self):
+        with tempfile.TemporaryDirectory() as td:
+            w = Path(td)
+            _write(w / "data/servant_cards.json", json.dumps({
+                "schema_version": 1,
+                "items": {"1": {"regions": {"CN": {"name": "测试从者"}}}}}))
+            _write(w / "data/alias_map.json", json.dumps({
+                "1": [{"id": "1"}], "小名": [{"id": "1"}]}, ensure_ascii=False))
+            _write(w / "entities/servants/1.md", """# 测试从者｜テスト
+
+> **图鉴编号**: 1 | **职阶**: saber | **星级**: ★★★★
+> **国服实装**: ✅ 已实装
+
+## 基础
+
+- 属性 / 阵营 / 性别：秩序 / 地 / 女性
+- 编队消耗 / 卡池：7 / 圣晶石常驻
+- 别名：小名
+- 特性：地、善
+
+## 数值
+
+| 属性 | 值 |
+|---|---|
+| 基础攻击力 | 100 |
+| 满级攻击力(Lv.80) | 200 |
+| 基础 HP | 300 |
+| 满级 HP(Lv.80) | 400 |
+| 出星率 | 10% |
+| 被即死率 | 20% |
+""")
+            out = gc.build_servants_base(w)
+            s = out["items"]["1"]
+            self.assertEqual(s["name_cn"], "测试从者")
+            self.assertEqual(s["name_jp"], "テスト")
+            self.assertEqual(s["servant_class"], "saber")
+            self.assertEqual(s["rarity"], 4)
+            self.assertEqual(s["cost"], 7)
+            self.assertEqual(s["aliases"], ["小名"])  # 自身图鉴编号 1 被过滤
+            self.assertEqual((s["atk_max"], s["hp_max"], s["max_level"]), (200, 400, 80))
+            self.assertEqual(s["cn_released"], 1)
+
+    def test_mystic_codes_build(self):
+        with tempfile.TemporaryDirectory() as td:
+            w = Path(td)
+            _write(w / "entities/mystic-codes/10.md", """# 测试礼装
+
+> **ID**: 10 | **名称**: 测试礼装 | **日文名**: テスト礼装
+
+## 基本信息
+| 项目 | 值 |
+|---|---|
+| 名称 | 测试礼装 |
+| 日文名 | テスト礼装 |
+
+## 技能列表
+| 技能名 | 效果 | CD |
+|---|---|---|
+| 技能甲 | 攻击提升 | 7 |
+""")
+            _write(w / "raw/mystic-codes/all.json", json.dumps([{
+                "id": 10, "originalName": "テスト礼装", "maxLv": 10,
+                "detail": "说明", "skills": [{
+                    "name": "技能甲", "coolDown": [7, 6, 5],
+                    "detail": "攻击提升[{0}]",
+                    "functions": [{"funcType": "gainNp", "svals": [{"Value": 30}]}],
+                }],
+                "extraAssets": {"item": {"female": "icon.png"},
+                                "masterFigure": {"female": "fig.png"}}}]))
+            out = gc.build_mystic_codes(w)
+            m = out["items"]["10"]
+            self.assertEqual(m["name_jp"], "テスト礼装")
+            self.assertEqual(m["lv_max"], 10)
+            self.assertEqual(m["icon_url"], "icon.png")
+            self.assertEqual(m["skills"][0]["cd"], "7→6→5")
+            self.assertTrue(m["skills"][0]["effects"])
+            self.assertEqual(m["skills"][0]["effects"][0]["vals"], ["30"])
+
+
 if __name__ == "__main__":
     unittest.main()
