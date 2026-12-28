@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""FGOUID 数据库契约（阶段 A）：召唤台词 / 羁绊加成礼装 / 羁绊礼装反查 / 旧活动卡池表。
+"""FGOUID 数据库契约（阶段 A + B）：召唤台词 / 羁绊 / 旧活动卡池 / 基础从者 / 礼装 / 御主礼装。
 
 产物（data/）：
-  voices.json       从者召唤台词（CN 优先，JP 只补国服没有的从者）
-  bond_bonus.json   羁绊加成礼装条件与达标名单（FGOUID 本地补图鉴/礼装 id）
-  bondce.json       从者 → 羁绊加成礼装反查（供 FGOUID card/bondce.json）
-  events_gacha.json 旧 events / gacha 表（含 raw 回填的 banner / UP）
+  voices.json         从者召唤台词（CN 优先，JP 只补国服没有的从者）
+  bond_bonus.json     羁绊加成礼装条件与达标名单（FGOUID 本地补图鉴/礼装 id）
+  bondce.json         从者 → 羁绊加成礼装反查（供 FGOUID card/bondce.json）
+  events_gacha.json   旧 events / gacha 表（含 raw 回填的 banner / UP）
+  servants_base.json  基础从者表（canonical MD 解析 + 别名过滤后的结果）
+  craft_essences.json 礼装基础表（名/类型/效果/进度）
+  ce_details.json     礼装详情（立绘/效果/ATK/HP/获取途径/解说）
+  mystic_codes.json   御主礼装（MD 技能表 + raw 图标/立绘/解说）
 
-阶段 A 目标：FGOUID 不再读 wiki raw/servants、raw/gacha、raw/events、
-entities/bond-ce 或 card-render 代码；基础从者/礼装/御主礼装 MD 仍在阶段 B 收口。
+目标：FGOUID 构建期只读 wiki `data/*.json` 契约，不再直读 wiki
+`entities/`、`raw/`、`references/` 或 `card-render` 代码。
 """
 from __future__ import annotations
 
@@ -25,6 +29,9 @@ META = DATA_DIR / "artifacts_meta.json"
 SCHEMA_VERSION = 1
 
 DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
+IMG_RE = re.compile(r"!\[[^\]]*\]\([^)]*\)")
+BOLD_MD_RE = re.compile(r"\*\*([^*]*)\*\*")
+STAR_RE = re.compile(r"[★☆]")
 HEAD = re.compile(r"^# 羁绊礼装：No\.(\d+)\s+(.+)$")
 CLS_SEC = re.compile(r"^###\s+(.+?)（(\d+)）\s*$")
 SVT_LINE = re.compile(r"^- (★+)\s+(.+?)\(#(\d+)\)\s*(\*)?\s*(\[[^]]*\])?\s*$")
@@ -435,6 +442,522 @@ def build_events_gacha(wiki: Path = WIKI) -> dict:
     }
 
 
+
+# ---------------- 基础从者 / 礼装 / 御主礼装（阶段 B） ----------------
+def _clean_md(v: str) -> str:
+    v = IMG_RE.sub("", v)
+    v = BOLD_MD_RE.sub(r"\1", v)
+    return v.strip()
+
+
+def _md_sections(text: str) -> dict[str, list[str]]:
+    out: dict[str, list[str]] = {}
+    cur = None
+    for line in text.splitlines():
+        if line.startswith("## "):
+            cur = line[3:].strip()
+            out.setdefault(cur, [])
+        elif line.startswith("### "):
+            cur = line[4:].strip()
+            out.setdefault(cur, [])
+        elif cur:
+            out[cur].append(line)
+    return out
+
+
+def _md_table(lines: list[str]) -> dict[str, str]:
+    kv: dict[str, str] = {}
+    for line in lines:
+        m = re.match(r"^\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*$", line)
+        if not m:
+            continue
+        k, v = _clean_md(m.group(1)), _clean_md(m.group(2))
+        if not k or not v or v == "值" or set(k) <= set("-: "):
+            continue
+        kv[k] = v
+    return kv
+
+
+def _load_alias_map(wiki: Path) -> dict[str, list[str]]:
+    p = wiki / "data" / "alias_map.json"
+    mapping: dict[str, list[str]] = {}
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return mapping
+    for alias, v in data.items():
+        for it in (v if isinstance(v, list) else [v]):
+            if isinstance(it, dict) and it.get("id"):
+                mapping.setdefault(str(it["id"]), []).append(alias)
+    return mapping
+
+
+def _load_formal_names(wiki: Path) -> set[str]:
+    names: set[str] = set()
+    for folder in ("servants", "craft-essences", "mystic-codes"):
+        d = wiki / "entities" / folder
+        if not d.is_dir():
+            continue
+        for f in sorted(d.glob("*.md")):
+            if f.stem == "index":
+                continue
+            try:
+                first = f.read_text(encoding="utf-8", errors="ignore").splitlines()[0]
+            except (OSError, IndexError):
+                continue
+            title = first.lstrip("# ").strip()
+            for part in title.split("｜"):
+                part = part.strip().casefold()
+                if part:
+                    names.add(part)
+    return names
+
+
+def _rel(f: Path, wiki: Path) -> str:
+    try:
+        return str(f.relative_to(wiki))
+    except ValueError:
+        return f.name
+
+
+def _cards_names(wiki: Path) -> dict[str, str]:
+    try:
+        cards = json.loads((wiki / "data" / "servant_cards.json").read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    out = {}
+    for sid, it in (cards.get("items") or {}).items():
+        regs = it.get("regions") or {}
+        model = regs.get("CN") or regs.get("CN_TL") or regs.get("JP") or {}
+        if model.get("name"):
+            out[str(sid)] = str(model["name"])
+    return out
+
+
+def build_servants_base(wiki: Path = WIKI) -> dict:
+    aliases = _load_alias_map(wiki)
+    formal_names = _load_formal_names(wiki)
+    try:
+        cards = json.loads((wiki / "data" / "servant_cards.json")
+                           .read_text(encoding="utf-8")).get("items") or {}
+    except Exception:
+        cards = {}
+    items = {}
+    for f in sorted((wiki / "entities" / "servants").glob("*.md")):
+        if f.stem == "index":
+            continue
+        text = f.read_text(encoding="utf-8", errors="ignore")
+        sec = _md_sections(text)
+        info = _md_table(sec.get("基础信息", []))
+        num = _md_table(sec.get("数值", []))
+        sid = f.stem
+        title = text.splitlines()[0].lstrip("# ").strip() if text else sid
+        cn_name, _, jp_name = title.partition("｜")
+        cn_name, jp_name = cn_name.strip(), (jp_name or cn_name).strip()
+        base = {}
+        for line in text.splitlines():
+            m = re.match(r"^-\s*(.+?)[：:]\s*(.*)$", line)
+            if m:
+                base[m.group(1).strip()] = m.group(2).strip()
+        cls_m = re.search(r"职阶\*\*:\s*(?:!\[[^\]]*\]\([^)]*\)\s*)?([a-zA-Z_]+)", text)
+        klass = cls_m.group(1) if cls_m else ""
+        released = "国服实装**: ✅" in text
+        rm = re.search(r"星级\*\*:\s*(★+)", text)
+        rarity = len(rm.group(1)) if rm else 0
+        regions = list((cards.get(sid, {}).get("regions") or {}).keys())
+        if not regions and sid == "800100":
+            regions = ["CN", "JP"]
+        if not regions:
+            continue
+        align, camp, gender = "", "", ""
+        parts = [x.strip() for x in base.get("属性 / 阵营 / 性别", "").split("/")]
+        if len(parts) >= 3:
+            align, camp, gender = parts[0], parts[1], parts[2]
+        cost, gacha = None, ""
+        p2 = [x.strip() for x in base.get("编队消耗 / 卡池", "").split("/")]
+        if p2:
+            try:
+                cost = int(p2[0]) or None
+            except ValueError:
+                cost = None
+            if len(p2) > 1:
+                gacha = p2[1].replace("无法获得", "不可获得")
+        own = [a.strip() for a in re.split(r"[、,，/]", base.get("别名", ""))
+               if a.strip() and a.strip() != "-"]
+        al_all = sorted(set(own + aliases.get(sid, [])))
+
+        def pick(prefix: str):
+            for k, v in num.items():
+                if k.startswith(prefix):
+                    try:
+                        return int(v or 0) or None, k
+                    except ValueError:
+                        return None, k
+            return None, ""
+
+        atk_max, atk_key = pick("满级攻击力")
+        hp_max, _hp_key = pick("满级 HP")
+        m = re.search(r"Lv\.(\d+)", atk_key or "")
+        cno_m = re.search(r"图鉴编号\*\*:\s*(\d+)", text)
+        cno = int(cno_m.group(1)) if cno_m else None
+        filtered_al = []
+        for alias in al_all:
+            if not alias:
+                continue
+            if alias.strip().casefold() in formal_names:
+                continue
+            if alias.isdigit() and cno is not None and int(alias) == cno:
+                continue
+            filtered_al.append(alias)
+        items[sid] = {
+            "name_cn": cn_name, "name_jp": jp_name,
+            "aliases": filtered_al, "servant_class": klass, "rarity": rarity,
+            "cost": cost, "alignment": align, "camp": camp, "gender": gender,
+            "gacha": gacha, "traits": base.get("特性", ""),
+            "atk_base": int(num.get("基础攻击力") or 0) or None,
+            "atk_max": atk_max,
+            "hp_base": int(num.get("基础 HP") or 0) or None,
+            "hp_max": hp_max,
+            "max_level": int(m.group(1)) if m else 90,
+            "star_rate": num.get("出星率", ""),
+            "death_rate": num.get("被即死率", ""),
+            "cn_released": 1 if released else 0,
+            "file": _rel(f, wiki),
+        }
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": _now(),
+        "source": ["entities/servants", "data/alias_map.json", "data/servant_cards.json"],
+        "count": len(items),
+        "items": items,
+    }
+
+
+def build_craft_essences(wiki: Path = WIKI) -> dict:
+    items = {}
+    for f in sorted((wiki / "entities" / "craft-essences").glob("*.md")):
+        if f.stem == "index":
+            continue
+        text = f.read_text(encoding="utf-8", errors="ignore")
+        cid = f.stem
+        base = {}
+        for line in text.splitlines():
+            m = re.match(r"^-\s*(.+?)[：:]\s*(.*)$", line)
+            if m:
+                base[m.group(1).strip()] = m.group(2).strip()
+        cm = re.search(r"ID\*\*:\s*(\d+)", text)
+        cid = cm.group(1) if cm else cid
+        stars_m = re.search(r"星级\*\*:\s*(★+)", text)
+        rarity = len(stars_m.group(1)) if stars_m else 0
+        cost_m = re.search(r"COST\*\*:\s*(\d+)", text)
+        cost = int(cost_m.group(1)) if cost_m else None
+        released = "国服实装**: ✅" in text
+
+        def _name(v: str) -> str:
+            v = (v or "").strip()
+            return "" if not v or v.startswith("—") else v
+
+        jp_name = _name(base.get("日文原名"))
+        cn_name = _name(base.get("中文名")) or jp_name
+        jp_name = jp_name or cn_name
+        eff = ""
+        m = re.search(r"## 技能效果(.+?)(?=^## |\Z)", text, re.S | re.M)
+        if m:
+            body = m.group(1)
+            sub = "中文" if released else "日文"
+            hm = re.search(rf"^###\s*{sub}\s*$", body, re.M)
+            src = body
+            if hm:
+                rest = body[hm.end():]
+                nxt = re.search(r"^###\s*(?:中文|日文)\s*$", rest, re.M)
+                src = rest[:nxt.start()] if nxt else rest
+            eff = " ".join(
+                re.sub(r"^\*{0,2}效果\*{0,2}[:：]\s*", "", _clean_md(x).lstrip("- ").strip())
+                for x in src.splitlines()
+                if re.match(r"^\s*-\s*\*{0,2}效果", x))[:300]
+        items[str(cid)] = {
+            "name": cn_name, "name_jp": jp_name, "rarity": rarity, "cost": cost,
+            "ce_type": base.get("类型", ""), "effect": eff,
+            "cn_released": 1 if released else 0, "file": _rel(f, wiki),
+        }
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": _now(),
+        "source": ["entities/craft-essences"],
+        "count": len(items),
+        "items": items,
+    }
+
+
+def _ce_art_url(assets: dict) -> str:
+    chara = (assets or {}).get("charaGraph") or {}
+    flat: dict[str, str] = {}
+    for _kind, group in chara.items():
+        if isinstance(group, dict):
+            for _k, url in group.items():
+                if isinstance(url, str) and url:
+                    flat[url] = url
+        elif isinstance(group, str) and group:
+            flat[group] = group
+    if not flat:
+        return ""
+    for url in sorted(flat):
+        if re.search(r"\da\.png$", url):
+            return url
+    return sorted(flat)[0]
+
+
+def _ce_effects(raw: dict) -> list[dict]:
+    out: list[dict] = []
+    seen: set[str] = set()
+    for sk in raw.get("skills") or []:
+        detail = (sk.get("detail") or "").strip()
+        if not detail:
+            continue
+        prio = 2 if int(sk.get("priority") or 0) >= 2 else 1
+        key = re.sub(r"\s+", "", detail)
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append({"detail": detail, "priority": prio})
+    out.sort(key=lambda e: e["priority"])
+    return out
+
+
+def _ce_lore(wiki: Path, region: str, ce_id: str, name_by_id: dict[str, str],
+             name_by_cno: dict[str, str]) -> str:
+    p = wiki / "entities" / "craft-essences" / f"{ce_id}.md"
+    if not p.is_file():
+        p = wiki / "entities" / "craft-essences" / region / f"{ce_id}.md"
+    if not p.is_file():
+        return ""
+    text = p.read_text(encoding="utf-8")
+    m = re.search(r"^##\s*解说\s*$([\s\S]*?)(?=^##(?!#)\s|\Z)", text, re.M)
+    if not m:
+        return ""
+    body = m.group(1)
+    sub = "中文" if region == "CN" else "日文"
+    mm = re.search(rf"^###\s*{sub}\s*$([\s\S]*?)(?=^###\s|\Z)", body, re.M)
+    if mm:
+        body = mm.group(1)
+    else:
+        other = "日文" if sub == "中文" else "中文"
+        mo = re.search(rf"^###\s*{other}\s*$([\s\S]*?)(?=^###\s|\Z)", body, re.M)
+        if mo:
+            body = mo.group(1)
+    body = body.split("\n---")[0]
+    lines = [ln.lstrip("> ").strip() for ln in body.splitlines()]
+    lines = [x for x in lines if not x.startswith(("*数据来源", "*最后更新"))]
+    text = " ".join(x for x in lines if x)
+
+    def repl(m):
+        name = name_by_id.get(m.group(1)) or name_by_cno.get(m.group(1)) or ""
+        return f"「{name}」" if name else ""
+
+    text = re.sub(r"\[servantName\s+(\d+)\]", repl, text)
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def build_ce_details(wiki: Path = WIKI) -> dict:
+    try:
+        acq_raw = json.loads((wiki / "raw" / "acquisition" / "ces.json").read_text(encoding="utf-8"))
+        acq = {str(k): (v.get("type") or "").strip() for k, v in acq_raw.items()}
+    except Exception:
+        acq = {}
+    name_by_id = _cards_names(wiki)
+    cno2sid: dict[str, str] = {}
+    try:
+        cno = json.loads((wiki / "data" / "servant_cno.json").read_text(encoding="utf-8"))
+        for sid, val in (cno.get("items") or {}).items():
+            cno2sid[str(val)] = str(sid)
+    except Exception:
+        pass
+    name_by_cno = {cno: name_by_id.get(sid, "") for cno, sid in cno2sid.items()}
+    rows: dict[str, dict] = {}
+    total = 0
+    for region in ("CN", "JP"):
+        for f in sorted((wiki / "raw" / "craft-essences" / region).glob("*.json")):
+            total += 1
+            try:
+                raw = json.loads(f.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            effects = _ce_effects(raw)
+            art = _ce_art_url(raw.get("extraAssets") or {})
+            if art:
+                art = art.replace("/CN/", "/JP/")
+            skills = raw.get("skills") or []
+            icon = (skills[0].get("icon") or "") if skills else ""
+            if icon:
+                icon = icon.replace("/CN/", "/JP/")
+            if not art and not effects:
+                continue
+            cid = str(raw.get("id") or f.stem)
+            row = {
+                "id": cid,
+                "collection_no": raw.get("collectionNo"),
+                "name_jp": raw.get("originalName") or "",
+                "art_url": art,
+                "icon_url": icon,
+                "atk_base": int(raw.get("atkBase") or 0),
+                "atk_max": int(raw.get("atkMax") or 0),
+                "hp_base": int(raw.get("hpBase") or 0),
+                "hp_max": int(raw.get("hpMax") or 0),
+                "lv_max": int(raw.get("lvMax") or 0),
+                "effects": effects,
+                "acquisition": acq.get(str(raw.get("collectionNo") or ""), ""),
+                "lore": _ce_lore(wiki, region, cid, name_by_id, name_by_cno),
+            }
+            cur = rows.get(cid)
+            if cur is None:
+                rows[cid] = row
+            elif region == "CN":
+                cur.update(row)
+            else:
+                for k, v in row.items():
+                    if not cur.get(k):
+                        cur[k] = v
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": _now(),
+        "source": ["raw/craft-essences/{CN,JP}", "raw/acquisition/ces.json",
+                   "entities/craft-essences"],
+        "count": len(rows),
+        "counts": {"raw_files": total, "stored": len(rows)},
+        "items": rows,
+    }
+
+
+# ---------------- 御主礼装 ----------------
+def _mc_table_rows(lines: list[str]) -> list[list[str]]:
+    rows = []
+    for line in lines:
+        if not line.strip().startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if not cells or all(set(c) <= set("-: ") for c in cells):
+            continue
+        rows.append(cells)
+    return rows
+
+
+def _mc_section(text: str, title: str) -> list[str]:
+    m = re.search(rf"^##+\s*{re.escape(title)}\s*$", text, re.M)
+    if not m:
+        return []
+    rest = text[m.end():]
+    end = re.search(r"^##+\s", rest, re.M)
+    return (rest[: end.start()] if end else rest).splitlines()
+
+
+def _mc_parse_md(path: Path) -> dict | None:
+    text = path.read_text(encoding="utf-8")
+    name = path.stem
+    for line in text.splitlines():
+        if line.startswith("# "):
+            name = line[2:].strip()
+            break
+    mid = ""
+    m = re.search(r"\*\*ID\*\*[：:]\s*(\d+)", text)
+    if m:
+        mid = m.group(1)
+    info = {}
+    for row in _mc_table_rows(_mc_section(text, "基本信息")):
+        if len(row) >= 2:
+            info[row[0]] = row[1]
+    mid = mid or info.get("ID", "")
+    if not mid:
+        return None
+    skills = []
+    for row in _mc_table_rows(_mc_section(text, "技能列表")):
+        if len(row) < 3 or row[0] in ("技能名",):
+            continue
+        skills.append({"name": row[0], "effect": row[1], "cd": row[2]})
+    return {"id": str(mid), "name": info.get("名称") or name,
+            "name_jp": info.get("日文名", ""), "skills": skills}
+
+
+MC_RAW_TYPES = {"gainHp", "gainStar", "gainNp", "gainCp", "addNp", "subHp", "addMaxHp"}
+
+
+def _mc_fmt_value(func_type: str, raw: list) -> list[str]:
+    vals = [v for v in raw if v is not None]
+    if not vals:
+        return []
+    if func_type in MC_RAW_TYPES:
+        return [f"{int(v)}" for v in vals]
+    if func_type == "addState" and max(vals) >= 1000:
+        return [f"{int(v)}" for v in vals]
+    return [f"{v / 10:g}%" for v in vals]
+
+
+def _mc_parse_effects(raw_skill: dict) -> list[dict]:
+    detail = raw_skill.get("unmodifiedDetail") or raw_skill.get("detail") or ""
+    parts = [p.strip() for p in re.split(r"[＆&]", detail) if p.strip()]
+    fns = [f for f in (raw_skill.get("functions") or [])
+           if any(x.get("Value") is not None for x in (f.get("svals") or []))]
+    need = sum(p.count("[{0}]") for p in parts)
+    nonzero = [f for f in fns if any((x.get("Value") or 0) != 0 for x in (f.get("svals") or []))]
+    if len(nonzero) >= need:
+        fns = nonzero
+    fi = 0
+    out = []
+    for part in parts:
+        text = re.sub(r"\[\{0\}\]", "", part).strip()
+        vals: list[str] = []
+        if "[{0}]" in part and fi < len(fns):
+            vals = _mc_fmt_value(fns[fi].get("funcType", ""),
+                                 [x.get("Value") for x in fns[fi]["svals"]])
+            fi += 1
+        out.append({"text": text, "vals": vals})
+    return out
+
+
+def build_mystic_codes(wiki: Path = WIKI) -> dict:
+    raw: dict[str, dict] = {}
+    p = wiki / "raw" / "mystic-codes" / "all.json"
+    if p.is_file():
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+            for item in data if isinstance(data, list) else []:
+                raw[str(item.get("id"))] = item
+        except Exception:
+            pass
+    items = {}
+    for md in sorted((wiki / "entities" / "mystic-codes").glob("*.md")):
+        if md.stem == "index":
+            continue
+        info = _mc_parse_md(md)
+        if not info:
+            continue
+        r = raw.get(info["id"], {})
+        raw_skills = {sk.get("name"): sk for sk in (r.get("skills") or [])}
+        for sk in info["skills"]:
+            src = raw_skills.get(sk["name"])
+            sk["effects"] = _mc_parse_effects(src) if src else []
+            if src and src.get("coolDown"):
+                sk["cd"] = "→".join(str(x) for x in src["coolDown"])
+        assets = r.get("extraAssets") or {}
+        icon = (assets.get("item") or {}).get("female") or (assets.get("item") or {}).get("male") or ""
+        figure = (assets.get("masterFigure") or {}).get("female") or (assets.get("masterFigure") or {}).get("male") or ""
+        items[info["id"]] = {
+            "name": info["name"],
+            "name_jp": r.get("originalName") or info["name_jp"] or "",
+            "lv_max": int(r.get("maxLv") or 0),
+            "detail": (r.get("detail") or "").strip(),
+            "icon_url": icon, "figure_url": figure,
+            "skills": info["skills"], "file": _rel(md, wiki),
+        }
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": _now(),
+        "source": ["entities/mystic-codes", "raw/mystic-codes/all.json"],
+        "count": len(items),
+        "items": items,
+    }
+
+
 def main() -> int:
     if not WIKI.is_dir():
         print(f"✗ wiki 不存在：{WIKI}")
@@ -447,8 +970,18 @@ def main() -> int:
     _write("bondce.json", bc)
     eg = build_events_gacha(WIKI)
     _write("events_gacha.json", eg)
+    sb = build_servants_base(WIKI)
+    _write("servants_base.json", sb)
+    ce = build_craft_essences(WIKI)
+    _write("craft_essences.json", ce)
+    cd = build_ce_details(WIKI)
+    _write("ce_details.json", cd)
+    mc = build_mystic_codes(WIKI)
+    _write("mystic_codes.json", mc)
     print(f"✓ db contracts: voices={voices['count']} bond_bonus={bb['count']} "
-          f"bondce={bc['count']} events={eg['counts']['events']} gacha={eg['counts']['gacha']}")
+          f"bondce={bc['count']} events={eg['counts']['events']} gacha={eg['counts']['gacha']} "
+          f"servants={sb['count']} ce={ce['count']} ce_details={cd['count']} "
+          f"mystic={mc['count']}")
     return 0
 
 
