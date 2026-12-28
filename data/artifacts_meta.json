@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T14:03:46",
+ "generated_at": "2026-12-28T18:24:57+08:00",
  "artifacts": {
   "ascension.json": {
    "count": 67,
@@ -99,7 +99,7 @@
     "JP": 488,
     "CN_TL": 29
    },
-   "generated_at": "2026-12-27T20:49:18+08:00"
+   "generated_at": "2026-12-28T18:26:19+08:00"
   },
   "traits.json": {
    "count": 89,
@@ -158,6 +158,32 @@
     "gacha": 111
    },
    "generated_at": "2026-12-28T14:03:46"
+  },
+  "voices.json": {
+   "count": 465,
+   "counts": {},
+   "generated_at": "2026-12-28T18:24:56+08:00"
+  },
+  "bond_bonus.json": {
+   "count": 11,
+   "counts": {
+    "ces": 11,
+    "svts": 828
+   },
+   "generated_at": "2026-12-28T18:24:56+08:00"
+  },
+  "bondce.json": {
+   "count": 451,
+   "counts": {},
+   "generated_at": "2026-12-28T18:24:56+08:00"
+  },
+  "events_gacha.json": {
+   "count": 517,
+   "counts": {
+    "events": 428,
+    "gacha": 89
+   },
+   "generated_at": "2026-12-28T18:24:57+08:00"
   }
  }
 }

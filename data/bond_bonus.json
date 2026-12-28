@@ -1,0 +1,5939 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-28T18:24:56+08:00",
+ "source": [
+  "entities/bond-ce"
+ ],
+ "count": 11,
+ "counts": {
+  "ces": 11,
+  "svts": 828
+ },
+ "items": [
+  {
+   "ce_no": "1949",
+   "name": "来自ＮＦＦ的爱",
+   "cond": "〔兽科从者〕",
+   "base": "4%",
+   "mx": "20%",
+   "server": "国服",
+   "cls_only": "",
+   "ce_id": "",
+   "svts": [
+    {
+     "cno": 91,
+     "name": "两仪式",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 234,
+     "name": "红阎魔",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 270,
+     "name": "阿斯托尔福",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 299,
+     "name": "伊吹童子",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 310,
+     "name": "巴格斯特",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 450,
+     "name": "幼体／提亚马特",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 14,
+     "name": "阿塔兰忒",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 391,
+     "name": "ＵＤＫ－巴格斯特",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 70,
+     "name": "斯卡哈",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 128,
+     "name": "玉藻前",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 300,
+     "name": "弗栗多",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 312,
+     "name": "梅柳齐娜",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 433,
+     "name": "比肖内",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 347,
+     "name": "堂·吉诃德",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 419,
+     "name": "多布雷尼亚·尼基季奇",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 148,
+     "name": "豹人",
+     "cls": "枪兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 205,
+     "name": "伊凡雷帝",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 478,
+     "name": "莉莉丝",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 483,
+     "name": "タマモアリア",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 332,
+     "name": "多布雷尼亚·尼基季奇",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 485,
+     "name": "雑賀孫一",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 231,
+     "name": "丹驹",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 62,
+     "name": "玉藻前",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 307,
+     "name": "克莱恩小姐",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 462,
+     "name": "花咲翁",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 340,
+     "name": "大黑天",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 477,
+     "name": "比肖内",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 314,
+     "name": "光之高扬斯卡娅",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 365,
+     "name": "吾绰",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 463,
+     "name": "蛇女房",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 355,
+     "name": "伊吹童子",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 429,
+     "name": "娄希",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 440,
+     "name": "莉莉丝",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 475,
+     "name": "红阎魔",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 58,
+     "name": "玉藻猫",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 202,
+     "name": "阿塔兰忒〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 282,
+     "name": "鬼女红叶",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 447,
+     "name": "吾绰",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 53,
+     "name": "阿斯忒里俄斯",
+     "cls": "狂战士",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 174,
+     "name": "保罗·班扬",
+     "cls": "狂战士",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 265,
+     "name": "阿尔托莉雅·潘德拉贡",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 390,
+     "name": "梅柳齐娜",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 479,
+     "name": "Kingprotea·Alter",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 147,
+     "name": "戈耳工",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 158,
+     "name": "黑森·罗伯",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 388,
+     "name": "克洛伊·冯·爱因兹贝伦",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 458,
+     "name": "终结的伊丽莎白",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 238,
+     "name": "Kingprotea",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 376,
+     "name": "幼体／提亚马特",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 471,
+     "name": "阿斯卡拉福斯",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 451,
+     "name": "热内斯·克莱恩",
+     "cls": "Alterego",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 285,
+     "name": "瞑生院祈荒",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 421,
+     "name": "ＢＢ迪拜",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 448,
+     "name": "玉兔",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 476,
+     "name": "Kingprotea",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 422,
+     "name": "特诺奇蒂特兰",
+     "cls": "MoonCancer",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 334,
+     "name": "暗之高扬斯卡娅",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 441,
+     "name": "堤丰·厄斐墨洛斯",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 481,
+     "name": "哈贝特洛特",
+     "cls": "Pretender",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 377,
+     "name": "所多玛之兽／德拉科",
+     "cls": "Beast",
+     "rarity": 5,
+     "jp": 0
+    }
+   ]
+  },
+  {
+   "ce_no": "2020",
+   "name": "迦勒底之晨",
+   "cond": "〔活在当下的人类〕",
+   "base": "4%",
+   "mx": "20%",
+   "server": "国服",
+   "cls_only": "",
+   "ce_id": "",
+   "svts": [
+    {
+     "cno": 302,
+     "name": "千子村正",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 472,
+     "name": "格蕾·Lily",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 142,
+     "name": "伊什塔尔",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 383,
+     "name": "杜尔伽",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 137,
+     "name": "克洛伊·冯·爱因兹贝伦",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 200,
+     "name": "浅上藤乃",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 286,
+     "name": "伊莉雅丝菲尔·冯·爱因兹贝伦",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 183,
+     "name": "帕尔瓦蒂",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 283,
+     "name": "宇津见绘里濑",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 449,
+     "name": "美游·艾德费尔特",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 473,
+     "name": "格蕾·Lily",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 148,
+     "name": "豹人",
+     "cls": "枪兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 241,
+     "name": "莱妮丝",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 182,
+     "name": "伊什塔尔",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 37,
+     "name": "诸葛孔明〔埃尔梅罗Ⅱ世〕",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 136,
+     "name": "伊莉雅丝菲尔·冯·爱因兹贝伦",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 415,
+     "name": "久远寺有珠",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 236,
+     "name": "美游·艾德费尔特",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 371,
+     "name": "特斯卡特利波卡",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 92,
+     "name": "两仪式",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 243,
+     "name": "格蕾",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 414,
+     "name": "静希草十郎",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 305,
+     "name": "阿摩耳〔卡莲〕",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 242,
+     "name": "阿斯特赖亚",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 356,
+     "name": "宇津见绘里濑",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 388,
+     "name": "克洛伊·冯·爱因兹贝伦",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 336,
+     "name": "马纳南·麦克·利尔〔巴泽特〕",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 416,
+     "name": "响＆千键",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 244,
+     "name": "吉娜可·加里吉利",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 418,
+     "name": "谜之代行者C.I.E.L",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 448,
+     "name": "玉兔",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 413,
+     "name": "苍崎青子",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 1,
+     "name": "玛修·基列莱特",
+     "cls": "盾兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 444,
+     "name": "Ｕ－奥尔加玛丽",
+     "cls": "U-奥尔加玛丽(UnBeast)",
+     "rarity": 5,
+     "jp": 0
+    }
+   ]
+  },
+  {
+   "ce_no": "2052",
+   "name": "检查报告",
+   "cond": "〔秩序〕且〔善〕",
+   "base": "4%",
+   "mx": "20%",
+   "server": "国服",
+   "cls_only": "",
+   "ce_id": "",
+   "svts": [
+    {
+     "cno": 2,
+     "name": "阿尔托莉雅·潘德拉贡",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 160,
+     "name": "亚瑟·潘德拉贡〔Prototype〕",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 234,
+     "name": "红阎魔",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 337,
+     "name": "征氏姐妹",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 343,
+     "name": "查理曼",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 461,
+     "name": "领主洛格雷斯",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 466,
+     "name": "雅克·德·莫莱",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 4,
+     "name": "阿尔托莉雅·潘德拉贡〔Lily〕",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 101,
+     "name": "罗摩",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 121,
+     "name": "兰斯洛特",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 123,
+     "name": "高文",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 227,
+     "name": "兰陵王",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 245,
+     "name": "拉克什米·芭伊",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 301,
+     "name": "迦尔纳〔圣诞〕",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 344,
+     "name": "罗兰",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 363,
+     "name": "山南敬助",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 434,
+     "name": "黑姬",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 472,
+     "name": "格蕾·Lily",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 9,
+     "name": "吉尔·德·雷",
+     "cls": "剑士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 126,
+     "name": "贝德维尔",
+     "cls": "剑士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 396,
+     "name": "忒修斯",
+     "cls": "剑士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 254,
+     "name": "伊阿宋",
+     "cls": "剑士",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 129,
+     "name": "阿尔托莉雅·潘德拉贡",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 142,
+     "name": "伊什塔尔",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 427,
+     "name": "图坦卡蒙",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 122,
+     "name": "崔斯坦",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 207,
+     "name": "喀戎",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 271,
+     "name": "南丁格尔〔圣诞〕",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 325,
+     "name": "芝诺比阿",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 399,
+     "name": "杂贺孙一",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 246,
+     "name": "威廉·退尔",
+     "cls": "弓兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 85,
+     "name": "迦尔纳",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 119,
+     "name": "阿尔托莉雅·潘德拉贡",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 232,
+     "name": "布拉达曼特",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 368,
+     "name": "布里托玛特",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 381,
+     "name": "怖军",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 78,
+     "name": "阿尔托莉雅·潘德拉贡〔Alter〕",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 140,
+     "name": "弗拉德三世〔EXTRA〕",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 181,
+     "name": "源赖光",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 183,
+     "name": "帕尔瓦蒂",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 214,
+     "name": "瓦尔基里",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 228,
+     "name": "忠贞",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 252,
+     "name": "长尾景虎",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 266,
+     "name": "谜之Alterego·Λ",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 313,
+     "name": "珀西瓦尔",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 347,
+     "name": "堂·吉诃德",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 439,
+     "name": "阿育王",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 449,
+     "name": "美游·艾德费尔特",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 473,
+     "name": "格蕾·Lily",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 256,
+     "name": "加雷斯",
+     "cls": "枪兵",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 144,
+     "name": "魁札尔·科亚特尔",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 253,
+     "name": "莱昂纳多·达·芬奇",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 342,
+     "name": "君士坦丁十一世",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 406,
+     "name": "安德洛墨达",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 452,
+     "name": "尼莫／诺亚",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 29,
+     "name": "玛丽·安托瓦内特",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 30,
+     "name": "玛尔达",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 73,
+     "name": "阿尔托莉雅·潘德拉贡〔圣诞Alter〕",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 115,
+     "name": "坂田金时",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 182,
+     "name": "伊什塔尔",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 468,
+     "name": "希波吕忒",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 24,
+     "name": "乔尔乔斯",
+     "cls": "骑兵",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 113,
+     "name": "西行者",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 150,
+     "name": "梅林",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 152,
+     "name": "所罗门",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 385,
+     "name": "雨之魔女梣",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 67,
+     "name": "美狄亚〔Lily〕",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 120,
+     "name": "尼托克丽丝",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 130,
+     "name": "玛丽·安托瓦内特",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 145,
+     "name": "吉尔伽美什",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 236,
+     "name": "美游·艾德费尔特",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 330,
+     "name": "玛尔达〔圣诞〕",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 177,
+     "name": "尼托克丽丝",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 243,
+     "name": "格蕾",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 81,
+     "name": "亨利·杰基尔＆海德",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 51,
+     "name": "坂田金时",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 97,
+     "name": "南丁格尔",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 247,
+     "name": "阿周那〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 475,
+     "name": "红阎魔",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 171,
+     "name": "彭忒西勒亚",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 59,
+     "name": "贞德",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 93,
+     "name": "天草四郎",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 229,
+     "name": "祖政",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 305,
+     "name": "阿摩耳〔卡莲〕",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 374,
+     "name": "女教皇若安",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 438,
+     "name": "梅塔特隆·贞德",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 135,
+     "name": "玛尔达",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 233,
+     "name": "魁札尔·科亚特尔〔桑巴／圣诞〕",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 242,
+     "name": "阿斯特赖亚",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 328,
+     "name": "谜之兰丸X",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 454,
+     "name": "藤堂平助",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 163,
+     "name": "Meltryllis",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 238,
+     "name": "Kingprotea",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 416,
+     "name": "响＆千键",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 426,
+     "name": "Kazuradrop",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 190,
+     "name": "机械伊丽亲",
+     "cls": "Alterego",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 191,
+     "name": "机械伊丽亲Ⅱ号机",
+     "cls": "Alterego",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 464,
+     "name": "芙萝拉",
+     "cls": "Alterego",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 244,
+     "name": "吉娜可·加里吉利",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 418,
+     "name": "谜之代行者C.I.E.L",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 476,
+     "name": "Kingprotea",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 422,
+     "name": "特诺奇蒂特兰",
+     "cls": "MoonCancer",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 373,
+     "name": "库库尔坎",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 413,
+     "name": "苍崎青子",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 222,
+     "name": "谜之女主角XX",
+     "cls": "降临者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 431,
+     "name": "Phantasmoon",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 372,
+     "name": "特诺奇蒂特兰",
+     "cls": "Pretender",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 1,
+     "name": "玛修·基列莱特",
+     "cls": "盾兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 444,
+     "name": "Ｕ－奥尔加玛丽",
+     "cls": "U-奥尔加玛丽(UnBeast)",
+     "rarity": 5,
+     "jp": 0
+    }
+   ]
+  },
+  {
+   "ce_no": "2209",
+   "name": "至诚的一针",
+   "cond": "〔拥有灵衣之人〕",
+   "base": "4%",
+   "mx": "20%",
+   "server": "国服",
+   "cls_only": "",
+   "ce_id": "",
+   "svts": [
+    {
+     "cno": 2,
+     "name": "阿尔托莉雅·潘德拉贡",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 8,
+     "name": "阿蒂拉",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 68,
+     "name": "冲田总司",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 76,
+     "name": "莫德雷德",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 91,
+     "name": "两仪式",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 160,
+     "name": "亚瑟·潘德拉贡〔Prototype〕",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 213,
+     "name": "齐格鲁德",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 299,
+     "name": "伊吹童子",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 343,
+     "name": "查理曼",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 456,
+     "name": "近藤勇",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 3,
+     "name": "阿尔托莉雅·潘德拉贡〔Alter〕",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 5,
+     "name": "尼禄·克劳狄乌斯",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 6,
+     "name": "齐格飞",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 121,
+     "name": "兰斯洛特",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 123,
+     "name": "高文",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 227,
+     "name": "兰陵王",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 293,
+     "name": "斋藤一",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 126,
+     "name": "贝德维尔",
+     "cls": "剑士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 84,
+     "name": "阿周那",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 156,
+     "name": "詹姆斯·莫里亚蒂",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 11,
+     "name": "卫宫",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 122,
+     "name": "崔斯坦",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 13,
+     "name": "罗宾汉",
+     "cls": "弓兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 15,
+     "name": "尤瑞艾莉",
+     "cls": "弓兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 294,
+     "name": "织田信胜",
+     "cls": "弓兵",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 70,
+     "name": "斯卡哈",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 85,
+     "name": "迦尔纳",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 143,
+     "name": "恩奇都",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 196,
+     "name": "埃列什基伽勒",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 300,
+     "name": "弗栗多",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 312,
+     "name": "梅柳齐娜",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 465,
+     "name": "得墨忒耳",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 183,
+     "name": "帕尔瓦蒂",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 252,
+     "name": "长尾景虎",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 266,
+     "name": "谜之Alterego·Λ",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 313,
+     "name": "珀西瓦尔",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 428,
+     "name": "梵高〔矿工〕",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 455,
+     "name": "原田左之助",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 99,
+     "name": "女王梅芙",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 206,
+     "name": "阿喀琉斯",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 253,
+     "name": "莱昂纳多·达·芬奇",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 277,
+     "name": "奥德修斯",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 296,
+     "name": "尼莫",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 94,
+     "name": "阿斯托尔福",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 23,
+     "name": "歌果",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 27,
+     "name": "牛若丸",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 273,
+     "name": "曼迪卡尔多",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 25,
+     "name": "爱迪·萨奇",
+     "cls": "骑兵",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 257,
+     "name": "巴沙洛缪·罗伯茨",
+     "cls": "骑兵",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 136,
+     "name": "伊莉雅丝菲尔·冯·爱因兹贝伦",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 150,
+     "name": "梅林",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 467,
+     "name": "普勒拉蒂",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 100,
+     "name": "海伦娜·布拉瓦茨基",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 120,
+     "name": "尼托克丽丝",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 145,
+     "name": "吉尔伽美什",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 38,
+     "name": "库·丘林",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 79,
+     "name": "冯·霍恩海姆·帕拉塞尔苏斯",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 249,
+     "name": "阿斯克勒庇俄斯",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 86,
+     "name": "谜之女主角X",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 112,
+     "name": "酒吞童子",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 189,
+     "name": "刑部姬",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 235,
+     "name": "李书文",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 314,
+     "name": "光之高扬斯卡娅",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 371,
+     "name": "特斯卡特利波卡",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 453,
+     "name": "河上彦斋",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 159,
+     "name": "燕青",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 359,
+     "name": "斯露德",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 360,
+     "name": "希露德",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 361,
+     "name": "奥特琳德",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 408,
+     "name": "耀星哈桑",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 117,
+     "name": "风魔小太郎",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 124,
+     "name": "静谧哈桑",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 210,
+     "name": "冈田以藏",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 43,
+     "name": "夏尔·亨利·桑松",
+     "cls": "暗杀者",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 51,
+     "name": "坂田金时",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 98,
+     "name": "库·丘林〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 161,
+     "name": "土方岁三",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 247,
+     "name": "阿周那〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 261,
+     "name": "宫本武藏",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 309,
+     "name": "摩根",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 355,
+     "name": "伊吹童子",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 58,
+     "name": "玉藻猫",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 171,
+     "name": "彭忒西勒亚",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 486,
+     "name": "松永久秀",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 56,
+     "name": "清姬",
+     "cls": "狂战士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 174,
+     "name": "保罗·班扬",
+     "cls": "狂战士",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 59,
+     "name": "贞德",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 93,
+     "name": "天草四郎",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 305,
+     "name": "阿摩耳〔卡莲〕",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 346,
+     "name": "詹姆斯·莫里亚蒂",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 357,
+     "name": "斯卡哈·斯卡蒂",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 233,
+     "name": "魁札尔·科亚特尔〔桑巴／圣诞〕",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 364,
+     "name": "壹与",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 96,
+     "name": "岩窟王",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 106,
+     "name": "贞德〔Alter〕",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 268,
+     "name": "太空伊什塔尔",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 388,
+     "name": "克洛伊·冯·爱因兹贝伦",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 209,
+     "name": "冲田总司〔Alter〕",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 238,
+     "name": "Kingprotea",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 297,
+     "name": "芦屋道满",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 426,
+     "name": "Kazuradrop",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 164,
+     "name": "Passionlip",
+     "cls": "Alterego",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 220,
+     "name": "BB",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 418,
+     "name": "谜之代行者C.I.E.L",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 448,
+     "name": "玉兔",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 393,
+     "name": "旺吉娜",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 316,
+     "name": "奥伯龙",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 437,
+     "name": "但丁·阿利吉耶里",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 441,
+     "name": "堤丰·厄斐墨洛斯",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 481,
+     "name": "哈贝特洛特",
+     "cls": "Pretender",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 1,
+     "name": "玛修·基列莱特",
+     "cls": "盾兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 444,
+     "name": "Ｕ－奥尔加玛丽",
+     "cls": "U-奥尔加玛丽(UnBeast)",
+     "rarity": 5,
+     "jp": 0
+    }
+   ]
+  },
+  {
+   "ce_no": "2233",
+   "name": "献给幸福的新娘",
+   "cond": "〔秩序〕且〔女性〕",
+   "base": "4%",
+   "mx": "20%",
+   "server": "国服",
+   "cls_only": "",
+   "ce_id": "",
+   "svts": [
+    {
+     "cno": 2,
+     "name": "阿尔托莉雅·潘德拉贡",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 234,
+     "name": "红阎魔",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 337,
+     "name": "征氏姐妹",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 445,
+     "name": "Passionlip",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 461,
+     "name": "领主洛格雷斯",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 3,
+     "name": "阿尔托莉雅·潘德拉贡〔Alter〕",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 4,
+     "name": "阿尔托莉雅·潘德拉贡〔Lily〕",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 245,
+     "name": "拉克什米·芭伊",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 354,
+     "name": "加雷斯",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 434,
+     "name": "黑姬",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 472,
+     "name": "格蕾·Lily",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 129,
+     "name": "阿尔托莉雅·潘德拉贡",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 142,
+     "name": "伊什塔尔",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 216,
+     "name": "贞德",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 383,
+     "name": "杜尔伽",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 470,
+     "name": "终末的Archer",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 69,
+     "name": "织田信长",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 200,
+     "name": "浅上藤乃",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 271,
+     "name": "南丁格尔〔圣诞〕",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 325,
+     "name": "芝诺比阿",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 399,
+     "name": "杂贺孙一",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 119,
+     "name": "阿尔托莉雅·潘德拉贡",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 232,
+     "name": "布拉达曼特",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 368,
+     "name": "布里托玛特",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 465,
+     "name": "得墨忒耳",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 78,
+     "name": "阿尔托莉雅·潘德拉贡〔Alter〕",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 181,
+     "name": "源赖光",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 183,
+     "name": "帕尔瓦蒂",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 214,
+     "name": "瓦尔基里",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 228,
+     "name": "忠贞",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 252,
+     "name": "长尾景虎",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 266,
+     "name": "谜之Alterego·Λ",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 283,
+     "name": "宇津见绘里濑",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 288,
+     "name": "雏罂",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 449,
+     "name": "美游·艾德费尔特",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 473,
+     "name": "格蕾·Lily",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 256,
+     "name": "加雷斯",
+     "cls": "枪兵",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 144,
+     "name": "魁札尔·科亚特尔",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 179,
+     "name": "阿尔托莉雅·潘德拉贡〔Alter〕",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 253,
+     "name": "莱昂纳多·达·芬奇",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 349,
+     "name": "曲亭马琴",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 406,
+     "name": "安德洛墨达",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 29,
+     "name": "玛丽·安托瓦内特",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 30,
+     "name": "玛尔达",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 73,
+     "name": "阿尔托莉雅·潘德拉贡〔圣诞Alter〕",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 182,
+     "name": "伊什塔尔",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 468,
+     "name": "希波吕忒",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 485,
+     "name": "雑賀孫一",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 113,
+     "name": "西行者",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 169,
+     "name": "山鲁佐德",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 385,
+     "name": "雨之魔女梣",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 67,
+     "name": "美狄亚〔Lily〕",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 120,
+     "name": "尼托克丽丝",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 130,
+     "name": "玛丽·安托瓦内特",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 236,
+     "name": "美游·艾德费尔特",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 330,
+     "name": "玛尔达〔圣诞〕",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 358,
+     "name": "周照",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 139,
+     "name": "克娄巴特拉",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 199,
+     "name": "塞弥拉弥斯",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 314,
+     "name": "光之高扬斯卡娅",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 170,
+     "name": "周照",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 177,
+     "name": "尼托克丽丝",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 230,
+     "name": "雏罂",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 243,
+     "name": "格蕾",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 359,
+     "name": "斯露德",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 360,
+     "name": "希露德",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 361,
+     "name": "奥特琳德",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 110,
+     "name": "百貌哈桑",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 124,
+     "name": "静谧哈桑",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 97,
+     "name": "南丁格尔",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 309,
+     "name": "摩根",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 475,
+     "name": "红阎魔",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 171,
+     "name": "彭忒西勒亚",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 59,
+     "name": "贞德",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 265,
+     "name": "阿尔托莉雅·潘德拉贡",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 305,
+     "name": "阿摩耳〔卡莲〕",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 374,
+     "name": "女教皇若安",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 438,
+     "name": "梅塔特隆·贞德",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 135,
+     "name": "玛尔达",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 233,
+     "name": "魁札尔·科亚特尔〔桑巴／圣诞〕",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 242,
+     "name": "阿斯特赖亚",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 320,
+     "name": "莱昂纳多·达·芬奇",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 364,
+     "name": "壹与",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 268,
+     "name": "太空伊什塔尔",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 403,
+     "name": "源赖光／丑御前",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 356,
+     "name": "宇津见绘里濑",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 163,
+     "name": "Meltryllis",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 238,
+     "name": "Kingprotea",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 416,
+     "name": "响＆千键",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 426,
+     "name": "Kazuradrop",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 164,
+     "name": "Passionlip",
+     "cls": "Alterego",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 190,
+     "name": "机械伊丽亲",
+     "cls": "Alterego",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 191,
+     "name": "机械伊丽亲Ⅱ号机",
+     "cls": "Alterego",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 464,
+     "name": "芙萝拉",
+     "cls": "Alterego",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 244,
+     "name": "吉娜可·加里吉利",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 285,
+     "name": "瞑生院祈荒",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 418,
+     "name": "谜之代行者C.I.E.L",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 476,
+     "name": "Kingprotea",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 422,
+     "name": "特诺奇蒂特兰",
+     "cls": "MoonCancer",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 289,
+     "name": "阿比盖尔·威廉姆斯〔夏〕",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 373,
+     "name": "库库尔坎",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 413,
+     "name": "苍崎青子",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 222,
+     "name": "谜之女主角XX",
+     "cls": "降临者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 431,
+     "name": "Phantasmoon",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 372,
+     "name": "特诺奇蒂特兰",
+     "cls": "Pretender",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 1,
+     "name": "玛修·基列莱特",
+     "cls": "盾兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 444,
+     "name": "Ｕ－奥尔加玛丽",
+     "cls": "U-奥尔加玛丽(UnBeast)",
+     "rarity": 5,
+     "jp": 0
+    }
+   ]
+  },
+  {
+   "ce_no": "2437",
+   "name": "異星の神",
+   "cond": "〔恶〕或〔星属性〕",
+   "base": "4%",
+   "mx": "20%",
+   "server": "日服",
+   "cls_only": "",
+   "ce_id": "",
+   "svts": [
+    {
+     "cno": 343,
+     "name": "查理曼",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 461,
+     "name": "领主洛格雷斯",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 3,
+     "name": "阿尔托莉雅·潘德拉贡〔Alter〕",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 165,
+     "name": "铃鹿御前",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 221,
+     "name": "女王梅芙",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 126,
+     "name": "贝德维尔",
+     "cls": "剑士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 77,
+     "name": "尼古拉·特斯拉",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 156,
+     "name": "詹姆斯·莫里亚蒂",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 212,
+     "name": "拿破仑",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 450,
+     "name": "幼体／提亚马特",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 14,
+     "name": "阿塔兰忒",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 157,
+     "name": "卫宫〔Alter〕",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 197,
+     "name": "阿蒂拉·the·San〔ta〕",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 200,
+     "name": "浅上藤乃",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 311,
+     "name": "芭万·希",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 70,
+     "name": "斯卡哈",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 196,
+     "name": "埃列什基伽勒",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 300,
+     "name": "弗栗多",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 312,
+     "name": "梅柳齐娜",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 457,
+     "name": "伊丽莎白·巴托里",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 18,
+     "name": "伊丽莎白·巴托里",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 102,
+     "name": "李书文",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 134,
+     "name": "清姬",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 217,
+     "name": "茨木童子",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 279,
+     "name": "凯妮斯",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 288,
+     "name": "雏罂",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 449,
+     "name": "美游·艾德费尔特",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 22,
+     "name": "罗穆路斯",
+     "cls": "枪兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 65,
+     "name": "弗朗西斯·德雷克",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 99,
+     "name": "女王梅芙",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 179,
+     "name": "阿尔托莉雅·潘德拉贡〔Alter〕",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 205,
+     "name": "伊凡雷帝",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 397,
+     "name": "武田晴信",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 452,
+     "name": "尼莫／诺亚",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 66,
+     "name": "安妮·伯妮＆玛莉·瑞德",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 263,
+     "name": "卡米拉",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 172,
+     "name": "克里斯托弗·哥伦布",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 25,
+     "name": "爱迪·萨奇",
+     "cls": "骑兵",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 257,
+     "name": "巴沙洛缪·罗伯茨",
+     "cls": "骑兵",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 62,
+     "name": "玉藻前",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 127,
+     "name": "莱昂纳多·达·芬奇",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 284,
+     "name": "阿尔托莉雅·卡斯特",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 415,
+     "name": "久远寺有珠",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 467,
+     "name": "普勒拉蒂",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 61,
+     "name": "伊丽莎白·巴托里〔万圣节〕",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 225,
+     "name": "酒吞童子",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 358,
+     "name": "周照",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 31,
+     "name": "美狄亚",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 32,
+     "name": "吉尔·德·雷",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 35,
+     "name": "梅菲斯托费勒斯",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 36,
+     "name": "沃尔夫冈·阿马德乌斯·莫扎特",
+     "cls": "魔术师",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 75,
+     "name": "雾都弃子",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 86,
+     "name": "谜之女主角X",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 112,
+     "name": "酒吞童子",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 154,
+     "name": "“山中老人”",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 199,
+     "name": "塞弥拉弥斯",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 235,
+     "name": "李书文",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 239,
+     "name": "迦摩",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 314,
+     "name": "光之高扬斯卡娅",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 365,
+     "name": "吾绰",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 380,
+     "name": "果心居士",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 453,
+     "name": "河上彦斋",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 474,
+     "name": "哈桑·萨巴赫",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 46,
+     "name": "卡米拉",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 109,
+     "name": "卫宫〔Assassin〕",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 133,
+     "name": "斯卡哈",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 159,
+     "name": "燕青",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 170,
+     "name": "周照",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 185,
+     "name": "望月千代女",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 230,
+     "name": "雏罂",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 408,
+     "name": "耀星哈桑",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 110,
+     "name": "百貌哈桑",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 117,
+     "name": "风魔小太郎",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 124,
+     "name": "静谧哈桑",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 210,
+     "name": "冈田以藏",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 40,
+     "name": "咒腕哈桑",
+     "cls": "暗杀者",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 43,
+     "name": "夏尔·亨利·桑松",
+     "cls": "暗杀者",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 44,
+     "name": "剧院魅影",
+     "cls": "暗杀者",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 39,
+     "name": "佐佐木小次郎",
+     "cls": "暗杀者",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 52,
+     "name": "弗拉德三世",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 98,
+     "name": "库·丘林〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 155,
+     "name": "谜之女主角X〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 161,
+     "name": "土方岁三",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 247,
+     "name": "阿周那〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 309,
+     "name": "摩根",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 362,
+     "name": "千利休",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 386,
+     "name": "阿尔托莉雅·卡斯特",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 429,
+     "name": "娄希",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 440,
+     "name": "莉莉丝",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 482,
+     "name": "ダイダロス",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 116,
+     "name": "茨木童子",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 202,
+     "name": "阿塔兰忒〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 282,
+     "name": "鬼女红叶",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 382,
+     "name": "难敌",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 49,
+     "name": "虎狼",
+     "cls": "狂战士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 56,
+     "name": "清姬",
+     "cls": "狂战士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 54,
+     "name": "卡利古拉",
+     "cls": "狂战士",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 260,
+     "name": "莎乐美",
+     "cls": "狂战士",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 53,
+     "name": "阿斯忒里俄斯",
+     "cls": "狂战士",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 59,
+     "name": "贞德",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 173,
+     "name": "夏洛克·福尔摩斯",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 346,
+     "name": "詹姆斯·莫里亚蒂",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 390,
+     "name": "梅柳齐娜",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 364,
+     "name": "壹与",
+     "cls": "裁定者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 96,
+     "name": "岩窟王",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 106,
+     "name": "贞德〔Alter〕",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 268,
+     "name": "太空伊什塔尔",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 303,
+     "name": "平景清",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 321,
+     "name": "迦摩",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 370,
+     "name": "尼托克丽丝〔Alter〕",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 403,
+     "name": "源赖光／丑御前",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 407,
+     "name": "玛丽·安托瓦内特〔Alter〕",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 409,
+     "name": "岩窟王　基督山",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 469,
+     "name": "无地王约翰",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 479,
+     "name": "Kingprotea·Alter",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 147,
+     "name": "戈耳工",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 158,
+     "name": "黑森·罗伯",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 328,
+     "name": "谜之兰丸X",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 458,
+     "name": "终结的伊丽莎白",
+     "cls": "复仇者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 204,
+     "name": "安东尼奥·萨列里",
+     "cls": "复仇者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 167,
+     "name": "瞑生院祈荒",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 297,
+     "name": "芦屋道满",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 369,
+     "name": "言峰绮礼",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 376,
+     "name": "幼体／提亚马特",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 471,
+     "name": "阿斯卡拉福斯",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 220,
+     "name": "BB",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 285,
+     "name": "瞑生院祈荒",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 351,
+     "name": "Archetype：Earth",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 421,
+     "name": "ＢＢ迪拜",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 195,
+     "name": "阿比盖尔·威廉姆斯",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 281,
+     "name": "旅行者",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 289,
+     "name": "阿比盖尔·威廉姆斯〔夏〕",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 295,
+     "name": "梵高",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 324,
+     "name": "雅克·德·莫莱",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 334,
+     "name": "暗之高扬斯卡娅",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 373,
+     "name": "库库尔坎",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 222,
+     "name": "谜之女主角XX",
+     "cls": "降临者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 308,
+     "name": "谜之偶像X〔Alter〕",
+     "cls": "降临者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 389,
+     "name": "诺克娜蕾·雅兰杜",
+     "cls": "降临者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 423,
+     "name": "谜之女主角XX〔Alter〕",
+     "cls": "降临者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 316,
+     "name": "奥伯龙",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 431,
+     "name": "Phantasmoon",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 437,
+     "name": "但丁·阿利吉耶里",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 441,
+     "name": "堤丰·厄斐墨洛斯",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 459,
+     "name": "所罗门",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 367,
+     "name": "九纹龙伊丽莎",
+     "cls": "Pretender",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 392,
+     "name": "凯特·库·米可科尔",
+     "cls": "Pretender",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 377,
+     "name": "所多玛之兽／德拉科",
+     "cls": "Beast",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 149,
+     "name": "提亚马特",
+     "cls": "BeastⅡ",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 240,
+     "name": "BeastⅢ／L",
+     "cls": "BeastⅢ／L",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 168,
+     "name": "BeastⅢ／R",
+     "cls": "BeastⅢ／R",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 333,
+     "name": "Beast Ⅳ",
+     "cls": "BeastⅣ",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 444,
+     "name": "Ｕ－奥尔加玛丽",
+     "cls": "U-奥尔加玛丽(UnBeast)",
+     "rarity": 5,
+     "jp": 0
+    }
+   ]
+  },
+  {
+   "ce_no": "2509",
+   "name": "カルデアの者",
+   "cond": "（〔混沌〕且〔七骑士职阶〕）或特指从者「所罗门」",
+   "base": "4%",
+   "mx": "20%",
+   "server": "日服",
+   "cls_only": "",
+   "ce_id": "",
+   "svts": [
+    {
+     "cno": 8,
+     "name": "阿蒂拉",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 76,
+     "name": "莫德雷德",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 90,
+     "name": "尼禄·克劳狄乌斯〔新娘〕",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 153,
+     "name": "宫本武藏",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 270,
+     "name": "阿斯托尔福",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 278,
+     "name": "狄俄斯库里",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 299,
+     "name": "伊吹童子",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 302,
+     "name": "千子村正",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 384,
+     "name": "美杜莎",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 456,
+     "name": "近藤勇",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 5,
+     "name": "尼禄·克劳狄乌斯",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 6,
+     "name": "齐格飞",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 138,
+     "name": "伊丽莎白·巴托里〔勇者〕",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 221,
+     "name": "女王梅芙",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 264,
+     "name": "葛饰北斋",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 310,
+     "name": "巴格斯特",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 12,
+     "name": "吉尔伽美什",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 60,
+     "name": "俄里翁",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 77,
+     "name": "尼古拉·特斯拉",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 156,
+     "name": "詹姆斯·莫里亚蒂",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 272,
+     "name": "超人俄里翁",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 276,
+     "name": "清少纳言",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 375,
+     "name": "高杉晋作",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 450,
+     "name": "幼体／提亚马特",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 131,
+     "name": "安妮·伯妮＆玛莉·瑞德",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 137,
+     "name": "克洛伊·冯·爱因兹贝伦",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 157,
+     "name": "卫宫〔Alter〕",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 180,
+     "name": "海伦娜·布拉瓦茨基",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 197,
+     "name": "阿蒂拉·the·San〔ta〕",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 248,
+     "name": "马嘶",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 269,
+     "name": "灾星简",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 311,
+     "name": "芭万·希",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 318,
+     "name": "阿纳斯塔西娅＆维",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 391,
+     "name": "ＵＤＫ－巴格斯特",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 15,
+     "name": "尤瑞艾莉",
+     "cls": "弓兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 95,
+     "name": "幼吉尔",
+     "cls": "弓兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 105,
+     "name": "比利小子",
+     "cls": "弓兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 16,
+     "name": "阿拉什",
+     "cls": "弓兵",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 294,
+     "name": "织田信胜",
+     "cls": "弓兵",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 196,
+     "name": "埃列什基伽勒",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 280,
+     "name": "罗穆路斯·奎里努斯",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 433,
+     "name": "比肖内",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 457,
+     "name": "伊丽莎白·巴托里",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 18,
+     "name": "伊丽莎白·巴托里",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 134,
+     "name": "清姬",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 141,
+     "name": "贞德·Alter·Santa·Lily",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 217,
+     "name": "茨木童子",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 428,
+     "name": "梵高〔矿工〕",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 22,
+     "name": "罗穆路斯",
+     "cls": "枪兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 148,
+     "name": "豹人",
+     "cls": "枪兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 19,
+     "name": "武藏坊弁庆",
+     "cls": "枪兵",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 65,
+     "name": "弗朗西斯·德雷克",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 99,
+     "name": "女王梅芙",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 118,
+     "name": "奥斯曼狄斯",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 296,
+     "name": "尼莫",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 478,
+     "name": "莉莉丝",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 66,
+     "name": "安妮·伯妮＆玛莉·瑞德",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 94,
+     "name": "阿斯托尔福",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 132,
+     "name": "莫德雷德",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 326,
+     "name": "伊丽莎白·巴托里〔灰姑娘〕",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 366,
+     "name": "黄飞虎",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 401,
+     "name": "尼莫〔圣诞〕",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 446,
+     "name": "克里姆希尔德",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 23,
+     "name": "歌果",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 27,
+     "name": "牛若丸",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 25,
+     "name": "爱迪·萨奇",
+     "cls": "骑兵",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 257,
+     "name": "巴沙洛缪·罗伯茨",
+     "cls": "骑兵",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 127,
+     "name": "莱昂纳多·达·芬奇",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 175,
+     "name": "尼禄·克劳狄乌斯",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 215,
+     "name": "斯卡哈·斯卡蒂",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 327,
+     "name": "出云阿国",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 415,
+     "name": "久远寺有珠",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 467,
+     "name": "普勒拉蒂",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 61,
+     "name": "伊丽莎白·巴托里〔万圣节〕",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 100,
+     "name": "海伦娜·布拉瓦茨基",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 111,
+     "name": "爱丽丝菲尔〔天之衣〕",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 192,
+     "name": "喀耳刻",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 225,
+     "name": "酒吞童子",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 319,
+     "name": "夏洛特·科黛",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 404,
+     "name": "由井正雪",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 477,
+     "name": "比肖内",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 32,
+     "name": "吉尔·德·雷",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 35,
+     "name": "梅菲斯托费勒斯",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 79,
+     "name": "冯·霍恩海姆·帕拉塞尔苏斯",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 80,
+     "name": "查尔斯·巴贝奇",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 348,
+     "name": "张角",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 258,
+     "name": "陈宫",
+     "cls": "魔术师",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 75,
+     "name": "雾都弃子",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 86,
+     "name": "谜之女主角X",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 112,
+     "name": "酒吞童子",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 189,
+     "name": "刑部姬",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 239,
+     "name": "迦摩",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 365,
+     "name": "吾绰",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 371,
+     "name": "特斯卡特利波卡",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 453,
+     "name": "河上彦斋",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 41,
+     "name": "斯忒诺",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 46,
+     "name": "卡米拉",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 92,
+     "name": "两仪式",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 109,
+     "name": "卫宫〔Assassin〕",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 159,
+     "name": "燕青",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 185,
+     "name": "望月千代女",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 304,
+     "name": "鬼一法眼",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 378,
+     "name": "洛库斯塔",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 42,
+     "name": "匕见",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 81,
+     "name": "亨利·杰基尔＆海德",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 117,
+     "name": "风魔小太郎",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 44,
+     "name": "剧院魅影",
+     "cls": "暗杀者",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 45,
+     "name": "玛塔·哈丽",
+     "cls": "暗杀者",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 52,
+     "name": "弗拉德三世",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 98,
+     "name": "库·丘林〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 114,
+     "name": "源赖光",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 261,
+     "name": "宫本武藏",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 306,
+     "name": "伽拉忒亚",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 355,
+     "name": "伊吹童子",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 362,
+     "name": "千利休",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 440,
+     "name": "莉莉丝",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 47,
+     "name": "赫拉克勒斯",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 58,
+     "name": "玉藻猫",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 82,
+     "name": "弗兰肯斯坦",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 89,
+     "name": "贝奥武夫",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 116,
+     "name": "茨木童子",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 162,
+     "name": "茶茶",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 178,
+     "name": "织田信长",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 202,
+     "name": "阿塔兰忒〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 219,
+     "name": "贞德〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 323,
+     "name": "清少纳言",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 345,
+     "name": "克里姆希尔德",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 447,
+     "name": "吾绰",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 486,
+     "name": "松永久秀",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 49,
+     "name": "虎狼",
+     "cls": "狂战士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 56,
+     "name": "清姬",
+     "cls": "狂战士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 251,
+     "name": "森长可",
+     "cls": "狂战士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 54,
+     "name": "卡利古拉",
+     "cls": "狂战士",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 57,
+     "name": "血斧埃里克",
+     "cls": "狂战士",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 260,
+     "name": "莎乐美",
+     "cls": "狂战士",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 53,
+     "name": "阿斯忒里俄斯",
+     "cls": "狂战士",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 459,
+     "name": "所罗门",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 1
+    }
+   ]
+  },
+  {
+   "ce_no": "2583",
+   "name": "記憶の大図書館",
+   "cond": "〔中立〕",
+   "base": "4%",
+   "mx": "20%",
+   "server": "日服",
+   "cls_only": "",
+   "ce_id": "",
+   "svts": [
+    {
+     "cno": 68,
+     "name": "冲田总司",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 91,
+     "name": "两仪式",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 213,
+     "name": "齐格鲁德",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 317,
+     "name": "冲田总司〔Alter〕",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 402,
+     "name": "大和武尊",
+     "cls": "剑士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 10,
+     "name": "骑士迪昂",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 165,
+     "name": "铃鹿御前",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 176,
+     "name": "弗兰肯斯坦",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 290,
+     "name": "巴御前",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 298,
+     "name": "渡边纲",
+     "cls": "剑士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 7,
+     "name": "盖乌斯·尤利乌斯·恺撒",
+     "cls": "剑士",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 212,
+     "name": "拿破仑",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 350,
+     "name": "源为朝",
+     "cls": "弓兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 11,
+     "name": "卫宫",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 14,
+     "name": "阿塔兰忒",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 184,
+     "name": "巴御前",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 262,
+     "name": "刑部姬",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 286,
+     "name": "伊莉雅丝菲尔·冯·爱因兹贝伦",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 480,
+     "name": "小野小町",
+     "cls": "弓兵",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 13,
+     "name": "罗宾汉",
+     "cls": "弓兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 125,
+     "name": "俵藤太",
+     "cls": "弓兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 395,
+     "name": "杉谷善住坊",
+     "cls": "弓兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 255,
+     "name": "帕里斯",
+     "cls": "弓兵",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 70,
+     "name": "斯卡哈",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 88,
+     "name": "布伦希尔德",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 128,
+     "name": "玉藻前",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 143,
+     "name": "恩奇都",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 300,
+     "name": "弗栗多",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 312,
+     "name": "梅柳齐娜",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 329,
+     "name": "坂本龙马",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 442,
+     "name": "因陀罗",
+     "cls": "枪兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 87,
+     "name": "芬恩·麦克库尔",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 102,
+     "name": "李书文",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 146,
+     "name": "美杜莎",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 193,
+     "name": "莲偶",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 279,
+     "name": "凯妮斯",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 419,
+     "name": "多布雷尼亚·尼基季奇",
+     "cls": "枪兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 186,
+     "name": "宝藏院胤舜",
+     "cls": "枪兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 341,
+     "name": "玛丽·安宁",
+     "cls": "枪兵",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 108,
+     "name": "伊斯坎达尔",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 241,
+     "name": "莱妮丝",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 274,
+     "name": "欧罗巴",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 277,
+     "name": "奥德修斯",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 331,
+     "name": "太公望",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 483,
+     "name": "タマモアリア",
+     "cls": "骑兵",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 211,
+     "name": "坂本龙马",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 263,
+     "name": "卡米拉",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 291,
+     "name": "紫式部",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 315,
+     "name": "哈贝特洛特",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 322,
+     "name": "凯妮斯",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 332,
+     "name": "多布雷尼亚·尼基季奇",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 387,
+     "name": "铃鹿御前〔暑假〕",
+     "cls": "骑兵",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 26,
+     "name": "布狄卡",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 28,
+     "name": "亚历山大",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 172,
+     "name": "克里斯托弗·哥伦布",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 231,
+     "name": "丹驹",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 273,
+     "name": "曼迪卡尔多",
+     "cls": "骑兵",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 37,
+     "name": "诸葛孔明〔埃尔梅罗Ⅱ世〕",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 62,
+     "name": "玉藻前",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 136,
+     "name": "伊莉雅丝菲尔·冯·爱因兹贝伦",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 201,
+     "name": "阿纳斯塔西娅",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 237,
+     "name": "紫式部",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 284,
+     "name": "阿尔托莉雅·卡斯特",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 307,
+     "name": "克莱恩小姐",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 435,
+     "name": "小野小町",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 462,
+     "name": "花咲翁",
+     "cls": "魔术师",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 74,
+     "name": "童谣",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 194,
+     "name": "示巴女王",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 208,
+     "name": "齐格",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 340,
+     "name": "大黑天",
+     "cls": "魔术师",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 31,
+     "name": "美狄亚",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 104,
+     "name": "杰罗尼莫",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 249,
+     "name": "阿斯克勒庇俄斯",
+     "cls": "魔术师",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 34,
+     "name": "威廉·莎士比亚",
+     "cls": "魔术师",
+     "rarity": 2,
+     "jp": 0
+    },
+    {
+     "cno": 36,
+     "name": "沃尔夫冈·阿马德乌斯·莫扎特",
+     "cls": "魔术师",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 235,
+     "name": "李书文",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 380,
+     "name": "果心居士",
+     "cls": "暗杀者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 133,
+     "name": "斯卡哈",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 188,
+     "name": "加藤段藏",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 218,
+     "name": "牛若丸",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 267,
+     "name": "冲田总司",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 463,
+     "name": "蛇女房",
+     "cls": "暗杀者",
+     "rarity": 4,
+     "jp": 1
+    },
+    {
+     "cno": 210,
+     "name": "冈田以藏",
+     "cls": "暗杀者",
+     "rarity": 3,
+     "jp": 0
+    },
+    {
+     "cno": 39,
+     "name": "佐佐木小次郎",
+     "cls": "暗杀者",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 259,
+     "name": "夏洛特·科黛",
+     "cls": "暗杀者",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 155,
+     "name": "谜之女主角X〔Alter〕",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 386,
+     "name": "阿尔托莉雅·卡斯特",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 429,
+     "name": "娄希",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 482,
+     "name": "ダイダロス",
+     "cls": "狂战士",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 282,
+     "name": "鬼女红叶",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 287,
+     "name": "布伦希尔德",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 398,
+     "name": "永仓新八",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 414,
+     "name": "静希草十郎",
+     "cls": "狂战士",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 50,
+     "name": "斯巴达克斯",
+     "cls": "狂战士",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 174,
+     "name": "保罗·班扬",
+     "cls": "狂战士",
+     "rarity": 1,
+     "jp": 0
+    },
+    {
+     "cno": 173,
+     "name": "夏洛克·福尔摩斯",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 390,
+     "name": "梅柳齐娜",
+     "cls": "裁定者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 321,
+     "name": "迦摩",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 469,
+     "name": "无地王约翰",
+     "cls": "复仇者",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 209,
+     "name": "冲田总司〔Alter〕",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 336,
+     "name": "马纳南·麦克·利尔〔巴泽特〕",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 339,
+     "name": "超级班扬",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 416,
+     "name": "响＆千键",
+     "cls": "Alterego",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 338,
+     "name": "太岁星君",
+     "cls": "Alterego",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 451,
+     "name": "热内斯·克莱恩",
+     "cls": "Alterego",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 351,
+     "name": "Archetype：Earth",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 448,
+     "name": "玉兔",
+     "cls": "MoonCancer",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 424,
+     "name": "岸波白野",
+     "cls": "MoonCancer",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 425,
+     "name": "岸波白野",
+     "cls": "MoonCancer",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 281,
+     "name": "旅行者",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 324,
+     "name": "雅克·德·莫莱",
+     "cls": "降临者",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 308,
+     "name": "谜之偶像X〔Alter〕",
+     "cls": "降临者",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 437,
+     "name": "但丁·阿利吉耶里",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 0
+    },
+    {
+     "cno": 484,
+     "name": "卑弥呼＆壱与",
+     "cls": "Pretender",
+     "rarity": 5,
+     "jp": 1
+    },
+    {
+     "cno": 335,
+     "name": "赫费斯提翁",
+     "cls": "Pretender",
+     "rarity": 4,
+     "jp": 0
+    },
+    {
+     "cno": 481,
+     "name": "哈贝特洛特",
+     "cls": "Pretender",
+     "rarity": 4,
+     "jp": 1
+    }
+   ]
+  },
+  {
+   "ce_no": "2124",
+   "name": "手稿之翼",
+   "cond": "〔魔术师〕",
+   "base": "4%",
+   "mx": "20%",
+   "server": "国服",
+   "cls_only": "魔术师",
+   "ce_id": "9408060",
+   "svts": []
+  },
+  {
+   "ce_no": "2142",
+   "name": "秘密任务",
+   "cond": "〔骑兵〕",
+   "base": "4%",
+   "mx": "20%",
+   "server": "国服",
+   "cls_only": "骑兵",
+   "ce_id": "9408220",
+   "svts": []
+  },
+  {
+   "ce_no": "2607",
+   "name": "流転の剣聖",
+   "cond": "〔剑士〕",
+   "base": "4%",
+   "mx": "20%",
+   "server": "日服",
+   "cls_only": "剑士",
+   "ce_id": "9409320",
+   "svts": []
+  }
+ ]
+}
