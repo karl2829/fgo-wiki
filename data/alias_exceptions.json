@@ -1,0 +1,16 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-28T18:55:35+08:00",
+ "source": [
+  "overrides/alias_exceptions.json"
+ ],
+ "count": 6,
+ "keep": [
+  "懂人心",
+  "式姐",
+  "根源式",
+  "ジャック",
+  "モレー",
+  "ラーヴァ／ティアマト"
+ ]
+}
