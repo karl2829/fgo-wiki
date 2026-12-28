@@ -110,6 +110,7 @@ fgo-wiki/
 | `craft_essences.json` | 礼装基础表（名/日文名/星级/COST/类型/效果/国服进度；`schema_version=1`）| `scripts/gen_db_contracts.py` |
 | `ce_details.json` | 礼装详情（卡面/未破满破效果/ATK/HP/获取途径/解说；`schema_version=1`）| `scripts/gen_db_contracts.py` |
 | `mystic_codes.json` | 御主礼装（技能表/图标/立绘/解说；`schema_version=1`）| `scripts/gen_db_contracts.py` |
+| `alias_exceptions.json` | 别名清理例外（`keep`；FGOUID `fix_default_aliases.py` 使用；`schema_version=1`）| `scripts/gen_db_contracts.py` |
 
 规则：
 - 各产物由对应生成脚本产出，并登记到 `sync_all.py` 按顺序执行；`artifacts_meta.json` 由生成脚本 / `gen_machine_data.py` 更新；
@@ -139,7 +140,7 @@ fgo-wiki/
 | `scripts/gen_bond_ce.py` | 羁绊加成礼装归属索引（纯本地，生成 `entities/bond-ce/`） |
 | `scripts/fetch_events.py` | 活动增量同步（只落 raw） |
 | `scripts/fetch_official_announcements.py` | 官网公告抓取/清洗为 `data/official_announcements.json`（活动/维护/卡池，最近一年；`--check` 只校验现有契约） |
-| `scripts/gen_db_contracts.py` | 生成 FGOUID DB 契约：`voices` / `bond_bonus` / `bondce` / `events_gacha` / `servants_base` / `craft_essences` / `ce_details` / `mystic_codes`（从 raw、canonical MD、entities/bond-ce）|
+| `scripts/gen_db_contracts.py` | 生成 FGOUID DB 契约：`voices` / `bond_bonus` / `bondce` / `events_gacha` / `servants_base` / `craft_essences` / `ce_details` / `mystic_codes` / `alias_exceptions`（从 raw、canonical MD、entities/bond-ce、overrides）|
 | `scripts/fetch_mooncell_gacha.py` | 卡池（从 Mooncell 爬取；根目录单文件） |
 | `scripts/sync_command_codes.py` | 指令纹章 |
 | `scripts/sync_mystic_codes.py` | 御主礼装 |
