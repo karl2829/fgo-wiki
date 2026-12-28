@@ -48,6 +48,9 @@ STEPS = [
     ("campaigns", "sync_campaigns.py", [], "特殊奖励时段(Campaign)"),
 ]
 GACHA_STEP = ("gacha", "fetch_mooncell_gacha.py", [], "卡池(Mooncell, banner人工确认)")
+# 末尾步骤：生成 FGOUID DB 契约（必须在 cards_all / events_canonical / 可选 gacha 之后）
+DB_CONTRACTS_STEP = ("db_contracts", "gen_db_contracts.py", [],
+                     "FGOUID DB 契约（活动/卡池/台词/羁绊礼装）")
 
 # 需要额外命令行参数的步骤
 STEP_ARGS = {
@@ -179,7 +182,7 @@ def main():
           (f" | 仅: {','.join(sorted(only))}" if only else ""))
 
     results = []
-    steps = STEPS + ([GACHA_STEP] if with_gacha else [])
+    steps = STEPS + ([GACHA_STEP] if with_gacha else []) + [DB_CONTRACTS_STEP]
     for name, script, deps, desc in steps:
         if only and name not in only:
             continue

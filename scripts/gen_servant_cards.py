@@ -15,6 +15,7 @@ import datetime
 import importlib.util
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -93,6 +94,85 @@ def _copy_name_jp(tl, jp) -> None:
             _copy_name_jp(a, b)
 
 
+def _art_urls(data: dict) -> list[str]:
+    """立绘池：四张再临 + 全部灵衣（与旧 FGOUID 侧读取 raw 的口径一致）。"""
+    cg = ((data.get("extraAssets") or {}).get("charaGraph") or {})
+    out: list[str] = []
+    asc = cg.get("ascension") or {}
+    for k in sorted(asc, key=lambda x: int(x) if str(x).isdigit() else 99):
+        u = asc.get(k)
+        if isinstance(u, str) and u:
+            out.append(u)
+    for u in (cg.get("costume") or {}).values():
+        if isinstance(u, str) and u:
+            out.append(u)
+    return list(dict.fromkeys(out))
+
+
+def _split_blocks(section: str, pattern: str) -> list[tuple[str, str]]:
+    parts = re.split(pattern, section, flags=re.M)
+    out = []
+    for i in range(1, len(parts) - 1, 2):
+        out.append((parts[i], parts[i + 1]))
+    return out
+
+
+def _parse_skill_modules(bd, text: str) -> list[list[dict]]:
+    body = bd._section(text, "持有技能")
+    blocks = _split_blocks(body, r"^###\s*技能模组\s*(\d+)\s*$")
+    if not blocks:
+        return []
+    return [bd.parse_skills("## 持有技能\n" + block)
+            for _no, block in sorted(blocks, key=lambda b: int(b[0]))]
+
+
+def _parse_np_variants(bd, text: str, sid: str) -> tuple[list[dict], bool]:
+    body = bd._section(text, "宝具")
+    blocks = _split_blocks(body, r"^\*\*宝具模组\s*(\d+)\*\*\s*$")
+    from_modules = bool(blocks)
+    if not blocks:
+        blocks = _split_blocks(body, r"^\*\*(未强化|强化前|强化后)\*\*\s*$")
+    if not blocks:
+        return [], False
+    out = []
+    for _no, block in blocks:
+        try:
+            np = bd._parse_np_block(block, sid)
+        except Exception:
+            continue
+        if np and np.get("name") and np.get("name") != "？？？":
+            np["module"] = len(out) + 1
+            out.append(np)
+    return out, from_modules
+
+
+def _apply_special(bd, model: dict, md: str, ent: dict, sid: str) -> None:
+    feats = ent.get("features") or {}
+    npv, from_modules = _parse_np_variants(bd, md, sid)
+    skm = _parse_skill_modules(bd, md)
+    uniq, seen = [], set()
+    if from_modules:
+        for n in npv:
+            sig = json.dumps({k: n.get(k) for k in ("name", "rank", "effects")},
+                             ensure_ascii=False, sort_keys=True)
+            if n.get("name") != "？？？" and sig not in seen:
+                seen.add(sig)
+                uniq.append(n)
+    else:
+        by_name: dict[str, dict] = {}
+        for n in npv:
+            if n.get("name") and n.get("name") != "？？？":
+                by_name[str(n["name"])] = n
+        uniq = list(by_name.values())
+    want = feats.get("np_nums") or []
+    if feats.get("np_modules") and want and len(uniq) > len(want):
+        uniq = uniq[-len(want):] if from_modules else uniq[:len(want)]
+    model["np_variants"] = uniq
+    model["skill_modules"] = skm
+    model["_special"] = {"features": feats, "status": ent.get("status"),
+                         "note": ent.get("note")}
+
+
 def load_module(name: str, path: Path):
     spec = importlib.util.spec_from_file_location(name, path)
     mod = importlib.util.module_from_spec(spec)
@@ -113,6 +193,15 @@ def main() -> int:
             old = json.loads(OUT.read_text(encoding="utf-8")).get("items") or {}
         except Exception:
             old = {}
+    special = {}
+    try:
+        reg = json.loads((WIKI / "data" / "special_servants.json").read_text(encoding="utf-8"))
+        for ent in reg.get("servants", []):
+            if ent.get("internalId"):
+                special[str(ent["internalId"])] = ent
+    except Exception:
+        special = {}
+
     ids = set()
     for region in ("CN", "JP"):
         for p in (WIKI / "raw" / "servants" / region).glob("*.json"):
@@ -133,7 +222,11 @@ def main() -> int:
                     continue
                 try:
                     md = gen.generate(data)
-                    regions[region] = bd.parse_servant(sid, region, md)
+                    model = bd.parse_servant(sid, region, md)
+                    model["art_urls"] = _art_urls(data)
+                    if sid in special:
+                        _apply_special(bd, model, md, special[sid], sid)
+                    regions[region] = model
                 except Exception:
                     # raw 校验失败：沿用上一次契约里的模型，等 raw 刷新
                     prev = ((old.get(sid) or {}).get("regions") or {}).get(region)
@@ -155,6 +248,9 @@ def main() -> int:
                                                    manual=manual_tl, cache=cache_tl)
                     tl_model = bd.parse_servant(sid, "JP", tl_md,
                                                 raw_data=tl_raw, translated=True)
+                    tl_model["art_urls"] = _art_urls(jp_raw)
+                    if sid in special:
+                        _apply_special(bd, tl_model, tl_md, special[sid], sid)
                     display = _display_lookup(manual_tl, cache_tl)
                     _fix_translated_model(tl_model, regions["JP"], display)
                     tl_model["translated"] = True

@@ -104,6 +104,10 @@ fgo-wiki/
 | `material_drops.json` | 道具 CN/JP 名称（CN 优先、`farmable` 标记、起止时间 `started_at/ended_at`）+ JP 常驻自由本/白纸化地球/常驻戴冠战/最近一年（含当前与未来）活动本掉落样本、CN 地图地点、推荐等级、掉落排序元数据与敌人简略配置（`schema_version=1`，见 `rules/material_drops.md`）| `scripts/gen_material_drops.py` |
 | `official_announcements.json` | 官网公告清洗后的活动/维护/卡池：`events`（`kind=event/maint`）与 `gacha`，含标题/原文/起止日期/横幅/来源，只保留最近一年（`schema_version=1`，见 `rules/official_announcements.md`）| `scripts/fetch_official_announcements.py` |
 | `artifacts_meta.json` | 每个产物的条数/时间戳/哈希（对账用）| 各生成脚本 / `gen_machine_data.py` |
+| `voices.json` | 从者召唤台词（CN 优先，JP 补缺；`schema_version=1`）| `scripts/gen_db_contracts.py` |
+| `bond_bonus.json` | 羁绊加成礼装条件与达标名单（含职阶限定 3 张；`schema_version=1`）| `scripts/gen_db_contracts.py` |
+| `bondce.json` | 从者 → 羁绊加成礼装反查（供 FGOUID `card/bondce.json`；`schema_version=1`）| `scripts/gen_db_contracts.py` |
+| `events_gacha.json` | 旧 `events` / `gacha` 表（canonical MD + raw banner/UP 回填；`schema_version=1`）| `scripts/gen_db_contracts.py` |
 
 规则：
 - 各产物由对应生成脚本产出，并登记到 `sync_all.py` 按顺序执行；`artifacts_meta.json` 由生成脚本 / `gen_machine_data.py` 更新；
@@ -133,6 +137,7 @@ fgo-wiki/
 | `scripts/gen_bond_ce.py` | 羁绊加成礼装归属索引（纯本地，生成 `entities/bond-ce/`） |
 | `scripts/fetch_events.py` | 活动增量同步（只落 raw） |
 | `scripts/fetch_official_announcements.py` | 官网公告抓取/清洗为 `data/official_announcements.json`（活动/维护/卡池，最近一年；`--check` 只校验现有契约） |
+| `scripts/gen_db_contracts.py` | 生成 FGOUID 阶段 A 契约：`voices.json` / `bond_bonus.json` / `bondce.json` / `events_gacha.json`（从 raw、entities/bond-ce、entities/events|gacha）|
 | `scripts/fetch_mooncell_gacha.py` | 卡池（从 Mooncell 爬取；根目录单文件） |
 | `scripts/sync_command_codes.py` | 指令纹章 |
 | `scripts/sync_mystic_codes.py` | 御主礼装 |
@@ -159,6 +164,7 @@ python3 -m venv .venv
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_official_announcements
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_daily_sync
+FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_db_contracts
 # 从者素材需求契约回归（示例从者需要 raw/）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_servant_materials
 # 从者资源值回归（需要 raw/ 下已有从者数据）：
