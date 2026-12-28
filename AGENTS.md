@@ -12,7 +12,8 @@ fgo-wiki 是 FGOUID 的上游数据仓库（Atlas/官网 → raw → entities/da
   ```bash
   FGO_WIKI="$PWD" .venv/bin/python scripts/gen_material_drops.py --check
   FGO_WIKI="$PWD" .venv/bin/python scripts/gen_servant_materials.py --check
-  FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops scripts.test_generate_resources scripts.test_gacha_ids scripts.test_servant_materials
+  FGO_WIKI="$PWD" .venv/bin/python scripts/fetch_official_announcements.py --check
+  FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops scripts.test_generate_resources scripts.test_gacha_ids scripts.test_servant_materials scripts.test_official_announcements
   .venv/bin/python scripts/check_sensitive.py
   ```
   另执行一次 pre-commit 钩子配置：`git config core.hooksPath .githooks`。
