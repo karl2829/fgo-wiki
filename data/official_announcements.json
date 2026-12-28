@@ -312,17 +312,6 @@
    "source": "official"
   },
   {
-   "id": "17621",
-   "kind": "event",
-   "title": "「奏章Ⅳ」开幕前夕纪念活动 第1弹举办",
-   "raw_title": "【限时】『「奏章Ⅳ」开幕前夕纪念活动 第1弹』举办！",
-   "start_at": "2026-03-26",
-   "end_at": "2026-05-14",
-   "detail_url": "",
-   "banner_url": "https://i0.hdslb.com/bfs/game/177e6064c0ea5cc8c5858a43862079485d7a9e8b.png",
-   "source": "official"
-  },
-  {
    "id": "17654",
    "kind": "event",
    "title": "TV动画「Fate/strange Fake」特别纪念活动 第2弹举办",
@@ -444,6 +433,17 @@
    "source": "official"
   },
   {
+   "id": "17621",
+   "kind": "event",
+   "title": "「奏章Ⅳ」开幕前夕纪念活动 第1弹举办",
+   "raw_title": "【限时】『「奏章Ⅳ」开幕前夕纪念活动 第1弹』举办！",
+   "start_at": "2026-04-30",
+   "end_at": "2026-05-14",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/177e6064c0ea5cc8c5858a43862079485d7a9e8b.png",
+   "source": "official"
+  },
+  {
    "id": "17828",
    "kind": "maint",
    "title": "活动维护公告（2026年4月30日 14时）",
@@ -514,7 +514,7 @@
    "kind": "event",
    "title": "「冠位肖像系统」解放&「冠位戴冠战」开幕 前夕纪念活动举办",
    "raw_title": "【限时】『「冠位肖像系统」解放&「冠位戴冠战」开幕 前夕纪念活动』举办！",
-   "start_at": "2026-05-09",
+   "start_at": "2026-05-21",
    "end_at": "2026-05-28",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/e10fcd820ee0fb26ec74fb83edbed3f4cf0e4907.png",
@@ -558,7 +558,7 @@
    "kind": "event",
    "title": "「落泪之翼」开幕前夕纪念活动举办",
    "raw_title": "【限时】『「落泪之翼」开幕前夕纪念活动』举办！",
-   "start_at": "2026-05-28",
+   "start_at": "2026-06-03",
    "end_at": "2026-06-11",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/9929c39649ec2c6970260080246adf2f30e573e3.png",
@@ -602,7 +602,7 @@
    "kind": "event",
    "title": "「冠位戴冠战：Berserker」开幕前夕纪念活动举办",
    "raw_title": "【限时】『「冠位戴冠战：Berserker」开幕前夕纪念活动』举办！",
-   "start_at": "2026-06-09",
+   "start_at": "2026-06-18",
    "end_at": "2026-06-27",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/667009c5d0561ebcbc2672c0161791b50d8394d5.png",
@@ -642,17 +642,6 @@
    "source": "official"
   },
   {
-   "id": "18064",
-   "kind": "event",
-   "title": "「7月奖池活动」开幕前夕纪念活动举办",
-   "raw_title": "【限时】『「7月奖池活动」开幕前夕纪念活动』举办！",
-   "start_at": "2026-06-25",
-   "end_at": "2026-07-09",
-   "detail_url": "",
-   "banner_url": "https://i0.hdslb.com/bfs/game/d06e1a69bee453cc8d95b5b806d4f78aadd8387b.png",
-   "source": "official"
-  },
-  {
    "id": "18075",
    "kind": "event",
    "title": "「OVER THE SAME SKY-JUNE-」纪念登录奖励&概念礼装",
@@ -661,6 +650,17 @@
    "end_at": "2026-07-14",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/53875eb0dfb40e97486fe632e0dbae24f535ec5e.png",
+   "source": "official"
+  },
+  {
+   "id": "18064",
+   "kind": "event",
+   "title": "「7月奖池活动」开幕前夕纪念活动举办",
+   "raw_title": "【限时】『「7月奖池活动」开幕前夕纪念活动』举办！",
+   "start_at": "2026-07-02",
+   "end_at": "2026-07-09",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/d06e1a69bee453cc8d95b5b806d4f78aadd8387b.png",
    "source": "official"
   },
   {
@@ -690,7 +690,7 @@
    "kind": "event",
    "title": "「冠位戴冠战：Lancer」开幕前夕纪念活动举办",
    "raw_title": "【限时】『「冠位戴冠战：Lancer」开幕前夕纪念活动』举办！",
-   "start_at": "2026-07-02",
+   "start_at": "2026-07-16",
    "end_at": "2026-07-23",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/826839ba7b4491f807bdcfa8dd0996249cbb650d.png",
@@ -778,7 +778,7 @@
    "kind": "event",
    "title": "「冠位戴冠战：Extra」开幕前夕纪念活动举办",
    "raw_title": "【限时】『「冠位戴冠战：Extra」开幕前夕纪念活动』举办！",
-   "start_at": "2026-07-29",
+   "start_at": "2026-08-01",
    "end_at": "2026-09-03",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/edeec333d22c58d4f4297506319288c6c8e09590.png",
@@ -939,17 +939,6 @@
    "source": "official"
   },
   {
-   "id": "18307",
-   "kind": "event",
-   "title": "「冠位戴冠战：Rider」开幕前夕纪念活动举办",
-   "raw_title": "【限时】『「冠位戴冠战：Rider」开幕前夕纪念活动』举办！",
-   "start_at": "2026-09-03",
-   "end_at": "2026-09-16",
-   "detail_url": "",
-   "banner_url": "https://i0.hdslb.com/bfs/game/780dea0b391343299c07c3fff53d42ed06bb8925.png",
-   "source": "official"
-  },
-  {
    "id": "18310",
    "kind": "event",
    "title": "「失落的创世（Vanished Beginning）来自未来的方舟」举办",
@@ -958,6 +947,17 @@
    "end_at": "2026-09-24",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/da5dd73b0a656e5e099410671fb65c92352e650f.png",
+   "source": "official"
+  },
+  {
+   "id": "18307",
+   "kind": "event",
+   "title": "「冠位戴冠战：Rider」开幕前夕纪念活动举办",
+   "raw_title": "【限时】『「冠位戴冠战：Rider」开幕前夕纪念活动』举办！",
+   "start_at": "2026-09-08",
+   "end_at": "2026-09-16",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/780dea0b391343299c07c3fff53d42ed06bb8925.png",
    "source": "official"
   },
   {
@@ -1082,17 +1082,6 @@
    "source": "official"
   },
   {
-   "id": "18411",
-   "kind": "event",
-   "title": "「冠位戴冠战：Assassin」开幕前夕纪念活动举办",
-   "raw_title": "【限时】『「冠位戴冠战：Assassin」开幕前夕纪念活动』举办！",
-   "start_at": "2026-10-04",
-   "end_at": "2026-10-22",
-   "detail_url": "",
-   "banner_url": "https://i0.hdslb.com/bfs/game/a9f38775ed9888e4805f7b514982afe8eed4b257.png",
-   "source": "official"
-  },
-  {
    "id": "18413",
    "kind": "event",
    "title": "「Final Order Project [Ordeal Call II]通关应援纪念活动」举办",
@@ -1126,6 +1115,17 @@
    "source": "official"
   },
   {
+   "id": "18411",
+   "kind": "event",
+   "title": "「冠位戴冠战：Assassin」开幕前夕纪念活动举办",
+   "raw_title": "【限时】『「冠位戴冠战：Assassin」开幕前夕纪念活动』举办！",
+   "start_at": "2026-10-15",
+   "end_at": "2026-10-22",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/a9f38775ed9888e4805f7b514982afe8eed4b257.png",
+   "source": "official"
+  },
+  {
    "id": "18452",
    "kind": "maint",
    "title": "活动维护公告（2026年10月15日 14时）",
@@ -1148,17 +1148,6 @@
    "source": "official"
   },
   {
-   "id": "18454",
-   "kind": "event",
-   "title": "「万圣节2026」开幕前夕纪念活动举办",
-   "raw_title": "【限时】『「万圣节2026」开幕前夕纪念活动』举办！",
-   "start_at": "2026-10-17",
-   "end_at": "2026-10-31",
-   "detail_url": "",
-   "banner_url": "https://i0.hdslb.com/bfs/game/e64b9afc77afcc881b6320152453f18f8aa25fd3.png",
-   "source": "official"
-  },
-  {
    "id": "18455",
    "kind": "event",
    "title": "「Final Order Project [Ordeal Call IV]通关应援纪念活动」举办",
@@ -1167,6 +1156,17 @@
    "end_at": "2026-12-20",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/26562d227aa30d19cf853ffca4a19ca119d5cfe5.png",
+   "source": "official"
+  },
+  {
+   "id": "18454",
+   "kind": "event",
+   "title": "「万圣节2026」开幕前夕纪念活动举办",
+   "raw_title": "【限时】『「万圣节2026」开幕前夕纪念活动』举办！",
+   "start_at": "2026-10-22",
+   "end_at": "2026-10-31",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/e64b9afc77afcc881b6320152453f18f8aa25fd3.png",
    "source": "official"
   },
   {
@@ -1269,17 +1269,6 @@
    "source": "official"
   },
   {
-   "id": "18542",
-   "kind": "event",
-   "title": "「冠位戴冠战：Archer」开幕前夕纪念活动举办",
-   "raw_title": "【限时】『「冠位戴冠战：Archer」开幕前夕纪念活动』举办！",
-   "start_at": "2026-11-05",
-   "end_at": "2026-11-21",
-   "detail_url": "",
-   "banner_url": "https://i0.hdslb.com/bfs/game/e76571e133432ae772e8e242770781bb886ea48f.png",
-   "source": "official"
-  },
-  {
    "id": "18545",
    "kind": "event",
    "title": "「冠位戴冠战：Lancer」&「冠位戴冠战：Extra」风暴罐消耗0！纪念活动",
@@ -1321,6 +1310,17 @@
    "end_at": "2026-11-17",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/fa80f2f308be31a89597d52206a5089e3f004a5b.png",
+   "source": "official"
+  },
+  {
+   "id": "18542",
+   "kind": "event",
+   "title": "「冠位戴冠战：Archer」开幕前夕纪念活动举办",
+   "raw_title": "【限时】『「冠位戴冠战：Archer」开幕前夕纪念活动』举办！",
+   "start_at": "2026-11-13",
+   "end_at": "2026-11-21",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/e76571e133432ae772e8e242770781bb886ea48f.png",
    "source": "official"
   },
   {
@@ -2151,17 +2151,6 @@
    "source": "official"
   },
   {
-   "id": "18091",
-   "kind": "gacha",
-   "title": "限时 复刻 从漫画了解！Fate/Grand Order联动活动友情点召唤",
-   "raw_title": "【限时】「限时 复刻 从漫画了解！Fate/Grand Order联动活动友情点召唤」！",
-   "start_at": "2026-07-02",
-   "end_at": "2026-07-23",
-   "detail_url": "",
-   "banner_url": "https://i0.hdslb.com/bfs/game/59b60078c3f9c7bd70bca371218c780954d93d43.png",
-   "source": "official"
-  },
-  {
    "id": "18098",
    "kind": "gacha",
    "title": "因陀罗的大试炼 旺吉娜推荐召唤",
@@ -2192,6 +2181,17 @@
    "end_at": "2026-07-14",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/37db6ace1b256c428b2051c421b4a2a2e4506de2.png",
+   "source": "official"
+  },
+  {
+   "id": "18091",
+   "kind": "gacha",
+   "title": "限时 复刻 从漫画了解！Fate/Grand Order联动活动友情点召唤",
+   "raw_title": "【限时】「限时 复刻 从漫画了解！Fate/Grand Order联动活动友情点召唤」！",
+   "start_at": "2026-07-16",
+   "end_at": "2026-07-23",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/59b60078c3f9c7bd70bca371218c780954d93d43.png",
    "source": "official"
   },
   {
@@ -2393,17 +2393,6 @@
    "source": "official"
   },
   {
-   "id": "18309",
-   "kind": "gacha",
-   "title": "哈贝特洛特友情点推荐召唤",
-   "raw_title": "【限时】「哈贝特洛特友情点推荐召唤」！",
-   "start_at": "2026-09-03",
-   "end_at": "2026-09-16",
-   "detail_url": "",
-   "banner_url": "https://i0.hdslb.com/bfs/game/1c95c2b9b7a50628fdc0ebdea98fb1a48582e567.png",
-   "source": "official"
-  },
-  {
    "id": "18311",
    "kind": "gacha",
    "title": "失落的创世（Vanished Beginning）来自未来的方舟 尼莫／诺亚推荐召唤",
@@ -2423,6 +2412,17 @@
    "end_at": "2026-09-24",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/f9577917d08f91fa834353e2564934f75d661a5e.png",
+   "source": "official"
+  },
+  {
+   "id": "18309",
+   "kind": "gacha",
+   "title": "哈贝特洛特友情点推荐召唤",
+   "raw_title": "【限时】「哈贝特洛特友情点推荐召唤」！",
+   "start_at": "2026-09-08",
+   "end_at": "2026-09-16",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/1c95c2b9b7a50628fdc0ebdea98fb1a48582e567.png",
    "source": "official"
   },
   {
@@ -2602,17 +2602,6 @@
    "source": "official"
   },
   {
-   "id": "18544",
-   "kind": "gacha",
-   "title": "复刻 唠唠叨叨邪马台国2021友情点召唤",
-   "raw_title": "【限时】「复刻 唠唠叨叨邪马台国2021友情点召唤」！",
-   "start_at": "2026-11-05",
-   "end_at": "2026-11-21",
-   "detail_url": "",
-   "banner_url": "https://i0.hdslb.com/bfs/game/c108e47f4f54977b549ccd387ba2a07de6bfe794.png",
-   "source": "official"
-  },
-  {
    "id": "18546",
    "kind": "gacha",
    "title": "「冠位戴冠战：Lancer」&「冠位戴冠战：Extra」推荐召唤",
@@ -2665,6 +2654,17 @@
    "end_at": "2026-11-17",
    "detail_url": "",
    "banner_url": "https://i0.hdslb.com/bfs/game/c47a1da2ffeac432657a971c8cae2f010f958839.png",
+   "source": "official"
+  },
+  {
+   "id": "18544",
+   "kind": "gacha",
+   "title": "复刻 唠唠叨叨邪马台国2021友情点召唤",
+   "raw_title": "【限时】「复刻 唠唠叨叨邪马台国2021友情点召唤」！",
+   "start_at": "2026-11-13",
+   "end_at": "2026-11-21",
+   "detail_url": "",
+   "banner_url": "https://i0.hdslb.com/bfs/game/c108e47f4f54977b549ccd387ba2a07de6bfe794.png",
    "source": "official"
   },
   {
