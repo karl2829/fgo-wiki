@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""gen_db_contracts：语音 / 羁绊加成 / 羁绊礼装反查 / 旧 events_gacha 契约回归。"""
+import json
+import os
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+WIKI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if WIKI not in sys.path:
+    sys.path.insert(0, WIKI)
+
+from scripts import gen_db_contracts as gc  # noqa: E402
+
+
+def _write(p: Path, text: str):
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(text, encoding="utf-8")
+
+
+class TestVoice(unittest.TestCase):
+    def test_cn_priority_and_markup_clean(self):
+        with tempfile.TemporaryDirectory() as td:
+            w = Path(td)
+            _write(w / "raw/servants/CN/1.json", json.dumps({
+                "profile": {"voices": [{"voiceLines": [
+                    {"condType": "svtGet", "text": ["[ruby=x]你好[/ruby][r]御主"]}]}]}
+            }, ensure_ascii=False))
+            _write(w / "raw/servants/JP/1.json", json.dumps({
+                "profile": {"voices": [{"voiceLines": [
+                    {"condType": "svtGet", "text": ["JP"]}]}]}
+            }, ensure_ascii=False))
+            _write(w / "raw/servants/JP/2.json", json.dumps({
+                "profile": {"voices": [{"voiceLines": [
+                    {"condType": "svtGet", "text": ["こんにちは"]}]}]}
+            }, ensure_ascii=False))
+            out = gc.build_voices(w)
+            self.assertEqual(out["items"], {"1": "你好\n御主", "2": "こんにちは"})
+            self.assertEqual(out["count"], 2)
+
+
+class TestBondContracts(unittest.TestCase):
+    def test_bondce_and_bonus_parse(self):
+        with tempfile.TemporaryDirectory() as td:
+            w = Path(td)
+            _write(w / "entities/bond-ce/index.md",
+                   "| No.2020 | [迦勒底之晨](x.md) | 〔秩序〕 | 4% | 20% | 1 | 国服 |\n")
+            _write(w / "entities/bond-ce/从者适配反查.md",
+                   "| 测试(#1) | 盾兵 | ★★★★ | 〔秩序〕 +20%（No.2020） |\n")
+            bc = gc.build_bondce(w)
+            rows = bc["items"]["1"]
+            self.assertEqual(rows[0]["no"], "No.2020")
+            self.assertEqual(rows[0]["short"], "秩序")
+            self.assertEqual(rows[0]["bonus"], "+20%")
+
+            _write(w / "entities/bond-ce/羁绊礼装：No.2020 迦勒底之晨.md", """# 羁绊礼装：No.2020 迦勒底之晨
+
+> **图鉴编号**: 2020 | **星级**: ★★★★ | **服务器**: 国服
+
+## 未满破效果
+- **加成对象条件**: 〔秩序〕
+- **加成倍率**: 4%
+
+## 最大解放效果
+- **加成对象条件**: 〔秩序〕
+- **加成倍率**: 20%
+
+## 达标从者
+### 盾兵（1）
+- ★★★★ 玛修·基列莱特(#1)
+""")
+            bb = gc.build_bond_bonus(w)
+            ce = next(x for x in bb["items"] if x["ce_no"] == "2020")
+            self.assertEqual((ce["base"], ce["mx"], ce["server"]), ("4%", "20%", "国服"))
+            self.assertEqual(ce["svts"], [{"cno": 1, "name": "玛修·基列莱特",
+                                           "cls": "盾兵", "rarity": 4, "jp": 0}])
+            self.assertEqual(bb["counts"]["svts"], 1)
+
+
+class TestEventsGacha(unittest.TestCase):
+    def test_raw_enrich_and_contract_shape(self):
+        with tempfile.TemporaryDirectory() as td:
+            w = Path(td)
+            _write(w / "data/servant_cno.json", json.dumps({
+                "schema_version": 1, "items": {"100100": 2}}))
+            _write(w / "data/servant_cards.json", json.dumps({
+                "schema_version": 1, "items": {"100100": {
+                    "regions": {"CN": {"name": "阿尔托莉雅"}}}}}))
+            _write(w / "entities/events/123.md", """# 123
+
+- **ID**: 123
+- **类型**: eventQuest
+- **国服实装**: ✅
+
+## 档期
+| 项目 | 国服 | 日服 |
+|---|---|---|
+| 开始时间 | 2026-12-01 | 2025-12-01 |
+| 结束时间 | 2026-12-10 | 2025-12-10 |
+""")
+            _write(w / "entities/gacha/77.md", """# 测试卡池
+
+> **ID**: 77 | **类型**: 推荐召唤 | **状态**: 未来 | **国服实装**: ✅
+
+## 时间
+| 开始 | 结束 |
+|---|---|
+| 2026-12-01 | 2026-12-10 |
+""")
+            _write(w / "raw/gacha/gacha_raw.json", json.dumps({
+                "gachas": {"77": {"servant_ids": [2], "banner": "https://x/b.png"}}}))
+            _write(w / "raw/events/CN/123.json", json.dumps({
+                "id": 123, "name": "测试活动正式名", "banner": "https://x/e.png"}))
+            eg = gc.build_events_gacha(w)
+            ev = next(x for x in eg["events"] if x["region"] == "CN")
+            self.assertEqual(ev["name"], "测试活动正式名")
+            self.assertEqual(ev["banner"], "https://x/e.png")
+            self.assertEqual(ev["start_time"], "2026-12-01")
+            ga = next(x for x in eg["gacha"] if x["id"] == "77")
+            self.assertEqual(ga["up_ids"], "100100")
+            self.assertEqual(ga["up_servants"], "阿尔托莉雅")
+            self.assertEqual(ga["banner"], "https://x/b.png")
+            self.assertEqual(eg["counts"], {"events": 1, "gacha": 1})
+
+
+if __name__ == "__main__":
+    unittest.main()
