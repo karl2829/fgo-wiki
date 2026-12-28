@@ -13,6 +13,7 @@
 | `rules/traits.md` | 特性反向索引 (`entities/traits/`) + `data/traits.json` | 成员判定、组合/补充、索引与契约 |
 | `rules/tokou.md` | 特攻 (`entities/tokou/`) + `data/tokou.json` | 技能/宝具特攻解析、目标集合、万物/多重特攻 |
 | `rules/jp_translation.md` | JP-only 从者中文试译（CN_TL）+ 缓存/人工覆盖 | 分层、字段 key、校验、canonical/card 投影 |
+| `rules/official_announcements.md` | 官网公告契约 (`data/official_announcements.json`) | 官网抓取/分类清洗/日期解析/一年保留/合并与无变化跳过/FGOUID 消费 |
 
 ---
 

@@ -78,6 +78,7 @@ fgo-wiki/
 
 - 主数据：Atlas Academy API（https://api.atlasacademy.io），拉取 `lore=true` 完整版
 - 补充数据：Mooncell（https://fgo.wiki），主要用于活动开放条件、卡池信息、灵衣名单等 API 缺失或滞后的部分
+- 官网公告：B 站 FGO 官网公告 API（活动/维护/卡池展示数据，`scripts/fetch_official_announcements.py` 清洗为 `data/official_announcements.json`）
 - 特性/特攻：`raw/servants` 的 `traits` 与技能/宝具 `functions` 结构化解析；Mooncell 仅作脚本内显式补充
 
 ## 机器数据契约（`data/*.json`）
@@ -101,6 +102,7 @@ fgo-wiki/
 | `traits.json` | 特性索引 + 每个特性的从者成员/职阶（`schema_version=1`）| `scripts/gen_trait_stats.py` |
 | `tokou.json` | 特攻从者 + 攻击来源 + 特攻目标集合（`schema_version=1`）| `scripts/gen_tokou_overview.py` |
 | `material_drops.json` | 道具 CN/JP 名称（CN 优先、`farmable` 标记、起止时间 `started_at/ended_at`）+ JP 常驻自由本/白纸化地球/常驻戴冠战/最近一年（含当前与未来）活动本掉落样本、CN 地图地点、推荐等级、掉落排序元数据与敌人简略配置（`schema_version=1`，见 `rules/material_drops.md`）| `scripts/gen_material_drops.py` |
+| `official_announcements.json` | 官网公告清洗后的活动/维护/卡池：`events`（`kind=event/maint`）与 `gacha`，含标题/原文/起止日期/横幅/来源，只保留最近一年（`schema_version=1`，见 `rules/official_announcements.md`）| `scripts/fetch_official_announcements.py` |
 | `artifacts_meta.json` | 每个产物的条数/时间戳/哈希（对账用）| 各生成脚本 / `gen_machine_data.py` |
 
 规则：
@@ -128,6 +130,7 @@ fgo-wiki/
 | `scripts/generate_ce.py` | 礼装 raw 刷新（MD 由 gen_canonical_ce 生成） |
 | `scripts/gen_bond_ce.py` | 羁绊加成礼装归属索引（纯本地，生成 `entities/bond-ce/`） |
 | `scripts/fetch_events.py` | 活动增量同步（只落 raw） |
+| `scripts/fetch_official_announcements.py` | 官网公告抓取/清洗为 `data/official_announcements.json`（活动/维护/卡池，最近一年；`--check` 只校验现有契约） |
 | `scripts/fetch_mooncell_gacha.py` | 卡池（从 Mooncell 爬取；根目录单文件） |
 | `scripts/sync_command_codes.py` | 指令纹章 |
 | `scripts/sync_mystic_codes.py` | 御主礼装 |
@@ -152,6 +155,7 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 # 纯本地回归（不依赖 raw）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops
+FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_official_announcements
 # 从者素材需求契约回归（示例从者需要 raw/）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_servant_materials
 # 从者资源值回归（需要 raw/ 下已有从者数据）：
@@ -161,6 +165,7 @@ FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_gacha_ids
 # 契约/数据产物校验（不联网）：
 FGO_WIKI="$PWD" .venv/bin/python scripts/gen_material_drops.py --check
 FGO_WIKI="$PWD" .venv/bin/python scripts/gen_servant_materials.py --check
+FGO_WIKI="$PWD" .venv/bin/python scripts/fetch_official_announcements.py --check
 ```
 
 - `raw/`、`cache/`、`.venv/` 不入库；新环境先用 `scripts/sync_all.py` 拉取（或从备份恢复 raw）。
