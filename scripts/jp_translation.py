@@ -12,7 +12,7 @@
 不修改 raw；不直接写 MD / servant_cards.json。调用方：
 - scripts/gen_jp_translations.py（生成缓存）
 - scripts/gen_canonical_servants.py + scripts/canonical_v2.py（canonical MD）
-- scripts/gen_servant_cards.py + card-render/build_data.py（CN_TL 投影）
+- scripts/gen_servant_cards.py + scripts/servant_card_parser.py（CN_TL 投影）
 """
 from __future__ import annotations
 

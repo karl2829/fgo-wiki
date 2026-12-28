@@ -1,28 +1,21 @@
-"""从 ~/fgo-wiki 的 MD 实体生成 data/<servant_id>.json（卡片数据源）。
+"""从 fgo-wiki canonical MD 解析从者卡模型（供 data/servant_cards.json 数据契约）。
+
+数据解析函数（parse_servant/parse_skills/parse_np/parse_bond 等），不包含卡片渲染
+或素材下载；由 scripts/gen_servant_cards.py 导入使用。
 
 原则：文本数据全部从 MD 文件解析，不读 Atlas API、不做数值补算。
 例外（MD 未收录的字段）：宝具日文原名从 raw/*.json 兜底，缺则留空。
-
-用法：
-  .venv/bin/python build_data.py 100100          # 内部 ID
-  .venv/bin/python build_data.py 100100 --no-assets
 """
 from __future__ import annotations
 
-import argparse
 import importlib.util
 import json
 import os
 import re
-import shutil
-import subprocess
 import sys
-import urllib.request
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
 WIKI = Path(os.environ.get("FGO_WIKI", str(Path.home() / "fgo-wiki"))).expanduser()
-ASSETS = ROOT / "assets"
 
 RANK_RE = re.compile(r"^(EX|[A-E]\+{0,2})$")
 
@@ -1014,85 +1007,3 @@ def parse_servant(sid: str, region: str = "CN", text: str | None = None,
         "art_pos": "50% 5%",
         **({"translated": True} if translated else {}),
     }
-
-
-def _download(url: str, dest: Path) -> bool:
-    if not url:
-        return False
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            dest.write_bytes(r.read())
-        return True
-    except Exception as e:
-        print(f"  ! 下载失败 {url}: {e}", file=sys.stderr)
-        return False
-
-
-def fetch_assets(d: dict) -> None:
-    ASSETS.mkdir(exist_ok=True)
-    # 职阶图标：优先用 fgo-wiki 本地素材（按稀有度取金/银/铜），其次 CDN
-    klass = (d.get("class", "") or "").lower()
-    rarity = int(d.get("rarity", 5))
-    tier = "gold" if rarity >= 4 else ("silver" if rarity == 3 else "bronze")
-    if klass:
-        dest = ASSETS / f"{klass}_{tier}.png"
-        local = WIKI / "assets/classes" / dest.name
-        if not dest.exists():
-            if local.exists():
-                shutil.copy(local, dest)
-                print(f"  职阶图标 → assets/{dest.name}（wiki 本地）")
-            elif d.get("class_icon_url") and _download(d["class_icon_url"], dest):
-                print(f"  职阶图标 → assets/{dest.name}（CDN）")
-    sid = d.get("servant_id")
-    wiki_srv = Path(os.path.expanduser("~/fgo-wiki/assets/servants"))
-    wiki_srv.mkdir(parents=True, exist_ok=True)
-
-    def _from_library(name: str, url: str, dest: Path) -> bool:
-        """素材库优先：assets/servants 里已有就直接复制，没有就下载到库里再复制。"""
-        lib = wiki_srv / name
-        if not lib.exists():
-            if not url or not _download(url, lib):
-                return False
-        shutil.copy(lib, dest)
-        return True
-
-    if d.get("art_url") and _from_library(f"art_{sid}.png", d["art_url"], ASSETS / f"art_{sid}.png"):
-        print(f"  立绘 → assets/art_{sid}.png（{d['art_url'].rsplit('/',1)[-1]}）")
-    for sk in d["skills"]:
-        icon = sk["icon"]
-        dest = ASSETS / icon
-        if dest.exists():
-            continue
-        url = next((u for u in
-                    (f"https://static.atlasacademy.io/CN/SkillIcons/{icon}",
-                     f"https://static.atlasacademy.io/JP/SkillIcons/{icon}")), "")
-        if _download(url, dest):
-            print(f"  技能图标 → assets/{icon}")
-    img = d.get("bond", {}).get("img_url")
-    if img and _from_library(f"bondce_{sid}.png", img, ASSETS / f"bond_ce_{sid}.png"):
-        print(f"  羁绊礼装 → assets/bond_ce_{sid}.png")
-
-
-def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("servant_id")
-    ap.add_argument("--no-assets", action="store_true")
-    a = ap.parse_args()
-
-    d = parse_servant(a.servant_id)
-    if not a.no_assets:
-        fetch_assets(d)
-
-    out = ROOT / "data" / f"{a.servant_id}.json"
-    out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    print(f"{out}  No.{d['no']} {d['name']} {d['class']} ★{d['rarity']}")
-    print(f"  技能 {len(d['skills'])}： " + " / ".join(f"{s['name']} {s['rank']} cd{s['cd']}" for s in d["skills"]))
-    print(f"  宝具 {d['np']['rank']} {d['np']['name']}（{len(d['np']['effects'])} 条效果）")
-    print(f"  羁绊礼装 {d['bond'].get('name','—')} {d['bond'].get('rarity','')} COST {d['bond'].get('cost','')}")
-
-
-if __name__ == "__main__":
-    sys.exit(main())

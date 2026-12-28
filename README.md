@@ -50,13 +50,11 @@ fgo-wiki/
 │   └── tokou/             # 特攻一览 + 万物特攻（技能/宝具解析）
 ├── references/            # 资料/语音（按内部 ID）与技能引用（按技能名），均一文件内中/日两段
 ├── raw/                   # 原始 API JSON（不入库，可重新拉取）
-├── assets/                # 出图素材库（classes/ cards/ stars/ skills/ items/ masters/ 入库，servants/ 本地缓存；见 assets/README.md）
-├── scripts/               # 同步、生成、渲染脚本
-├── card-render/           # 从者卡出图管线（pytakumi，附属子项目，规则见 card-render/RULES.md）
+├── scripts/               # 同步、生成、契约脚本（渲染/出图由 FGOUID 维护）
 ├── rules/                 # 各实体类型的生成规则（含 JP-only 试译规则 jp_translation.md）
 ├── overrides/             # 人工修正/核验名单（如 tokou_universal.json）
 ├── data/                  # 映射表、翻译表、同步状态
-├── generate.py            # 从者渲染内核（raw → MD 文本；CLI 转 gen_canonical_servants）
+├── generate.py            # 从者 MD 主生成脚本（raw → MD 文本；CLI 转 gen_canonical_servants）
 ├── RULES.md               # 生成规则总索引
 └── SCHEMA.md              # 数据结构说明
 ```
@@ -148,13 +146,9 @@ fgo-wiki/
 | `scripts/sync_items.py` | 道具 |
 | `scripts/gen_material_drops.py` | 素材掉落契约（Atlas JP 自由本 phase + CN/JP 道具名，生成 `data/material_drops.json`）|
 | `scripts/sync_campaigns.py` | 特殊奖励时段（CN 已公告 + JP 未来一年预估） |
-| `scripts/render_skill_card.py` | 技能卡图片渲染（Pillow） |
-| `scripts/render_noble_phantasm.py` | 宝具图渲染 |
 | `scripts/rebuild_servants_id.py` | 从者 ID 映射重建 |
-| `scripts/fetch_assets.py` | 素材库拉取（图标/技能/道具/主角头像与人物像/从者素材，本地优先） |
 | `scripts/audit_servants.py` | 从者 raw 审计（字段完整性抽查） |
-| `card-render/build_data.py` | 从者卡数据管线（raw → 内存 MD → JSON + 资产） |
-| `card-render/make_card.py` | 从者卡渲染（pytakumi，2200px 宽） |
+| `scripts/servant_card_parser.py` | 从者卡数据解析器（canonical MD → 模型 JSON；供 `gen_servant_cards.py` 生成契约，不做渲染） |
 
 ## 维护者本地环境
 
@@ -184,17 +178,9 @@ FGO_WIKI="$PWD" .venv/bin/python scripts/fetch_official_announcements.py --check
 - `raw/`、`cache/`、`.venv/` 不入库；新环境先用 `scripts/sync_all.py` 拉取（或从备份恢复 raw）。
 - 维护者完整流程见 FGOUID `docs/MAINTENANCE.md` 与 `docs/RELEASE.md`。
 
-## 从者卡出图
+## 渲染边界
 
-`card-render/` 是从者卡渲染管线，数据取自本仓库 raw（CN/JP）+ `generate.py` 的内存 MD；
-pytakumi 直接把 HTML/CSS 渲染成 PNG，不启浏览器。生成口径（效果四态、`∅`、日文名、
-资产、数值口径）见 [`card-render/RULES.md`](card-render/RULES.md)。
-
-```bash
-cd card-render
-.venv/bin/python build_data.py <内部ID>
-.venv/bin/python make_card.py <内部ID> -o out/card.png
-```
+卡片/技能卡/宝具卡等图片渲染与素材库由 FGOUID 维护；本仓库只提供数据、MD 与 `data/*.json` 契约，不包含出图脚本或渲染素材。
 
 ## 开源协议
 
