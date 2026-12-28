@@ -11,6 +11,7 @@
   craft_essences.json 礼装基础表（名/类型/效果/进度）
   ce_details.json     礼装详情（立绘/效果/ATK/HP/获取途径/解说）
   mystic_codes.json   御主礼装（MD 技能表 + raw 图标/立绘/解说）
+  alias_exceptions.json 别名清理例外（wiki overrides/alias_exceptions.json）
 
 目标：FGOUID 构建期只读 wiki `data/*.json` 契约，不再直读 wiki
 `entities/`、`raw/`、`references/` 或 `card-render` 代码。
@@ -958,6 +959,25 @@ def build_mystic_codes(wiki: Path = WIKI) -> dict:
     }
 
 
+
+# ---------------- 别名清理例外（wiki 主编译，FGOUID fix_default_aliases 使用） ----------------
+def build_alias_exceptions(wiki: Path = WIKI) -> dict:
+    p = wiki / "overrides" / "alias_exceptions.json"
+    keep: list[str] = []
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+        keep = [str(x) for x in (data.get("keep") or []) if str(x).strip()]
+    except Exception:
+        keep = []
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": _now(),
+        "source": ["overrides/alias_exceptions.json"],
+        "count": len(keep),
+        "keep": keep,
+    }
+
+
 def main() -> int:
     if not WIKI.is_dir():
         print(f"✗ wiki 不存在：{WIKI}")
@@ -978,10 +998,12 @@ def main() -> int:
     _write("ce_details.json", cd)
     mc = build_mystic_codes(WIKI)
     _write("mystic_codes.json", mc)
+    ax = build_alias_exceptions(WIKI)
+    _write("alias_exceptions.json", ax)
     print(f"✓ db contracts: voices={voices['count']} bond_bonus={bb['count']} "
           f"bondce={bc['count']} events={eg['counts']['events']} gacha={eg['counts']['gacha']} "
           f"servants={sb['count']} ce={ce['count']} ce_details={cd['count']} "
-          f"mystic={mc['count']}")
+          f"mystic={mc['count']} alias_exceptions={ax['count']}")
     return 0
 
 

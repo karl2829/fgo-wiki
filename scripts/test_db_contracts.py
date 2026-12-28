@@ -205,5 +205,16 @@ class TestBaseAndMystic(unittest.TestCase):
             self.assertEqual(m["skills"][0]["effects"][0]["vals"], ["30"])
 
 
+class TestAliasExceptions(unittest.TestCase):
+    def test_build_alias_exceptions(self):
+        with tempfile.TemporaryDirectory() as td:
+            w = Path(td)
+            _write(w / "overrides/alias_exceptions.json", json.dumps({
+                "keep": ["懂人心", "式姐", 1]}, ensure_ascii=False))
+            out = gc.build_alias_exceptions(w)
+            self.assertEqual(out["keep"], ["懂人心", "式姐", "1"])
+            self.assertEqual(out["count"], 3)
+
+
 if __name__ == "__main__":
     unittest.main()
