@@ -14,12 +14,13 @@
 | `rules/tokou.md` | 特攻 (`entities/tokou/`) + `data/tokou.json` | 技能/宝具特攻解析、目标集合、万物/多重特攻 |
 | `rules/jp_translation.md` | JP-only 从者中文试译（CN_TL）+ 缓存/人工覆盖 | 分层、字段 key、校验、canonical/card 投影 |
 | `rules/official_announcements.md` | 官网公告契约 (`data/official_announcements.json`) | 官网抓取/分类清洗/日期解析/一年保留/合并与无变化跳过/FGOUID 消费 |
+| `rules/gacha_probability.md` | 全局抽卡概率规则 (`data/gacha_probability.json`) + 机制页 | 基础/UP 概率、10 连=11 抽、330 抽保底、福袋/友情点、人工维护与校验 |
 
 ---
 
 ## 核心生成原则
 
-1. **数据来源严格限定**：所有数据必须来自本地 `~/fgo-wiki/raw/` 或 `entities/` 下的文件，不得引用互联网搜索结果或凭空编造。查不到就回复「知识库中暂无此数据」，并建议更精确的名称。
+1. **数据来源严格限定**：除 `rules/gacha_probability.md` 定义的全局规则契约（人工维护，必须在 `sources` 记录官方/社区来源与核对日期）外，所有数据必须来自本地 `~/fgo-wiki/raw/` 或 `entities/` 下的文件，不得引用互联网搜索结果或凭空编造。查不到就回复「知识库中暂无此数据」，并建议更精确的名称。
 2. **无区服实体模型**：`entities/` 里**不存在 CN/JP 目录，也不存在「国服实体 / 日服实体」**。
    - 从者/礼装：一份实体 MD，中文/日文是语言字段，`## 进度` 写国服实装状态；
    - 从者 raw 的 CN/JP 两份都是语言来源，日文名、宝具名、技能名以日服为准；
@@ -56,6 +57,7 @@
     ```
 14. **特性/特攻以 raw 结构化字段为准**：特性成员按 `rules/traits.md`，特攻从技能/宝具 `functions` 判定，不解析展示文本（见 `rules/tokou.md`）；`data/traits.json`、`data/tokou.json` 为下游契约，必须由脚本生成、不手改；`万物特攻` 只认人工核对的 `overrides/tokou_universal.json`。
 15. **JP-only 中文试译按 `rules/jp_translation.md`**：只处理 JP raw 存在、CN raw 缺失的从者；人工 > TM/缓存 > 离线 AI > 日文回退；不改变 `cn_released`、不伪造 `regions.CN`、资料/语音不标中文；同步默认不调 AI。
+16. **全局抽卡概率规则按 `rules/gacha_probability.md`**：`data/gacha_probability.json` 是人工维护的版本级规则契约，必须带 `sources`/`verified_at`；不按卡池复制概率、不随每日同步重写；官方未公开项写入 `unverified`，不得硬填数值。人读页为 `entities/mechanics/gacha_probability.md`。
 
 ---
 

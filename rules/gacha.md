@@ -1,6 +1,8 @@
 # 卡池契约（`data/gacha_ids.json`）
 
 `data/gacha_ids.json` 给下游 FGOUID 提供卡池名称、类型、时间和从者名单。
+
+> 抽卡基础概率、UP 概率、11 连保底与 330 抽确定召唤属于**全局规则**，维护在 `rules/gacha_probability.md` / `data/gacha_probability.json`；本文件不按卡池存概率。
 生成脚本：`scripts/gen_machine_data.py::gen_gacha_ids`。
 输入：`raw/atlas/nice_gacha.json`（Atlas CN 导出）+ `overrides/gacha_available.json`。
 

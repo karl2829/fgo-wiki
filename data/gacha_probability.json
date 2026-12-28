@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "kind": "gacha_probability",
+  "region": "CN",
+  "verified_at": "2026-12-28",
+  "sources": [
+    {
+      "id": "cn_probability_1509",
+      "type": "official",
+      "title": "《FGO》手游随机抽取类玩法概率公示",
+      "url": "https://game.bilibili.com/fgo/news.html#!news/0/1/1509",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "id": "cn_2027_newyear_pickup",
+      "type": "official",
+      "title": "【限时】「新年2027推荐召唤」！",
+      "url": "https://game.bilibili.com/fgo/news.html#!news/0/1/18778",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "id": "cn_2027_newyear_lucky_bag",
+      "type": "official",
+      "title": "【限时】「2027年新年福袋召唤（男女区别×职阶区别）」！",
+      "url": "https://game.bilibili.com/fgo/news.html#!news/0/1/18779",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "id": "cn_fp_pickup_18606",
+      "type": "official",
+      "title": "【限时】「哈贝特洛特友情点推荐召唤」！",
+      "url": "https://game.bilibili.com/fgo/news.html#!news/0/1/18606",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "id": "jp_2023_newyear",
+      "type": "official",
+      "title": "【追記・更新】【期間限定】2023年お正月キャンペーン！",
+      "url": "https://news.fate-go.jp/2023/newyear2023_cp/",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "id": "mooncell_7th_pickup",
+      "type": "community_wiki",
+      "title": "7周年纪念 Archetype：Earth 推荐召唤",
+      "url": "https://fgo.wiki/w/7%E5%91%A8%E5%B9%B4%E7%BA%AA%E5%BF%B5_Archetype%EF%BC%9AEarth_%E6%8E%A8%E8%8D%90%E5%8F%AC%E5%94%A4",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "id": "mooncell_2024_bhima",
+      "type": "community_wiki",
+      "title": "平面之月 怖军推荐召唤（国服 2024）",
+      "url": "https://fgo.wiki/w/%E5%A5%8F%E7%AB%A0%E2%85%A0_%E8%99%9A%E6%95%B0%E7%BD%97%E9%92%88%E5%86%85%E7%95%8C_%E5%B9%B3%E9%9D%A2%E4%B9%8B%E6%9C%88/%E5%8D%A1%E6%B1%A0%E8%AF%A6%E6%83%85",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "id": "mooncell_1200man_pickup",
+      "type": "community_wiki",
+      "title": "1200万下载纪念推荐召唤",
+      "url": "https://fgo.wiki/w/1200%E4%B8%87%E4%B8%8B%E8%BD%BD%E7%BA%AA%E5%BF%B5%E6%8E%A8%E8%8D%90%E5%8F%AC%E5%94%A4",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "id": "mooncell_friend_point",
+      "type": "community_wiki",
+      "title": "友情点召唤",
+      "url": "https://fgo.wiki/w/%E5%8F%8B%E6%83%85%E7%82%B9%E5%8F%AC%E5%94%A4",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "id": "gamewith_rates",
+      "type": "community_guide",
+      "title": "【FGO】ガチャの確率と演出の種類一覧",
+      "url": "https://gamewith.jp/fgo/article/show/189843",
+      "retrieved_at": "2026-12-28"
+    }
+  ],
+  "base_rates": {
+    "source_ids": ["cn_probability_1509"],
+    "unit": "probability_per_card",
+    "servant": {
+      "5": 0.01,
+      "4": 0.03,
+      "3": 0.4
+    },
+    "ce": {
+      "5": 0.04,
+      "4": 0.12,
+      "3": 0.4
+    }
+  },
+  "pickup_rates": {
+    "source_ids": [
+      "cn_2027_newyear_pickup",
+      "jp_2023_newyear",
+      "mooncell_7th_pickup",
+      "mooncell_2024_bhima",
+      "mooncell_1200man_pickup",
+      "gamewith_rates"
+    ],
+    "unit": "probability_per_card",
+    "count_semantics": "key 为同稀有度、同类型同时推荐召唤的数量；value 为每张推荐召唤对象在该数量下的单抽概率",
+    "servant": {
+      "5": {
+        "1": 0.008,
+        "2": 0.004
+      },
+      "4": {
+        "1": 0.021,
+        "2": 0.012,
+        "3": 0.008
+      },
+      "3": {
+        "1": 0.04
+      }
+    },
+    "ce": {
+      "5": {
+        "1": 0.028
+      },
+      "4": {
+        "1": 0.04
+      },
+      "3": {
+        "1": 0.08
+      }
+    },
+    "notes": "同稀有度其他对象分摊对应基础档位中扣掉推荐召唤对象后的剩余概率；逐项概率以游戏内召唤详情为准。"
+  },
+  "summon": {
+    "source_ids": ["cn_probability_1509", "cn_2027_newyear_pickup"],
+    "single": {
+      "cost_quartz": 3,
+      "cost_ticket": 1,
+      "draws": 1
+    },
+    "ten_pull": {
+      "cost_quartz": 30,
+      "base_draws": 10,
+      "bonus_draws": 1,
+      "total_draws": 11
+    },
+    "guarantees": {
+      "applies_to": "ten_pull",
+      "minimum_four_star_plus_cards": 1,
+      "minimum_three_star_plus_servants": 1,
+      "four_star_plus_includes": "servants_and_ce",
+      "slot_distribution": "not_published"
+    }
+  },
+  "pity": {
+    "source_ids": ["cn_2027_newyear_pickup"],
+    "scope": "limited_pickup",
+    "target": "featured_5star_servant",
+    "threshold_summons": 330,
+    "equivalent_cost_quartz_at_ten_pull": 900,
+    "per_gacha_page_counter": true,
+    "carry_over_between_pools": false,
+    "new_pool_starts_at_zero": true,
+    "reset_on_target": true,
+    "daily_lineup_change_separate_counter": true,
+    "counted_summons": [
+      "paid_quartz_single",
+      "free_quartz_single",
+      "summon_ticket",
+      "ten_pull_base",
+      "ten_pull_bonus",
+      "daily_paid_single"
+    ],
+    "notes": "限时推荐召唤前 329 次未出当期推荐召唤 ★5 从者时，第 330 次必定获得；329 次内提前获得或第 330 次触发后计数重置；各卡池页面、日替内容分别计数且不继承；11 连内满足条件时在该 11 连内触发，4★以上/3★以上保底另行适用；不适用于剧情召唤、友情点召唤、福袋。"
+  },
+  "special": {
+    "lucky_bag": {
+      "source_ids": ["cn_2027_newyear_lucky_bag"],
+      "cost_paid_quartz": 15,
+      "draws": 11,
+      "guarantees": {
+        "limited_five_star_servants": 1,
+        "four_star_plus_cards": 1,
+        "three_star_plus_servants": 1
+      },
+      "pity_330": false,
+      "per_servant_rates": null,
+      "notes": "各福袋池仅可从该池官方列出的召唤对象中获取；公告未列出每骑 ★5 的概率。"
+    },
+    "friend_point": {
+      "source_ids": ["mooncell_friend_point", "cn_fp_pickup_18606"],
+      "cost": {
+        "1": 200,
+        "10": 2000,
+        "100": 20000
+      },
+      "daily_free_draws": 10,
+      "pickup_four_star_multiplier": 3,
+      "base_rates": null,
+      "base_rates_status": "not_officially_disclosed",
+      "notes": "官方概率公示仅覆盖圣晶石/呼符召唤；友情点常驻池完整基础概率未公开。限时友情点推荐召唤指定 ★4 从者出现概率为常驻的 3 倍。"
+    }
+  },
+  "unverified": [
+    {
+      "id": "multi_ce_pickup_rates",
+      "detail": "同稀有度多张礼装同时推荐召唤时的单张概率分摊未找到官方公开说明"
+    },
+    {
+      "id": "non_featured_individual_rates",
+      "detail": "非推荐召唤对象在每个卡池中的逐项概率需以游戏内召唤详情/完整池内名单为准"
+    },
+    {
+      "id": "guaranteed_slot_distribution",
+      "detail": "11 连保底槽中 ★4 以上与 ★3 以上从者的具体概率分布未公开"
+    },
+    {
+      "id": "friend_point_base_rates",
+      "detail": "友情点常驻池完整基础概率未公开"
+    },
+    {
+      "id": "lucky_bag_per_servant_rates",
+      "detail": "福袋每骑 ★5 从者的概率未在公告中列出"
+    }
+  ]
+}

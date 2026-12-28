@@ -88,6 +88,7 @@ fgo-wiki/
 | `ascension.json` | 战斗形象（第1/2/3阶段+灵衣）的阵营/属性/特性；含属性覆盖、traitAdd、Mooncell 灵衣名（`forms`；`items` 为旧灵基字段兼容）| `scripts/gen_machine_data.py` |
 | `servant_cno.json` | 内部 id → 图鉴编号 | 同上 |
 | `gacha_ids.json` | 卡池 id → 名称/货币类型/时间/`featured`（UP 从者）/可选 `available`（特殊池官方召唤对象从者，见 `rules/gacha.md`）| `scripts/gen_machine_data.py` |
+| `gacha_probability.json` | 全局抽卡概率与保底规则（基础/UP 概率、10 连=11 抽、330 抽保底、福袋/友情点；不按卡池 ID 存；`schema_version=1`，见 `rules/gacha_probability.md`）| 人工维护（带来源与核对日期）|
 | `quests.json` | 关卡名 | 同上（`gen_machine_data.py`） |
 | `shops.json` | 商店名 | 同上（`gen_machine_data.py`） |
 | `ce_names.json` | 礼装 id → 名称（含 1~2★）| 同上 |
@@ -164,6 +165,7 @@ FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_official_announcements
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_daily_sync
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_db_contracts
+FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_gacha_probability
 # 从者素材需求契约回归（示例从者需要 raw/）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_servant_materials
 # 从者资源值回归（需要 raw/ 下已有从者数据）：

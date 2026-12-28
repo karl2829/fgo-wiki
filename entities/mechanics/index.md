@@ -1,6 +1,6 @@
 # FGO 战斗机制文档索引
 
-> 最后更新：2026-08-16 | 共 21 个文档
+> 最后更新：2026-12-28 | 共 24 个文档
 
 本目录包含 FGO 游戏底层机制的结构化文档，涵盖从战斗计算到从者养成的完整知识体系。
 
@@ -16,6 +16,7 @@
 | [指令卡系统](./command_card.md) | 首位加成 + 位置补正 + Chain 系统 + Extra Attack |
 | [战斗机制（MISS/GUARD/暴击）](./battle_mechanics.md) | MISS/GUARD 判定 + 暴击概率 + 暴击星分配 |
 | [宝具系统](./noble_phantasm_system.md) | 宝具等级 + Over Charge + 宝具封印 + 强化 |
+| [抽卡概率与保底规则](./gacha_probability.md) | 基础/UP概率 + 10连=11抽 + 330抽保底 + 福袋/友情点 |
 | [从者养成系统](./servant_ascension_skill.md) | 灵基再临 + 技能强化 + 宝具强化 + 附加技能 + 羁绊 |
 | [敌方 AI 与行动模式](./enemy_ai.md) | 行动次数 + 气槽系统 + 攻击偏好 + Break 机制 |
 | [职阶与阵营克制](./class_affinity.md) | 职阶克制 + 阵营克制 + 兽阶从者克制 |
@@ -52,6 +53,7 @@
 - [Buff 系统与计算](./buff_system.md)
 - [战斗机制（MISS/GUARD/暴击）](./battle_mechanics.md)
 - [宝具系统](./noble_phantasm_system.md)
+- [抽卡概率与保底规则](./gacha_probability.md)
 
 ### 从者与养成
 - [从者养成系统](./servant_ascension_skill.md)
