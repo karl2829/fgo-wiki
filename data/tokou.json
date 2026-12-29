@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T20:32:35+08:00",
+ "generated_at": "2026-12-29T19:26:28+08:00",
  "source": [
   "raw/servants/CN",
   "raw/servants/JP",
@@ -11,8 +11,8 @@
  "count": 228,
  "counts": {
   "servants": 228,
-  "cn": 202,
-  "jp_only": 26,
+  "cn": 203,
+  "jp_only": 25,
   "multiple": 72,
   "universal": 32,
   "targets": 89
@@ -5672,13 +5672,13 @@
   },
   "106500": {
    "id": "106500",
-   "name": "ロード・ログレス",
-   "name_jp": "ロード・ログレス",
+   "name": "领主洛格雷斯",
+   "name_jp": "领主洛格雷斯",
    "collection_no": 461,
    "class": "saber",
    "class_cn": "剑士",
    "class_rank": 0,
-   "jp_only": true,
+   "jp_only": false,
    "multiple": false,
    "universal": false,
    "universal_states": [],
@@ -5686,7 +5686,7 @@
    "attacks": [
     {
      "source": "np",
-     "title": "かくて、約束された勝利の剣",
+     "title": "如斯，誓约胜利之剑",
      "target_groups": [
       "threatToHumanity"
      ]
@@ -9993,11 +9993,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -12192,11 +12192,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -14960,11 +14960,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -19695,11 +19695,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -20304,11 +20304,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -26045,11 +26045,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -26274,11 +26274,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -27483,11 +27483,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -32040,11 +32040,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -36245,11 +36245,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -41432,11 +41432,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -42031,11 +42031,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -42968,11 +42968,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -49502,11 +49502,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -50161,11 +50161,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -55684,11 +55684,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -60071,11 +60071,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -62113,11 +62113,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -63801,11 +63801,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -63930,11 +63930,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -64928,11 +64928,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {
@@ -74433,11 +74433,11 @@
     {
      "id": "106500",
      "collection_no": 461,
-     "name": "ロード・ログレス",
+     "name": "领主洛格雷斯",
      "class": "saber",
      "class_cn": "剑士",
      "class_rank": 0,
-     "jp_only": true,
+     "jp_only": false,
      "note": ""
     },
     {

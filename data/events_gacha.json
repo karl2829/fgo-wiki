@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T20:39:48+08:00",
+ "generated_at": "2026-12-29T19:33:33+08:00",
  "source": [
   "entities/events",
   "entities/gacha",
@@ -5238,7 +5238,7 @@
    "status": "未来 ⚠预估",
    "start_time": "2026-12-31",
    "end_time": "2027-01-14",
-   "up_servants": "美游·艾德费尔特 / 阿周那〔Alter〕 / 马嘶 / 大黑天 / 吾绰 / 梅柳齐娜 / ＵＤＫ－巴格斯特 / 武田晴信 / 永仓新八 / 由井正雪 / 方巿 / 图坦卡蒙 / Phantasmoon / 比肖内 / 罗德·罗格里斯",
+   "up_servants": "美游·艾德费尔特 / 阿周那〔Alter〕 / 马嘶 / 大黑天 / 吾绰 / 梅柳齐娜 / ＵＤＫ－巴格斯特 / 武田晴信 / 永仓新八 / 由井正雪 / 方巿 / 图坦卡蒙 / Phantasmoon / 比肖内 / 领主洛格雷斯",
    "up_ids": "504100,703300,203300,504700,604600,901700,204900,405200,704800,505400,1101900,205300,2800900,305700,106500",
    "banner": "https://cdn.jsdelivr.net/gh/karl2829/fgo-images@main/fgo/gacha/20261231_新年2026推荐召唤.png",
    "file": "entities/gacha/20261231_新年2026推荐召唤.md"

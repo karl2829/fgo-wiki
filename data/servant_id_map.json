@@ -443,6 +443,12 @@
     "collectionNo": 456,
     "className": "saber"
   },
+  "106500": {
+    "name": "领主洛格雷斯",
+    "name_jp": "领主洛格雷斯",
+    "collectionNo": 461,
+    "className": "saber"
+  },
   "1100100": {
     "name": "安哥拉曼纽",
     "name_jp": "安哥拉曼纽",
@@ -2770,12 +2776,6 @@
     "name_jp": "アスカラポス",
     "collectionNo": 471,
     "className": "alterEgo"
-  },
-  "106500": {
-    "name": "ロード・ログレス",
-    "name_jp": "ロード・ログレス",
-    "collectionNo": 461,
-    "className": "saber"
   },
   "106600": {
     "name": "ジャック・ド・モレー",

@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T20:30:53+08:00",
+ "generated_at": "2026-12-29T19:24:47+08:00",
  "source": [
   "raw/atlas/nice_war.json"
  ],
  "desc": "关卡 id → 名称/类型/所属 war",
- "count": 15431,
+ "count": 15432,
  "counts": {
-  "quests": 15431,
+  "quests": 15432,
   "wars": 232
  },
  "items": {
@@ -92587,6 +92587,12 @@
   },
   "94147001": {
    "name": "Ｕ－奥尔加玛丽体验关卡",
+   "type": "event",
+   "war": "迦勒底之门",
+   "war_id": 9999
+  },
+  "94152601": {
+   "name": "领主洛格雷斯体验关卡",
    "type": "event",
    "war": "迦勒底之门",
    "war_id": 9999

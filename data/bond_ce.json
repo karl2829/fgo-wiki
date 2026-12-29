@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T20:30:52+08:00",
+ "generated_at": "2026-12-29T19:24:46+08:00",
  "source": [
   "raw/atlas/basic_equip.json"
  ],
  "desc": "羁绊礼装 id → 归属从者（bondEquipOwner）",
- "count": 449,
+ "count": 450,
  "counts": {
-  "ces": 449
+  "ces": 450
  },
  "items": {
   "9300010": {
@@ -1805,6 +1805,10 @@
   "9311670": {
    "svt_id": "800100",
    "name": "向着约定的未来"
+  },
+  "9311680": {
+   "svt_id": "106500",
+   "name": "时刻的终点"
   }
  }
 }

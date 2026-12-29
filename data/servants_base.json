@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T20:39:48+08:00",
+ "generated_at": "2026-12-29T19:33:33+08:00",
  "source": [
   "entities/servants",
   "data/alias_map.json",
@@ -1796,13 +1796,12 @@
    "file": "entities/servants/106400.md"
   },
   "106500": {
-   "name_cn": "罗德·罗格里斯",
+   "name_cn": "领主洛格雷斯",
    "name_jp": "ロード・ログレス",
    "aliases": [
     "ログレス",
     "ロード",
-    "冠呆",
-    "领主洛格雷斯"
+    "冠呆"
    ],
    "servant_class": "saber",
    "rarity": 5,
@@ -1819,7 +1818,7 @@
    "max_level": 90,
    "star_rate": "102%",
    "death_rate": "17.5%",
-   "cn_released": 0,
+   "cn_released": 1,
    "file": "entities/servants/106500.md"
   },
   "106600": {
