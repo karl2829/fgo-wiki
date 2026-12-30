@@ -8,6 +8,7 @@ fgo-wiki 是 FGOUID 的上游数据仓库（Atlas/官网 → raw → entities/da
 - **主检出目录 `~/fgo-wiki` 保持 `main`**：每日 20:00 的 `scripts/daily_sync.py` 会在这里同步、生成数据提交并推送 `main`（FGOUID 只消费已推送的 `main`）。功能/bug 用 `git worktree` 短分支开发，不能长期占用主检出。
 - **文档/契约先行**：改生成规则或字段，先改 `rules/`、`README.md`、schema/契约文档与测试，再改生成脚本。
 - **数据提交独立**：`data/`、`entities/`、`references/` 的生成结果用 `data:` 单独提交；不要把每日脏数据、缓存、`raw/` 或临时文件混入功能提交。
+- **Mila 帮助目录**：`help/fgouid/` 是 FGOUID `docs/mila-help/` 的导出镜像，供 Mila 只读使用；不要手改导出文件，改源后从 FGOUID 导出并作为普通文档提交。`help/` 不加入 `scripts/daily_sync.py` 的 `DATA_PATHS`，也不混入 `data:` 提交。
 - **门禁全绿再合并**：
   ```bash
   FGO_WIKI="$PWD" .venv/bin/python scripts/gen_material_drops.py --check

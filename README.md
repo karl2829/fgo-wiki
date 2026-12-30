@@ -49,6 +49,8 @@ fgo-wiki/
 │   ├── bond-ce/           # 羁绊加成礼装 → 从者归属（8 张限定礼装 + 从者反查）
 │   └── tokou/             # 特攻一览 + 万物特攻（技能/宝具解析）
 ├── references/            # 资料/语音（按内部 ID）与技能引用（按技能名），均一文件内中/日两段
+├── help/                  # Mila 只读帮助（非每日同步；由 FGOUID docs/mila-help 导出）
+│   └── fgouid/            # FGOUID/GsCore 使用手册（Markdown）
 ├── raw/                   # 原始 API JSON（不入库，可重新拉取）
 ├── scripts/               # 同步、生成、契约脚本（渲染/出图由 FGOUID 维护）
 ├── rules/                 # 各实体类型的生成规则（含 JP-only 试译规则 jp_translation.md）
@@ -58,6 +60,10 @@ fgo-wiki/
 ├── RULES.md               # 生成规则总索引
 └── SCHEMA.md              # 数据结构说明
 ```
+
+`help/fgouid/` 是给 Mila 只读检索的 FGOUID 使用手册，由 FGOUID 仓库的
+`docs/mila-help/` 导出。它属于文档目录，不参与 `scripts/daily_sync.py` 的每日数据提交，
+也不应手工改写导出文件。
 
 ## 数据规模
 
