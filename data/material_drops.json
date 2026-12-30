@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T20:03:57+08:00",
+ "generated_at": "2026-12-30T20:39:22+08:00",
  "source": {
   "drops": "https://api.atlasacademy.io/nice/JP/quest/{qid}/{phase}",
   "names": "https://api.atlasacademy.io/export/{CN,JP}/nice_item.json",
@@ -26627,7 +26627,7 @@
    "consume": 15,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 9960,
+   "runs": 9965,
    "enemies": [
     [
      {
@@ -26668,42 +26668,42 @@
     {
      "item_id": 1,
      "num": 10000,
-     "runs": 9960,
-     "drop_count": 14012,
-     "drop_expected": 1.4068273092369479,
-     "drop_variance": 1.0928341944946167
+     "runs": 9965,
+     "drop_count": 14018,
+     "drop_expected": 1.4067235323632714,
+     "drop_variance": 1.092588270105546
     },
     {
      "item_id": 6001,
      "num": 1,
-     "runs": 9960,
-     "drop_count": 1109,
-     "drop_expected": 0.11134538152610442,
-     "drop_variance": 0.10377728405337386
+     "runs": 9965,
+     "drop_count": 1111,
+     "drop_expected": 0.11149021575514301,
+     "drop_variance": 0.10388743178402611
     },
     {
      "item_id": 6002,
      "num": 1,
-     "runs": 9960,
+     "runs": 9965,
      "drop_count": 547,
-     "drop_expected": 0.054919678714859435,
-     "drop_variance": 0.05190871932352364
+     "drop_expected": 0.05489212242849975,
+     "drop_variance": 0.051884183965436634
     },
     {
      "item_id": 6003,
      "num": 1,
-     "runs": 9960,
-     "drop_count": 2292,
-     "drop_expected": 0.23012048192771084,
-     "drop_variance": 0.20951539867674332
+     "runs": 9965,
+     "drop_count": 2293,
+     "drop_expected": 0.23010536879076768,
+     "drop_variance": 0.20949100655989258
     },
     {
      "item_id": 6516,
      "num": 1,
-     "runs": 9960,
-     "drop_count": 8012,
-     "drop_expected": 0.804417670682731,
-     "drop_variance": 0.6812938671041229
+     "runs": 9965,
+     "drop_count": 8017,
+     "drop_expected": 0.8045158053186151,
+     "drop_variance": 0.6811718977078144
     }
    ]
   },
@@ -29862,7 +29862,7 @@
    "consume": 14,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 1528,
+   "runs": 1529,
    "enemies": [
     [
      {
@@ -29907,50 +29907,50 @@
     {
      "item_id": 1,
      "num": 20000,
-     "runs": 1528,
-     "drop_count": 1267,
-     "drop_expected": 0.8291884816753927,
-     "drop_variance": 0.659081986717274
+     "runs": 1529,
+     "drop_count": 1268,
+     "drop_expected": 0.8293001962066711,
+     "drop_variance": 0.6586697324672389
     },
     {
      "item_id": 1,
      "num": 30000,
-     "runs": 1528,
+     "runs": 1529,
      "drop_count": 955,
-     "drop_expected": 0.625,
-     "drop_variance": 0.5069580877537656
+     "drop_expected": 0.6245912361020275,
+     "drop_variance": 0.5068817863367564
     },
     {
      "item_id": 1,
      "num": 50000,
-     "runs": 1528,
+     "runs": 1529,
      "drop_count": 327,
-     "drop_expected": 0.21400523560209425,
-     "drop_variance": 0.16831714993982658
+     "drop_expected": 0.21386527141922826,
+     "drop_variance": 0.16823694780491646
     },
     {
      "item_id": 6004,
      "num": 1,
-     "runs": 1528,
-     "drop_count": 724,
-     "drop_expected": 0.4738219895287958,
-     "drop_variance": 0.421056240721121
+     "runs": 1529,
+     "drop_count": 725,
+     "drop_expected": 0.47416612164813604,
+     "drop_variance": 0.4209617551080506
     },
     {
      "item_id": 6104,
      "num": 1,
-     "runs": 1528,
+     "runs": 1529,
      "drop_count": 75,
-     "drop_expected": 0.04908376963350786,
-     "drop_variance": 0.04670511936967054
+     "drop_expected": 0.04905166775670373,
+     "drop_variance": 0.04667612887319844
     },
     {
      "item_id": 6512,
      "num": 1,
-     "runs": 1528,
+     "runs": 1529,
      "drop_count": 919,
-     "drop_expected": 0.6014397905759162,
-     "drop_variance": 0.5306331581275265
+     "drop_expected": 0.6010464355788097,
+     "drop_variance": 0.5305224644653626
     }
    ]
   },
@@ -36679,7 +36679,7 @@
    "consume": 21,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 4195,
+   "runs": 4200,
    "enemies": [
     [
      {
@@ -36728,42 +36728,42 @@
     {
      "item_id": 1,
      "num": 15000,
-     "runs": 4195,
-     "drop_count": 3478,
-     "drop_expected": 0.8290822407628129,
-     "drop_variance": 0.6524682800731847
+     "runs": 4200,
+     "drop_count": 3481,
+     "drop_expected": 0.8288095238095238,
+     "drop_variance": 0.6520395445627644
     },
     {
      "item_id": 1,
      "num": 20000,
-     "runs": 4195,
-     "drop_count": 4186,
-     "drop_expected": 0.9978545887961859,
-     "drop_variance": 0.7989939654981321
+     "runs": 4200,
+     "drop_count": 4193,
+     "drop_expected": 0.9983333333333333,
+     "drop_variance": 0.7994732872906247
     },
     {
      "item_id": 6002,
      "num": 1,
-     "runs": 4195,
-     "drop_count": 941,
-     "drop_expected": 0.22431466030989272,
-     "drop_variance": 0.2036051274793493
+     "runs": 4200,
+     "drop_count": 942,
+     "drop_expected": 0.22428571428571428,
+     "drop_variance": 0.20355390739291668
     },
     {
      "item_id": 6102,
      "num": 1,
-     "runs": 4195,
+     "runs": 4200,
      "drop_count": 1192,
-     "drop_expected": 0.2841477949940405,
-     "drop_variance": 0.2616346753378883
+     "drop_expected": 0.2838095238095238,
+     "drop_variance": 0.26141915875662003
     },
     {
      "item_id": 6530,
      "num": 1,
-     "runs": 4195,
-     "drop_count": 3083,
-     "drop_expected": 0.73492252681764,
-     "drop_variance": 0.614981843066575
+     "runs": 4200,
+     "drop_count": 3084,
+     "drop_expected": 0.7342857142857143,
+     "drop_variance": 0.6147803898887491
     }
    ]
   },
@@ -39901,7 +39901,7 @@
    "consume": 20,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 2562,
+   "runs": 2590,
    "enemies": [
     [
      {
@@ -39950,26 +39950,26 @@
     {
      "item_id": 1,
      "num": 15000,
-     "runs": 2562,
-     "drop_count": 4626,
-     "drop_expected": 1.8056206088992974,
-     "drop_variance": 1.4584924104770989
+     "runs": 2590,
+     "drop_count": 4685,
+     "drop_expected": 1.808880308880309,
+     "drop_variance": 1.4702185217828323
     },
     {
      "item_id": 6004,
      "num": 1,
-     "runs": 2562,
-     "drop_count": 1293,
-     "drop_expected": 0.5046838407494145,
-     "drop_variance": 0.4484356868063284
+     "runs": 2590,
+     "drop_count": 1309,
+     "drop_expected": 0.5054054054054054,
+     "drop_variance": 0.4470545864520372
     },
     {
      "item_id": 6502,
      "num": 1,
-     "runs": 2562,
-     "drop_count": 1443,
-     "drop_expected": 0.563231850117096,
-     "drop_variance": 0.47960032810661085
+     "runs": 2590,
+     "drop_count": 1454,
+     "drop_expected": 0.5613899613899614,
+     "drop_variance": 0.4796210877323276
     }
    ]
   },
@@ -42848,7 +42848,7 @@
    "consume": 20,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 1094,
+   "runs": 1095,
    "enemies": [
     [
      {
@@ -42889,34 +42889,34 @@
     {
      "item_id": 1,
      "num": 20000,
-     "runs": 1094,
-     "drop_count": 895,
-     "drop_expected": 0.8180987202925045,
-     "drop_variance": 0.6795989435848201
+     "runs": 1095,
+     "drop_count": 896,
+     "drop_expected": 0.8182648401826484,
+     "drop_variance": 0.6790079553897139
     },
     {
      "item_id": 1,
      "num": 30000,
-     "runs": 1094,
-     "drop_count": 624,
-     "drop_expected": 0.5703839122486288,
-     "drop_variance": 0.45753013609959337
+     "runs": 1095,
+     "drop_count": 625,
+     "drop_expected": 0.5707762557077626,
+     "drop_variance": 0.45728047548688155
     },
     {
      "item_id": 6107,
      "num": 1,
-     "runs": 1094,
+     "runs": 1095,
      "drop_count": 545,
-     "drop_expected": 0.49817184643510054,
-     "drop_variance": 0.44601678288460217
+     "drop_expected": 0.4977168949771689,
+     "drop_variance": 0.4458357333066206
     },
     {
      "item_id": 6537,
      "num": 1,
-     "runs": 1094,
-     "drop_count": 470,
-     "drop_expected": 0.4296160877513711,
-     "drop_variance": 0.38433708943902617
+     "runs": 1095,
+     "drop_count": 472,
+     "drop_expected": 0.43105022831050227,
+     "drop_variance": 0.3862379270908985
     }
    ]
   },
@@ -55188,7 +55188,7 @@
      "amount": 1
     }
    ],
-   "runs": 17811,
+   "runs": 17815,
    "enemies": [
     [
      {
@@ -55233,18 +55233,18 @@
     {
      "item_id": 6501,
      "num": 1,
-     "runs": 17811,
-     "drop_count": 4102,
-     "drop_expected": 0.23030711358149458,
-     "drop_variance": 0.21163841774782197
+     "runs": 17815,
+     "drop_count": 4103,
+     "drop_expected": 0.23031153522312658,
+     "drop_variance": 0.211633084707506
     },
     {
      "item_id": 6526,
      "num": 1,
-     "runs": 17811,
-     "drop_count": 22764,
-     "drop_expected": 1.2780865757116389,
-     "drop_variance": 0.24736873613140103
+     "runs": 17815,
+     "drop_count": 22769,
+     "drop_expected": 1.2780802694358686,
+     "drop_variance": 0.2473554701479009
     }
    ]
   },
@@ -61172,7 +61172,7 @@
    "consume": 21,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 155,
+   "runs": 156,
    "enemies": [
     [
      {
@@ -61221,58 +61221,58 @@
     {
      "item_id": 1,
      "num": 20000,
-     "runs": 155,
-     "drop_count": 169,
-     "drop_expected": 1.0903225806451613,
-     "drop_variance": 0.7320485965647257
+     "runs": 156,
+     "drop_count": 171,
+     "drop_expected": 1.0961538461538463,
+     "drop_variance": 0.7326302729528535
     },
     {
      "item_id": 1,
      "num": 50000,
-     "runs": 155,
-     "drop_count": 79,
-     "drop_expected": 0.5096774193548387,
-     "drop_variance": 0.4073732718894009
+     "runs": 156,
+     "drop_count": 80,
+     "drop_expected": 0.5128205128205128,
+     "drop_variance": 0.4062861869313482
     },
     {
      "item_id": 6004,
      "num": 1,
-     "runs": 155,
+     "runs": 156,
      "drop_count": 53,
-     "drop_expected": 0.3419354838709677,
-     "drop_variance": 0.27842480100544614
+     "drop_expected": 0.33974358974358976,
+     "drop_variance": 0.2773779983457403
     },
     {
      "item_id": 6104,
      "num": 1,
-     "runs": 155,
+     "runs": 156,
      "drop_count": 26,
-     "drop_expected": 0.16774193548387098,
-     "drop_variance": 0.15349811478843736
+     "drop_expected": 0.16666666666666666,
+     "drop_variance": 0.15268817204301074
     },
     {
      "item_id": 6204,
      "num": 1,
-     "runs": 155,
+     "runs": 156,
      "drop_count": 5,
-     "drop_expected": 0.03225806451612903,
-     "drop_variance": 0.03142019271051529
+     "drop_expected": 0.03205128205128205,
+     "drop_variance": 0.031224152191894127
     },
     {
      "item_id": 6512,
      "num": 1,
-     "runs": 155,
+     "runs": 156,
      "drop_count": 72,
-     "drop_expected": 0.4645161290322581,
-     "drop_variance": 0.4191872643485547
+     "drop_expected": 0.46153846153846156,
+     "drop_variance": 0.41786600496277915
     },
     {
      "item_id": 6565,
      "num": 1,
-     "runs": 155,
+     "runs": 156,
      "drop_count": 15,
-     "drop_expected": 0.0967741935483871,
-     "drop_variance": 0.08797653958944282
+     "drop_expected": 0.09615384615384616,
+     "drop_variance": 0.08746898263027296
     }
    ]
   },
@@ -62587,7 +62587,7 @@
      "amount": 1
     }
    ],
-   "runs": 16533,
+   "runs": 16536,
    "enemies": [
     [
      {
@@ -62620,26 +62620,26 @@
     {
      "item_id": 6522,
      "num": 1,
-     "runs": 16533,
-     "drop_count": 7149,
-     "drop_expected": 0.4324079114498276,
-     "drop_variance": 0.3586810936998054
+     "runs": 16536,
+     "drop_count": 7150,
+     "drop_expected": 0.43238993710691825,
+     "drop_variance": 0.3586581160983087
     },
     {
      "item_id": 6523,
      "num": 1,
-     "runs": 16533,
-     "drop_count": 16533,
+     "runs": 16536,
+     "drop_count": 16536,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6541,
      "num": 1,
-     "runs": 16533,
-     "drop_count": 4338,
-     "drop_expected": 0.26238432226456176,
-     "drop_variance": 0.1935504966136179
+     "runs": 16536,
+     "drop_count": 4339,
+     "drop_expected": 0.26239719400096756,
+     "drop_variance": 0.19355661174658612
     }
    ]
   },
@@ -62667,7 +62667,7 @@
      "amount": 1
     }
    ],
-   "runs": 14805,
+   "runs": 14811,
    "enemies": [
     [
      {
@@ -62680,18 +62680,18 @@
     {
      "item_id": 6502,
      "num": 1,
-     "runs": 14805,
-     "drop_count": 21138,
-     "drop_expected": 1.4277608915906788,
-     "drop_variance": 0.3334227420667543
+     "runs": 14811,
+     "drop_count": 21147,
+     "drop_expected": 1.4277901559651611,
+     "drop_variance": 0.33352610207999595
     },
     {
      "item_id": 6502,
      "num": 2,
-     "runs": 14805,
+     "runs": 14811,
      "drop_count": 1,
-     "drop_expected": 6.754474839581223e-05,
-     "drop_variance": 6.754474839581223e-05
+     "drop_expected": 6.751738572682465e-05,
+     "drop_variance": 6.751738572682465e-05
     }
    ]
   },
@@ -62791,7 +62791,7 @@
      "amount": 1
     }
    ],
-   "runs": 15956,
+   "runs": 15971,
    "enemies": [
     [
      {
@@ -62810,10 +62810,10 @@
     {
      "item_id": 6546,
      "num": 1,
-     "runs": 15956,
-     "drop_count": 20954,
-     "drop_expected": 1.3132364001002759,
-     "drop_variance": 0.21513284063295654
+     "runs": 15971,
+     "drop_count": 20973,
+     "drop_expected": 1.3131926616993301,
+     "drop_variance": 0.21511648755040397
     }
    ]
   },
@@ -62917,7 +62917,7 @@
      "amount": 1
     }
    ],
-   "runs": 13967,
+   "runs": 13976,
    "enemies": [
     [
      {
@@ -62930,10 +62930,10 @@
     {
      "item_id": 7007,
      "num": 1,
-     "runs": 13967,
-     "drop_count": 33618,
-     "drop_expected": 2.4069592611154866,
-     "drop_variance": 0.4160707117155646
+     "runs": 13976,
+     "drop_count": 33641,
+     "drop_expected": 2.407054951345163,
+     "drop_variance": 0.41597598438621586
     }
    ]
   },
@@ -62961,7 +62961,7 @@
      "amount": 1
     }
    ],
-   "runs": 18892,
+   "runs": 18895,
    "enemies": [
     [
      {
@@ -62998,18 +62998,18 @@
     {
      "item_id": 6506,
      "num": 1,
-     "runs": 18892,
-     "drop_count": 21328,
-     "drop_expected": 1.1289434681346602,
-     "drop_variance": 0.11232299569233857
+     "runs": 18895,
+     "drop_count": 21332,
+     "drop_expected": 1.1289759195554379,
+     "drop_variance": 0.11234707759306646
     },
     {
      "item_id": 6509,
      "num": 1,
-     "runs": 18892,
-     "drop_count": 19851,
-     "drop_expected": 1.0507622273978403,
-     "drop_variance": 0.7366639682348987
+     "runs": 18895,
+     "drop_count": 19855,
+     "drop_expected": 1.0508070918232337,
+     "drop_variance": 0.7365949609320258
     }
    ]
   },
@@ -63169,7 +63169,7 @@
      "amount": 1
     }
    ],
-   "runs": 42095,
+   "runs": 42159,
    "enemies": [
     [
      {
@@ -63196,18 +63196,18 @@
     {
      "item_id": 6515,
      "num": 1,
-     "runs": 42095,
-     "drop_count": 11596,
-     "drop_expected": 0.2754721463356693,
-     "drop_variance": 0.23479890224477548
+     "runs": 42159,
+     "drop_count": 11613,
+     "drop_expected": 0.2754571977513698,
+     "drop_variance": 0.23483361550627027
     },
     {
      "item_id": 6560,
      "num": 1,
-     "runs": 42095,
-     "drop_count": 47475,
-     "drop_expected": 1.1278061527497327,
-     "drop_variance": 0.11147438823125476
+     "runs": 42159,
+     "drop_count": 47545,
+     "drop_expected": 1.1277544533788753,
+     "drop_variance": 0.11143589624985478
     }
    ]
   },
@@ -64690,7 +64690,7 @@
      "amount": 1
     }
    ],
-   "runs": 15680,
+   "runs": 15687,
    "enemies": [
     [
      {
@@ -64703,218 +64703,218 @@
     {
      "item_id": 1,
      "num": 175000,
-     "runs": 15680,
-     "drop_count": 50359,
-     "drop_expected": 3.211670918367347,
-     "drop_variance": 1.980768175389934
+     "runs": 15687,
+     "drop_count": 50382,
+     "drop_expected": 3.2117039586919107,
+     "drop_variance": 1.981380285170481
     },
     {
      "item_id": 1,
      "num": 525000,
-     "runs": 15680,
+     "runs": 15687,
      "drop_count": 5,
-     "drop_expected": 0.00031887755102040814,
-     "drop_variance": 0.00031879619951813876
+     "drop_expected": 0.00031873525849429466,
+     "drop_variance": 0.0003186539795809976
     },
     {
      "item_id": 1,
      "num": 700000,
-     "runs": 15680,
+     "runs": 15687,
      "drop_count": 2,
-     "drop_expected": 0.00012755102040816328,
-     "drop_variance": 0.00012754288525793634
+     "drop_expected": 0.00012749410339771785,
+     "drop_variance": 0.00012748597550638814
     },
     {
      "item_id": 1,
      "num": 3400000,
-     "runs": 15680,
-     "drop_count": 15680,
+     "runs": 15687,
+     "drop_count": 15687,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 55,
      "num": 2,
-     "runs": 15680,
-     "drop_count": 94038,
-     "drop_expected": 5.9973214285714285,
-     "drop_variance": 0.016065278397857007
+     "runs": 15687,
+     "drop_count": 94080,
+     "drop_expected": 5.997322623828648,
+     "drop_variance": 0.016058112342267193
     },
     {
      "item_id": 55,
      "num": 4,
-     "runs": 15680,
-     "drop_count": 62692,
-     "drop_expected": 3.9982142857142855,
-     "drop_variance": 0.007140123732380892
+     "runs": 15687,
+     "drop_count": 62720,
+     "drop_expected": 3.998215082552432,
+     "drop_variance": 0.0071369388187854195
     },
     {
      "item_id": 55,
      "num": 8,
-     "runs": 15680,
-     "drop_count": 31346,
-     "drop_expected": 1.9991071428571427,
-     "drop_variance": 0.001785030933095223
+     "runs": 15687,
+     "drop_count": 31360,
+     "drop_expected": 1.999107541276216,
+     "drop_variance": 0.0017842347046963549
     },
     {
      "item_id": 55,
      "num": 12,
-     "runs": 15680,
+     "runs": 15687,
      "drop_count": 7,
-     "drop_expected": 0.0004464285714285714,
-     "drop_variance": 0.00044625773327380575
+     "drop_expected": 0.0004462293618920125,
+     "drop_variance": 0.0004460586761740887
     },
     {
      "item_id": 55,
      "num": 16,
-     "runs": 15680,
+     "runs": 15687,
      "drop_count": 14,
-     "drop_expected": 0.0008928571428571428,
-     "drop_variance": 0.001785030933095223
+     "drop_expected": 0.000892458723784025,
+     "drop_variance": 0.0017842347046963549
     },
     {
      "item_id": 6001,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 7200,
-     "drop_expected": 0.45918367346938777,
-     "drop_variance": 0.3998901429313354
+     "runs": 15687,
+     "drop_count": 7204,
+     "drop_expected": 0.4592337604385797,
+     "drop_variance": 0.39995409854650465
     },
     {
      "item_id": 6101,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 10603,
-     "drop_expected": 0.6762117346938775,
-     "drop_variance": 0.5784250894215713
+     "runs": 15687,
+     "drop_count": 10610,
+     "drop_expected": 0.6763562185248932,
+     "drop_variance": 0.578341229214005
     },
     {
      "item_id": 6201,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 8847,
-     "drop_expected": 0.5642219387755102,
-     "drop_variance": 0.4988410298904944
+     "runs": 15687,
+     "drop_count": 8850,
+     "drop_expected": 0.5641614075349015,
+     "drop_variance": 0.4987359137648936
     },
     {
      "item_id": 6503,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 6040,
-     "drop_expected": 0.3852040816326531,
-     "drop_variance": 0.30610162299501087
+     "runs": 15687,
+     "drop_count": 6042,
+     "drop_expected": 0.38515968636450565,
+     "drop_variance": 0.3060605109642775
     },
     {
      "item_id": 6506,
      "num": 1,
-     "runs": 15680,
+     "runs": 15687,
      "drop_count": 1559,
-     "drop_expected": 0.09942602040816327,
-     "drop_variance": 0.09490368226185812
+     "drop_expected": 0.09938165359852107,
+     "drop_variance": 0.09486574028049889
     },
     {
      "item_id": 6512,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 5515,
-     "drop_expected": 0.3517219387755102,
-     "drop_variance": 0.2830061552173647
+     "runs": 15687,
+     "drop_count": 5516,
+     "drop_expected": 0.35162873717090587,
+     "drop_variance": 0.282953964411914
     },
     {
      "item_id": 6513,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 3956,
-     "drop_expected": 0.25229591836734694,
-     "drop_variance": 0.2192689168275257
+     "runs": 15687,
+     "drop_count": 3959,
+     "drop_expected": 0.2523745776757825,
+     "drop_variance": 0.21929421439382743
     },
     {
      "item_id": 6519,
      "num": 1,
-     "runs": 15680,
+     "runs": 15687,
      "drop_count": 2080,
-     "drop_expected": 0.1326530612244898,
-     "drop_variance": 0.12258955498775823
+     "drop_expected": 0.13259386753362656,
+     "drop_variance": 0.1225426976622502
     },
     {
      "item_id": 6522,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 5998,
-     "drop_expected": 0.38252551020408165,
-     "drop_variance": 0.30598966705758773
+     "runs": 15687,
+     "drop_count": 6001,
+     "drop_expected": 0.3825460572448524,
+     "drop_variance": 0.30596335015132226
     },
     {
      "item_id": 6524,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 4132,
-     "drop_expected": 0.26352040816326533,
-     "drop_variance": 0.22470397815354218
+     "runs": 15687,
+     "drop_count": 4136,
+     "drop_expected": 0.2636578058264805,
+     "drop_variance": 0.2247552795551241
     },
     {
      "item_id": 6528,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 2130,
-     "drop_expected": 0.13584183673469388,
-     "drop_variance": 0.12428451353754079
+     "runs": 15687,
+     "drop_count": 2131,
+     "drop_expected": 0.13584496717026837,
+     "drop_variance": 0.12428371636874654
     },
     {
      "item_id": 6536,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 4279,
-     "drop_expected": 0.2728954081632653,
-     "drop_variance": 0.23223933595697352
+     "runs": 15687,
+     "drop_count": 4281,
+     "drop_expected": 0.27290112832281505,
+     "drop_variance": 0.23222684365995339
     },
     {
      "item_id": 6545,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 4810,
-     "drop_expected": 0.3067602040816326,
-     "drop_variance": 0.25463890671390693
+     "runs": 15687,
+     "drop_count": 4811,
+     "drop_expected": 0.3066870657232103,
+     "drop_variance": 0.2545918989420907
     },
     {
      "item_id": 6548,
      "num": 1,
-     "runs": 15680,
+     "runs": 15687,
      "drop_count": 1756,
-     "drop_expected": 0.11198979591836734,
-     "drop_variance": 0.10404655388528267
+     "drop_expected": 0.11193982278319628,
+     "drop_variance": 0.10400571663857627
     },
     {
      "item_id": 6551,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 6160,
-     "drop_expected": 0.39285714285714285,
-     "drop_variance": 0.3114994578735889
+     "runs": 15687,
+     "drop_count": 6162,
+     "drop_expected": 0.3928093325683687,
+     "drop_variance": 0.31145664240174115
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 5262,
-     "drop_expected": 0.33558673469387756,
-     "drop_variance": 0.22298249901401979
+     "runs": 15687,
+     "drop_count": 5263,
+     "drop_expected": 0.3355007330910945,
+     "drop_variance": 0.2229542038595926
     },
     {
      "item_id": 7001,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 3650,
-     "drop_expected": 0.23278061224489796,
-     "drop_variance": 0.17860518944487036
+     "runs": 15687,
+     "drop_count": 3651,
+     "drop_expected": 0.23274048575253395,
+     "drop_variance": 0.17858373623087456
     },
     {
      "item_id": 7101,
      "num": 1,
-     "runs": 15680,
-     "drop_count": 12030,
-     "drop_expected": 0.767219387755102,
-     "drop_variance": 0.17860518944487036
+     "runs": 15687,
+     "drop_count": 12036,
+     "drop_expected": 0.7672595142474661,
+     "drop_variance": 0.17858373623087456
     }
    ]
   },
@@ -66261,7 +66261,7 @@
      "amount": 1
     }
    ],
-   "runs": 15335,
+   "runs": 15336,
    "enemies": [
     [
      {
@@ -66274,186 +66274,186 @@
     {
      "item_id": 1,
      "num": 175000,
-     "runs": 15335,
-     "drop_count": 49273,
-     "drop_expected": 3.21310727094881,
-     "drop_variance": 1.951321601574233
+     "runs": 15336,
+     "drop_count": 49275,
+     "drop_expected": 3.2130281690140845,
+     "drop_variance": 1.9512903144330607
     },
     {
      "item_id": 1,
      "num": 3400000,
-     "runs": 15335,
-     "drop_count": 15335,
+     "runs": 15336,
+     "drop_count": 15336,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 61,
      "num": 2,
-     "runs": 15335,
-     "drop_count": 92010,
+     "runs": 15336,
+     "drop_count": 92016,
      "drop_expected": 6.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 61,
      "num": 4,
-     "runs": 15335,
-     "drop_count": 61340,
+     "runs": 15336,
+     "drop_count": 61344,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 61,
      "num": 8,
-     "runs": 15335,
-     "drop_count": 30670,
+     "runs": 15336,
+     "drop_count": 30672,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6007,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 7001,
-     "drop_expected": 0.456537332898598,
-     "drop_variance": 0.40020752134974014
+     "drop_expected": 0.4565075639019301,
+     "drop_variance": 0.4001950143542607
     },
     {
      "item_id": 6107,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 10219,
-     "drop_expected": 0.6663840886860124,
-     "drop_variance": 0.5645768225979939
+     "drop_expected": 0.6663406364110589,
+     "drop_variance": 0.5645689622768431
     },
     {
      "item_id": 6207,
      "num": 1,
-     "runs": 15335,
-     "drop_count": 8661,
-     "drop_expected": 0.5647864362569286,
-     "drop_variance": 0.48750389171636505
+     "runs": 15336,
+     "drop_count": 8664,
+     "drop_expected": 0.564945226917058,
+     "drop_variance": 0.48785879060910403
     },
     {
      "item_id": 6505,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 5544,
-     "drop_expected": 0.3615259210955331,
-     "drop_variance": 0.28744621712836604
+     "drop_expected": 0.3615023474178404,
+     "drop_variance": 0.2874359951689268
     },
     {
      "item_id": 6507,
      "num": 1,
-     "runs": 15335,
-     "drop_count": 2108,
-     "drop_expected": 0.1374633192044343,
-     "drop_variance": 0.1252267720827607
+     "runs": 15336,
+     "drop_count": 2109,
+     "drop_expected": 0.13751956181533645,
+     "drop_variance": 0.12526711732190776
     },
     {
      "item_id": 6515,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 3968,
-     "drop_expected": 0.25875448320834693,
-     "drop_variance": 0.22037708429824437
+     "drop_expected": 0.2587376108502869,
+     "drop_variance": 0.22036707924004315
     },
     {
      "item_id": 6526,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 3999,
-     "drop_expected": 0.2607760026084121,
-     "drop_variance": 0.22239185897802008
+     "drop_expected": 0.2607589984350548,
+     "drop_variance": 0.2223817910178165
     },
     {
      "item_id": 6529,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 1560,
-     "drop_expected": 0.10172807303553962,
-     "drop_variance": 0.09608087948771085
+     "drop_expected": 0.10172143974960876,
+     "drop_variance": 0.0960752888158207
     },
     {
      "item_id": 6530,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 5840,
-     "drop_expected": 0.38082817085099446,
-     "drop_variance": 0.3022018704989039
+     "drop_expected": 0.3808033385498174,
+     "drop_variance": 0.3021916206631279
     },
     {
      "item_id": 6534,
      "num": 1,
-     "runs": 15335,
-     "drop_count": 5864,
-     "drop_expected": 0.3823932181284643,
-     "drop_variance": 0.30257246438598445
+     "runs": 15336,
+     "drop_count": 5865,
+     "drop_expected": 0.382433489827856,
+     "drop_variance": 0.3025776056184952
     },
     {
      "item_id": 6537,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 4135,
-     "drop_expected": 0.2696446038474079,
-     "drop_variance": 0.22994779986246044
+     "drop_expected": 0.26962702138758476,
+     "drop_variance": 0.22993754591211849
     },
     {
      "item_id": 6539,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 2119,
-     "drop_expected": 0.1381806325399413,
-     "drop_variance": 0.1275724037855657
+     "drop_expected": 0.1381716223265519,
+     "drop_variance": 0.1275653297874168
     },
     {
      "item_id": 6544,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 1714,
-     "drop_expected": 0.11177045973263776,
-     "drop_variance": 0.10450146289410844
+     "drop_expected": 0.11176317162232655,
+     "drop_variance": 0.10449546291746542
     },
     {
      "item_id": 6545,
      "num": 1,
-     "runs": 15335,
-     "drop_count": 4638,
-     "drop_expected": 0.3024453863710466,
-     "drop_variance": 0.2558535475421342
+     "runs": 15336,
+     "drop_count": 4639,
+     "drop_expected": 0.302490871152843,
+     "drop_variance": 0.255868591374109
     },
     {
      "item_id": 6552,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 6037,
-     "drop_expected": 0.39367460058689274,
-     "drop_variance": 0.31005519996458386
+     "drop_expected": 0.3936489306207616,
+     "drop_variance": 0.3100450867846405
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 5516,
-     "drop_expected": 0.3597000326051516,
-     "drop_variance": 0.23033093909938593
+     "drop_expected": 0.35967657798643715,
+     "drop_variance": 0.23032435577612081
     },
     {
      "item_id": 7007,
      "num": 1,
-     "runs": 15335,
+     "runs": 15336,
      "drop_count": 3497,
-     "drop_expected": 0.22804043038800131,
-     "drop_variance": 0.17604947273595667
+     "drop_expected": 0.22802556077203964,
+     "drop_variance": 0.17604138337008005
     },
     {
      "item_id": 7107,
      "num": 1,
-     "runs": 15335,
-     "drop_count": 11838,
-     "drop_expected": 0.7719595696119987,
-     "drop_variance": 0.17604947273595667
+     "runs": 15336,
+     "drop_count": 11839,
+     "drop_expected": 0.7719744392279604,
+     "drop_variance": 0.17604138337008005
     }
    ]
   },
@@ -66482,7 +66482,7 @@
      "amount": 1
     }
    ],
-   "runs": 111,
+   "runs": 112,
    "enemies": [
     [
      {
@@ -66503,178 +66503,178 @@
     {
      "item_id": 1,
      "num": 95000,
-     "runs": 111,
-     "drop_count": 562,
-     "drop_expected": 5.063063063063063,
-     "drop_variance": 1.7323505323505324
+     "runs": 112,
+     "drop_count": 565,
+     "drop_expected": 5.044642857142857,
+     "drop_variance": 1.7547458172458172
     },
     {
      "item_id": 1,
      "num": 1600000,
-     "runs": 111,
-     "drop_count": 111,
+     "runs": 112,
+     "drop_count": 112,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 2,
-     "runs": 111,
-     "drop_count": 222,
+     "runs": 112,
+     "drop_count": 224,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 8,
-     "runs": 111,
-     "drop_count": 222,
+     "runs": 112,
+     "drop_count": 224,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6003,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 31,
-     "drop_expected": 0.27927927927927926,
-     "drop_variance": 0.3122031122031122
+     "drop_expected": 0.2767857142857143,
+     "drop_variance": 0.31008687258687256
     },
     {
      "item_id": 6103,
      "num": 1,
-     "runs": 111,
-     "drop_count": 46,
-     "drop_expected": 0.4144144144144144,
-     "drop_variance": 0.39033579033579036
+     "runs": 112,
+     "drop_count": 48,
+     "drop_expected": 0.42857142857142855,
+     "drop_variance": 0.4092664092664093
     },
     {
      "item_id": 6203,
      "num": 1,
-     "runs": 111,
-     "drop_count": 45,
-     "drop_expected": 0.40540540540540543,
-     "drop_variance": 0.4068796068796069
+     "runs": 112,
+     "drop_count": 46,
+     "drop_expected": 0.4107142857142857,
+     "drop_variance": 0.4063706563706564
     },
     {
      "item_id": 6502,
      "num": 1,
-     "runs": 111,
-     "drop_count": 15,
-     "drop_expected": 0.13513513513513514,
-     "drop_variance": 0.11793611793611794
+     "runs": 112,
+     "drop_count": 16,
+     "drop_expected": 0.14285714285714285,
+     "drop_variance": 0.12355212355212356
     },
     {
      "item_id": 6503,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 21,
-     "drop_expected": 0.1891891891891892,
-     "drop_variance": 0.20933660933660933
+     "drop_expected": 0.1875,
+     "drop_variance": 0.20777027027027026
     },
     {
      "item_id": 6507,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 9,
-     "drop_expected": 0.08108108108108109,
-     "drop_variance": 0.07518427518427519
+     "drop_expected": 0.08035714285714286,
+     "drop_variance": 0.07456563706563707
     },
     {
      "item_id": 6512,
      "num": 1,
-     "runs": 111,
-     "drop_count": 25,
-     "drop_expected": 0.22522522522522523,
-     "drop_variance": 0.21244881244881245
+     "runs": 112,
+     "drop_count": 26,
+     "drop_expected": 0.23214285714285715,
+     "drop_variance": 0.2158944658944659
     },
     {
      "item_id": 6514,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 19,
-     "drop_expected": 0.17117117117117117,
-     "drop_variance": 0.16134316134316135
+     "drop_expected": 0.16964285714285715,
+     "drop_variance": 0.16015122265122264
     },
     {
      "item_id": 6518,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 8,
-     "drop_expected": 0.07207207207207207,
-     "drop_variance": 0.06748566748566749
+     "drop_expected": 0.07142857142857142,
+     "drop_variance": 0.06692406692406692
     },
     {
      "item_id": 6521,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 11,
-     "drop_expected": 0.0990990990990991,
-     "drop_variance": 0.09009009009009009
+     "drop_expected": 0.09821428571428571,
+     "drop_variance": 0.08936615186615186
     },
     {
      "item_id": 6533,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 19,
-     "drop_expected": 0.17117117117117117,
-     "drop_variance": 0.14316134316134316
+     "drop_expected": 0.16964285714285715,
+     "drop_variance": 0.14213320463320464
     },
     {
      "item_id": 6535,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 21,
-     "drop_expected": 0.1891891891891892,
-     "drop_variance": 0.19115479115479114
+     "drop_expected": 0.1875,
+     "drop_variance": 0.18975225225225226
     },
     {
      "item_id": 6543,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 20,
-     "drop_expected": 0.18018018018018017,
-     "drop_variance": 0.16723996723996723
+     "drop_expected": 0.17857142857142858,
+     "drop_variance": 0.16602316602316602
     },
     {
      "item_id": 6546,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 11,
-     "drop_expected": 0.0990990990990991,
-     "drop_variance": 0.09009009009009009
+     "drop_expected": 0.09821428571428571,
+     "drop_variance": 0.08936615186615186
     },
     {
      "item_id": 6552,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 25,
-     "drop_expected": 0.22522522522522523,
-     "drop_variance": 0.1760851760851761
+     "drop_expected": 0.22321428571428573,
+     "drop_variance": 0.17495173745173745
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 21,
-     "drop_expected": 0.1891891891891892,
-     "drop_variance": 0.1547911547911548
+     "drop_expected": 0.1875,
+     "drop_variance": 0.15371621621621623
     },
     {
      "item_id": 7003,
      "num": 1,
-     "runs": 111,
-     "drop_count": 21,
-     "drop_expected": 0.1891891891891892,
-     "drop_variance": 0.1547911547911548
+     "runs": 112,
+     "drop_count": 22,
+     "drop_expected": 0.19642857142857142,
+     "drop_variance": 0.15926640926640925
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 111,
+     "runs": 112,
      "drop_count": 90,
-     "drop_expected": 0.8108108108108109,
-     "drop_variance": 0.1547911547911548
+     "drop_expected": 0.8035714285714286,
+     "drop_variance": 0.15926640926640925
     }
    ]
   },
@@ -66703,7 +66703,7 @@
      "amount": 1
     }
    ],
-   "runs": 83,
+   "runs": 84,
    "enemies": [
     [
      {
@@ -66724,186 +66724,186 @@
     {
      "item_id": 1,
      "num": 105000,
-     "runs": 83,
-     "drop_count": 415,
+     "runs": 84,
+     "drop_count": 420,
      "drop_expected": 5.0,
-     "drop_variance": 1.7317073170731707
+     "drop_variance": 1.7108433734939759
     },
     {
      "item_id": 1,
      "num": 1900000,
-     "runs": 83,
-     "drop_count": 83,
+     "runs": 84,
+     "drop_count": 84,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 2,
-     "runs": 83,
-     "drop_count": 166,
+     "runs": 84,
+     "drop_count": 168,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 4,
-     "runs": 83,
-     "drop_count": 83,
+     "runs": 84,
+     "drop_count": 84,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 8,
-     "runs": 83,
-     "drop_count": 166,
+     "runs": 84,
+     "drop_count": 168,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6003,
      "num": 1,
-     "runs": 83,
-     "drop_count": 30,
-     "drop_expected": 0.3614457831325301,
-     "drop_variance": 0.35556861592712313
+     "runs": 84,
+     "drop_count": 31,
+     "drop_expected": 0.36904761904761907,
+     "drop_variance": 0.3561388410786001
     },
     {
      "item_id": 6103,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 35,
-     "drop_expected": 0.42168674698795183,
-     "drop_variance": 0.4175727299441669
+     "drop_expected": 0.4166666666666667,
+     "drop_variance": 0.4146586345381526
     },
     {
      "item_id": 6203,
      "num": 1,
-     "runs": 83,
-     "drop_count": 35,
-     "drop_expected": 0.42168674698795183,
-     "drop_variance": 0.49074346165148397
+     "runs": 84,
+     "drop_count": 36,
+     "drop_expected": 0.42857142857142855,
+     "drop_variance": 0.48881239242685026
     },
     {
      "item_id": 6502,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 15,
-     "drop_expected": 0.18072289156626506,
-     "drop_variance": 0.17425800764031737
+     "drop_expected": 0.17857142857142858,
+     "drop_variance": 0.17254733218588642
     },
     {
      "item_id": 6503,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 20,
-     "drop_expected": 0.24096385542168675,
-     "drop_variance": 0.23391125477519836
+     "drop_expected": 0.23809523809523808,
+     "drop_variance": 0.23178427997705106
     },
     {
      "item_id": 6507,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 3,
-     "drop_expected": 0.03614457831325301,
-     "drop_variance": 0.03526300323244196
+     "drop_expected": 0.03571428571428571,
+     "drop_variance": 0.034853700516351116
     },
     {
      "item_id": 6512,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 16,
-     "drop_expected": 0.1927710843373494,
-     "drop_variance": 0.18189832500734646
+     "drop_expected": 0.19047619047619047,
+     "drop_variance": 0.18014916810097534
     },
     {
      "item_id": 6514,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 8,
-     "drop_expected": 0.0963855421686747,
-     "drop_variance": 0.11254775198354393
+     "drop_expected": 0.09523809523809523,
+     "drop_variance": 0.11130235226620769
     },
     {
      "item_id": 6518,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 6,
-     "drop_expected": 0.07228915662650602,
-     "drop_variance": 0.06788128122245078
+     "drop_expected": 0.07142857142857142,
+     "drop_variance": 0.06712564543889846
     },
     {
      "item_id": 6521,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 1,
-     "drop_expected": 0.012048192771084338,
-     "drop_variance": 0.012048192771084338
+     "drop_expected": 0.011904761904761904,
+     "drop_variance": 0.011904761904761904
     },
     {
      "item_id": 6533,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 23,
-     "drop_expected": 0.27710843373493976,
-     "drop_variance": 0.20276226858654128
+     "drop_expected": 0.27380952380952384,
+     "drop_variance": 0.2012335054503729
     },
     {
      "item_id": 6535,
      "num": 1,
-     "runs": 83,
-     "drop_count": 14,
-     "drop_expected": 0.1686746987951807,
-     "drop_variance": 0.1419335880105789
+     "runs": 84,
+     "drop_count": 15,
+     "drop_expected": 0.17857142857142858,
+     "drop_variance": 0.14845094664371772
     },
     {
      "item_id": 6543,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 13,
-     "drop_expected": 0.1566265060240964,
-     "drop_variance": 0.13370555392300912
+     "drop_expected": 0.15476190476190477,
+     "drop_variance": 0.1323866896156053
     },
     {
      "item_id": 6546,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 6,
-     "drop_expected": 0.07228915662650602,
-     "drop_variance": 0.06788128122245078
+     "drop_expected": 0.07142857142857142,
+     "drop_variance": 0.06712564543889846
     },
     {
      "item_id": 6552,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 24,
-     "drop_expected": 0.2891566265060241,
-     "drop_variance": 0.23244196297384662
+     "drop_expected": 0.2857142857142857,
+     "drop_variance": 0.2306368330464716
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 22,
-     "drop_expected": 0.26506024096385544,
-     "drop_variance": 0.19717895974140465
+     "drop_expected": 0.2619047619047619,
+     "drop_variance": 0.19563970166379804
     },
     {
      "item_id": 7003,
      "num": 1,
-     "runs": 83,
+     "runs": 84,
      "drop_count": 16,
-     "drop_expected": 0.1927710843373494,
-     "drop_variance": 0.15750808110490744
+     "drop_expected": 0.19047619047619047,
+     "drop_variance": 0.15605278255880667
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 83,
-     "drop_count": 67,
-     "drop_expected": 0.8072289156626506,
-     "drop_variance": 0.15750808110490744
+     "runs": 84,
+     "drop_count": 68,
+     "drop_expected": 0.8095238095238095,
+     "drop_variance": 0.15605278255880667
     }
    ]
   },
@@ -66932,7 +66932,7 @@
      "amount": 1
     }
    ],
-   "runs": 92,
+   "runs": 93,
    "enemies": [
     [
      {
@@ -66953,186 +66953,186 @@
     {
      "item_id": 1,
      "num": 115000,
-     "runs": 92,
-     "drop_count": 402,
-     "drop_expected": 4.369565217391305,
-     "drop_variance": 1.356426182513139
+     "runs": 93,
+     "drop_count": 408,
+     "drop_expected": 4.387096774193548,
+     "drop_variance": 1.370266479663394
     },
     {
      "item_id": 1,
      "num": 2200000,
-     "runs": 92,
-     "drop_count": 92,
+     "runs": 93,
+     "drop_count": 93,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 2,
-     "runs": 92,
-     "drop_count": 184,
+     "runs": 93,
+     "drop_count": 186,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 4,
-     "runs": 92,
-     "drop_count": 184,
+     "runs": 93,
+     "drop_count": 186,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 8,
-     "runs": 92,
-     "drop_count": 184,
+     "runs": 93,
+     "drop_count": 186,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6003,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 40,
-     "drop_expected": 0.43478260869565216,
-     "drop_variance": 0.4462494027711419
+     "drop_expected": 0.43010752688172044,
+     "drop_variance": 0.4434315100514259
     },
     {
      "item_id": 6103,
      "num": 1,
-     "runs": 92,
-     "drop_count": 56,
-     "drop_expected": 0.6086956521739131,
-     "drop_variance": 0.46058289536550406
+     "runs": 93,
+     "drop_count": 57,
+     "drop_expected": 0.6129032258064516,
+     "drop_variance": 0.45722300140252453
     },
     {
      "item_id": 6203,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 42,
-     "drop_expected": 0.45652173913043476,
-     "drop_variance": 0.3387482083134257
+     "drop_expected": 0.45161290322580644,
+     "drop_variance": 0.3373071528751753
     },
     {
      "item_id": 6502,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 22,
-     "drop_expected": 0.2391304347826087,
-     "drop_variance": 0.20592451027233635
+     "drop_expected": 0.23655913978494625,
+     "drop_variance": 0.20430107526881722
     },
     {
      "item_id": 6503,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 20,
-     "drop_expected": 0.21739130434782608,
-     "drop_variance": 0.1939799331103679
+     "drop_expected": 0.21505376344086022,
+     "drop_variance": 0.19237961664329126
     },
     {
      "item_id": 6507,
      "num": 1,
-     "runs": 92,
-     "drop_count": 4,
-     "drop_expected": 0.043478260869565216,
-     "drop_variance": 0.042044911610129
+     "runs": 93,
+     "drop_count": 5,
+     "drop_expected": 0.053763440860215055,
+     "drop_variance": 0.051425899953249185
     },
     {
      "item_id": 6512,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 26,
-     "drop_expected": 0.2826086956521739,
-     "drop_variance": 0.22694696607740086
+     "drop_expected": 0.27956989247311825,
+     "drop_variance": 0.22533894343151006
     },
     {
      "item_id": 6514,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 14,
-     "drop_expected": 0.15217391304347827,
-     "drop_variance": 0.13043478260869565
+     "drop_expected": 0.15053763440860216,
+     "drop_variance": 0.12926601215521272
     },
     {
      "item_id": 6518,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 5,
-     "drop_expected": 0.05434782608695652,
-     "drop_variance": 0.05195891065456283
+     "drop_expected": 0.053763440860215055,
+     "drop_variance": 0.051425899953249185
     },
     {
      "item_id": 6521,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 6,
-     "drop_expected": 0.06521739130434782,
-     "drop_variance": 0.06163401815575729
+     "drop_expected": 0.06451612903225806,
+     "drop_variance": 0.061009817671809255
     },
     {
      "item_id": 6533,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 28,
-     "drop_expected": 0.30434782608695654,
-     "drop_variance": 0.2360248447204969
+     "drop_expected": 0.3010752688172043,
+     "drop_variance": 0.23445535296867695
     },
     {
      "item_id": 6535,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 12,
-     "drop_expected": 0.13043478260869565,
-     "drop_variance": 0.11466794075489728
+     "drop_expected": 0.12903225806451613,
+     "drop_variance": 0.11360448807854137
     },
     {
      "item_id": 6543,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 20,
-     "drop_expected": 0.21739130434782608,
-     "drop_variance": 0.17200191113234592
+     "drop_expected": 0.21505376344086022,
+     "drop_variance": 0.17064048620850866
     },
     {
      "item_id": 6546,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 9,
-     "drop_expected": 0.09782608695652174,
-     "drop_variance": 0.08922599139990445
+     "drop_expected": 0.0967741935483871,
+     "drop_variance": 0.08835904628330996
     },
     {
      "item_id": 6552,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 30,
-     "drop_expected": 0.32608695652173914,
-     "drop_variance": 0.2881032011466794
+     "drop_expected": 0.3225806451612903,
+     "drop_variance": 0.2861150070126227
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 25,
-     "drop_expected": 0.2717391304347826,
-     "drop_variance": 0.2000716674629718
+     "drop_expected": 0.26881720430107525,
+     "drop_variance": 0.19869097709209912
     },
     {
      "item_id": 7003,
      "num": 1,
-     "runs": 92,
-     "drop_count": 16,
-     "drop_expected": 0.17391304347826086,
-     "drop_variance": 0.14524605828953654
+     "runs": 93,
+     "drop_count": 17,
+     "drop_expected": 0.1827956989247312,
+     "drop_variance": 0.1510051425899953
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 92,
+     "runs": 93,
      "drop_count": 76,
-     "drop_expected": 0.8260869565217391,
-     "drop_variance": 0.14524605828953654
+     "drop_expected": 0.8172043010752689,
+     "drop_variance": 0.1510051425899953
     }
    ]
   },
@@ -67161,7 +67161,7 @@
      "amount": 1
     }
    ],
-   "runs": 246,
+   "runs": 247,
    "enemies": [
     [
      {
@@ -67182,186 +67182,186 @@
     {
      "item_id": 1,
      "num": 130000,
-     "runs": 246,
-     "drop_count": 1002,
-     "drop_expected": 4.073170731707317,
-     "drop_variance": 2.0109507217521156
+     "runs": 247,
+     "drop_count": 1006,
+     "drop_expected": 4.0728744939271255,
+     "drop_variance": 2.0027978012573646
     },
     {
      "item_id": 1,
      "num": 2500000,
-     "runs": 246,
-     "drop_count": 246,
+     "runs": 247,
+     "drop_count": 247,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 2,
-     "runs": 246,
-     "drop_count": 492,
+     "runs": 247,
+     "drop_count": 494,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 4,
-     "runs": 246,
-     "drop_count": 738,
+     "runs": 247,
+     "drop_count": 741,
      "drop_expected": 3.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 8,
-     "runs": 246,
-     "drop_count": 492,
+     "runs": 247,
+     "drop_count": 494,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6003,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 103,
-     "drop_expected": 0.4186991869918699,
-     "drop_variance": 0.44846523975443836
+     "drop_expected": 0.41700404858299595,
+     "drop_variance": 0.4473519633981765
     },
     {
      "item_id": 6103,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 129,
-     "drop_expected": 0.524390243902439,
-     "drop_variance": 0.4545047287207566
+     "drop_expected": 0.5222672064777328,
+     "drop_variance": 0.45377044863566046
     },
     {
      "item_id": 6203,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 136,
-     "drop_expected": 0.5528455284552846,
-     "drop_variance": 0.5176041148166584
+     "drop_expected": 0.5506072874493927,
+     "drop_variance": 0.5167374345808236
     },
     {
      "item_id": 6502,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 46,
-     "drop_expected": 0.18699186991869918,
-     "drop_variance": 0.1526464244234279
+     "drop_expected": 0.1862348178137652,
+     "drop_variance": 0.15216747309173498
     },
     {
      "item_id": 6503,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 70,
-     "drop_expected": 0.2845528455284553,
-     "drop_variance": 0.2697195951551352
+     "drop_expected": 0.2834008097165992,
+     "drop_variance": 0.26895098910503273
     },
     {
      "item_id": 6507,
      "num": 1,
-     "runs": 246,
-     "drop_count": 25,
-     "drop_expected": 0.1016260162601626,
-     "drop_variance": 0.0998340799734528
+     "runs": 247,
+     "drop_count": 26,
+     "drop_expected": 0.10526315789473684,
+     "drop_variance": 0.10269576379974327
     },
     {
      "item_id": 6512,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 74,
-     "drop_expected": 0.3008130081300813,
-     "drop_variance": 0.2601626016260163
+     "drop_expected": 0.29959514170040485,
+     "drop_variance": 0.2594713801389026
     },
     {
      "item_id": 6514,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 48,
-     "drop_expected": 0.1951219512195122,
-     "drop_variance": 0.18218018914883027
+     "drop_expected": 0.19433198380566802,
+     "drop_variance": 0.18159375925743063
     },
     {
      "item_id": 6518,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 27,
-     "drop_expected": 0.10975609756097561,
-     "drop_variance": 0.09810851169736187
+     "drop_expected": 0.10931174089068826,
+     "drop_variance": 0.09775846746321715
     },
     {
      "item_id": 6521,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 18,
-     "drop_expected": 0.07317073170731707,
-     "drop_variance": 0.06809357889497263
+     "drop_expected": 0.0728744939271255,
+     "drop_variance": 0.06783845166386887
     },
     {
      "item_id": 6533,
      "num": 1,
-     "runs": 246,
-     "drop_count": 79,
-     "drop_expected": 0.32113821138211385,
-     "drop_variance": 0.25155135224821634
+     "runs": 247,
+     "drop_count": 80,
+     "drop_expected": 0.32388663967611336,
+     "drop_variance": 0.2523945887232152
     },
     {
      "item_id": 6535,
      "num": 1,
-     "runs": 246,
-     "drop_count": 57,
-     "drop_expected": 0.23170731707317074,
-     "drop_variance": 0.20323544051767048
+     "runs": 247,
+     "drop_count": 58,
+     "drop_expected": 0.23481781376518218,
+     "drop_variance": 0.2047990520391034
     },
     {
      "item_id": 6543,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 64,
-     "drop_expected": 0.2601626016260163,
-     "drop_variance": 0.2259167081466733
+     "drop_expected": 0.2591093117408907,
+     "drop_variance": 0.2252723741812317
     },
     {
      "item_id": 6546,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 23,
-     "drop_expected": 0.09349593495934959,
-     "drop_variance": 0.0932636469221835
+     "drop_expected": 0.0931174089068826,
+     "drop_variance": 0.09291991705342155
     },
     {
      "item_id": 6552,
      "num": 1,
-     "runs": 246,
-     "drop_count": 67,
-     "drop_expected": 0.27235772357723576,
-     "drop_variance": 0.24796747967479674
+     "runs": 247,
+     "drop_count": 68,
+     "drop_expected": 0.27530364372469635,
+     "drop_variance": 0.24910305783219774
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 246,
-     "drop_count": 79,
-     "drop_expected": 0.32113821138211385,
-     "drop_variance": 0.21889829102372657
+     "runs": 247,
+     "drop_count": 80,
+     "drop_expected": 0.32388663967611336,
+     "drop_variance": 0.21987426351996314
     },
     {
      "item_id": 7003,
      "num": 1,
-     "runs": 246,
+     "runs": 247,
      "drop_count": 45,
-     "drop_expected": 0.18292682926829268,
-     "drop_variance": 0.15007466401194625
+     "drop_expected": 0.18218623481781376,
+     "drop_variance": 0.14960007899674138
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 246,
-     "drop_count": 201,
-     "drop_expected": 0.8170731707317073,
-     "drop_variance": 0.15007466401194625
+     "runs": 247,
+     "drop_count": 202,
+     "drop_expected": 0.8178137651821862,
+     "drop_variance": 0.14960007899674138
     }
    ]
   },
@@ -67390,7 +67390,7 @@
      "amount": 1
     }
    ],
-   "runs": 295,
+   "runs": 296,
    "enemies": [
     [
      {
@@ -67411,186 +67411,186 @@
     {
      "item_id": 1,
      "num": 145000,
-     "runs": 295,
-     "drop_count": 1104,
-     "drop_expected": 3.7423728813559323,
-     "drop_variance": 1.9742188400784042
+     "runs": 296,
+     "drop_count": 1107,
+     "drop_expected": 3.739864864864865,
+     "drop_variance": 1.969388456252863
     },
     {
      "item_id": 1,
      "num": 2800000,
-     "runs": 295,
-     "drop_count": 295,
+     "runs": 296,
+     "drop_count": 296,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 2,
-     "runs": 295,
-     "drop_count": 590,
+     "runs": 296,
+     "drop_count": 592,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 4,
-     "runs": 295,
-     "drop_count": 1180,
+     "runs": 296,
+     "drop_count": 1184,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 8,
-     "runs": 295,
-     "drop_count": 590,
+     "runs": 296,
+     "drop_count": 592,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6003,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 125,
-     "drop_expected": 0.423728813559322,
-     "drop_variance": 0.4014758445751182
+     "drop_expected": 0.4222972972972973,
+     "drop_variance": 0.40072148419606046
     },
     {
      "item_id": 6103,
      "num": 1,
-     "runs": 295,
-     "drop_count": 181,
-     "drop_expected": 0.6135593220338983,
-     "drop_variance": 0.5032168799723279
+     "runs": 296,
+     "drop_count": 183,
+     "drop_expected": 0.6182432432432432,
+     "drop_variance": 0.5080050389372424
     },
     {
      "item_id": 6203,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 164,
-     "drop_expected": 0.5559322033898305,
-     "drop_variance": 0.4994119681771014
+     "drop_expected": 0.5540540540540541,
+     "drop_variance": 0.4987631699496106
     },
     {
      "item_id": 6502,
      "num": 1,
-     "runs": 295,
-     "drop_count": 73,
-     "drop_expected": 0.24745762711864408,
-     "drop_variance": 0.2072639225181598
+     "runs": 296,
+     "drop_count": 74,
+     "drop_expected": 0.25,
+     "drop_variance": 0.20847457627118643
     },
     {
      "item_id": 6503,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 82,
-     "drop_expected": 0.27796610169491526,
-     "drop_variance": 0.24219993081978555
+     "drop_expected": 0.27702702702702703,
+     "drop_variance": 0.24163994502977554
     },
     {
      "item_id": 6507,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 38,
-     "drop_expected": 0.1288135593220339,
-     "drop_variance": 0.12620777124409086
+     "drop_expected": 0.12837837837837837,
+     "drop_variance": 0.12583600549702245
     },
     {
      "item_id": 6512,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 92,
-     "drop_expected": 0.31186440677966104,
-     "drop_variance": 0.29016487951112646
+     "drop_expected": 0.3108108108108108,
+     "drop_variance": 0.28950984883188274
     },
     {
      "item_id": 6514,
      "num": 1,
-     "runs": 295,
-     "drop_count": 71,
-     "drop_expected": 0.24067796610169492,
-     "drop_variance": 0.2105845728121757
+     "runs": 296,
+     "drop_count": 72,
+     "drop_expected": 0.24324324324324326,
+     "drop_variance": 0.21181859825927624
     },
     {
      "item_id": 6518,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 33,
-     "drop_expected": 0.11186440677966102,
-     "drop_variance": 0.09968868903493601
+     "drop_expected": 0.11148648648648649,
+     "drop_variance": 0.09939303710490151
     },
     {
      "item_id": 6521,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 36,
-     "drop_expected": 0.12203389830508475,
-     "drop_variance": 0.12111149544563587
+     "drop_expected": 0.12162162162162163,
+     "drop_variance": 0.12075125973431058
     },
     {
      "item_id": 6533,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 93,
-     "drop_expected": 0.3152542372881356,
-     "drop_variance": 0.24381413582382105
+     "drop_expected": 0.3141891891891892,
+     "drop_variance": 0.24332340815391662
     },
     {
      "item_id": 6535,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 65,
-     "drop_expected": 0.22033898305084745,
-     "drop_variance": 0.18597947653637725
+     "drop_expected": 0.2195945945945946,
+     "drop_variance": 0.18551305542830968
     },
     {
      "item_id": 6543,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 86,
-     "drop_expected": 0.29152542372881357,
-     "drop_variance": 0.24805718897728582
+     "drop_expected": 0.2905405405405405,
+     "drop_variance": 0.24750343563902885
     },
     {
      "item_id": 6546,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 28,
-     "drop_expected": 0.09491525423728814,
-     "drop_variance": 0.09300126830393174
+     "drop_expected": 0.0945945945945946,
+     "drop_variance": 0.09271644525881814
     },
     {
      "item_id": 6552,
      "num": 1,
-     "runs": 295,
-     "drop_count": 89,
-     "drop_expected": 0.3016949152542373,
-     "drop_variance": 0.23860255966793498
+     "runs": 296,
+     "drop_count": 90,
+     "drop_expected": 0.30405405405405406,
+     "drop_variance": 0.23944113605130554
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 295,
-     "drop_count": 100,
-     "drop_expected": 0.3389830508474576,
-     "drop_variance": 0.22483569699066067
+     "runs": 296,
+     "drop_count": 101,
+     "drop_expected": 0.34121621621621623,
+     "drop_variance": 0.2255497022446175
     },
     {
      "item_id": 7003,
      "num": 1,
-     "runs": 295,
-     "drop_count": 69,
-     "drop_expected": 0.23389830508474577,
-     "drop_variance": 0.17979937737806986
+     "runs": 296,
+     "drop_count": 70,
+     "drop_expected": 0.23648648648648649,
+     "drop_variance": 0.18117269812185066
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 295,
+     "runs": 296,
      "drop_count": 226,
-     "drop_expected": 0.7661016949152543,
-     "drop_variance": 0.17979937737806986
+     "drop_expected": 0.7635135135135135,
+     "drop_variance": 0.18117269812185066
     }
    ]
   },
@@ -67619,7 +67619,7 @@
      "amount": 1
     }
    ],
-   "runs": 858,
+   "runs": 862,
    "enemies": [
     [
      {
@@ -67640,186 +67640,186 @@
     {
      "item_id": 1,
      "num": 160000,
-     "runs": 858,
-     "drop_count": 3036,
-     "drop_expected": 3.5384615384615383,
-     "drop_variance": 2.020105915088412
+     "runs": 862,
+     "drop_count": 3046,
+     "drop_expected": 3.5336426914153134,
+     "drop_variance": 2.0215149383843856
     },
     {
      "item_id": 1,
      "num": 3100000,
-     "runs": 858,
-     "drop_count": 858,
+     "runs": 862,
+     "drop_count": 862,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 2,
-     "runs": 858,
-     "drop_count": 3432,
+     "runs": 862,
+     "drop_count": 3448,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 4,
-     "runs": 858,
-     "drop_count": 3432,
+     "runs": 862,
+     "drop_count": 3448,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 8,
-     "runs": 858,
-     "drop_count": 1716,
+     "runs": 862,
+     "drop_count": 1724,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6003,
      "num": 1,
-     "runs": 858,
-     "drop_count": 364,
-     "drop_expected": 0.42424242424242425,
-     "drop_variance": 0.35889820020508467
+     "runs": 862,
+     "drop_count": 368,
+     "drop_expected": 0.42691415313225056,
+     "drop_variance": 0.36108663373673844
     },
     {
      "item_id": 6103,
      "num": 1,
-     "runs": 858,
-     "drop_count": 532,
-     "drop_expected": 0.62004662004662,
-     "drop_variance": 0.5112429383141168
+     "runs": 862,
+     "drop_count": 535,
+     "drop_expected": 0.6206496519721578,
+     "drop_variance": 0.5098169990649194
     },
     {
      "item_id": 6203,
      "num": 1,
-     "runs": 858,
-     "drop_count": 455,
-     "drop_expected": 0.5303030303030303,
-     "drop_variance": 0.4547399314027085
+     "runs": 862,
+     "drop_count": 458,
+     "drop_expected": 0.531322505800464,
+     "drop_variance": 0.4560444742664198
     },
     {
      "item_id": 6502,
      "num": 1,
-     "runs": 858,
+     "runs": 862,
      "drop_count": 228,
-     "drop_expected": 0.26573426573426573,
-     "drop_variance": 0.2093495769108371
+     "drop_expected": 0.26450116009280744,
+     "drop_variance": 0.20870352555033672
     },
     {
      "item_id": 6503,
      "num": 1,
-     "runs": 858,
-     "drop_count": 293,
-     "drop_expected": 0.3414918414918415,
-     "drop_variance": 0.29281550810138907
+     "runs": 862,
+     "drop_count": 295,
+     "drop_expected": 0.3422273781902552,
+     "drop_variance": 0.29505566020194507
     },
     {
      "item_id": 6507,
      "num": 1,
-     "runs": 858,
-     "drop_count": 86,
-     "drop_expected": 0.10023310023310024,
-     "drop_variance": 0.09495910546085576
+     "runs": 862,
+     "drop_count": 87,
+     "drop_expected": 0.10092807424593968,
+     "drop_variance": 0.0954927497567982
     },
     {
      "item_id": 6512,
      "num": 1,
-     "runs": 858,
+     "runs": 862,
      "drop_count": 271,
-     "drop_expected": 0.31585081585081587,
-     "drop_variance": 0.25368078051858683
+     "drop_expected": 0.314385150812065,
+     "drop_variance": 0.25296355880363575
     },
     {
      "item_id": 6514,
      "num": 1,
-     "runs": 858,
+     "runs": 862,
      "drop_count": 212,
-     "drop_expected": 0.24708624708624707,
-     "drop_variance": 0.2189238221910334
+     "drop_expected": 0.2459396751740139,
+     "drop_variance": 0.2181890695274205
     },
     {
      "item_id": 6518,
      "num": 1,
-     "runs": 858,
-     "drop_count": 82,
-     "drop_expected": 0.09557109557109557,
-     "drop_variance": 0.09353928840509937
+     "runs": 862,
+     "drop_count": 84,
+     "drop_expected": 0.09744779582366589,
+     "drop_variance": 0.09502251469316152
     },
     {
      "item_id": 6521,
      "num": 1,
-     "runs": 858,
-     "drop_count": 125,
-     "drop_expected": 0.1456876456876457,
-     "drop_variance": 0.1409440423442757
+     "runs": 862,
+     "drop_count": 126,
+     "drop_expected": 0.14617169373549885,
+     "drop_variance": 0.14121064644521156
     },
     {
      "item_id": 6533,
      "num": 1,
-     "runs": 858,
-     "drop_count": 288,
-     "drop_expected": 0.3356643356643357,
-     "drop_variance": 0.27692960481758616
+     "runs": 862,
+     "drop_count": 290,
+     "drop_expected": 0.33642691415313225,
+     "drop_variance": 0.2769293785082365
     },
     {
      "item_id": 6535,
      "num": 1,
-     "runs": 858,
+     "runs": 862,
      "drop_count": 201,
-     "drop_expected": 0.23426573426573427,
-     "drop_variance": 0.21226672976964692
+     "drop_expected": 0.23317865429234338,
+     "drop_variance": 0.21153436758099764
     },
     {
      "item_id": 6543,
      "num": 1,
-     "runs": 858,
+     "runs": 862,
      "drop_count": 248,
-     "drop_expected": 0.289044289044289,
-     "drop_variance": 0.22440725357878216
+     "drop_expected": 0.2877030162412993,
+     "drop_variance": 0.22375104758671055
     },
     {
      "item_id": 6546,
      "num": 1,
-     "runs": 858,
-     "drop_count": 117,
-     "drop_expected": 0.13636363636363635,
-     "drop_variance": 0.1272409037869948
+     "runs": 862,
+     "drop_count": 118,
+     "drop_expected": 0.1368909512761021,
+     "drop_variance": 0.12758056649177696
     },
     {
      "item_id": 6552,
      "num": 1,
-     "runs": 858,
-     "drop_count": 326,
-     "drop_expected": 0.37995337995337997,
-     "drop_variance": 0.2988742101927633
+     "runs": 862,
+     "drop_count": 329,
+     "drop_expected": 0.38167053364269143,
+     "drop_variance": 0.29899000514698554
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 858,
-     "drop_count": 314,
-     "drop_expected": 0.36596736596736595,
-     "drop_variance": 0.2323060059349441
+     "runs": 862,
+     "drop_count": 318,
+     "drop_expected": 0.3689095127610209,
+     "drop_variance": 0.2330856851823407
     },
     {
      "item_id": 7003,
      "num": 1,
-     "runs": 858,
-     "drop_count": 191,
-     "drop_expected": 0.22261072261072262,
-     "drop_variance": 0.17325712016493813
+     "runs": 862,
+     "drop_count": 192,
+     "drop_expected": 0.22273781902552203,
+     "drop_variance": 0.17332675812671286
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 858,
-     "drop_count": 667,
-     "drop_expected": 0.7773892773892774,
-     "drop_variance": 0.17325712016493813
+     "runs": 862,
+     "drop_count": 670,
+     "drop_expected": 0.777262180974478,
+     "drop_variance": 0.17332675812671286
     }
    ]
   },
@@ -67848,7 +67848,7 @@
      "amount": 1
     }
    ],
-   "runs": 7308,
+   "runs": 7352,
    "enemies": [
     [
      {
@@ -67869,186 +67869,186 @@
     {
      "item_id": 1,
      "num": 175000,
-     "runs": 7308,
-     "drop_count": 23486,
-     "drop_expected": 3.2137383689107826,
-     "drop_variance": 2.026569134769585
+     "runs": 7352,
+     "drop_count": 23630,
+     "drop_expected": 3.2140914036996735,
+     "drop_variance": 2.022992807859708
     },
     {
      "item_id": 1,
      "num": 3400000,
-     "runs": 7308,
-     "drop_count": 7308,
+     "runs": 7352,
+     "drop_count": 7352,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 2,
-     "runs": 7308,
-     "drop_count": 43848,
+     "runs": 7352,
+     "drop_count": 44112,
      "drop_expected": 6.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 4,
-     "runs": 7308,
-     "drop_count": 29232,
+     "runs": 7352,
+     "drop_count": 29408,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 57,
      "num": 8,
-     "runs": 7308,
-     "drop_count": 14616,
+     "runs": 7352,
+     "drop_count": 14704,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6003,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 3294,
-     "drop_expected": 0.45073891625615764,
-     "drop_variance": 0.4041694279255805
+     "runs": 7352,
+     "drop_count": 3312,
+     "drop_expected": 0.4504896626768226,
+     "drop_variance": 0.4034795588646937
     },
     {
      "item_id": 6103,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 4745,
-     "drop_expected": 0.6492884510125889,
-     "drop_variance": 0.5542803202333743
+     "runs": 7352,
+     "drop_count": 4776,
+     "drop_expected": 0.6496191512513602,
+     "drop_variance": 0.554131265626922
     },
     {
      "item_id": 6203,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 4081,
-     "drop_expected": 0.5584291187739464,
-     "drop_variance": 0.49679085346702134
+     "runs": 7352,
+     "drop_count": 4104,
+     "drop_expected": 0.558215451577802,
+     "drop_variance": 0.4961343744694192
     },
     {
      "item_id": 6502,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 2120,
-     "drop_expected": 0.29009304871373837,
-     "drop_variance": 0.24839232745680506
+     "runs": 7352,
+     "drop_count": 2130,
+     "drop_expected": 0.2897170837867247,
+     "drop_variance": 0.24798022194725566
     },
     {
      "item_id": 6503,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 2594,
-     "drop_expected": 0.3549534756431308,
-     "drop_variance": 0.28701939019867506
+     "runs": 7352,
+     "drop_count": 2613,
+     "drop_expected": 0.3554134929270947,
+     "drop_variance": 0.2873492780548907
     },
     {
      "item_id": 6507,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 913,
-     "drop_expected": 0.12493158182813355,
-     "drop_variance": 0.11481284600943124
+     "runs": 7352,
+     "drop_count": 918,
+     "drop_expected": 0.1248639825897715,
+     "drop_variance": 0.11472927002891985
     },
     {
      "item_id": 6512,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 2708,
-     "drop_expected": 0.3705528188286809,
-     "drop_variance": 0.30279772363650365
+     "runs": 7352,
+     "drop_count": 2728,
+     "drop_expected": 0.3710554951033732,
+     "drop_variance": 0.3027833776843964
     },
     {
      "item_id": 6514,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 1916,
-     "drop_expected": 0.26217843459222767,
-     "drop_variance": 0.22521775274685804
+     "runs": 7352,
+     "drop_count": 1929,
+     "drop_expected": 0.26237758433079433,
+     "drop_variance": 0.22512224728960656
     },
     {
      "item_id": 6518,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 777,
-     "drop_expected": 0.10632183908045977,
-     "drop_variance": 0.10269439318933662
+     "runs": 7352,
+     "drop_count": 784,
+     "drop_expected": 0.10663764961915125,
+     "drop_variance": 0.10289703206347238
     },
     {
      "item_id": 6521,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 1004,
-     "drop_expected": 0.13738368910782703,
-     "drop_variance": 0.12591580349469572
+     "runs": 7352,
+     "drop_count": 1008,
+     "drop_expected": 0.13710554951033732,
+     "drop_variance": 0.1259417230436104
     },
     {
      "item_id": 6533,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 2862,
-     "drop_expected": 0.3916256157635468,
-     "drop_variance": 0.31164191702268085
+     "runs": 7352,
+     "drop_count": 2875,
+     "drop_expected": 0.3910500544069641,
+     "drop_variance": 0.31107755320092206
     },
     {
      "item_id": 6535,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 1945,
-     "drop_expected": 0.2661466885604817,
-     "drop_variance": 0.2290057055905109
+     "runs": 7352,
+     "drop_count": 1955,
+     "drop_expected": 0.2659140369967356,
+     "drop_variance": 0.22869515136326785
     },
     {
      "item_id": 6543,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 2194,
-     "drop_expected": 0.30021893814997264,
-     "drop_variance": 0.2585629738194827
+     "runs": 7352,
+     "drop_count": 2202,
+     "drop_expected": 0.2995103373231774,
+     "drop_variance": 0.2579891493965941
     },
     {
      "item_id": 6546,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 1001,
-     "drop_expected": 0.13697318007662834,
-     "drop_variance": 0.12726014051502602
+     "runs": 7352,
+     "drop_count": 1008,
+     "drop_expected": 0.13710554951033732,
+     "drop_variance": 0.12730208217842198
     },
     {
      "item_id": 6552,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 2824,
-     "drop_expected": 0.3864258347016968,
-     "drop_variance": 0.3110350954977978
+     "runs": 7352,
+     "drop_count": 2844,
+     "drop_expected": 0.3868335146898803,
+     "drop_variance": 0.3109570785229194
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 3061,
-     "drop_expected": 0.418856048166393,
-     "drop_variance": 0.24344897174800478
+     "runs": 7352,
+     "drop_count": 3078,
+     "drop_expected": 0.41866158868335146,
+     "drop_variance": 0.2434171718177995
     },
     {
      "item_id": 7003,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 1685,
-     "drop_expected": 0.23056923918992883,
-     "drop_variance": 0.17743134418570822
+     "runs": 7352,
+     "drop_count": 1694,
+     "drop_expected": 0.23041349292709468,
+     "drop_variance": 0.1773472375161885
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 7308,
-     "drop_count": 5623,
-     "drop_expected": 0.7694307608100711,
-     "drop_variance": 0.17743134418570822
+     "runs": 7352,
+     "drop_count": 5658,
+     "drop_expected": 0.7695865070729053,
+     "drop_variance": 0.1773472375161885
     }
    ]
   },
@@ -69766,7 +69766,7 @@
      "amount": 1
     }
    ],
-   "runs": 138,
+   "runs": 141,
    "enemies": [
     [
      {
@@ -69779,306 +69779,306 @@
     {
      "item_id": 1,
      "num": 160000,
-     "runs": 138,
-     "drop_count": 482,
-     "drop_expected": 3.4927536231884058,
-     "drop_variance": 2.295567544694806
+     "runs": 141,
+     "drop_count": 486,
+     "drop_expected": 3.4468085106382977,
+     "drop_variance": 2.36322188449848
     },
     {
      "item_id": 1,
      "num": 3100000,
-     "runs": 138,
-     "drop_count": 138,
+     "runs": 141,
+     "drop_count": 141,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 62,
      "num": 2,
-     "runs": 138,
-     "drop_count": 552,
+     "runs": 141,
+     "drop_count": 564,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 62,
      "num": 4,
-     "runs": 138,
-     "drop_count": 552,
+     "runs": 141,
+     "drop_count": 564,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 62,
      "num": 8,
-     "runs": 138,
-     "drop_count": 276,
+     "runs": 141,
+     "drop_count": 282,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6001,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 13,
-     "drop_expected": 0.09420289855072464,
-     "drop_variance": 0.11514863006452977
+     "drop_expected": 0.09219858156028368,
+     "drop_variance": 0.11286727456940222
     },
     {
      "item_id": 6002,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 13,
-     "drop_expected": 0.09420289855072464,
-     "drop_variance": 0.08595154977255898
+     "drop_expected": 0.09219858156028368,
+     "drop_variance": 0.08429584599797366
     },
     {
      "item_id": 6003,
      "num": 1,
-     "runs": 138,
-     "drop_count": 8,
-     "drop_expected": 0.057971014492753624,
-     "drop_variance": 0.05500899185443774
+     "runs": 141,
+     "drop_count": 9,
+     "drop_expected": 0.06382978723404255,
+     "drop_variance": 0.06018237082066869
     },
     {
      "item_id": 6007,
      "num": 1,
-     "runs": 138,
-     "drop_count": 12,
-     "drop_expected": 0.08695652173913043,
-     "drop_variance": 0.07997461123452872
+     "runs": 141,
+     "drop_count": 13,
+     "drop_expected": 0.09219858156028368,
+     "drop_variance": 0.08429584599797366
     },
     {
      "item_id": 6101,
      "num": 1,
-     "runs": 138,
-     "drop_count": 24,
-     "drop_expected": 0.17391304347826086,
-     "drop_variance": 0.15931450333227548
+     "runs": 141,
+     "drop_count": 26,
+     "drop_expected": 0.18439716312056736,
+     "drop_variance": 0.1657548125633232
     },
     {
      "item_id": 6102,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 26,
-     "drop_expected": 0.18840579710144928,
-     "drop_variance": 0.15402517719242567
+     "drop_expected": 0.18439716312056736,
+     "drop_variance": 0.1514690982776089
     },
     {
      "item_id": 6103,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 30,
-     "drop_expected": 0.21739130434782608,
-     "drop_variance": 0.21516978736908918
+     "drop_expected": 0.2127659574468085,
+     "drop_variance": 0.2115501519756839
     },
     {
      "item_id": 6107,
      "num": 1,
-     "runs": 138,
-     "drop_count": 13,
-     "drop_expected": 0.09420289855072464,
-     "drop_variance": 0.08595154977255898
+     "runs": 141,
+     "drop_count": 14,
+     "drop_expected": 0.09929078014184398,
+     "drop_variance": 0.09007092198581561
     },
     {
      "item_id": 6201,
      "num": 1,
-     "runs": 138,
-     "drop_count": 22,
-     "drop_expected": 0.15942028985507245,
-     "drop_variance": 0.14958214323495186
+     "runs": 141,
+     "drop_count": 23,
+     "drop_expected": 0.16312056737588654,
+     "drop_variance": 0.15177304964539007
     },
     {
      "item_id": 6202,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 16,
-     "drop_expected": 0.11594202898550725,
-     "drop_variance": 0.11784618639585318
+     "drop_expected": 0.11347517730496454,
+     "drop_variance": 0.11560283687943262
     },
     {
      "item_id": 6203,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 12,
-     "drop_expected": 0.08695652173913043,
-     "drop_variance": 0.07997461123452872
+     "drop_expected": 0.0851063829787234,
+     "drop_variance": 0.07841945288753799
     },
     {
      "item_id": 6207,
      "num": 1,
-     "runs": 138,
-     "drop_count": 19,
-     "drop_expected": 0.13768115942028986,
-     "drop_variance": 0.1195916640220036
+     "runs": 141,
+     "drop_count": 20,
+     "drop_expected": 0.14184397163120568,
+     "drop_variance": 0.12259371833839919
     },
     {
      "item_id": 6505,
      "num": 1,
-     "runs": 138,
-     "drop_count": 41,
-     "drop_expected": 0.2971014492753623,
-     "drop_variance": 0.2979477414577383
+     "runs": 141,
+     "drop_count": 42,
+     "drop_expected": 0.2978723404255319,
+     "drop_variance": 0.29635258358662614
     },
     {
      "item_id": 6510,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 31,
-     "drop_expected": 0.2246376811594203,
-     "drop_variance": 0.2046440283507881
+     "drop_expected": 0.2198581560283688,
+     "drop_variance": 0.20131712259371834
     },
     {
      "item_id": 6511,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 37,
-     "drop_expected": 0.26811594202898553,
-     "drop_variance": 0.2122606579921718
+     "drop_expected": 0.2624113475177305,
+     "drop_variance": 0.20921985815602837
     },
     {
      "item_id": 6521,
      "num": 1,
-     "runs": 138,
-     "drop_count": 16,
-     "drop_expected": 0.11594202898550725,
-     "drop_variance": 0.10324764624986776
+     "runs": 141,
+     "drop_count": 17,
+     "drop_expected": 0.12056737588652482,
+     "drop_variance": 0.10678824721377912
     },
     {
      "item_id": 6522,
      "num": 1,
-     "runs": 138,
-     "drop_count": 47,
-     "drop_expected": 0.34057971014492755,
-     "drop_variance": 0.328414260023273
+     "runs": 141,
+     "drop_count": 49,
+     "drop_expected": 0.3475177304964539,
+     "drop_variance": 0.3283687943262411
     },
     {
      "item_id": 6529,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 10,
-     "drop_expected": 0.07246376811594203,
-     "drop_variance": 0.06770337459007722
+     "drop_expected": 0.07092198581560284,
+     "drop_variance": 0.06636271529888552
     },
     {
      "item_id": 6530,
      "num": 1,
-     "runs": 138,
-     "drop_count": 53,
-     "drop_expected": 0.38405797101449274,
-     "drop_variance": 0.32587538347614514
+     "runs": 141,
+     "drop_count": 56,
+     "drop_expected": 0.3971631205673759,
+     "drop_variance": 0.32684903748733535
     },
     {
      "item_id": 6536,
      "num": 1,
-     "runs": 138,
-     "drop_count": 42,
-     "drop_expected": 0.30434782608695654,
-     "drop_variance": 0.21326562995874326
+     "runs": 141,
+     "drop_count": 44,
+     "drop_expected": 0.3120567375886525,
+     "drop_variance": 0.23049645390070922
     },
     {
      "item_id": 6539,
      "num": 1,
-     "runs": 138,
-     "drop_count": 19,
-     "drop_expected": 0.13768115942028986,
-     "drop_variance": 0.1195916640220036
+     "runs": 141,
+     "drop_count": 20,
+     "drop_expected": 0.14184397163120568,
+     "drop_variance": 0.12259371833839919
     },
     {
      "item_id": 6540,
      "num": 1,
-     "runs": 138,
-     "drop_count": 13,
-     "drop_expected": 0.09420289855072464,
-     "drop_variance": 0.08595154977255898
+     "runs": 141,
+     "drop_count": 14,
+     "drop_expected": 0.09929078014184398,
+     "drop_variance": 0.09007092198581561
     },
     {
      "item_id": 6549,
      "num": 1,
-     "runs": 138,
-     "drop_count": 60,
-     "drop_expected": 0.43478260869565216,
-     "drop_variance": 0.30593462392891146
+     "runs": 141,
+     "drop_count": 62,
+     "drop_expected": 0.4397163120567376,
+     "drop_variance": 0.30526849037487336
     },
     {
      "item_id": 6550,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 45,
-     "drop_expected": 0.32608695652173914,
-     "drop_variance": 0.279752459536655
+     "drop_expected": 0.3191489361702128,
+     "drop_variance": 0.27598784194528875
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 138,
-     "drop_count": 60,
-     "drop_expected": 0.43478260869565216,
-     "drop_variance": 0.24754046334496985
+     "runs": 141,
+     "drop_count": 62,
+     "drop_expected": 0.4397163120567376,
+     "drop_variance": 0.24812563323201622
     },
     {
      "item_id": 7001,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 12,
-     "drop_expected": 0.08695652173913043,
-     "drop_variance": 0.07997461123452872
+     "drop_expected": 0.0851063829787234,
+     "drop_variance": 0.07841945288753799
     },
     {
      "item_id": 7002,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 9,
-     "drop_expected": 0.06521739130434782,
-     "drop_variance": 0.06140907648365598
+     "drop_expected": 0.06382978723404255,
+     "drop_variance": 0.06018237082066869
     },
     {
      "item_id": 7003,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 5,
-     "drop_expected": 0.036231884057971016,
-     "drop_variance": 0.035174018830001055
+     "drop_expected": 0.03546099290780142,
+     "drop_variance": 0.034447821681864235
     },
     {
      "item_id": 7007,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 7,
-     "drop_expected": 0.050724637681159424,
-     "drop_variance": 0.04850312070242251
+     "drop_expected": 0.04964539007092199,
+     "drop_variance": 0.0475177304964539
     },
     {
      "item_id": 7101,
      "num": 1,
-     "runs": 138,
-     "drop_count": 28,
-     "drop_expected": 0.2028985507246377,
-     "drop_variance": 0.16291124510737331
+     "runs": 141,
+     "drop_count": 29,
+     "drop_expected": 0.20567375886524822,
+     "drop_variance": 0.16453900709219857
     },
     {
      "item_id": 7102,
      "num": 1,
-     "runs": 138,
-     "drop_count": 27,
-     "drop_expected": 0.1956521739130435,
-     "drop_variance": 0.158521104411298
+     "runs": 141,
+     "drop_count": 28,
+     "drop_expected": 0.19858156028368795,
+     "drop_variance": 0.16028368794326242
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 138,
-     "drop_count": 24,
-     "drop_expected": 0.17391304347826086,
-     "drop_variance": 0.14471596318629007
+     "runs": 141,
+     "drop_count": 25,
+     "drop_expected": 0.1773049645390071,
+     "drop_variance": 0.1469098277608916
     },
     {
      "item_id": 7107,
      "num": 1,
-     "runs": 138,
+     "runs": 141,
      "drop_count": 26,
-     "drop_expected": 0.18840579710144928,
-     "drop_variance": 0.15402517719242567
+     "drop_expected": 0.18439716312056736,
+     "drop_variance": 0.1514690982776089
     }
    ]
   },
@@ -70107,7 +70107,7 @@
      "amount": 1
     }
    ],
-   "runs": 7781,
+   "runs": 7797,
    "enemies": [
     [
      {
@@ -70120,306 +70120,306 @@
     {
      "item_id": 1,
      "num": 175000,
-     "runs": 7781,
-     "drop_count": 25033,
-     "drop_expected": 3.217195733196247,
-     "drop_variance": 1.868244114511355
+     "runs": 7797,
+     "drop_count": 25086,
+     "drop_expected": 3.217391304347826,
+     "drop_variance": 1.8697436812635242
     },
     {
      "item_id": 1,
      "num": 3400000,
-     "runs": 7781,
-     "drop_count": 7781,
+     "runs": 7797,
+     "drop_count": 7797,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 62,
      "num": 2,
-     "runs": 7781,
-     "drop_count": 46686,
+     "runs": 7797,
+     "drop_count": 46782,
      "drop_expected": 6.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 62,
      "num": 4,
-     "runs": 7781,
-     "drop_count": 31124,
+     "runs": 7797,
+     "drop_count": 31188,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 62,
      "num": 8,
-     "runs": 7781,
-     "drop_count": 15562,
+     "runs": 7797,
+     "drop_count": 15594,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6001,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 921,
-     "drop_expected": 0.1183652486826886,
-     "drop_variance": 0.11105213444257632
+     "runs": 7797,
+     "drop_count": 922,
+     "drop_expected": 0.11825060920867,
+     "drop_variance": 0.11095086432909264
     },
     {
      "item_id": 6002,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 840,
-     "drop_expected": 0.10795527567150752,
-     "drop_variance": 0.10119763090436165
+     "runs": 7797,
+     "drop_count": 841,
+     "drop_expected": 0.1078619982044376,
+     "drop_variance": 0.10111442528348742
     },
     {
      "item_id": 6003,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 890,
-     "drop_expected": 0.11438118493766868,
-     "drop_variance": 0.10773788501355719
+     "runs": 7797,
+     "drop_count": 892,
+     "drop_expected": 0.11440297550339874,
+     "drop_variance": 0.10774147586595284
     },
     {
      "item_id": 6007,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 906,
-     "drop_expected": 0.11643747590284025,
-     "drop_variance": 0.11009095717635305
+     "runs": 7797,
+     "drop_count": 907,
+     "drop_expected": 0.11632679235603437,
+     "drop_variance": 0.10999122618433516
     },
     {
      "item_id": 6101,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1319,
-     "drop_expected": 0.16951548644133144,
-     "drop_variance": 0.1521091353963861
+     "runs": 7797,
+     "drop_count": 1322,
+     "drop_expected": 0.1695523919456201,
+     "drop_variance": 0.1521102793545267
     },
     {
      "item_id": 6102,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1281,
-     "drop_expected": 0.16463179539904896,
-     "drop_variance": 0.1473144820172003
+     "runs": 7797,
+     "drop_count": 1284,
+     "drop_expected": 0.16467872258560984,
+     "drop_variance": 0.14732587483325768
     },
     {
      "item_id": 6103,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1273,
-     "drop_expected": 0.16360364991646317,
-     "drop_variance": 0.14970855445454273
+     "runs": 7797,
+     "drop_count": 1275,
+     "drop_expected": 0.16352443247402848,
+     "drop_variance": 0.1496288287064666
     },
     {
      "item_id": 6107,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1354,
-     "drop_expected": 0.17401362292764427,
-     "drop_variance": 0.15634775765500897
+     "runs": 7797,
+     "drop_count": 1362,
+     "drop_expected": 0.17468257021931513,
+     "drop_variance": 0.1570141533300786
     },
     {
      "item_id": 6201,
      "num": 1,
-     "runs": 7781,
+     "runs": 7797,
      "drop_count": 1117,
-     "drop_expected": 0.14355481300604037,
-     "drop_variance": 0.12990350563910705
+     "drop_expected": 0.14326022829293317,
+     "drop_variance": 0.12967910787542247
     },
     {
      "item_id": 6202,
      "num": 1,
-     "runs": 7781,
+     "runs": 7797,
      "drop_count": 1113,
-     "drop_expected": 0.14304074026474747,
-     "drop_variance": 0.1328786190341049
+     "drop_expected": 0.14274721046556368,
+     "drop_variance": 0.13264781359053715
     },
     {
      "item_id": 6203,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1079,
-     "drop_expected": 0.13867112196375786,
-     "drop_variance": 0.12794008475592614
+     "runs": 7797,
+     "drop_count": 1083,
+     "drop_expected": 0.1388995767602924,
+     "drop_variance": 0.12834424812321746
     },
     {
      "item_id": 6207,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1123,
-     "drop_expected": 0.1443259221179797,
-     "drop_variance": 0.13173804491793173
+     "runs": 7797,
+     "drop_count": 1129,
+     "drop_expected": 0.14479928177504167,
+     "drop_variance": 0.13231421381169547
     },
     {
      "item_id": 6505,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 2788,
-     "drop_expected": 0.3583087006811464,
-     "drop_variance": 0.2854801211440828
+     "runs": 7797,
+     "drop_count": 2791,
+     "drop_expected": 0.3579581890470694,
+     "drop_variance": 0.28526663601457536
     },
     {
      "item_id": 6510,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 2034,
-     "drop_expected": 0.26140598894743605,
-     "drop_variance": 0.22086121060166003
+     "runs": 7797,
+     "drop_count": 2038,
+     "drop_expected": 0.2613825830447608,
+     "drop_variance": 0.22079300869096685
     },
     {
      "item_id": 6511,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1983,
-     "drop_expected": 0.2548515614959517,
-     "drop_variance": 0.22051791176780564
+     "runs": 7797,
+     "drop_count": 1987,
+     "drop_expected": 0.25484160574579967,
+     "drop_variance": 0.22045019617535866
     },
     {
      "item_id": 6521,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1053,
-     "drop_expected": 0.13532964914535406,
-     "drop_variance": 0.12242903334832161
+     "runs": 7797,
+     "drop_count": 1057,
+     "drop_expected": 0.13556496088239067,
+     "drop_variance": 0.12258951210201553
     },
     {
      "item_id": 6522,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 2905,
-     "drop_expected": 0.3733453283639635,
-     "drop_variance": 0.29439997700548665
+     "runs": 7797,
+     "drop_count": 2910,
+     "drop_expected": 0.37322046941131204,
+     "drop_variance": 0.29450082529670113
     },
     {
      "item_id": 6529,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 798,
-     "drop_expected": 0.10255751188793215,
-     "drop_variance": 0.09642147885776738
+     "runs": 7797,
+     "drop_count": 800,
+     "drop_expected": 0.10260356547390022,
+     "drop_variance": 0.09644909538492558
     },
     {
      "item_id": 6530,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 2973,
-     "drop_expected": 0.3820845649659427,
-     "drop_variance": 0.30733452292496816
+     "runs": 7797,
+     "drop_count": 2978,
+     "drop_expected": 0.38194177247659356,
+     "drop_variance": 0.30715461795339977
     },
     {
      "item_id": 6536,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 2082,
-     "drop_expected": 0.26757486184295076,
-     "drop_variance": 0.23327880946567822
+     "runs": 7797,
+     "drop_count": 2088,
+     "drop_expected": 0.26779530588687955,
+     "drop_variance": 0.23356123669935808
     },
     {
      "item_id": 6539,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1079,
-     "drop_expected": 0.13867112196375786,
-     "drop_variance": 0.1287112929821472
+     "runs": 7797,
+     "drop_count": 1081,
+     "drop_expected": 0.13864306784660768,
+     "drop_variance": 0.12867199123368614
     },
     {
      "item_id": 6540,
      "num": 1,
-     "runs": 7781,
+     "runs": 7797,
      "drop_count": 829,
-     "drop_expected": 0.10654157563295207,
-     "drop_variance": 0.09957288352188724
+     "drop_expected": 0.1063229447223291,
+     "drop_variance": 0.09939177511867485
     },
     {
      "item_id": 6549,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 3160,
-     "drop_expected": 0.4061174656213854,
-     "drop_variance": 0.3214227260458126
+     "runs": 7797,
+     "drop_count": 3165,
+     "drop_expected": 0.4059253559061177,
+     "drop_variance": 0.3214784823700792
     },
     {
      "item_id": 6550,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 2315,
-     "drop_expected": 0.2975195990232618,
-     "drop_variance": 0.25401569771994204
+     "runs": 7797,
+     "drop_count": 2319,
+     "drop_expected": 0.29742208541746823,
+     "drop_variance": 0.2541403519647115
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 3210,
-     "drop_expected": 0.4125433748875466,
-     "drop_variance": 0.24238248928161638
+     "runs": 7797,
+     "drop_count": 3212,
+     "drop_expected": 0.41195331537770935,
+     "drop_variance": 0.24227885466993299
     },
     {
      "item_id": 7001,
      "num": 1,
-     "runs": 7781,
+     "runs": 7797,
      "drop_count": 444,
-     "drop_expected": 0.057062074283511115,
-     "drop_variance": 0.053812909899501424
+     "drop_expected": 0.05694497883801462,
+     "drop_variance": 0.0537091366593024
     },
     {
      "item_id": 7002,
      "num": 1,
-     "runs": 7781,
+     "runs": 7797,
      "drop_count": 458,
-     "drop_expected": 0.058861328878036245,
-     "drop_variance": 0.05540379323571457
+     "drop_expected": 0.058740541233807876,
+     "drop_variance": 0.05529718215942996
     },
     {
      "item_id": 7003,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 451,
-     "drop_expected": 0.05796170158077368,
-     "drop_variance": 0.05460916100090888
+     "runs": 7797,
+     "drop_count": 452,
+     "drop_expected": 0.057971014492753624,
+     "drop_variance": 0.05461738089395528
     },
     {
      "item_id": 7007,
      "num": 1,
-     "runs": 7781,
+     "runs": 7797,
      "drop_count": 471,
-     "drop_expected": 0.060532065287238146,
-     "drop_variance": 0.056875243862430695
+     "drop_expected": 0.06040784917275875,
+     "drop_variance": 0.05676602142632512
     },
     {
      "item_id": 7101,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1422,
-     "drop_expected": 0.18275285952962345,
-     "drop_variance": 0.14937344906797886
+     "runs": 7797,
+     "drop_count": 1426,
+     "drop_expected": 0.18289085545722714,
+     "drop_variance": 0.14946095948152824
     },
     {
      "item_id": 7102,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1560,
-     "drop_expected": 0.20048836910422824,
-     "drop_variance": 0.1603133861436252
+     "runs": 7797,
+     "drop_count": 1563,
+     "drop_expected": 0.20046171604463256,
+     "drop_variance": 0.16029737529787574
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1528,
-     "drop_expected": 0.1963757871738851,
-     "drop_variance": 0.15783262174785392
+     "runs": 7797,
+     "drop_count": 1534,
+     "drop_expected": 0.19674233679620368,
+     "drop_variance": 0.15805506097416927
     },
     {
      "item_id": 7107,
      "num": 1,
-     "runs": 7781,
-     "drop_count": 1447,
-     "drop_expected": 0.18596581416270402,
-     "drop_variance": 0.15140198803426314
+     "runs": 7797,
+     "drop_count": 1449,
+     "drop_expected": 0.18584070796460178,
+     "drop_variance": 0.15132334712151002
     }
    ]
   },
@@ -72534,7 +72534,7 @@
      "amount": 1
     }
    ],
-   "runs": 5540,
+   "runs": 5546,
    "enemies": [
     [
      {
@@ -72555,306 +72555,306 @@
     {
      "item_id": 1,
      "num": 175000,
-     "runs": 5540,
-     "drop_count": 17744,
-     "drop_expected": 3.2028880866425995,
-     "drop_variance": 1.8566444828694202
+     "runs": 5546,
+     "drop_count": 17764,
+     "drop_expected": 3.2030292102416156,
+     "drop_variance": 1.8563370801204582
     },
     {
      "item_id": 1,
      "num": 3400000,
-     "runs": 5540,
-     "drop_count": 5540,
+     "runs": 5546,
+     "drop_count": 5546,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 62,
      "num": 2,
-     "runs": 5540,
-     "drop_count": 33240,
+     "runs": 5546,
+     "drop_count": 33276,
      "drop_expected": 6.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 62,
      "num": 4,
-     "runs": 5540,
-     "drop_count": 22160,
+     "runs": 5546,
+     "drop_count": 22184,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 62,
      "num": 8,
-     "runs": 5540,
-     "drop_count": 11080,
+     "runs": 5546,
+     "drop_count": 11092,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6001,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 591,
-     "drop_expected": 0.10667870036101083,
-     "drop_variance": 0.1028981563615531
+     "runs": 5546,
+     "drop_count": 592,
+     "drop_expected": 0.10674359899026326,
+     "drop_variance": 0.10294098997254539
     },
     {
      "item_id": 6002,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 637,
-     "drop_expected": 0.11498194945848375,
-     "drop_variance": 0.10827884062013826
+     "drop_expected": 0.1148575549945907,
+     "drop_variance": 0.1081759670817756
     },
     {
      "item_id": 6003,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 627,
-     "drop_expected": 0.1131768953068592,
-     "drop_variance": 0.10507999397772148
+     "drop_expected": 0.1130544536602957,
+     "drop_variance": 0.10498013661947603
     },
     {
      "item_id": 6007,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 633,
-     "drop_expected": 0.11425992779783394,
-     "drop_variance": 0.10844438810326253
+     "runs": 5546,
+     "drop_count": 634,
+     "drop_expected": 0.1143166245943022,
+     "drop_variance": 0.10848029937010142
     },
     {
      "item_id": 6101,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 935,
-     "drop_expected": 0.16877256317689532,
-     "drop_variance": 0.1515070686820009
+     "runs": 5546,
+     "drop_count": 936,
+     "drop_expected": 0.1687702848900108,
+     "drop_variance": 0.1514934198995401
     },
     {
      "item_id": 6102,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 947,
-     "drop_expected": 0.17093862815884475,
-     "drop_variance": 0.1561872394175075
+     "runs": 5546,
+     "drop_count": 949,
+     "drop_expected": 0.1711143166245943,
+     "drop_variance": 0.15628719811059694
     },
     {
      "item_id": 6103,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 924,
-     "drop_expected": 0.16678700361010831,
-     "drop_variance": 0.14946539242900522
+     "drop_expected": 0.16660656328885684,
+     "drop_variance": 0.14933373048171258
     },
     {
      "item_id": 6107,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 949,
-     "drop_expected": 0.17129963898916967,
-     "drop_variance": 0.15570258938423506
+     "runs": 5546,
+     "drop_count": 950,
+     "drop_expected": 0.1712946267580238,
+     "drop_variance": 0.15568441922089762
     },
     {
      "item_id": 6201,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 771,
-     "drop_expected": 0.13916967509025271,
-     "drop_variance": 0.12812785349438802
+     "runs": 5546,
+     "drop_count": 772,
+     "drop_expected": 0.13919942300757301,
+     "drop_variance": 0.12814031477694385
     },
     {
      "item_id": 6202,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 780,
-     "drop_expected": 0.1407942238267148,
-     "drop_variance": 0.13254748247249729
+     "drop_expected": 0.140641904075009,
+     "drop_variance": 0.13242548508953886
     },
     {
      "item_id": 6203,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 780,
-     "drop_expected": 0.1407942238267148,
-     "drop_variance": 0.1300199504270017
+     "drop_expected": 0.140641904075009,
+     "drop_variance": 0.12990068797502127
     },
     {
      "item_id": 6207,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 771,
-     "drop_expected": 0.13916967509025271,
-     "drop_variance": 0.12848892950088736
+     "runs": 5546,
+     "drop_count": 772,
+     "drop_expected": 0.13919942300757301,
+     "drop_variance": 0.1285010000790178
     },
     {
      "item_id": 6505,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 1991,
-     "drop_expected": 0.35938628158844765,
-     "drop_variance": 0.2905690401439611
+     "runs": 5546,
+     "drop_count": 1996,
+     "drop_expected": 0.3598990263252795,
+     "drop_variance": 0.29100839377001664
     },
     {
      "item_id": 6510,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 1455,
-     "drop_expected": 0.26263537906137185,
-     "drop_variance": 0.2269119919598671
+     "runs": 5546,
+     "drop_count": 1457,
+     "drop_expected": 0.2627118644067797,
+     "drop_variance": 0.22727300515046384
     },
     {
      "item_id": 6511,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 1439,
-     "drop_expected": 0.2597472924187726,
-     "drop_variance": 0.21794974656244562
+     "runs": 5546,
+     "drop_count": 1441,
+     "drop_expected": 0.2598269022719077,
+     "drop_variance": 0.21796022251148442
     },
     {
      "item_id": 6521,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 760,
-     "drop_expected": 0.1371841155234657,
-     "drop_variance": 0.1299404354941625
+     "runs": 5546,
+     "drop_count": 761,
+     "drop_expected": 0.13721601153984853,
+     "drop_variance": 0.12995105774899463
     },
     {
      "item_id": 6522,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 2105,
-     "drop_expected": 0.3799638989169675,
-     "drop_variance": 0.3042383088607661
+     "runs": 5546,
+     "drop_count": 2109,
+     "drop_expected": 0.38027407140281283,
+     "drop_variance": 0.30423840999305096
     },
     {
      "item_id": 6529,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 538,
-     "drop_expected": 0.09711191335740073,
-     "drop_variance": 0.0938353115388551
+     "drop_expected": 0.09700685178507032,
+     "drop_variance": 0.0937439700161645
     },
     {
      "item_id": 6530,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 2158,
-     "drop_expected": 0.3895306859205776,
-     "drop_variance": 0.3104157392640176
+     "runs": 5546,
+     "drop_count": 2161,
+     "drop_expected": 0.3896501983411468,
+     "drop_variance": 0.3103635566068137
     },
     {
      "item_id": 6536,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 1511,
-     "drop_expected": 0.2727436823104693,
-     "drop_variance": 0.23846981332891873
+     "runs": 5546,
+     "drop_count": 1513,
+     "drop_expected": 0.2728092318788316,
+     "drop_variance": 0.23845620057120429
     },
     {
      "item_id": 6539,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 745,
-     "drop_expected": 0.13447653429602888,
-     "drop_variance": 0.12399620544312304
+     "runs": 5546,
+     "drop_count": 746,
+     "drop_expected": 0.13451135953840607,
+     "drop_variance": 0.12401344017752013
     },
     {
      "item_id": 6540,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 637,
-     "drop_expected": 0.11498194945848375,
-     "drop_variance": 0.10683453659414079
+     "drop_expected": 0.1148575549945907,
+     "drop_variance": 0.10673322587347985
     },
     {
      "item_id": 6549,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 2192,
-     "drop_expected": 0.3956678700361011,
-     "drop_variance": 0.30920672122781484
+     "drop_expected": 0.39523981247746126,
+     "drop_variance": 0.3090413581694148
     },
     {
      "item_id": 6550,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 1700,
-     "drop_expected": 0.30685920577617326,
-     "drop_variance": 0.25967491427703654
+     "drop_expected": 0.3065272268301479,
+     "drop_variance": 0.2594957104398104
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 2261,
-     "drop_expected": 0.4081227436823105,
-     "drop_variance": 0.24160218027338798
+     "runs": 5546,
+     "drop_count": 2266,
+     "drop_expected": 0.40858276235124413,
+     "drop_variance": 0.24168646717981618
     },
     {
      "item_id": 7001,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 344,
-     "drop_expected": 0.06209386281588448,
-     "drop_variance": 0.0582487292275385
+     "drop_expected": 0.062026685899747566,
+     "drop_variance": 0.05818986835896967
     },
     {
      "item_id": 7002,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 327,
-     "drop_expected": 0.05902527075812274,
-     "drop_variance": 0.05555131548331718
+     "runs": 5546,
+     "drop_count": 328,
+     "drop_expected": 0.05914172376487559,
+     "drop_variance": 0.055654015257911776
     },
     {
      "item_id": 7003,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 341,
-     "drop_expected": 0.06155234657039711,
-     "drop_variance": 0.05777408373704542
+     "drop_expected": 0.06148575549945907,
+     "drop_variance": 0.057715664089212707
     },
     {
      "item_id": 7007,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 337,
-     "drop_expected": 0.06083032490974729,
-     "drop_variance": 0.05714031061661223
+     "drop_expected": 0.060764514965741076,
+     "drop_variance": 0.05708248123652755
     },
     {
      "item_id": 7101,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 1024,
-     "drop_expected": 0.18483754512635378,
-     "drop_variance": 0.15069982917324676
+     "runs": 5546,
+     "drop_count": 1026,
+     "drop_expected": 0.1849981968986657,
+     "drop_variance": 0.15080105500125682
     },
     {
      "item_id": 7102,
      "num": 1,
-     "runs": 5540,
+     "runs": 5546,
      "drop_count": 1047,
-     "drop_expected": 0.18898916967509025,
-     "drop_variance": 0.1532999348890017
+     "drop_expected": 0.18878470970068517,
+     "drop_variance": 0.15317266166697613
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 1054,
-     "drop_expected": 0.19025270758122745,
-     "drop_variance": 0.1540844279128699
+     "runs": 5546,
+     "drop_count": 1055,
+     "drop_expected": 0.19022719076812117,
+     "drop_variance": 0.15406858678803104
     },
     {
      "item_id": 7107,
      "num": 1,
-     "runs": 5540,
-     "drop_count": 1066,
-     "drop_expected": 0.19241877256317688,
-     "drop_variance": 0.15542184301275563
+     "runs": 5546,
+     "drop_count": 1068,
+     "drop_expected": 0.19257122250270464,
+     "drop_variance": 0.15551558780290559
     }
    ]
   },
@@ -74913,7 +74913,7 @@
      "amount": 1
     }
    ],
-   "runs": 9238,
+   "runs": 9265,
    "enemies": [
     [
      {
@@ -74926,306 +74926,306 @@
     {
      "item_id": 1,
      "num": 175000,
-     "runs": 9238,
-     "drop_count": 29593,
-     "drop_expected": 3.2033990041134444,
-     "drop_variance": 2.012213193815182
+     "runs": 9265,
+     "drop_count": 29694,
+     "drop_expected": 3.204964921748516,
+     "drop_variance": 2.011417488514634
     },
     {
      "item_id": 1,
      "num": 3400000,
-     "runs": 9238,
-     "drop_count": 9238,
+     "runs": 9265,
+     "drop_count": 9265,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 63,
      "num": 2,
-     "runs": 9238,
-     "drop_count": 55428,
+     "runs": 9265,
+     "drop_count": 55590,
      "drop_expected": 6.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 63,
      "num": 4,
-     "runs": 9238,
-     "drop_count": 36952,
+     "runs": 9265,
+     "drop_count": 37060,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 63,
      "num": 8,
-     "runs": 9238,
-     "drop_count": 18476,
+     "runs": 9265,
+     "drop_count": 18530,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6004,
      "num": 1,
-     "runs": 9238,
+     "runs": 9265,
      "drop_count": 1077,
-     "drop_expected": 0.11658367612037238,
-     "drop_variance": 0.10841608539767879
+     "drop_expected": 0.11624392876416621,
+     "drop_variance": 0.1081396037047704
     },
     {
      "item_id": 6005,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1034,
-     "drop_expected": 0.11192898895864906,
-     "drop_variance": 0.10482466443831946
+     "runs": 9265,
+     "drop_count": 1035,
+     "drop_expected": 0.1117107393416082,
+     "drop_variance": 0.10463939818452456
     },
     {
      "item_id": 6006,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1021,
-     "drop_expected": 0.11052175795626759,
-     "drop_variance": 0.10178166992818564
+     "runs": 9265,
+     "drop_count": 1023,
+     "drop_expected": 0.11041554236373448,
+     "drop_variance": 0.10168878455979055
     },
     {
      "item_id": 6007,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1057,
-     "drop_expected": 0.1144187053474778,
-     "drop_variance": 0.10740060933719996
+     "runs": 9265,
+     "drop_count": 1058,
+     "drop_expected": 0.11419320021586617,
+     "drop_variance": 0.10720893719469059
     },
     {
      "item_id": 6104,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1564,
-     "drop_expected": 0.16930071444035505,
-     "drop_variance": 0.1534279184383766
+     "runs": 9265,
+     "drop_count": 1571,
+     "drop_expected": 0.16956287101996761,
+     "drop_variance": 0.15356398204097915
     },
     {
      "item_id": 6105,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1544,
-     "drop_expected": 0.16713574366746048,
-     "drop_variance": 0.15264072878396026
+     "runs": 9265,
+     "drop_count": 1547,
+     "drop_expected": 0.1669724770642202,
+     "drop_variance": 0.15249283009301073
     },
     {
      "item_id": 6106,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1526,
-     "drop_expected": 0.16518726997185537,
-     "drop_variance": 0.1526387599894932
+     "runs": 9265,
+     "drop_count": 1529,
+     "drop_expected": 0.1650296815974096,
+     "drop_variance": 0.15249024361372632
     },
     {
      "item_id": 6107,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1588,
-     "drop_expected": 0.17189867936782854,
-     "drop_variance": 0.15665528820654848
+     "runs": 9265,
+     "drop_count": 1591,
+     "drop_expected": 0.17172153264975715,
+     "drop_variance": 0.1564973058672535
     },
     {
      "item_id": 6204,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1283,
-     "drop_expected": 0.1388828750811864,
-     "drop_variance": 0.12805166951075433
+     "runs": 9265,
+     "drop_count": 1285,
+     "drop_expected": 0.13869400971397733,
+     "drop_variance": 0.12789056536242865
     },
     {
      "item_id": 6205,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1338,
-     "drop_expected": 0.14483654470664645,
-     "drop_variance": 0.1344818342733038
+     "runs": 9265,
+     "drop_count": 1340,
+     "drop_expected": 0.14463032919589855,
+     "drop_variance": 0.1345202244038748
     },
     {
      "item_id": 6206,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1279,
-     "drop_expected": 0.13844988092660748,
-     "drop_variance": 0.12730568391197022
+     "runs": 9265,
+     "drop_count": 1287,
+     "drop_expected": 0.13890987587695627,
+     "drop_variance": 0.12761474414360505
     },
     {
      "item_id": 6207,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1328,
-     "drop_expected": 0.1437540593201992,
-     "drop_variance": 0.1330620990822535
+     "runs": 9265,
+     "drop_count": 1330,
+     "drop_expected": 0.14355099838100377,
+     "drop_variance": 0.13288829578511063
     },
     {
      "item_id": 6503,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 3500,
-     "drop_expected": 0.378869885256549,
-     "drop_variance": 0.3044230163042198
+     "runs": 9265,
+     "drop_count": 3512,
+     "drop_expected": 0.37906098219104156,
+     "drop_variance": 0.3042679005337934
     },
     {
      "item_id": 6507,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1240,
-     "drop_expected": 0.1342281879194631,
-     "drop_variance": 0.1231522190083215
+     "runs": 9265,
+     "drop_count": 1244,
+     "drop_expected": 0.1342687533729088,
+     "drop_variance": 0.12316166567401786
     },
     {
      "item_id": 6508,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 2447,
-     "drop_expected": 0.2648841740636501,
-     "drop_variance": 0.22397189845905036
+     "runs": 9265,
+     "drop_count": 2453,
+     "drop_expected": 0.2647598488936859,
+     "drop_variance": 0.22382816177286144
     },
     {
      "item_id": 6523,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1297,
-     "drop_expected": 0.1403983546222126,
-     "drop_variance": 0.12979358385352283
+     "runs": 9265,
+     "drop_count": 1300,
+     "drop_expected": 0.14031300593631948,
+     "drop_variance": 0.1297056446764664
     },
     {
      "item_id": 6527,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 3310,
-     "drop_expected": 0.35830266291405066,
-     "drop_variance": 0.29035597983701333
+     "runs": 9265,
+     "drop_count": 3318,
+     "drop_expected": 0.3581219643820831,
+     "drop_variance": 0.2903444864184206
     },
     {
      "item_id": 6531,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 943,
-     "drop_expected": 0.10207837194197879,
-     "drop_variance": 0.09491610861304688
+     "runs": 9265,
+     "drop_count": 945,
+     "drop_expected": 0.10199676200755532,
+     "drop_variance": 0.09484165154391842
     },
     {
      "item_id": 6532,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 2450,
-     "drop_expected": 0.2652089196795843,
-     "drop_variance": 0.22910448703962524
+     "runs": 9265,
+     "drop_count": 2458,
+     "drop_expected": 0.2652995143011333,
+     "drop_variance": 0.22904725753970362
     },
     {
      "item_id": 6533,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 3442,
-     "drop_expected": 0.3725914700151548,
-     "drop_variance": 0.3026458980413378
+     "runs": 9265,
+     "drop_count": 3451,
+     "drop_expected": 0.3724770642201835,
+     "drop_variance": 0.3026318708307585
     },
     {
      "item_id": 6538,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 2485,
-     "drop_expected": 0.2689976185321498,
-     "drop_variance": 0.23173551130752493
+     "runs": 9265,
+     "drop_count": 2491,
+     "drop_expected": 0.268861305990286,
+     "drop_variance": 0.2315702166211353
     },
     {
      "item_id": 6544,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 997,
-     "drop_expected": 0.10792379302879411,
-     "drop_variance": 0.10083360164017455
+     "runs": 9265,
+     "drop_count": 1002,
+     "drop_expected": 0.10814894765245547,
+     "drop_variance": 0.10099684309717612
     },
     {
      "item_id": 6547,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 2823,
-     "drop_expected": 0.30558562459406796,
-     "drop_variance": 0.256179688402181
+     "runs": 9265,
+     "drop_count": 2830,
+     "drop_expected": 0.30545062061521855,
+     "drop_variance": 0.2559990008267413
     },
     {
      "item_id": 6551,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 3738,
-     "drop_expected": 0.40463303745399437,
-     "drop_variance": 0.321260334090827
+     "runs": 9265,
+     "drop_count": 3749,
+     "drop_expected": 0.4046411225040475,
+     "drop_variance": 0.32102768045469837
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 3761,
-     "drop_expected": 0.40712275384282315,
-     "drop_variance": 0.24139994833789566
+     "runs": 9265,
+     "drop_count": 3774,
+     "drop_expected": 0.4073394495412844,
+     "drop_variance": 0.24144008176070733
     },
     {
      "item_id": 7004,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 519,
-     "drop_expected": 0.056180991556613984,
-     "drop_variance": 0.05303042821068717
+     "runs": 9265,
+     "drop_count": 521,
+     "drop_expected": 0.05623313545601727,
+     "drop_variance": 0.05307669866444462
     },
     {
      "item_id": 7005,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 511,
-     "drop_expected": 0.05531500324745616,
-     "drop_variance": 0.05226091083041571
+     "runs": 9265,
+     "drop_count": 513,
+     "drop_expected": 0.055369670804101455,
+     "drop_variance": 0.05230951628643091
     },
     {
      "item_id": 7006,
      "num": 1,
-     "runs": 9238,
+     "runs": 9265,
      "drop_count": 549,
-     "drop_expected": 0.05942844771595583,
-     "drop_variance": 0.0559027587099643
+     "drop_expected": 0.05925526173772261,
+     "drop_variance": 0.05575009297344455
     },
     {
      "item_id": 7007,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 534,
-     "drop_expected": 0.05780471963628491,
-     "drop_variance": 0.054469230238629845
+     "runs": 9265,
+     "drop_count": 535,
+     "drop_expected": 0.05774419859686994,
+     "drop_variance": 0.05441567937723171
     },
     {
      "item_id": 7104,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1767,
-     "drop_expected": 0.1912751677852349,
-     "drop_variance": 0.15470572464257767
+     "runs": 9265,
+     "drop_count": 1770,
+     "drop_expected": 0.19104155423637345,
+     "drop_variance": 0.1545613610753043
     },
     {
      "item_id": 7105,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1798,
-     "drop_expected": 0.19463087248322147,
-     "drop_variance": 0.1567666657221141
+     "runs": 9265,
+     "drop_count": 1807,
+     "drop_expected": 0.19503507825148408,
+     "drop_variance": 0.15701334343691367
     },
     {
      "item_id": 7106,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1784,
-     "drop_expected": 0.1931153929421953,
-     "drop_variance": 0.15583870726330232
+     "runs": 9265,
+     "drop_count": 1793,
+     "drop_expected": 0.19352401511063141,
+     "drop_variance": 0.15608931788715866
     },
     {
      "item_id": 7107,
      "num": 1,
-     "runs": 9238,
-     "drop_count": 1776,
-     "drop_expected": 0.19224940463303744,
-     "drop_variance": 0.15530638274025393
+     "runs": 9265,
+     "drop_count": 1777,
+     "drop_expected": 0.19179708580679977,
+     "drop_variance": 0.1550276962997967
     }
    ]
   },
@@ -77340,7 +77340,7 @@
      "amount": 1
     }
    ],
-   "runs": 7312,
+   "runs": 7324,
    "enemies": [
     [
      {
@@ -77361,306 +77361,306 @@
     {
      "item_id": 1,
      "num": 175000,
-     "runs": 7312,
-     "drop_count": 23505,
-     "drop_expected": 3.2145787746170678,
-     "drop_variance": 1.98581943682476
+     "runs": 7324,
+     "drop_count": 23542,
+     "drop_expected": 3.214363735663572,
+     "drop_variance": 1.9854498067742992
     },
     {
      "item_id": 1,
      "num": 3400000,
-     "runs": 7312,
-     "drop_count": 7312,
+     "runs": 7324,
+     "drop_count": 7324,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 63,
      "num": 2,
-     "runs": 7312,
-     "drop_count": 43872,
+     "runs": 7324,
+     "drop_count": 43944,
      "drop_expected": 6.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 63,
      "num": 4,
-     "runs": 7312,
-     "drop_count": 29248,
+     "runs": 7324,
+     "drop_count": 29296,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 63,
      "num": 8,
-     "runs": 7312,
-     "drop_count": 14624,
+     "runs": 7324,
+     "drop_count": 14648,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6004,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 806,
-     "drop_expected": 0.11022975929978118,
-     "drop_variance": 0.10411090329700128
+     "runs": 7324,
+     "drop_count": 807,
+     "drop_expected": 0.11018569087930093,
+     "drop_variance": 0.10406665949206666
     },
     {
      "item_id": 6005,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 861,
-     "drop_expected": 0.11775164113785558,
-     "drop_variance": 0.11073941143213054
+     "runs": 7324,
+     "drop_count": 862,
+     "drop_expected": 0.11769524849808848,
+     "drop_variance": 0.11068506019317871
     },
     {
      "item_id": 6006,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 836,
-     "drop_expected": 0.11433260393873085,
-     "drop_variance": 0.10783995939094802
+     "runs": 7324,
+     "drop_count": 838,
+     "drop_expected": 0.1144183506280721,
+     "drop_variance": 0.10789531915521994
     },
     {
      "item_id": 6007,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 839,
-     "drop_expected": 0.11474288840262582,
-     "drop_variance": 0.10706205944880276
+     "runs": 7324,
+     "drop_count": 841,
+     "drop_expected": 0.11482796286182415,
+     "drop_variance": 0.10711862395646674
     },
     {
      "item_id": 6104,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1216,
-     "drop_expected": 0.16630196936542668,
-     "drop_variance": 0.1482392019219862
+     "runs": 7324,
+     "drop_count": 1220,
+     "drop_expected": 0.1665756417258329,
+     "drop_variance": 0.14840607907885892
     },
     {
      "item_id": 6105,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1217,
-     "drop_expected": 0.1664387308533917,
-     "drop_variance": 0.15051895288625664
+     "runs": 7324,
+     "drop_count": 1218,
+     "drop_expected": 0.1663025669033315,
+     "drop_variance": 0.15040877693728558
     },
     {
      "item_id": 6106,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1215,
-     "drop_expected": 0.1661652078774617,
-     "drop_variance": 0.14732721548746874
+     "runs": 7324,
+     "drop_count": 1217,
+     "drop_expected": 0.16616602949208084,
+     "drop_variance": 0.1473133882436348
     },
     {
      "item_id": 6107,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1229,
-     "drop_expected": 0.16807986870897154,
-     "drop_variance": 0.15106412821182794
+     "runs": 7324,
+     "drop_count": 1232,
+     "drop_expected": 0.16821409066084106,
+     "drop_variance": 0.15113481364274803
     },
     {
      "item_id": 6204,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1034,
-     "drop_expected": 0.1414113785557987,
-     "drop_variance": 0.13401458549764794
+     "runs": 7324,
+     "drop_count": 1035,
+     "drop_expected": 0.1413162206444566,
+     "drop_variance": 0.13392567412713197
     },
     {
      "item_id": 6205,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1048,
-     "drop_expected": 0.14332603938730853,
-     "drop_variance": 0.13374289573548087
+     "runs": 7324,
+     "drop_count": 1050,
+     "drop_expected": 0.1433642818132168,
+     "drop_variance": 0.13375221959526457
     },
     {
      "item_id": 6206,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1038,
-     "drop_expected": 0.14195842450765864,
-     "drop_variance": 0.12948258177555058
+     "runs": 7324,
+     "drop_count": 1040,
+     "drop_expected": 0.14199890770071,
+     "drop_variance": 0.12949899440000842
     },
     {
      "item_id": 6207,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1003,
-     "drop_expected": 0.13717177242888404,
-     "drop_variance": 0.1268522380322568
+     "runs": 7324,
+     "drop_count": 1004,
+     "drop_expected": 0.1370835608956854,
+     "drop_variance": 0.12677428715836841
     },
     {
      "item_id": 6503,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 2825,
-     "drop_expected": 0.3863512035010941,
-     "drop_variance": 0.3082420804417192
+     "runs": 7324,
+     "drop_count": 2829,
+     "drop_expected": 0.3862643364281813,
+     "drop_variance": 0.3083788327522429
     },
     {
      "item_id": 6507,
      "num": 1,
-     "runs": 7312,
+     "runs": 7324,
      "drop_count": 972,
-     "drop_expected": 0.13293216630196936,
-     "drop_variance": 0.12485158451025657
+     "drop_expected": 0.13271436373566356,
+     "drop_variance": 0.12467590310650485
     },
     {
      "item_id": 6508,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1897,
-     "drop_expected": 0.25943654266958427,
-     "drop_variance": 0.22115290364598533
+     "runs": 7324,
+     "drop_count": 1900,
+     "drop_expected": 0.2594210813762971,
+     "drop_variance": 0.22109790323433504
     },
     {
      "item_id": 6523,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1033,
-     "drop_expected": 0.1412746170678337,
-     "drop_variance": 0.13172798804116095
+     "runs": 7324,
+     "drop_count": 1035,
+     "drop_expected": 0.1413162206444566,
+     "drop_variance": 0.13174077722695446
     },
     {
      "item_id": 6527,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 2614,
-     "drop_expected": 0.3574945295404814,
-     "drop_variance": 0.2863506086419343
+     "runs": 7324,
+     "drop_count": 2619,
+     "drop_expected": 0.357591480065538,
+     "drop_variance": 0.2865585024864613
     },
     {
      "item_id": 6531,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 686,
-     "drop_expected": 0.0938183807439825,
-     "drop_variance": 0.09022576813153167
+     "runs": 7324,
+     "drop_count": 687,
+     "drop_expected": 0.093801201529219,
+     "drop_variance": 0.09020327386992033
     },
     {
      "item_id": 6532,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1955,
-     "drop_expected": 0.2673687089715536,
-     "drop_variance": 0.22736891997819897
+     "runs": 7324,
+     "drop_count": 1957,
+     "drop_expected": 0.267203713817586,
+     "drop_variance": 0.22724052055974112
     },
     {
      "item_id": 6533,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 2709,
-     "drop_expected": 0.3704868708971554,
-     "drop_variance": 0.28961169015724336
+     "runs": 7324,
+     "drop_count": 2718,
+     "drop_expected": 0.3711086837793555,
+     "drop_variance": 0.28967999419468954
     },
     {
      "item_id": 6538,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1986,
-     "drop_expected": 0.2716083150984683,
-     "drop_variance": 0.23452139053678595
+     "runs": 7324,
+     "drop_count": 1989,
+     "drop_expected": 0.2715729109776079,
+     "drop_variance": 0.2344451017432115
     },
     {
      "item_id": 6544,
      "num": 1,
-     "runs": 7312,
+     "runs": 7324,
      "drop_count": 817,
-     "drop_expected": 0.11173413566739607,
-     "drop_variance": 0.10692288485292538
+     "drop_expected": 0.11155106499180775,
+     "drop_variance": 0.10676809776071187
     },
     {
      "item_id": 6547,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 2237,
-     "drop_expected": 0.3059354485776805,
-     "drop_variance": 0.25859969929308285
+     "runs": 7324,
+     "drop_count": 2241,
+     "drop_expected": 0.3059803386127799,
+     "drop_variance": 0.25854131655998364
     },
     {
      "item_id": 6551,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 2918,
-     "drop_expected": 0.3990700218818381,
-     "drop_variance": 0.32027269541085984
+     "runs": 7324,
+     "drop_count": 2922,
+     "drop_expected": 0.3989623156744948,
+     "drop_variance": 0.32011909239370834
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 3066,
-     "drop_expected": 0.41931072210065645,
-     "drop_variance": 0.24352254493768122
+     "runs": 7324,
+     "drop_count": 3070,
+     "drop_expected": 0.4191698525395958,
+     "drop_variance": 0.2434997340848615
     },
     {
      "item_id": 7004,
      "num": 1,
-     "runs": 7312,
+     "runs": 7324,
      "drop_count": 424,
-     "drop_expected": 0.05798687089715536,
-     "drop_variance": 0.05463186523589196
+     "drop_expected": 0.05789186237028946,
+     "drop_variance": 0.0545478424627881
     },
     {
      "item_id": 7005,
      "num": 1,
-     "runs": 7312,
+     "runs": 7324,
      "drop_count": 439,
-     "drop_expected": 0.0600382932166302,
-     "drop_variance": 0.05644141557624119
+     "drop_expected": 0.0599399235390497,
+     "drop_variance": 0.05635482364691481
     },
     {
      "item_id": 7006,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 422,
-     "drop_expected": 0.057713347921225386,
-     "drop_variance": 0.054389955844240584
+     "runs": 7324,
+     "drop_count": 423,
+     "drop_expected": 0.057755324959038776,
+     "drop_variance": 0.054427078730346384
     },
     {
      "item_id": 7007,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 406,
-     "drop_expected": 0.05552516411378556,
-     "drop_variance": 0.05244929330731816
+     "runs": 7324,
+     "drop_count": 409,
+     "drop_expected": 0.05584380120152922,
+     "drop_variance": 0.05273247102397577
     },
     {
      "item_id": 7104,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1404,
-     "drop_expected": 0.19201312910284463,
-     "drop_variance": 0.15516530799338069
+     "runs": 7324,
+     "drop_count": 1408,
+     "drop_expected": 0.1922446750409612,
+     "drop_variance": 0.15530786529323046
     },
     {
      "item_id": 7105,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1382,
-     "drop_expected": 0.18900437636761488,
-     "drop_variance": 0.15330268798522176
+     "runs": 7324,
+     "drop_count": 1383,
+     "drop_expected": 0.18883123975969415,
+     "drop_variance": 0.15319491948823474
     },
     {
      "item_id": 7106,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1418,
-     "drop_expected": 0.19392778993435447,
-     "drop_variance": 0.15634118367844144
+     "runs": 7324,
+     "drop_count": 1420,
+     "drop_expected": 0.1938831239759694,
+     "drop_variance": 0.15631380089500524
     },
     {
      "item_id": 7107,
      "num": 1,
-     "runs": 7312,
-     "drop_count": 1417,
-     "drop_expected": 0.19379102844638948,
-     "drop_variance": 0.1562574357394975
+     "runs": 7324,
+     "drop_count": 1418,
+     "drop_expected": 0.19361004915346805,
+     "drop_variance": 0.15614651786158437
     }
    ]
   },
@@ -79127,7 +79127,7 @@
      "amount": 1
     }
    ],
-   "runs": 9696,
+   "runs": 9711,
    "enemies": [
     [
      {
@@ -79160,186 +79160,186 @@
     {
      "item_id": 1,
      "num": 175000,
-     "runs": 9696,
-     "drop_count": 31048,
-     "drop_expected": 3.202145214521452,
-     "drop_variance": 1.9502625455944254
+     "runs": 9711,
+     "drop_count": 31097,
+     "drop_expected": 3.202244876943672,
+     "drop_variance": 1.951059841573906
     },
     {
      "item_id": 1,
      "num": 3400000,
-     "runs": 9696,
-     "drop_count": 9696,
+     "runs": 9711,
+     "drop_count": 9711,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 58,
      "num": 2,
-     "runs": 9696,
-     "drop_count": 58176,
+     "runs": 9711,
+     "drop_count": 58266,
      "drop_expected": 6.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 58,
      "num": 4,
-     "runs": 9696,
-     "drop_count": 38784,
+     "runs": 9711,
+     "drop_count": 38844,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 58,
      "num": 8,
-     "runs": 9696,
-     "drop_count": 19392,
+     "runs": 9711,
+     "drop_count": 19422,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6004,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 4436,
-     "drop_expected": 0.4575082508250825,
-     "drop_variance": 0.4105717791995806
+     "runs": 9711,
+     "drop_count": 4442,
+     "drop_expected": 0.457419421274843,
+     "drop_variance": 0.4109313007927031
     },
     {
      "item_id": 6104,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 6488,
-     "drop_expected": 0.6691419141914191,
-     "drop_variance": 0.5758233378778826
+     "runs": 9711,
+     "drop_count": 6496,
+     "drop_expected": 0.6689321388116569,
+     "drop_variance": 0.5753467380308421
     },
     {
      "item_id": 6204,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 5570,
-     "drop_expected": 0.574463696369637,
-     "drop_variance": 0.5023452512863458
+     "runs": 9711,
+     "drop_count": 5577,
+     "drop_expected": 0.5742971887550201,
+     "drop_variance": 0.501971635253682
     },
     {
      "item_id": 6509,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 2601,
-     "drop_expected": 0.2682549504950495,
-     "drop_variance": 0.229114891569095
+     "runs": 9711,
+     "drop_count": 2603,
+     "drop_expected": 0.2680465451549789,
+     "drop_variance": 0.228967543044448
     },
     {
      "item_id": 6512,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 3699,
-     "drop_expected": 0.3814975247524752,
-     "drop_variance": 0.2989005318143986
+     "runs": 9711,
+     "drop_count": 3706,
+     "drop_expected": 0.38162908042426114,
+     "drop_variance": 0.29904043542200703
     },
     {
      "item_id": 6513,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 2568,
-     "drop_expected": 0.26485148514851486,
-     "drop_variance": 0.22670050398541658
+     "runs": 9711,
+     "drop_count": 2570,
+     "drop_expected": 0.26464833693749357,
+     "drop_variance": 0.226555486516029
     },
     {
      "item_id": 6516,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 3656,
-     "drop_expected": 0.37706270627062705,
-     "drop_variance": 0.29927372314333034
+     "runs": 9711,
+     "drop_count": 3667,
+     "drop_expected": 0.37761301616723303,
+     "drop_variance": 0.29992719564518605
     },
     {
      "item_id": 6519,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 1310,
-     "drop_expected": 0.1351072607260726,
-     "drop_variance": 0.126354769308803
+     "runs": 9711,
+     "drop_count": 1311,
+     "drop_expected": 0.13500154464009886,
+     "drop_variance": 0.12626292224272198
     },
     {
      "item_id": 6522,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 3706,
-     "drop_expected": 0.38221947194719474,
-     "drop_variance": 0.3013403441942957
+     "runs": 9711,
+     "drop_count": 3715,
+     "drop_expected": 0.3825558644835753,
+     "drop_variance": 0.30152471302198947
     },
     {
      "item_id": 6525,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 979,
-     "drop_expected": 0.10096947194719472,
-     "drop_variance": 0.09429096307000479
+     "runs": 9711,
+     "drop_count": 980,
+     "drop_expected": 0.10091648645865513,
+     "drop_variance": 0.09424323823589269
     },
     {
      "item_id": 6528,
      "num": 1,
-     "runs": 9696,
+     "runs": 9711,
      "drop_count": 1273,
-     "drop_expected": 0.13129125412541254,
-     "drop_variance": 0.1216984253221609
+     "drop_expected": 0.1310884563896612,
+     "drop_variance": 0.12153701287497026
     },
     {
      "item_id": 6538,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 2504,
-     "drop_expected": 0.25825082508250824,
-     "drop_variance": 0.21922020979818457
+     "runs": 9711,
+     "drop_count": 2509,
+     "drop_expected": 0.2583668005354752,
+     "drop_variance": 0.21923354247749666
     },
     {
      "item_id": 6542,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 1171,
-     "drop_expected": 0.12077145214521452,
-     "drop_variance": 0.11279800201526083
+     "runs": 9711,
+     "drop_count": 1172,
+     "drop_expected": 0.1206878797240243,
+     "drop_variance": 0.11272438774082838
     },
     {
      "item_id": 6549,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 3936,
-     "drop_expected": 0.40594059405940597,
-     "drop_variance": 0.3201875009574191
+     "runs": 9711,
+     "drop_count": 3943,
+     "drop_expected": 0.4060343939862012,
+     "drop_variance": 0.320083046808693
     },
     {
      "item_id": 6553,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 2623,
-     "drop_expected": 0.2705239273927393,
-     "drop_variance": 0.2363502566734239
+     "runs": 9711,
+     "drop_count": 2627,
+     "drop_expected": 0.27051796931315003,
+     "drop_variance": 0.23628726000147834
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 4016,
-     "drop_expected": 0.4141914191419142,
-     "drop_variance": 0.24266191446375168
+     "runs": 9711,
+     "drop_count": 4020,
+     "drop_expected": 0.41396354649366696,
+     "drop_variance": 0.24262271298614405
     },
     {
      "item_id": 7004,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 2234,
-     "drop_expected": 0.2304042904290429,
-     "drop_variance": 0.17733644303058466
+     "runs": 9711,
+     "drop_count": 2241,
+     "drop_expected": 0.23076923076923078,
+     "drop_variance": 0.1775330745464628
     },
     {
      "item_id": 7104,
      "num": 1,
-     "runs": 9696,
-     "drop_count": 7462,
-     "drop_expected": 0.7695957095709571,
-     "drop_variance": 0.17733644303058466
+     "runs": 9711,
+     "drop_count": 7470,
+     "drop_expected": 0.7692307692307693,
+     "drop_variance": 0.1775330745464628
     }
    ]
   },
@@ -80686,7 +80686,7 @@
      "amount": 1
     }
    ],
-   "runs": 9895,
+   "runs": 9913,
    "enemies": [
     [
      {
@@ -80699,186 +80699,186 @@
     {
      "item_id": 1,
      "num": 175000,
-     "runs": 9895,
-     "drop_count": 31537,
-     "drop_expected": 3.1871652349671553,
-     "drop_variance": 1.9115999580392995
+     "runs": 9913,
+     "drop_count": 31613,
+     "drop_expected": 3.1890446887924946,
+     "drop_variance": 1.9132092668687313
     },
     {
      "item_id": 1,
      "num": 3400000,
-     "runs": 9895,
-     "drop_count": 9895,
+     "runs": 9913,
+     "drop_count": 9913,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 60,
      "num": 2,
-     "runs": 9895,
-     "drop_count": 59370,
+     "runs": 9913,
+     "drop_count": 59478,
      "drop_expected": 6.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 60,
      "num": 4,
-     "runs": 9895,
-     "drop_count": 39580,
+     "runs": 9913,
+     "drop_count": 39652,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 60,
      "num": 8,
-     "runs": 9895,
-     "drop_count": 19790,
+     "runs": 9913,
+     "drop_count": 19826,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6006,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 4461,
-     "drop_expected": 0.450833754421425,
-     "drop_variance": 0.40386402077279393
+     "runs": 9913,
+     "drop_count": 4473,
+     "drop_expected": 0.45122566327045294,
+     "drop_variance": 0.4040221557900791
     },
     {
      "item_id": 6106,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 6612,
-     "drop_expected": 0.6682162708438605,
-     "drop_variance": 0.5595061670891848
+     "runs": 9913,
+     "drop_count": 6620,
+     "drop_expected": 0.6678099465348533,
+     "drop_variance": 0.559231048621799
     },
     {
      "item_id": 6206,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 5591,
-     "drop_expected": 0.565032844871147,
-     "drop_variance": 0.47927040270117416
+     "runs": 9913,
+     "drop_count": 5596,
+     "drop_expected": 0.5645112478563502,
+     "drop_variance": 0.4789139484459104
     },
     {
      "item_id": 6502,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 2954,
-     "drop_expected": 0.29853461344113186,
-     "drop_variance": 0.25289354678541504
+     "runs": 9913,
+     "drop_count": 2959,
+     "drop_expected": 0.29849692323211946,
+     "drop_variance": 0.2527993950924292
     },
     {
      "item_id": 6508,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 2691,
-     "drop_expected": 0.271955533097524,
-     "drop_variance": 0.23116713770310926
+     "runs": 9913,
+     "drop_count": 2697,
+     "drop_expected": 0.27206698274992436,
+     "drop_variance": 0.23135949833771732
     },
     {
      "item_id": 6516,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 3577,
-     "drop_expected": 0.3614957049014654,
-     "drop_variance": 0.29431270098721024
+     "runs": 9913,
+     "drop_count": 3582,
+     "drop_expected": 0.361343690103904,
+     "drop_variance": 0.2941552564616441
     },
     {
      "item_id": 6521,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 1283,
-     "drop_expected": 0.12966144517433048,
-     "drop_variance": 0.1203400410189341
+     "runs": 9913,
+     "drop_count": 1284,
+     "drop_expected": 0.12952688388984163,
+     "drop_variance": 0.12022674345091236
     },
     {
      "item_id": 6523,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 1370,
-     "drop_expected": 0.13845376452753916,
-     "drop_variance": 0.12859494063040947
+     "runs": 9913,
+     "drop_count": 1371,
+     "drop_expected": 0.13830323817209725,
+     "drop_variance": 0.12846915460714836
     },
     {
      "item_id": 6527,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 3482,
-     "drop_expected": 0.35189489641232946,
-     "drop_variance": 0.28286860427453697
+     "runs": 9913,
+     "drop_count": 3491,
+     "drop_expected": 0.35216382527993545,
+     "drop_variance": 0.28305045257745615
     },
     {
      "item_id": 6531,
      "num": 1,
-     "runs": 9895,
+     "runs": 9913,
      "drop_count": 1024,
-     "drop_expected": 0.1034866093986862,
-     "drop_variance": 0.0958186488756565
+     "drop_expected": 0.10329869867850297,
+     "drop_variance": 0.09566405695653883
     },
     {
      "item_id": 6534,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 3776,
-     "drop_expected": 0.3816068721576554,
-     "drop_variance": 0.30574615430894414
+     "runs": 9913,
+     "drop_count": 3777,
+     "drop_expected": 0.38101482901240796,
+     "drop_variance": 0.3054789135209983
     },
     {
      "item_id": 6543,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 2611,
-     "drop_expected": 0.26387064173825164,
-     "drop_variance": 0.22660539260374216
+     "runs": 9913,
+     "drop_count": 2612,
+     "drop_expected": 0.2634923837385252,
+     "drop_variance": 0.2263678262383951
     },
     {
      "item_id": 6547,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 3050,
-     "drop_expected": 0.3082364830722587,
-     "drop_variance": 0.2613582703284426
+     "runs": 9913,
+     "drop_count": 3052,
+     "drop_expected": 0.3078785433269444,
+     "drop_variance": 0.26113344287390694
     },
     {
      "item_id": 6548,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 1103,
-     "drop_expected": 0.11147043961596766,
-     "drop_variance": 0.1057255008190406
+     "runs": 9913,
+     "drop_count": 1105,
+     "drop_expected": 0.11146978714818925,
+     "drop_variance": 0.10571286170311248
     },
     {
      "item_id": 6554,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 4038,
-     "drop_expected": 0.40808489135927234,
-     "drop_variance": 0.3202095420144793
+     "runs": 9913,
+     "drop_count": 4048,
+     "drop_expected": 0.40835266821345706,
+     "drop_variance": 0.3203176350960377
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 3995,
-     "drop_expected": 0.40373926225366347,
-     "drop_variance": 0.2407582016673352
+     "runs": 9913,
+     "drop_count": 4002,
+     "drop_expected": 0.4037122969837587,
+     "drop_variance": 0.24075296483767128
     },
     {
      "item_id": 7006,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 2222,
-     "drop_expected": 0.2245578575037898,
-     "drop_variance": 0.17414922585673934
+     "runs": 9913,
+     "drop_count": 2224,
+     "drop_expected": 0.22435186119237366,
+     "drop_variance": 0.17403565987774022
     },
     {
      "item_id": 7106,
      "num": 1,
-     "runs": 9895,
-     "drop_count": 7673,
-     "drop_expected": 0.7754421424962102,
-     "drop_variance": 0.17414922585673934
+     "runs": 9913,
+     "drop_count": 7689,
+     "drop_expected": 0.7756481388076264,
+     "drop_variance": 0.17403565987774022
     }
    ]
   },
@@ -82217,7 +82217,7 @@
      "amount": 1
     }
    ],
-   "runs": 7421,
+   "runs": 7433,
    "enemies": [
     [
      {
@@ -82230,186 +82230,186 @@
     {
      "item_id": 1,
      "num": 175000,
-     "runs": 7421,
-     "drop_count": 27078,
-     "drop_expected": 3.648834388896375,
-     "drop_variance": 1.9564504605746569
+     "runs": 7433,
+     "drop_count": 27119,
+     "drop_expected": 3.6484595721781248,
+     "drop_variance": 1.9575383291309796
     },
     {
      "item_id": 1,
      "num": 3400000,
-     "runs": 7421,
-     "drop_count": 7421,
+     "runs": 7433,
+     "drop_count": 7433,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 56,
      "num": 2,
-     "runs": 7421,
-     "drop_count": 44526,
+     "runs": 7433,
+     "drop_count": 44598,
      "drop_expected": 6.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 56,
      "num": 4,
-     "runs": 7421,
-     "drop_count": 29684,
+     "runs": 7433,
+     "drop_count": 29732,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 56,
      "num": 8,
-     "runs": 7421,
-     "drop_count": 14842,
+     "runs": 7433,
+     "drop_count": 14866,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6002,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 3022,
-     "drop_expected": 0.4072227462606118,
-     "drop_variance": 0.3834734313747212
+     "runs": 7433,
+     "drop_count": 3025,
+     "drop_expected": 0.4069689223732006,
+     "drop_variance": 0.38319685277463245
     },
     {
      "item_id": 6102,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 4410,
-     "drop_expected": 0.5942595337555585,
-     "drop_variance": 0.5616328108002677
+     "runs": 7433,
+     "drop_count": 4414,
+     "drop_expected": 0.5938382887124983,
+     "drop_variance": 0.5611945362786642
     },
     {
      "item_id": 6202,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 3702,
-     "drop_expected": 0.4988546018056866,
-     "drop_variance": 0.47887335095894185
+     "runs": 7433,
+     "drop_count": 3704,
+     "drop_expected": 0.4983183102381273,
+     "drop_variance": 0.4785022845637751
     },
     {
      "item_id": 6501,
      "num": 1,
-     "runs": 7421,
+     "runs": 7433,
      "drop_count": 1820,
-     "drop_expected": 0.2452499663118178,
-     "drop_variance": 0.21639421311489104
+     "drop_expected": 0.24485402932866945,
+     "drop_variance": 0.2161417743032591
     },
     {
      "item_id": 6510,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 1731,
-     "drop_expected": 0.23325697345371244,
-     "drop_variance": 0.20663506454873637
+     "runs": 7433,
+     "drop_count": 1737,
+     "drop_expected": 0.2336876093098345,
+     "drop_variance": 0.2068197823773974
     },
     {
      "item_id": 6517,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 808,
-     "drop_expected": 0.10888020482414769,
-     "drop_variance": 0.10404646826173702
+     "runs": 7433,
+     "drop_count": 810,
+     "drop_expected": 0.10897349656935289,
+     "drop_variance": 0.10410810922750595
     },
     {
      "item_id": 6520,
      "num": 1,
-     "runs": 7421,
+     "runs": 7433,
      "drop_count": 889,
-     "drop_expected": 0.119795175852311,
-     "drop_variance": 0.1124665887691773
+     "drop_expected": 0.11960177586438854,
+     "drop_variance": 0.112308129878439
     },
     {
      "item_id": 6527,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 2727,
-     "drop_expected": 0.36747069128149845,
-     "drop_variance": 0.29958321089964335
+     "runs": 7433,
+     "drop_count": 2737,
+     "drop_expected": 0.3682227902596529,
+     "drop_variance": 0.30021181688096477
     },
     {
      "item_id": 6533,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 2732,
-     "drop_expected": 0.36814445492521225,
-     "drop_variance": 0.2954486993455957
+     "runs": 7433,
+     "drop_count": 2736,
+     "drop_expected": 0.3680882550787031,
+     "drop_variance": 0.2953324184747939
     },
     {
      "item_id": 6534,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 2605,
-     "drop_expected": 0.35103085837488207,
-     "drop_variance": 0.288485797026069
+     "runs": 7433,
+     "drop_count": 2608,
+     "drop_expected": 0.3508677519171263,
+     "drop_variance": 0.288339195775045
     },
     {
      "item_id": 6537,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 1737,
-     "drop_expected": 0.23406548982616898,
-     "drop_variance": 0.206257175764413
+     "runs": 7433,
+     "drop_count": 1742,
+     "drop_expected": 0.2343602852145836,
+     "drop_variance": 0.20663944875621573
     },
     {
      "item_id": 6539,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 904,
-     "drop_expected": 0.12181646678345237,
-     "drop_variance": 0.1137301770926899
+     "runs": 7433,
+     "drop_count": 905,
+     "drop_expected": 0.12175433875958563,
+     "drop_variance": 0.11367227171993743
     },
     {
      "item_id": 6541,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 1713,
-     "drop_expected": 0.23083142433634282,
-     "drop_variance": 0.20129188276439958
+     "runs": 7433,
+     "drop_count": 1716,
+     "drop_expected": 0.23086237050988834,
+     "drop_variance": 0.2012702061632174
     },
     {
      "item_id": 6546,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 895,
-     "drop_expected": 0.12060369222476755,
-     "drop_variance": 0.11173311259553007
+     "runs": 7433,
+     "drop_count": 898,
+     "drop_expected": 0.12081259249293691,
+     "drop_variance": 0.11188243971223663
     },
     {
      "item_id": 6554,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 2595,
-     "drop_expected": 0.34968333108745453,
-     "drop_variance": 0.2867347379822177
+     "runs": 7433,
+     "drop_count": 2604,
+     "drop_expected": 0.35032961119332706,
+     "drop_variance": 0.28737105657327455
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 2960,
-     "drop_expected": 0.39886807707856087,
-     "drop_variance": 0.23980464849696226
+     "runs": 7433,
+     "drop_count": 2965,
+     "drop_expected": 0.3988968115162115,
+     "drop_variance": 0.2398104082150744
     },
     {
      "item_id": 7002,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 1645,
-     "drop_expected": 0.22166823878183534,
-     "drop_variance": 0.17255468291157425
+     "runs": 7433,
+     "drop_count": 1647,
+     "drop_expected": 0.22157944302435087,
+     "drop_variance": 0.17250520147186413
     },
     {
      "item_id": 7102,
      "num": 1,
-     "runs": 7421,
-     "drop_count": 5776,
-     "drop_expected": 0.7783317612181647,
-     "drop_variance": 0.17255468291157425
+     "runs": 7433,
+     "drop_count": 5786,
+     "drop_expected": 0.7784205569756492,
+     "drop_variance": 0.17250520147186413
     }
    ]
   },
@@ -83772,7 +83772,7 @@
      "amount": 1
     }
    ],
-   "runs": 10625,
+   "runs": 10633,
    "enemies": [
     [
      {
@@ -83789,186 +83789,186 @@
     {
      "item_id": 1,
      "num": 175000,
-     "runs": 10625,
-     "drop_count": 33819,
-     "drop_expected": 3.182964705882353,
-     "drop_variance": 1.9759334160170092
+     "runs": 10633,
+     "drop_count": 33847,
+     "drop_expected": 3.1832032352111352,
+     "drop_variance": 1.9754627631498034
     },
     {
      "item_id": 1,
      "num": 3400000,
-     "runs": 10625,
-     "drop_count": 10625,
+     "runs": 10633,
+     "drop_count": 10633,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 59,
      "num": 2,
-     "runs": 10625,
-     "drop_count": 63750,
+     "runs": 10633,
+     "drop_count": 63798,
      "drop_expected": 6.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 59,
      "num": 4,
-     "runs": 10625,
-     "drop_count": 42500,
+     "runs": 10633,
+     "drop_count": 42532,
      "drop_expected": 4.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 59,
      "num": 8,
-     "runs": 10625,
-     "drop_count": 21250,
+     "runs": 10633,
+     "drop_count": 21266,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     },
     {
      "item_id": 6005,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 4854,
-     "drop_expected": 0.45684705882352944,
-     "drop_variance": 0.4136355776045358
+     "runs": 10633,
+     "drop_count": 4859,
+     "drop_expected": 0.456973572839274,
+     "drop_variance": 0.4137100648583491
     },
     {
      "item_id": 6105,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 7179,
-     "drop_expected": 0.6756705882352941,
-     "drop_variance": 0.5826770375620127
+     "runs": 10633,
+     "drop_count": 7184,
+     "drop_expected": 0.6756324649675538,
+     "drop_variance": 0.5826050010979207
     },
     {
      "item_id": 6205,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 6149,
-     "drop_expected": 0.5787294117647059,
-     "drop_variance": 0.5058728206945429
+     "runs": 10633,
+     "drop_count": 6153,
+     "drop_expected": 0.5786701777485188,
+     "drop_variance": 0.5056849507442969
     },
     {
      "item_id": 6505,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 3806,
-     "drop_expected": 0.35821176470588234,
-     "drop_variance": 0.2856406272147413
+     "runs": 10633,
+     "drop_count": 3808,
+     "drop_expected": 0.35813034891375906,
+     "drop_variance": 0.28557558609258893
     },
     {
      "item_id": 6511,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 2791,
-     "drop_expected": 0.2626823529411765,
-     "drop_variance": 0.22381904677533665
+     "runs": 10633,
+     "drop_count": 2794,
+     "drop_expected": 0.2627668578952318,
+     "drop_variance": 0.22383647470285198
     },
     {
      "item_id": 6516,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 4022,
-     "drop_expected": 0.3785411764705882,
-     "drop_variance": 0.3000289333805812
+     "runs": 10633,
+     "drop_count": 4024,
+     "drop_expected": 0.3784444653437412,
+     "drop_variance": 0.299956684674265
     },
     {
      "item_id": 6520,
      "num": 1,
-     "runs": 10625,
+     "runs": 10633,
      "drop_count": 1413,
-     "drop_expected": 0.13298823529411766,
-     "drop_variance": 0.12321984408221119
+     "drop_expected": 0.13288817831279978,
+     "drop_variance": 0.12314042551204044
     },
     {
      "item_id": 6523,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 1437,
-     "drop_expected": 0.13524705882352941,
-     "drop_variance": 0.12543768603827074
+     "runs": 10633,
+     "drop_count": 1438,
+     "drop_expected": 0.13523934919589956,
+     "drop_variance": 0.1254256786922777
     },
     {
      "item_id": 6530,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 4108,
-     "drop_expected": 0.3866352941176471,
-     "drop_variance": 0.3081421509567682
+     "runs": 10633,
+     "drop_count": 4109,
+     "drop_expected": 0.38643844634628044,
+     "drop_variance": 0.30804405793483197
     },
     {
      "item_id": 6532,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 2766,
-     "drop_expected": 0.26032941176470586,
-     "drop_variance": 0.22401438695960313
+     "runs": 10633,
+     "drop_count": 2767,
+     "drop_expected": 0.26022759334148404,
+     "drop_variance": 0.2239418970301085
     },
     {
      "item_id": 6535,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 2921,
-     "drop_expected": 0.27491764705882354,
-     "drop_variance": 0.2324892274982282
+     "runs": 10633,
+     "drop_count": 2923,
+     "drop_expected": 0.2748988996520267,
+     "drop_variance": 0.2324558423925062
     },
     {
      "item_id": 6540,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 1126,
-     "drop_expected": 0.1059764705882353,
-     "drop_variance": 0.10059021970233877
+     "runs": 10633,
+     "drop_count": 1127,
+     "drop_expected": 0.10599078341013825,
+     "drop_variance": 0.10059710187140465
     },
     {
      "item_id": 6542,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 1182,
-     "drop_expected": 0.11124705882352941,
-     "drop_variance": 0.10528105953224663
+     "runs": 10633,
+     "drop_count": 1183,
+     "drop_expected": 0.11125740618828177,
+     "drop_variance": 0.10528428221212027
     },
     {
      "item_id": 6549,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 4273,
-     "drop_expected": 0.4021647058823529,
-     "drop_variance": 0.31443431963146706
+     "runs": 10633,
+     "drop_count": 4279,
+     "drop_expected": 0.40242640835135896,
+     "drop_variance": 0.3144297779029849
     },
     {
      "item_id": 6550,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 3154,
-     "drop_expected": 0.2968470588235294,
-     "drop_variance": 0.25148196314670446
+     "runs": 10633,
+     "drop_count": 3156,
+     "drop_expected": 0.2968118122825167,
+     "drop_variance": 0.2514354703194486
     },
     {
      "item_id": 6563,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 4242,
-     "drop_expected": 0.3992470588235294,
-     "drop_variance": 0.23987142097802977
+     "runs": 10633,
+     "drop_count": 4246,
+     "drop_expected": 0.39932286278566725,
+     "drop_variance": 0.23988667462491128
     },
     {
      "item_id": 7005,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 2411,
-     "drop_expected": 0.22691764705882353,
-     "drop_variance": 0.17544254075124024
+     "runs": 10633,
+     "drop_count": 2412,
+     "drop_expected": 0.22684096680146712,
+     "drop_variance": 0.17540063845700352
     },
     {
      "item_id": 7105,
      "num": 1,
-     "runs": 10625,
-     "drop_count": 8214,
-     "drop_expected": 0.7730823529411764,
-     "drop_variance": 0.17544254075124024
+     "runs": 10633,
+     "drop_count": 8221,
+     "drop_expected": 0.7731590331985329,
+     "drop_variance": 0.17540063845700352
     }
    ]
   },
@@ -104594,7 +104594,7 @@
    "consume": 30,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 132,
+   "runs": 134,
    "enemies": [
     [
      {
@@ -104643,50 +104643,50 @@
     {
      "item_id": 6006,
      "num": 1,
-     "runs": 132,
+     "runs": 134,
      "drop_count": 21,
-     "drop_expected": 0.1590909090909091,
-     "drop_variance": 0.15006939625260235
+     "drop_expected": 0.15671641791044777,
+     "drop_variance": 0.14818763326226012
     },
     {
      "item_id": 6535,
      "num": 1,
-     "runs": 132,
+     "runs": 134,
      "drop_count": 23,
-     "drop_expected": 0.17424242424242425,
-     "drop_variance": 0.14498033772842933
+     "drop_expected": 0.17164179104477612,
+     "drop_variance": 0.14324991583436203
     },
     {
      "item_id": 7006,
      "num": 1,
-     "runs": 132,
+     "runs": 134,
      "drop_count": 10,
-     "drop_expected": 0.07575757575757576,
-     "drop_variance": 0.0705528568123988
+     "drop_expected": 0.07462686567164178,
+     "drop_variance": 0.06957692739310964
     },
     {
      "item_id": 94165401,
      "num": 3,
-     "runs": 132,
-     "drop_count": 934,
-     "drop_expected": 7.075757575757576,
-     "drop_variance": 3.704140643071941
+     "runs": 134,
+     "drop_count": 956,
+     "drop_expected": 7.134328358208955,
+     "drop_variance": 3.936707440242397
     },
     {
      "item_id": 94165402,
      "num": 3,
-     "runs": 132,
-     "drop_count": 213,
-     "drop_expected": 1.6136363636363635,
-     "drop_variance": 1.3228660652324775
+     "runs": 134,
+     "drop_count": 215,
+     "drop_expected": 1.6044776119402986,
+     "drop_variance": 1.3085512288183145
     },
     {
      "item_id": 94165405,
      "num": 4,
-     "runs": 132,
-     "drop_count": 613,
-     "drop_expected": 4.643939393939394,
-     "drop_variance": 1.8035507749248207
+     "runs": 134,
+     "drop_count": 622,
+     "drop_expected": 4.641791044776119,
+     "drop_variance": 1.7804960161598025
     }
    ]
   },
@@ -104709,7 +104709,7 @@
    "consume": 35,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 147,
+   "runs": 152,
    "enemies": [
     [
      {
@@ -104758,74 +104758,74 @@
     {
      "item_id": 6002,
      "num": 1,
-     "runs": 147,
-     "drop_count": 22,
-     "drop_expected": 0.14965986394557823,
-     "drop_variance": 0.12813344515888547
+     "runs": 152,
+     "drop_count": 23,
+     "drop_expected": 0.1513157894736842,
+     "drop_variance": 0.12926978041129314
     },
     {
      "item_id": 6102,
      "num": 1,
-     "runs": 147,
+     "runs": 152,
      "drop_count": 18,
-     "drop_expected": 0.12244897959183673,
-     "drop_variance": 0.10819122169415711
+     "drop_expected": 0.11842105263157894,
+     "drop_variance": 0.10508888114325549
     },
     {
      "item_id": 6510,
      "num": 1,
-     "runs": 147,
-     "drop_count": 36,
-     "drop_expected": 0.24489795918367346,
-     "drop_variance": 0.19988817444786133
+     "runs": 152,
+     "drop_count": 39,
+     "drop_expected": 0.2565789473684211,
+     "drop_variance": 0.20525444405716278
     },
     {
      "item_id": 7002,
      "num": 1,
-     "runs": 147,
+     "runs": 152,
      "drop_count": 23,
-     "drop_expected": 0.1564625850340136,
-     "drop_variance": 0.13288603112477868
+     "drop_expected": 0.1513157894736842,
+     "drop_variance": 0.12926978041129314
     },
     {
      "item_id": 94165402,
      "num": 3,
-     "runs": 147,
-     "drop_count": 1278,
-     "drop_expected": 8.693877551020408,
-     "drop_variance": 3.474140341067934
+     "runs": 152,
+     "drop_count": 1324,
+     "drop_expected": 8.710526315789474,
+     "drop_variance": 3.703729522481701
     },
     {
      "item_id": 94165403,
      "num": 3,
-     "runs": 147,
-     "drop_count": 250,
-     "drop_expected": 1.7006802721088434,
-     "drop_variance": 1.3481502189917063
+     "runs": 152,
+     "drop_count": 261,
+     "drop_expected": 1.7171052631578947,
+     "drop_variance": 1.343281631230394
     },
     {
      "item_id": 94165405,
      "num": 3,
-     "runs": 147,
-     "drop_count": 581,
-     "drop_expected": 3.9523809523809526,
-     "drop_variance": 2.5525114155251143
+     "runs": 152,
+     "drop_count": 598,
+     "drop_expected": 3.9342105263157894,
+     "drop_variance": 2.790345067967933
     },
     {
      "item_id": 94165405,
      "num": 4,
-     "runs": 147,
-     "drop_count": 367,
-     "drop_expected": 2.496598639455782,
-     "drop_variance": 0.25170068027210885
+     "runs": 152,
+     "drop_count": 380,
+     "drop_expected": 2.5,
+     "drop_variance": 0.25165562913907286
     },
     {
      "item_id": 94165405,
      "num": 5,
-     "runs": 147,
-     "drop_count": 74,
-     "drop_expected": 0.5034013605442177,
-     "drop_variance": 0.25170068027210885
+     "runs": 152,
+     "drop_count": 76,
+     "drop_expected": 0.5,
+     "drop_variance": 0.25165562913907286
     }
    ]
   },
@@ -104848,7 +104848,7 @@
    "consume": 40,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 373,
+   "runs": 377,
    "enemies": [
     [
      {
@@ -104897,64 +104897,64 @@
     {
      "item_id": 6007,
      "num": 1,
-     "runs": 373,
+     "runs": 377,
      "drop_count": 91,
-     "drop_expected": 0.24396782841823056,
-     "drop_variance": 0.23333045057511026
+     "drop_expected": 0.2413793103448276,
+     "drop_variance": 0.231474688187821
     },
     {
      "item_id": 6107,
      "num": 1,
-     "runs": 373,
+     "runs": 377,
      "drop_count": 55,
-     "drop_expected": 0.14745308310991956,
-     "drop_variance": 0.12604860330364093
+     "drop_expected": 0.14588859416445624,
+     "drop_variance": 0.12493650883232688
     },
     {
      "item_id": 6541,
      "num": 1,
-     "runs": 373,
-     "drop_count": 156,
-     "drop_expected": 0.41823056300268097,
-     "drop_variance": 0.3514947101386607
+     "runs": 377,
+     "drop_count": 158,
+     "drop_expected": 0.41909814323607425,
+     "drop_variance": 0.35048535470399006
     },
     {
      "item_id": 7007,
      "num": 1,
-     "runs": 373,
+     "runs": 377,
      "drop_count": 75,
-     "drop_expected": 0.20107238605898123,
-     "drop_variance": 0.16107411571391508
+     "drop_expected": 0.1989389920424403,
+     "drop_variance": 0.15978610531068344
     },
     {
      "item_id": 94165401,
      "num": 3,
-     "runs": 373,
-     "drop_count": 728,
-     "drop_expected": 1.9517426273458445,
-     "drop_variance": 1.508417654011358
+     "runs": 377,
+     "drop_count": 733,
+     "drop_expected": 1.9442970822281167,
+     "drop_variance": 1.5048676561882726
     },
     {
      "item_id": 94165403,
      "num": 3,
-     "runs": 373,
-     "drop_count": 3701,
-     "drop_expected": 9.922252010723861,
-     "drop_variance": 3.593401366427398
+     "runs": 377,
+     "drop_count": 3739,
+     "drop_expected": 9.917771883289126,
+     "drop_variance": 3.5650290648456457
     },
     {
      "item_id": 94165405,
      "num": 3,
-     "runs": 373,
-     "drop_count": 3037,
-     "drop_expected": 8.142091152815013,
-     "drop_variance": 4.20825045403442
+     "runs": 377,
+     "drop_count": 3078,
+     "drop_expected": 8.16445623342175,
+     "drop_variance": 4.281392855127264
     },
     {
      "item_id": 94165405,
      "num": 4,
-     "runs": 373,
-     "drop_count": 746,
+     "runs": 377,
+     "drop_count": 754,
      "drop_expected": 2.0,
      "drop_variance": 0.0
     }
@@ -104979,7 +104979,7 @@
    "consume": 40,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 4069,
+   "runs": 4072,
    "enemies": [
     [
      {
@@ -105028,72 +105028,72 @@
     {
      "item_id": 6001,
      "num": 1,
-     "runs": 4069,
-     "drop_count": 936,
-     "drop_expected": 0.23003194888178913,
-     "drop_variance": 0.21206737852670732
+     "runs": 4072,
+     "drop_count": 937,
+     "drop_expected": 0.23010805500982318,
+     "drop_variance": 0.21208271983684493
     },
     {
      "item_id": 6101,
      "num": 1,
-     "runs": 4069,
+     "runs": 4072,
      "drop_count": 936,
-     "drop_expected": 0.23003194888178913,
-     "drop_variance": 0.20960916810389513
+     "drop_expected": 0.22986247544204322,
+     "drop_variance": 0.20949366813712786
     },
     {
      "item_id": 6536,
      "num": 1,
-     "runs": 4069,
-     "drop_count": 2001,
-     "drop_expected": 0.49176701892356844,
-     "drop_variance": 0.3753623881843509
+     "runs": 4072,
+     "drop_count": 2002,
+     "drop_expected": 0.4916502946954813,
+     "drop_variance": 0.37526802014729704
     },
     {
      "item_id": 7001,
      "num": 1,
-     "runs": 4069,
-     "drop_count": 901,
-     "drop_expected": 0.22143032686163677,
-     "drop_variance": 0.172441316494018
+     "runs": 4072,
+     "drop_count": 903,
+     "drop_expected": 0.22175834970530453,
+     "drop_variance": 0.1726239769629354
     },
     {
      "item_id": 94165401,
      "num": 3,
-     "runs": 4069,
-     "drop_count": 24381,
-     "drop_expected": 5.991889899238142,
-     "drop_variance": 2.0065713782386574
+     "runs": 4072,
+     "drop_count": 24400,
+     "drop_expected": 5.992141453831041,
+     "drop_variance": 2.0063248652720693
     },
     {
      "item_id": 94165402,
      "num": 3,
-     "runs": 4069,
-     "drop_count": 24286,
-     "drop_expected": 5.968542639469157,
-     "drop_variance": 1.9975352649587148
+     "runs": 4072,
+     "drop_count": 24303,
+     "drop_expected": 5.968320235756385,
+     "drop_variance": 1.9962941072003375
     },
     {
      "item_id": 94165403,
      "num": 3,
-     "runs": 4069,
-     "drop_count": 24501,
-     "drop_expected": 6.021381174735807,
-     "drop_variance": 1.9963470594390327
+     "runs": 4072,
+     "drop_count": 24523,
+     "drop_expected": 6.022347740667977,
+     "drop_variance": 1.9963071372142507
     },
     {
      "item_id": 94165405,
      "num": 3,
-     "runs": 4069,
-     "drop_count": 40780,
-     "drop_expected": 10.022118456623248,
-     "drop_variance": 4.2418902013038124
+     "runs": 4072,
+     "drop_count": 40806,
+     "drop_expected": 10.021119842829076,
+     "drop_variance": 4.2427373356710145
     },
     {
      "item_id": 94165405,
      "num": 4,
-     "runs": 4069,
-     "drop_count": 4069,
+     "runs": 4072,
+     "drop_count": 4072,
      "drop_expected": 1.0,
      "drop_variance": 0.0
     }
@@ -105118,7 +105118,7 @@
    "consume": 40,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 1731,
+   "runs": 1740,
    "enemies": [
     [
      {
@@ -105167,74 +105167,74 @@
     {
      "item_id": 6004,
      "num": 1,
-     "runs": 1731,
-     "drop_count": 313,
-     "drop_expected": 0.18082033506643558,
-     "drop_variance": 0.18173597406023448
+     "runs": 1740,
+     "drop_count": 314,
+     "drop_expected": 0.18045977011494252,
+     "drop_variance": 0.18133158837487523
     },
     {
      "item_id": 6104,
      "num": 1,
-     "runs": 1731,
-     "drop_count": 280,
-     "drop_expected": 0.16175621028307338,
-     "drop_variance": 0.13566951509869332
+     "runs": 1740,
+     "drop_count": 282,
+     "drop_expected": 0.16206896551724137,
+     "drop_variance": 0.13588070829450138
     },
     {
      "item_id": 6546,
      "num": 1,
-     "runs": 1731,
-     "drop_count": 337,
-     "drop_expected": 0.19468515309069903,
-     "drop_variance": 0.1568734701782858
+     "runs": 1740,
+     "drop_count": 338,
+     "drop_expected": 0.19425287356321838,
+     "drop_variance": 0.15660869967546417
     },
     {
      "item_id": 6551,
      "num": 1,
-     "runs": 1731,
-     "drop_count": 967,
-     "drop_expected": 0.5586366262276141,
-     "drop_variance": 0.45479675285427584
+     "runs": 1740,
+     "drop_count": 968,
+     "drop_expected": 0.5563218390804597,
+     "drop_variance": 0.4539853132663111
     },
     {
      "item_id": 7104,
      "num": 1,
-     "runs": 1731,
+     "runs": 1740,
      "drop_count": 270,
-     "drop_expected": 0.1559792027729636,
-     "drop_variance": 0.13172578916260105
+     "drop_expected": 0.15517241379310345,
+     "drop_variance": 0.131169320457655
     },
     {
      "item_id": 94165401,
      "num": 3,
-     "runs": 1731,
-     "drop_count": 24948,
-     "drop_expected": 14.412478336221836,
-     "drop_variance": 3.6077979583454383
+     "runs": 1740,
+     "drop_count": 25080,
+     "drop_expected": 14.413793103448276,
+     "drop_variance": 3.6136106759731117
     },
     {
      "item_id": 94165402,
      "num": 3,
-     "runs": 1731,
-     "drop_count": 5039,
-     "drop_expected": 2.9110340843443097,
-     "drop_variance": 1.7446816468144646
+     "runs": 1740,
+     "drop_count": 5059,
+     "drop_expected": 2.907471264367816,
+     "drop_variance": 1.7447400077994355
     },
     {
      "item_id": 94165405,
      "num": 3,
-     "runs": 1731,
-     "drop_count": 18840,
-     "drop_expected": 10.883882149046794,
-     "drop_variance": 3.7362198335019685
+     "runs": 1740,
+     "drop_count": 18936,
+     "drop_expected": 10.882758620689655,
+     "drop_variance": 3.726327060736452
     },
     {
      "item_id": 94165405,
      "num": 4,
-     "runs": 1731,
-     "drop_count": 892,
-     "drop_expected": 0.5153090699017908,
-     "drop_variance": 0.24991000557664886
+     "runs": 1740,
+     "drop_count": 897,
+     "drop_expected": 0.5155172413793103,
+     "drop_variance": 0.24990283754040174
     }
    ]
   },
@@ -105257,7 +105257,7 @@
    "consume": 40,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 1917,
+   "runs": 1926,
    "enemies": [
     [
      {
@@ -105306,66 +105306,66 @@
     {
      "item_id": 6103,
      "num": 1,
-     "runs": 1917,
-     "drop_count": 771,
-     "drop_expected": 0.40219092331768386,
-     "drop_variance": 0.372082880021955
+     "runs": 1926,
+     "drop_count": 774,
+     "drop_expected": 0.40186915887850466,
+     "drop_variance": 0.3714042966379415
     },
     {
      "item_id": 6203,
      "num": 1,
-     "runs": 1917,
-     "drop_count": 303,
-     "drop_expected": 0.15805946791862285,
-     "drop_variance": 0.13314612798572928
+     "runs": 1926,
+     "drop_count": 305,
+     "drop_expected": 0.15835929387331257,
+     "drop_variance": 0.13335086512656605
     },
     {
      "item_id": 6525,
      "num": 1,
-     "runs": 1917,
-     "drop_count": 344,
-     "drop_expected": 0.1794470526864893,
-     "drop_variance": 0.14732265859908542
+     "runs": 1926,
+     "drop_count": 346,
+     "drop_expected": 0.17964693665628245,
+     "drop_variance": 0.14745047268411754
     },
     {
      "item_id": 6538,
      "num": 1,
-     "runs": 1917,
-     "drop_count": 725,
-     "drop_expected": 0.37819509650495564,
-     "drop_variance": 0.32714433978805174
+     "runs": 1926,
+     "drop_count": 729,
+     "drop_expected": 0.37850467289719625,
+     "drop_variance": 0.32678965893919165
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 1917,
+     "runs": 1926,
      "drop_count": 333,
-     "drop_expected": 0.17370892018779344,
-     "drop_variance": 0.1436090446646476
+     "drop_expected": 0.17289719626168223,
+     "drop_variance": 0.14307804345187522
     },
     {
      "item_id": 94165402,
      "num": 3,
-     "runs": 1917,
-     "drop_count": 27882,
-     "drop_expected": 14.544600938967136,
-     "drop_variance": 3.4161986532976565
+     "runs": 1926,
+     "drop_count": 28009,
+     "drop_expected": 14.54257528556594,
+     "drop_variance": 3.407796793030438
     },
     {
      "item_id": 94165403,
      "num": 3,
-     "runs": 1917,
-     "drop_count": 5599,
-     "drop_expected": 2.9207094418362023,
-     "drop_variance": 1.8454842563460871
+     "runs": 1926,
+     "drop_count": 5622,
+     "drop_expected": 2.9190031152647977,
+     "drop_variance": 1.8479815511591213
     },
     {
      "item_id": 94165405,
      "num": 3,
-     "runs": 1917,
-     "drop_count": 22945,
-     "drop_expected": 11.969222743870631,
-     "drop_variance": 4.213561660693302
+     "runs": 1926,
+     "drop_count": 23046,
+     "drop_expected": 11.965732087227414,
+     "drop_variance": 4.215967957276368
     }
    ]
   },
@@ -105388,7 +105388,7 @@
    "consume": 40,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 2059,
+   "runs": 2092,
    "enemies": [
     [
      {
@@ -105437,74 +105437,74 @@
     {
      "item_id": 6005,
      "num": 1,
-     "runs": 2059,
-     "drop_count": 319,
-     "drop_expected": 0.15492957746478872,
-     "drop_variance": 0.15042636773019066
+     "runs": 2092,
+     "drop_count": 321,
+     "drop_expected": 0.1534416826003824,
+     "drop_variance": 0.15004553796522108
     },
     {
      "item_id": 6105,
      "num": 1,
-     "runs": 2059,
-     "drop_count": 438,
-     "drop_expected": 0.2127246236036911,
-     "drop_variance": 0.19184966708531745
+     "runs": 2092,
+     "drop_count": 443,
+     "drop_expected": 0.21175908221797324,
+     "drop_variance": 0.1918654837768713
     },
     {
      "item_id": 6205,
      "num": 1,
-     "runs": 2059,
-     "drop_count": 377,
-     "drop_expected": 0.18309859154929578,
-     "drop_variance": 0.14964617637799588
+     "runs": 2092,
+     "drop_count": 378,
+     "drop_expected": 0.1806883365200765,
+     "drop_variance": 0.14811086025605505
     },
     {
      "item_id": 6511,
      "num": 1,
-     "runs": 2059,
-     "drop_count": 800,
-     "drop_expected": 0.3885381253035454,
-     "drop_variance": 0.3552815839442
+     "runs": 2092,
+     "drop_count": 812,
+     "drop_expected": 0.3881453154875717,
+     "drop_variance": 0.3533362046026264
     },
     {
      "item_id": 6531,
      "num": 1,
-     "runs": 2059,
-     "drop_count": 404,
-     "drop_expected": 0.19621175327829043,
-     "drop_variance": 0.1577893351193249
+     "runs": 2092,
+     "drop_count": 412,
+     "drop_expected": 0.19694072657743786,
+     "drop_variance": 0.1582307128886158
     },
     {
      "item_id": 7105,
      "num": 1,
-     "runs": 2059,
-     "drop_count": 388,
-     "drop_expected": 0.1884409907722195,
-     "drop_variance": 0.15300529425674383
+     "runs": 2092,
+     "drop_count": 392,
+     "drop_expected": 0.18738049713193117,
+     "drop_variance": 0.1523418675869359
     },
     {
      "item_id": 94165401,
      "num": 3,
-     "runs": 2059,
-     "drop_count": 5982,
-     "drop_expected": 2.9052938319572608,
-     "drop_variance": 1.8505987838832196
+     "runs": 2092,
+     "drop_count": 6072,
+     "drop_expected": 2.9024856596558317,
+     "drop_variance": 1.8451014225584839
     },
     {
      "item_id": 94165403,
      "num": 3,
-     "runs": 2059,
-     "drop_count": 29910,
-     "drop_expected": 14.526469159786304,
-     "drop_variance": 3.741160073270965
+     "runs": 2092,
+     "drop_count": 30394,
+     "drop_expected": 14.52868068833652,
+     "drop_variance": 3.7404491433284597
     },
     {
      "item_id": 94165405,
      "num": 3,
-     "runs": 2059,
-     "drop_count": 25739,
-     "drop_expected": 12.500728508984944,
-     "drop_variance": 4.215135523438543
+     "runs": 2092,
+     "drop_count": 26150,
+     "drop_expected": 12.5,
+     "drop_variance": 4.217599234815878
     }
    ]
   },
@@ -105527,7 +105527,7 @@
    "consume": 40,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 3492,
+   "runs": 4009,
    "enemies": [
     [
      {
@@ -105576,66 +105576,66 @@
     {
      "item_id": 6107,
      "num": 1,
-     "runs": 3492,
-     "drop_count": 1574,
-     "drop_expected": 0.4507445589919817,
-     "drop_variance": 0.38743284564497876
+     "runs": 4009,
+     "drop_count": 1805,
+     "drop_expected": 0.45023696682464454,
+     "drop_variance": 0.3868069548107576
     },
     {
      "item_id": 6207,
      "num": 1,
-     "runs": 3492,
-     "drop_count": 736,
-     "drop_expected": 0.21076746849942726,
-     "drop_variance": 0.16639219226136395
+     "runs": 4009,
+     "drop_count": 850,
+     "drop_expected": 0.2120229483661761,
+     "drop_variance": 0.16711090166884987
     },
     {
      "item_id": 6540,
      "num": 1,
-     "runs": 3492,
-     "drop_count": 754,
-     "drop_expected": 0.215922107674685,
-     "drop_variance": 0.16934824715362004
+     "runs": 4009,
+     "drop_count": 867,
+     "drop_expected": 0.21626340733349964,
+     "drop_variance": 0.1695358347908822
     },
     {
      "item_id": 6550,
      "num": 1,
-     "runs": 3492,
-     "drop_count": 1453,
-     "drop_expected": 0.41609392898052694,
-     "drop_variance": 0.3633387342283857
+     "runs": 4009,
+     "drop_count": 1683,
+     "drop_expected": 0.4198054377650287,
+     "drop_variance": 0.37337012181673074
     },
     {
      "item_id": 7101,
      "num": 1,
-     "runs": 3492,
-     "drop_count": 245,
-     "drop_expected": 0.07016036655211913,
-     "drop_variance": 0.06525657696784039
+     "runs": 4009,
+     "drop_count": 283,
+     "drop_expected": 0.07059116986779745,
+     "drop_variance": 0.06562442588009314
     },
     {
      "item_id": 7102,
      "num": 1,
-     "runs": 3492,
-     "drop_count": 266,
-     "drop_expected": 0.07617411225658649,
-     "drop_variance": 0.07039177488964422
+     "runs": 4009,
+     "drop_count": 299,
+     "drop_expected": 0.07458219007233724,
+     "drop_variance": 0.06903690747713852
     },
     {
      "item_id": 7103,
      "num": 1,
-     "runs": 3492,
-     "drop_count": 272,
-     "drop_expected": 0.07789232531500573,
-     "drop_variance": 0.0718456853378168
+     "runs": 4009,
+     "drop_count": 318,
+     "drop_expected": 0.07932152656522824,
+     "drop_variance": 0.07304784295216003
     },
     {
      "item_id": 94165405,
      "num": 3,
-     "runs": 3492,
-     "drop_count": 52357,
-     "drop_expected": 14.993413516609392,
-     "drop_variance": 4.977040535915788
+     "runs": 4009,
+     "drop_count": 60013,
+     "drop_expected": 14.969568470940384,
+     "drop_variance": 4.94917349138092
     }
    ]
   },
@@ -105658,7 +105658,7 @@
    "consume": 40,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 9490,
+   "runs": 10298,
    "enemies": [
     [
      {
@@ -105691,74 +105691,74 @@
     {
      "item_id": 6006,
      "num": 1,
-     "runs": 9490,
-     "drop_count": 3094,
-     "drop_expected": 0.32602739726027397,
-     "drop_variance": 0.27982624437524634
+     "runs": 10298,
+     "drop_count": 3353,
+     "drop_expected": 0.32559720334045444,
+     "drop_variance": 0.2803993956685885
     },
     {
      "item_id": 6206,
      "num": 1,
-     "runs": 9490,
-     "drop_count": 2536,
-     "drop_expected": 0.2672286617492097,
-     "drop_variance": 0.19583814035240849
+     "runs": 10298,
+     "drop_count": 2750,
+     "drop_expected": 0.2670421441056516,
+     "drop_variance": 0.19574964588807015
     },
     {
      "item_id": 6527,
      "num": 1,
-     "runs": 9490,
-     "drop_count": 6155,
-     "drop_expected": 0.6485774499473129,
-     "drop_variance": 0.4886717036120022
+     "runs": 10298,
+     "drop_count": 6726,
+     "drop_expected": 0.6531365313653137,
+     "drop_variance": 0.4922796630122269
     },
     {
      "item_id": 6562,
      "num": 1,
-     "runs": 9490,
-     "drop_count": 2450,
-     "drop_expected": 0.2581664910432034,
-     "drop_variance": 0.19153673695269804
+     "runs": 10298,
+     "drop_count": 2657,
+     "drop_expected": 0.25801126432316956,
+     "drop_variance": 0.19146004376938316
     },
     {
      "item_id": 7106,
      "num": 1,
-     "runs": 9490,
-     "drop_count": 2504,
-     "drop_expected": 0.2638566912539515,
-     "drop_variance": 0.19425680736643539
+     "runs": 10298,
+     "drop_count": 2716,
+     "drop_expected": 0.26374053214216353,
+     "drop_variance": 0.19420032190947692
     },
     {
      "item_id": 94165401,
      "num": 3,
-     "runs": 9490,
-     "drop_count": 87689,
-     "drop_expected": 9.240147523709167,
-     "drop_variance": 3.044546716563053
+     "runs": 10298,
+     "drop_count": 95250,
+     "drop_expected": 9.249368809477568,
+     "drop_variance": 3.036575788798835
     },
     {
      "item_id": 94165402,
      "num": 3,
-     "runs": 9490,
-     "drop_count": 87538,
-     "drop_expected": 9.224236037934668,
-     "drop_variance": 3.0231663727763753
+     "runs": 10298,
+     "drop_count": 95047,
+     "drop_expected": 9.22965624393086,
+     "drop_variance": 3.0115434576190654
     },
     {
      "item_id": 94165403,
      "num": 3,
-     "runs": 9490,
-     "drop_count": 87783,
-     "drop_expected": 9.250052687038988,
-     "drop_variance": 3.131586571151489
+     "runs": 10298,
+     "drop_count": 95287,
+     "drop_expected": 9.252961740143718,
+     "drop_variance": 3.136256644355212
     },
     {
      "item_id": 94165405,
      "num": 3,
-     "runs": 9490,
-     "drop_count": 156230,
-     "drop_expected": 16.46259220231823,
-     "drop_variance": 5.28519551394488
+     "runs": 10298,
+     "drop_count": 169575,
+     "drop_expected": 16.46678966789668,
+     "drop_variance": 5.331372445024829
     }
    ]
   },
@@ -105781,7 +105781,7 @@
    "consume": 40,
    "consume_type": "ap",
    "consume_items": [],
-   "runs": 76834,
+   "runs": 89442,
    "enemies": [
     [
      {
@@ -105818,82 +105818,82 @@
     {
      "item_id": 6002,
      "num": 1,
-     "runs": 76834,
-     "drop_count": 12839,
-     "drop_expected": 0.16710050238175808,
-     "drop_variance": 0.15097154412714078
+     "runs": 89442,
+     "drop_count": 14995,
+     "drop_expected": 0.16765054448693006,
+     "drop_variance": 0.15159803764960683
     },
     {
      "item_id": 6102,
      "num": 1,
-     "runs": 76834,
-     "drop_count": 12819,
-     "drop_expected": 0.16684020095270324,
-     "drop_variance": 0.1516311410980607
+     "runs": 89442,
+     "drop_count": 14934,
+     "drop_expected": 0.16696853827061112,
+     "drop_variance": 0.15156909973576652
     },
     {
      "item_id": 6202,
      "num": 1,
-     "runs": 76834,
-     "drop_count": 23878,
-     "drop_expected": 0.31077387614858004,
-     "drop_variance": 0.21419626183181972
+     "runs": 89442,
+     "drop_count": 27779,
+     "drop_expected": 0.31058115873974196,
+     "drop_variance": 0.21412289656162956
     },
     {
      "item_id": 6518,
      "num": 1,
-     "runs": 76834,
-     "drop_count": 24117,
-     "drop_expected": 0.31388447822578547,
-     "drop_variance": 0.21536381553015935
+     "runs": 89442,
+     "drop_count": 28067,
+     "drop_expected": 0.31380112251514947,
+     "drop_variance": 0.21533238553199652
     },
     {
      "item_id": 6557,
      "num": 1,
-     "runs": 76834,
-     "drop_count": 48753,
-     "drop_expected": 0.6345237785355442,
-     "drop_variance": 0.5097557328889489
+     "runs": 89442,
+     "drop_count": 56823,
+     "drop_expected": 0.6353055611457704,
+     "drop_variance": 0.5109181706266017
     },
     {
      "item_id": 7102,
      "num": 1,
-     "runs": 76834,
-     "drop_count": 23979,
-     "drop_expected": 0.31208839836530705,
-     "drop_variance": 0.21469202420311978
+     "runs": 89442,
+     "drop_count": 27933,
+     "drop_expected": 0.31230294492520294,
+     "drop_variance": 0.21477221676193586
     },
     {
      "item_id": 94165401,
      "num": 3,
-     "runs": 76834,
-     "drop_count": 852315,
-     "drop_expected": 11.092940625244033,
-     "drop_variance": 3.354044629197511
+     "runs": 89442,
+     "drop_count": 992059,
+     "drop_expected": 11.091645982871581,
+     "drop_variance": 3.3571827000861085
     },
     {
      "item_id": 94165402,
      "num": 3,
-     "runs": 76834,
-     "drop_count": 853443,
-     "drop_expected": 11.107621625842725,
-     "drop_variance": 3.3663019376557792
+     "runs": 89442,
+     "drop_count": 993172,
+     "drop_expected": 11.104089801211959,
+     "drop_variance": 3.3681971797130696
     },
     {
      "item_id": 94165403,
      "num": 3,
-     "runs": 76834,
-     "drop_count": 852581,
-     "drop_expected": 11.096402634250461,
-     "drop_variance": 3.325224131403262
+     "runs": 89442,
+     "drop_count": 992521,
+     "drop_expected": 11.096811341427964,
+     "drop_variance": 3.327877713739507
     },
     {
      "item_id": 94165405,
      "num": 3,
-     "runs": 76834,
-     "drop_count": 1384697,
-     "drop_expected": 18.02193039539787,
-     "drop_variance": 5.36384167328823
+     "runs": 89442,
+     "drop_count": 1611768,
+     "drop_expected": 18.020258938753607,
+     "drop_variance": 5.371846142182874
     }
    ]
   }

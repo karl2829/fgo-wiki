@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T20:04:43+08:00",
+ "generated_at": "2026-12-30T20:39:49+08:00",
  "source": [
   "raw/craft-essences/{CN,JP}",
   "raw/acquisition/ces.json",
@@ -8,7 +8,7 @@
  ],
  "count": 2741,
  "counts": {
-  "raw_files": 5277,
+  "raw_files": 5284,
   "stored": 2741
  },
  "items": {
@@ -22651,6 +22651,66 @@
    ],
    "acquisition": "牵绊",
    "lore": "暴风雨止息，暴风雪消散。 苍穹中闪耀着指引前路的极天之星。 仿佛将思念寄托远方， 仿佛要前往未踏之地，车辆不断行驶。 即便车轮之声终将远去，旅人之影终将模糊， 它依然载着无数相遇与离别， 载着众多喜悦及些许留恋， 不停向前，不停向前。 直到永远，今后亦然。 这是个发生在宇宙的一角， 如今已无人知晓的关于爱与希望的故事。"
+  },
+  "9311680": {
+   "id": "9311680",
+   "collection_no": 2539,
+   "name_jp": "时刻的终点",
+   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9311680/9311680a.png",
+   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00300.png",
+   "atk_base": 100,
+   "atk_max": 100,
+   "hp_base": 100,
+   "hp_max": 100,
+   "lv_max": 80,
+   "effects": [
+    {
+     "detail": "[servantName 106500](剑士)装备,且自身在场时,己方全体的攻击力提升10%＆付与对〔人类的威胁〕15%的特攻状态",
+     "priority": 1
+    }
+   ],
+   "acquisition": "牵绊",
+   "lore": "人理的尽头，时刻的终点。 生命早已从星球上离去， 故事已不再诞生。 不知黄昏的乐园迎来了日落， 所有的幻想都已回归土块。 喷火的巨龙， 永恒的王国， 常胜的王者，全都完成使命，陷入沉眠。 然而那原点的光辉如今依旧。 时而脆弱， 时而坚韧， 时而虚假， 时而展现真实的 始终作为人们希望的光芒。 希望培育了人们，人们的希望培育了梦想。 不朽的念想化作热量锻造了剑。 这就是那原点。 即使在无数幻想沉眠后依然持续闪耀的 守护人理的不灭原点。"
+  },
+  "9311690": {
+   "id": "9311690",
+   "collection_no": 2537,
+   "name_jp": "阿特拉斯的护佑",
+   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9311690/9311690a.png",
+   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00401.png",
+   "atk_base": 0,
+   "atk_max": 0,
+   "hp_base": 2027,
+   "hp_max": 2027,
+   "lv_max": 80,
+   "effects": [
+    {
+     "detail": "自身的弱化耐性提升15%",
+     "priority": 1
+    }
+   ],
+   "acquisition": "纪念",
+   "lore": "交通安全、生意兴隆、恋爱顺遂…… 架子上摆满了五颜六色的商品。 炼金术师指给船长看。 表示护身符是由心愿祈祷化身而成的。 「是啊。既然是你推荐的，那就选这个吧」"
+  },
+  "9311700": {
+   "id": "9311700",
+   "collection_no": 2540,
+   "name_jp": "首次任务当天",
+   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9311700/9311700a.png",
+   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00202.png",
+   "atk_base": 100,
+   "atk_max": 100,
+   "hp_base": 100,
+   "hp_max": 100,
+   "lv_max": 80,
+   "effects": [
+    {
+     "detail": "助战中获得的友情点数＋10(可以重复)",
+     "priority": 1
+    }
+   ],
+   "acquisition": "纪念",
+   "lore": "这个迦勒底，有些不对劲…… 在这看似平静、平凡的日常景象中， 竟然混入了好几处不祥的预兆…… 当所有的点连成线时， 邪恶势力的可怕计划便会现出全貌…… 一场可怕的事件即将发生…… 本应如此，却完全不知道究竟会是什么…… 一点头绪都没有哦，真伤脑筋…… 没办法，在发生什么之前， 先保持这样观察一阵吧！ 凯茜·帕鲁格，为什么用那种眼神看我！ 我这是在担心啦！ 才不是在看热闹！"
   },
   "9311710": {
    "id": "9311710",
@@ -48260,6 +48320,78 @@
    "acquisition": "兑换",
    "lore": "没有打算被称为贤者。 没有理由被称为圣人。 我没有名字。 只有对昔日愚蠢行径的清算。 假如这一行为能够拯救弱者， 那所有功绩都应归于那个人。 人理对异闻带的历史依然严苛。 争斗从未停歇，大家伤痕累累。 足迹逐渐刻在了白色的大地上。 ——旅途的终点从一开始便清晰可见。 抵达那个地点的只有这双脚， 还是与观星的旅行者同行呢。"
   },
+  "9409000": {
+   "id": "9409000",
+   "collection_no": 2534,
+   "name_jp": "黎明",
+   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9409000/9409000a.png",
+   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00601.png",
+   "atk_base": 250,
+   "atk_max": 1000,
+   "hp_base": 400,
+   "hp_max": 1600,
+   "lv_max": 100,
+   "effects": [
+    {
+     "detail": "自身以宝具值已达50%的状态开始战斗＆使用宝具时充能阶段上升1级(1次)＆宝具威力提升5%",
+     "priority": 1
+    },
+    {
+     "detail": "自身以宝具值已达60%的状态开始战斗＆使用宝具时充能阶段上升1级(1次)＆宝具威力提升10%[最大解放]",
+     "priority": 2
+    }
+   ],
+   "acquisition": "期间限定",
+   "lore": "初升的朝阳从澄澈的蓝天倾洒而下。 寒冷的空气，冻僵的指尖， 都被到来的春天重新涂上色彩。 新的一年，新的启程。 少女眼中映照的世界充满了光芒。"
+  },
+  "9409010": {
+   "id": "9409010",
+   "collection_no": 2535,
+   "name_jp": "愿望",
+   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9409010/9409010a.png",
+   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00311.png",
+   "atk_base": 200,
+   "atk_max": 750,
+   "hp_base": 320,
+   "hp_max": 1200,
+   "lv_max": 80,
+   "effects": [
+    {
+     "detail": "自身的暴击星集中度提升300%＆宝具威力提升5%＆宝具值获得量提升5%",
+     "priority": 1
+    },
+    {
+     "detail": "自身的暴击星集中度提升400%＆宝具威力提升10%＆宝具值获得量提升10%[最大解放]",
+     "priority": 2
+    }
+   ],
+   "acquisition": "期间限定",
+   "lore": "绘马是一种用来写下愿望与心意的日本习俗。 无视在兽的身旁持笔陷入沉思的司令官， 万能的技术顾问满面笑容英姿飒爽地说道。 「我就不写啦。因为， 我的愿望已经实现了嘛！」"
+  },
+  "9409020": {
+   "id": "9409020",
+   "collection_no": 2536,
+   "name_jp": "良驹",
+   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9409020/9409020a.png",
+   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00201.png",
+   "atk_base": 200,
+   "atk_max": 1000,
+   "hp_base": 0,
+   "hp_max": 0,
+   "lv_max": 60,
+   "effects": [
+    {
+     "detail": "关卡通关时获得的量子增加2027",
+     "priority": 1
+    },
+    {
+     "detail": "关卡通关时获得的量子增加2027＋自身的暴击威力提升2.6%[最大解放]",
+     "priority": 2
+    }
+   ],
+   "acquisition": "期间限定",
+   "lore": "最终弯道，男主人公从内侧超了上来！ 女主人公能挡住他吗！ 并排了并排了！ 不对，并没有！ 女主人公还在踩油门，持续猛踩油门！ 太厉害了，我还从未见过这种漂移！ 好惊人的角度，简直就像马屁股先切入弯道！ 大家快看那英姿！ 这就是持续跑了10年的主人公的模样！ 不对，男主人公也跑了10年！ 胜负的结果仍未可知！ 究竟还能前进多远！ 又能持续奔跑多久呢！"
+  },
   "9800300": {
    "id": "9800300",
    "collection_no": 63,
@@ -58380,6 +58512,26 @@
    "acquisition": "EXP卡",
    "lore": "可不能在这里退却啊。 没能死在时代洪流中的赤狼，自大陆归来。新选组十番队队长之枪，究竟有多少实力呢？ 左之助「好，我会做好思想准备。」 话虽如此，我准备了礼装升级用的卡牌，还请拿去用吧。十番队也很擅长这类工作，请好好利用它们哦。"
   },
+  "9809590": {
+   "id": "9809590",
+   "collection_no": 2538,
+   "name_jp": "概念礼装经验卡：我的小马",
+   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9809590/9809590a.png",
+   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
+   "atk_base": 0,
+   "atk_max": 0,
+   "hp_base": 0,
+   "hp_max": 0,
+   "lv_max": 1,
+   "effects": [
+    {
+     "detail": "无效果",
+     "priority": 1
+    }
+   ],
+   "acquisition": "EXP卡",
+   "lore": "这位奇怪的前辈至今仍在迦勒底。 你看啊，正看着这里的你的身后也有…… ※共10种款式，每盒款式随机。 购买整盒即可集齐全部款式。"
+  },
   "9310550": {
    "id": "9310550",
    "collection_no": 2283,
@@ -58399,66 +58551,6 @@
    ],
    "acquisition": "纪念",
    "lore": "「Fate/Grand Order」のはじまりから10年。 あなたと共に歩んできた サーヴァントたちの輝きの一瞬がここに。 一堂に展示された英霊たちのイラストを とくとご覧あれ―――。"
-  },
-  "9311680": {
-   "id": "9311680",
-   "collection_no": 2539,
-   "name_jp": "刻の終わり",
-   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9311680/9311680a.png",
-   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00300.png",
-   "atk_base": 100,
-   "atk_max": 100,
-   "hp_base": 100,
-   "hp_max": 100,
-   "lv_max": 80,
-   "effects": [
-    {
-     "detail": "[servantName 106500](セイバー)装備時のみ、自身がフィールドにいる間、味方全体の攻撃力を10%アップ＆〔人類の脅威〕特攻状態を15%付与",
-     "priority": 1
-    }
-   ],
-   "acquisition": "牵绊",
-   "lore": "人理の果て、刻の終わり。 既に星から生命は去り、 物語がうまれる事はなくなった。 黄昏を知らなかった楽園の日は落ち、 すべての幻想は土塊に還っていった。 火を吹く竜も、 永遠の王国も、 常勝の王も、役目を終えて眠りについた。 けれどその原点の輝きは今もなお。 時に脆く、 時に靱（つよ）く、 時に偽り、 時に真を示した、 人々の希望であり続けた光。 希望は人々を育て、人々の希望は夢を育てた。 不朽の想いが熱となって剣を鍛えた。 これはその原点。 多くの幻想が眠った後も輝き続ける、 人理の守護たる不滅の原点。"
-  },
-  "9311690": {
-   "id": "9311690",
-   "collection_no": 2537,
-   "name_jp": "アトラスの守り",
-   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9311690/9311690a.png",
-   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00401.png",
-   "atk_base": 0,
-   "atk_max": 0,
-   "hp_base": 2026,
-   "hp_max": 2026,
-   "lv_max": 80,
-   "effects": [
-    {
-     "detail": "自身の弱体耐性を15%アップする",
-     "priority": 1
-    }
-   ],
-   "acquisition": "纪念",
-   "lore": "交通安全、商売繁盛、恋愛成就…… 棚は色とりどりの品で賑わっていた。 錬金術師は[#船長:キャプテン]に指し示す。 曰くお守りとは想う祈りが形を成したもの。 「そうだね。キミが薦めるならそれにしよう」"
-  },
-  "9311700": {
-   "id": "9311700",
-   "collection_no": 2540,
-   "name_jp": "ファーストミッション当日",
-   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9311700/9311700a.png",
-   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00202.png",
-   "atk_base": 100,
-   "atk_max": 100,
-   "hp_base": 100,
-   "hp_max": 100,
-   "lv_max": 80,
-   "effects": [
-    {
-     "detail": "サポートで得られるフレンドポイントが＋10される(重複可能)",
-     "priority": 1
-    }
-   ],
-   "acquisition": "纪念",
-   "lore": "このカルデア、何か変…… この、一見すると平穏で何気ない日常風景に、 不吉な予兆がいくつも紛れ込んでいる…… すべての点が線になったとき、 悪の恐るべき計画、その全貌が浮かび上がる…… 恐ろしい事件が起ころうとしている…… そのはずだが、何なのかまったく分からない…… まったく想像もつかないぞ、困った…… 仕方ない、何か起こるまで、もうしばらくこのまま 観察しておこう！ キャスパリーグ、なぜそんな目で見てる！ 私は心配しているんだ！ 楽しんでるわけじゃない！"
   },
   "9311730": {
    "id": "9311730",
@@ -60380,78 +60472,6 @@
    "acquisition": "",
    "lore": "そう、これが悪い子用のプレゼントだ！ 中身？ ロクなもんじゃないぞ、当然だろう。 僕の予算もそんなに大きいもんじゃないからな！ 使い古しのおもちゃだったり、 使いどころのわからないヘンテコなものだったり、 なんか微妙な感じの微妙なものだったり。 そういうものが山盛りだ。 きっと貰った奴はこう思うだろうね。 「なんだこのしょうもないプレゼント！」ってさ。 そして、ひとしきり怒ったり嘆いたりした後に、 笑ってしまうだろうさ。このしょうもなさに。 それでいい。笑ってくれるならそれでいい。 僕はこれでも、精一杯贈り物をした。 だから、受け取る奴は適当に笑ってくれていい。 そうすれば、クリスマスは笑い話になる。 「来年もこんなしょうもないものをくれるのか？ うわあ、勘弁してくれ」 なんて笑いながら言えるなら、僕にとっちゃ大勝利だ。 という訳で、だ。 プレゼントだぞ、悪い子のマスター！"
   },
-  "9409000": {
-   "id": "9409000",
-   "collection_no": 2534,
-   "name_jp": "黎明",
-   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9409000/9409000a.png",
-   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00601.png",
-   "atk_base": 250,
-   "atk_max": 1000,
-   "hp_base": 400,
-   "hp_max": 1600,
-   "lv_max": 100,
-   "effects": [
-    {
-     "detail": "自身のNPを50%チャージした状態でバトルを開始する＆宝具使用時にチャージ段階を1段階分上げる(1回)＆宝具威力を5%アップ",
-     "priority": 1
-    },
-    {
-     "detail": "自身のNPを60%チャージした状態でバトルを開始する＆宝具使用時にチャージ段階を1段階分上げる(1回)＆宝具威力を10%アップ[最大解放]",
-     "priority": 2
-    }
-   ],
-   "acquisition": "期间限定",
-   "lore": "澄み渡る青い空に明けの陽が降り注ぐ。 冷たい空気が、凍えた指先が、 訪れた春に塗り替えられていく。 新しい年、新たな門出。 少女の瞳に映る世界は光に満ちている。"
-  },
-  "9409010": {
-   "id": "9409010",
-   "collection_no": 2535,
-   "name_jp": "願い事",
-   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9409010/9409010a.png",
-   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00311.png",
-   "atk_base": 200,
-   "atk_max": 750,
-   "hp_base": 320,
-   "hp_max": 1200,
-   "lv_max": 80,
-   "effects": [
-    {
-     "detail": "自身のスター集中度を300%アップ＆宝具威力を5%アップ＆NP獲得量を5%アップ",
-     "priority": 1
-    },
-    {
-     "detail": "自身のスター集中度を400%アップ＆宝具威力を10%アップ＆NP獲得量を10%アップ[最大解放]",
-     "priority": 2
-    }
-   ],
-   "acquisition": "期间限定",
-   "lore": "絵馬とは願いや想いを記す日本の風習。 獣の隣で筆を手に一考する司令官を後目に、 万能の技術顧問は満面の笑みで颯爽と語る。 「私は書かないんだ。だって、 願いはもう叶っているからね！」"
-  },
-  "9409020": {
-   "id": "9409020",
-   "collection_no": 2536,
-   "name_jp": "優駿",
-   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9409020/9409020a.png",
-   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_00201.png",
-   "atk_base": 200,
-   "atk_max": 1000,
-   "hp_base": 0,
-   "hp_max": 0,
-   "lv_max": 60,
-   "effects": [
-    {
-     "detail": "クエストクリアで得られるQPを2026増やす",
-     "priority": 1
-    },
-    {
-     "detail": "クエストクリアで得られるQPを2026増やす ＋ 自身のクリティカル威力を2.6%アップ[最大解放]",
-     "priority": 2
-    }
-   ],
-   "acquisition": "期间限定",
-   "lore": "最終コーナー、インから男主人公が差す！ 女主人公、抑えるか！ 並ぶ並ぶ！ いや並ばない！ 女主人公、踏んでます、アクセル踏みっぱなしだ！ すごい、こんなドリフトは見たことがない！ すごい角度です、まるでケツから入っていくようだ！ ご覧くださいあの勇姿！ これが10年走り続けた主人公の姿！ いや男主人公も10年走ってる！ 勝敗の行方はまだ見えません！ どこまで行けるのか！ どこまで走り続けられるのか！"
-  },
   "9409030": {
    "id": "9409030",
    "collection_no": 2543,
@@ -62179,26 +62199,6 @@
    ],
    "acquisition": "",
    "lore": "並木は彩り、広場は子供の声で賑わう。 いつもと様相の違う通りで佇む彼女もまた、 どこか異なる様子であった。 落ち着きなく見えるのは、 待ち人が姿を見せぬからか、もしくは――― ふと、舞い始めた白雪につられて顔を上げれば、 ようやく見えた姿に、自然と表情も和らいでいた。"
-  },
-  "9809590": {
-   "id": "9809590",
-   "collection_no": 2538,
-   "name_jp": "概念礼装EXPカード：わたしの小さなウマ",
-   "art_url": "https://static.atlasacademy.io/JP/CharaGraph/9809590/9809590a.png",
-   "icon_url": "https://static.atlasacademy.io/JP/SkillIcons/skill_999999.png",
-   "atk_base": 0,
-   "atk_max": 0,
-   "hp_base": 0,
-   "hp_max": 0,
-   "lv_max": 1,
-   "effects": [
-    {
-     "detail": "効果なし",
-     "priority": 1
-    }
-   ],
-   "acquisition": "EXP卡",
-   "lore": "この変な先輩は、まだカルデアにいるのです。 ほら、今これを見ているあなたのうしろにも…… ※全10種ランダム封入。 BOXでご購入いただくと全種揃います。"
   },
   "9809600": {
    "id": "9809600",

@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T20:04:40+08:00",
+ "generated_at": "2026-12-30T20:39:47+08:00",
  "source": [
   "entities/events",
   "entities/gacha",
   "raw/gacha",
   "raw/events"
  ],
- "count": 517,
+ "count": 518,
  "counts": {
-  "events": 428,
+  "events": 429,
   "gacha": 89
  },
  "events": [
@@ -4338,11 +4338,22 @@
   },
   {
    "id": "80597",
+   "region": "CN",
+   "name": "复刻魔术礼装关卡·冬日便装＆领主洛格雷斯体验关卡",
+   "event_type": "eventQuest",
+   "start_time": "2026-12-29",
+   "end_time": "2027-01-14",
+   "status": "",
+   "banner": "https://static.atlasacademy.io/CN/Banner/event_war_80570.png",
+   "file": "entities/events/80597.md"
+  },
+  {
+   "id": "80597",
    "region": "JP",
    "name": "復刻魔術礼装クエスト・ウィンターカジュアル＆ロード・ログレス体験クエスト",
    "event_type": "eventQuest",
-   "start_time": "",
-   "end_time": "",
+   "start_time": "2025-12-31",
+   "end_time": "2026-01-14",
    "status": "",
    "banner": "https://static.atlasacademy.io/JP/Banner/event_war_80570.png",
    "file": "entities/events/80597.md"

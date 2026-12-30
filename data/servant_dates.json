@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T15:33:38+08:00",
+ "generated_at": "2026-12-30T20:25:47+08:00",
  "desc": "从者国服/日服实装日期（首次可获得）与 wiki 资料最近更新时间",
  "source": [
   "overrides/servant_dates.json",
