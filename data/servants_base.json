@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T20:04:41+08:00",
+ "generated_at": "2026-12-30T15:42:40+08:00",
  "source": [
   "entities/servants",
   "data/alias_map.json",
@@ -28,6 +28,10 @@
    "star_rate": "99%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-06-18",
+   "jp_release_at": "2017-05-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1000100.md"
   },
   "1000200": {
@@ -50,6 +54,10 @@
    "star_rate": "102%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1000200.md"
   },
   "1000300": {
@@ -75,6 +83,10 @@
    "star_rate": "100%",
    "death_rate": "25.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1000300.md"
   },
   "1000400": {
@@ -97,6 +109,10 @@
    "star_rate": "97%",
    "death_rate": "50.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-12-07",
+   "jp_release_at": "2017-11-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1000400.md"
   },
   "1000500": {
@@ -119,6 +135,10 @@
    "star_rate": "97%",
    "death_rate": "50.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-12-08",
+   "jp_release_at": "2017-11-03",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1000500.md"
   },
   "1000700": {
@@ -141,6 +161,10 @@
    "star_rate": "102%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1000700.md"
   },
   "1000800": {
@@ -165,6 +189,10 @@
    "star_rate": "102%",
    "death_rate": "25.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-08-23",
+   "jp_release_at": "2018-07-18",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1000800.md"
   },
   "1000900": {
@@ -190,6 +218,10 @@
    "star_rate": "102%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-02-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1000900.md"
   },
   "100100": {
@@ -215,6 +247,10 @@
    "star_rate": "100%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/100100.md"
   },
   "1001000": {
@@ -239,6 +275,10 @@
    "star_rate": "97%",
    "death_rate": "25.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-12-03",
+   "jp_release_at": "2020-12-03",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1001000.md"
   },
   "1001100": {
@@ -267,6 +307,10 @@
    "star_rate": "100%",
    "death_rate": "25.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-02-09",
+   "jp_release_at": "2022-02-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1001100.md"
   },
   "1001200": {
@@ -289,6 +333,10 @@
    "star_rate": "98%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-04-06",
+   "jp_release_at": "2022-04-06",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1001200.md"
   },
   "1001300": {
@@ -311,6 +359,10 @@
    "star_rate": "99%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-04-27",
+   "jp_release_at": "2022-04-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1001300.md"
   },
   "1001400": {
@@ -333,6 +385,10 @@
    "star_rate": "98%",
    "death_rate": "28.7%",
    "cn_released": 1,
+   "cn_release_at": "2023-08-02",
+   "jp_release_at": "2022-08-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1001400.md"
   },
   "1001500": {
@@ -355,6 +411,10 @@
    "star_rate": "100%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-12-29",
+   "jp_release_at": "2022-12-29",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1001500.md"
   },
   "1001600": {
@@ -379,6 +439,10 @@
    "star_rate": "98%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-04-19",
+   "jp_release_at": "2023-04-19",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1001600.md"
   },
   "1001700": {
@@ -401,6 +465,10 @@
    "star_rate": "99%",
    "death_rate": "25.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-06-26",
+   "jp_release_at": "2024-06-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1001700.md"
   },
   "1001800": {
@@ -423,6 +491,10 @@
    "star_rate": "99%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-10-16",
+   "jp_release_at": "2024-10-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1001800.md"
   },
   "1001900": {
@@ -448,6 +520,10 @@
    "star_rate": "99%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-08-12",
+   "jp_release_at": "2025-08-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1001900.md"
   },
   "100200": {
@@ -475,6 +551,10 @@
    "star_rate": "99%",
    "death_rate": "19.2%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/100200.md"
   },
   "1002000": {
@@ -499,6 +579,10 @@
    "star_rate": "99%",
    "death_rate": "30.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-01-23",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1002000.md"
   },
   "1002200": {
@@ -524,6 +608,10 @@
    "star_rate": "100%",
    "death_rate": "27.5%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-07-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1002200.md"
   },
   "100300": {
@@ -550,6 +638,10 @@
    "star_rate": "100%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/100300.md"
   },
   "100500": {
@@ -577,6 +669,10 @@
    "star_rate": "101%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/100500.md"
   },
   "100600": {
@@ -601,6 +697,10 @@
    "star_rate": "101%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-03-04",
+   "jp_release_at": "2016-01-28",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/100600.md"
   },
   "100700": {
@@ -626,6 +726,10 @@
    "star_rate": "100%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/100700.md"
   },
   "100800": {
@@ -651,6 +755,10 @@
    "star_rate": "100%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/100800.md"
   },
   "100900": {
@@ -677,6 +785,10 @@
    "star_rate": "100%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/100900.md"
   },
   "101000": {
@@ -701,6 +813,10 @@
    "star_rate": "99%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-12-01",
+   "jp_release_at": "2016-10-19",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/101000.md"
   },
   "101200": {
@@ -723,6 +839,10 @@
    "star_rate": "102%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/101200.md"
   },
   "101300": {
@@ -753,6 +873,10 @@
    "star_rate": "100%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/101300.md"
   },
   "101400": {
@@ -779,6 +903,10 @@
    "star_rate": "100%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-01",
+   "jp_release_at": "2015-11-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/101400.md"
   },
   "101700": {
@@ -801,6 +929,10 @@
    "star_rate": "100%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/101700.md"
   },
   "101800": {
@@ -826,6 +958,10 @@
    "star_rate": "101%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/101800.md"
   },
   "101900": {
@@ -848,6 +984,10 @@
    "star_rate": "102%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/101900.md"
   },
   "102000": {
@@ -872,6 +1012,10 @@
    "star_rate": "100%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/102000.md"
   },
   "102200": {
@@ -896,6 +1040,10 @@
    "star_rate": "99%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/102200.md"
   },
   "102600": {
@@ -918,6 +1066,10 @@
    "star_rate": "100%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/102600.md"
   },
   "102700": {
@@ -942,6 +1094,10 @@
    "star_rate": "102%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-12-14",
+   "jp_release_at": "2015-11-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/102700.md"
   },
   "102800": {
@@ -966,6 +1122,10 @@
    "star_rate": "99%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-03-13",
+   "jp_release_at": "2016-02-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/102800.md"
   },
   "102900": {
@@ -994,6 +1154,10 @@
    "star_rate": "100%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/102900.md"
   },
   "103000": {
@@ -1016,6 +1180,10 @@
    "star_rate": "102%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/103000.md"
   },
   "103100": {
@@ -1038,6 +1206,10 @@
    "star_rate": "99%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2018-09-30",
+   "jp_release_at": "2017-08-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/103100.md"
   },
   "103200": {
@@ -1060,6 +1232,10 @@
    "star_rate": "103%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-11-26",
+   "jp_release_at": "2017-10-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/103200.md"
   },
   "103300": {
@@ -1086,6 +1262,10 @@
    "star_rate": "100%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/103300.md"
   },
   "103400": {
@@ -1108,6 +1288,10 @@
    "star_rate": "100%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2019-09-09",
+   "jp_release_at": "2018-08-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/103400.md"
   },
   "103500": {
@@ -1130,6 +1314,10 @@
    "star_rate": "102%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/103500.md"
   },
   "103600": {
@@ -1152,6 +1340,10 @@
    "star_rate": "102%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/103600.md"
   },
   "103700": {
@@ -1174,6 +1366,10 @@
    "star_rate": "103%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/103700.md"
   },
   "103800": {
@@ -1196,6 +1392,10 @@
    "star_rate": "100%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/103800.md"
   },
   "103900": {
@@ -1221,6 +1421,10 @@
    "star_rate": "100%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/103900.md"
   },
   "104000": {
@@ -1243,6 +1447,10 @@
    "star_rate": "100%",
    "death_rate": "28.8%",
    "cn_released": 1,
+   "cn_release_at": "2020-08-31",
+   "jp_release_at": "2019-08-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/104000.md"
   },
   "104100": {
@@ -1265,6 +1473,10 @@
    "star_rate": "101%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/104100.md"
   },
   "104200": {
@@ -1287,6 +1499,10 @@
    "star_rate": "100%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-04-09",
+   "jp_release_at": "2020-04-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/104200.md"
   },
   "104300": {
@@ -1311,6 +1527,10 @@
    "star_rate": "100%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-06-01",
+   "jp_release_at": "2022-06-01",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/104300.md"
   },
   "104400": {
@@ -1336,6 +1556,10 @@
    "star_rate": "100%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-10-08",
+   "jp_release_at": "2020-10-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/104400.md"
   },
   "104500": {
@@ -1358,6 +1582,10 @@
    "star_rate": "100%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2021-08-19",
+   "jp_release_at": "2020-08-19",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/104500.md"
   },
   "104600": {
@@ -1380,6 +1608,10 @@
    "star_rate": "99%",
    "death_rate": "17.5%",
    "cn_released": 1,
+   "cn_release_at": "2021-12-10",
+   "jp_release_at": "2020-12-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/104600.md"
   },
   "104700": {
@@ -1402,6 +1634,10 @@
    "star_rate": "102%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-12-31",
+   "jp_release_at": "2020-01-01",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/104700.md"
   },
   "104800": {
@@ -1424,6 +1660,10 @@
    "star_rate": "102%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2021-12-15",
+   "jp_release_at": "2020-12-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/104800.md"
   },
   "104900": {
@@ -1450,6 +1690,10 @@
    "star_rate": "98%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-12-30",
+   "jp_release_at": "2020-12-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/104900.md"
   },
   "105000": {
@@ -1475,6 +1719,10 @@
    "star_rate": "102%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-06-10",
+   "jp_release_at": "2021-06-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/105000.md"
   },
   "105100": {
@@ -1500,6 +1748,10 @@
    "star_rate": "100%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2022-09-08",
+   "jp_release_at": "2021-09-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/105100.md"
   },
   "105200": {
@@ -1525,6 +1777,10 @@
    "star_rate": "100%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-06-01",
+   "jp_release_at": "2022-06-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/105200.md"
   },
   "105300": {
@@ -1549,6 +1805,10 @@
    "star_rate": "102%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-04-06",
+   "jp_release_at": "2022-04-06",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/105300.md"
   },
   "105400": {
@@ -1571,6 +1831,10 @@
    "star_rate": "102%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2023-08-10",
+   "jp_release_at": "2022-08-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/105400.md"
   },
   "105500": {
@@ -1593,6 +1857,10 @@
    "star_rate": "99%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-09-14",
+   "jp_release_at": "2022-09-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/105500.md"
   },
   "105600": {
@@ -1615,6 +1883,10 @@
    "star_rate": "99%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-07-04",
+   "jp_release_at": "2023-07-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/105600.md"
   },
   "105700": {
@@ -1637,6 +1909,10 @@
    "star_rate": "100%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-04-26",
+   "jp_release_at": "2023-04-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/105700.md"
   },
   "105800": {
@@ -1659,6 +1935,10 @@
    "star_rate": "102%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-10-29",
+   "jp_release_at": "2023-10-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/105800.md"
   },
   "105900": {
@@ -1681,6 +1961,10 @@
    "star_rate": "100%",
    "death_rate": "20.1%",
    "cn_released": 1,
+   "cn_release_at": "2024-12-31",
+   "jp_release_at": "2024-01-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/105900.md"
   },
   "106000": {
@@ -1703,6 +1987,10 @@
    "star_rate": "102%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2025-01-16",
+   "jp_release_at": "2024-01-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/106000.md"
   },
   "106100": {
@@ -1725,6 +2013,10 @@
    "star_rate": "104%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2025-12-30",
+   "jp_release_at": "2025-01-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/106100.md"
   },
   "106200": {
@@ -1747,6 +2039,10 @@
    "star_rate": "100%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-01-15",
+   "jp_release_at": "2025-05-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/106200.md"
   },
   "106300": {
@@ -1771,6 +2067,10 @@
    "star_rate": "99%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-08-08",
+   "jp_release_at": "2025-08-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/106300.md"
   },
   "106400": {
@@ -1793,6 +2093,10 @@
    "star_rate": "99%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-09-30",
+   "jp_release_at": "2025-10-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/106400.md"
   },
   "106500": {
@@ -1819,6 +2123,10 @@
    "star_rate": "102%",
    "death_rate": "17.5%",
    "cn_released": 1,
+   "cn_release_at": "2026-12-29",
+   "jp_release_at": "2026-01-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-29",
    "file": "entities/servants/106500.md"
   },
   "106600": {
@@ -1844,6 +2152,10 @@
    "star_rate": "100%",
    "death_rate": "21.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2022-05-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/106600.md"
   },
   "106700": {
@@ -1870,6 +2182,10 @@
    "star_rate": "99%",
    "death_rate": "24.5%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-07-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/106700.md"
   },
   "1100100": {
@@ -1892,6 +2208,10 @@
    "star_rate": "60%",
    "death_rate": "9.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-05-19",
+   "jp_release_at": "2016-04-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1100100.md"
   },
   "1100200": {
@@ -1917,6 +2237,10 @@
    "star_rate": "59%",
    "death_rate": "7.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-04-05",
+   "jp_release_at": "2016-02-23",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1100200.md"
   },
   "1100300": {
@@ -1941,6 +2265,10 @@
    "star_rate": "60%",
    "death_rate": "5.7%",
    "cn_released": 1,
+   "cn_release_at": "2017-05-03",
+   "jp_release_at": "2016-03-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1100300.md"
   },
   "1100400": {
@@ -1963,6 +2291,10 @@
    "star_rate": "60%",
    "death_rate": "7.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1100400.md"
   },
   "1100500": {
@@ -1988,6 +2320,10 @@
    "star_rate": "60%",
    "death_rate": "10.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1100500.md"
   },
   "1100600": {
@@ -2013,6 +2349,10 @@
    "star_rate": "61%",
    "death_rate": "8.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-05-06",
+   "jp_release_at": "2018-04-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1100600.md"
   },
   "1100700": {
@@ -2035,6 +2375,10 @@
    "star_rate": "59%",
    "death_rate": "7.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1100700.md"
   },
   "1100900": {
@@ -2059,6 +2403,10 @@
    "star_rate": "60%",
    "death_rate": "5.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1100900.md"
   },
   "1101000": {
@@ -2081,6 +2429,10 @@
    "star_rate": "61%",
    "death_rate": "7.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-01-20",
+   "jp_release_at": "2021-01-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1101000.md"
   },
   "1101100": {
@@ -2103,6 +2455,10 @@
    "star_rate": "61%",
    "death_rate": "5.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-09-15",
+   "jp_release_at": "2021-09-15",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1101100.md"
   },
   "1101200": {
@@ -2125,6 +2481,10 @@
    "star_rate": "60%",
    "death_rate": "8.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-11-17",
+   "jp_release_at": "2021-11-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1101200.md"
   },
   "1101300": {
@@ -2150,6 +2510,10 @@
    "star_rate": "59%",
    "death_rate": "7.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-03-20",
+   "jp_release_at": "2024-03-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1101300.md"
   },
   "1101400": {
@@ -2172,6 +2536,10 @@
    "star_rate": "60%",
    "death_rate": "8.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-08-11",
+   "jp_release_at": "2022-08-11",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1101400.md"
   },
   "1101500": {
@@ -2196,6 +2564,10 @@
    "star_rate": "60%",
    "death_rate": "5.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-01-18",
+   "jp_release_at": "2023-01-18",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1101500.md"
   },
   "1101600": {
@@ -2218,6 +2590,10 @@
    "star_rate": "60%",
    "death_rate": "8.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-08-08",
+   "jp_release_at": "2023-08-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1101600.md"
   },
   "1101700": {
@@ -2240,6 +2616,10 @@
    "star_rate": "61%",
    "death_rate": "7.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-03-27",
+   "jp_release_at": "2024-03-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1101700.md"
   },
   "1101800": {
@@ -2262,6 +2642,10 @@
    "star_rate": "59%",
    "death_rate": "5.7%",
    "cn_released": 1,
+   "cn_release_at": "2025-01-16",
+   "jp_release_at": "2024-01-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1101800.md"
   },
   "1101900": {
@@ -2284,6 +2668,10 @@
    "star_rate": "58%",
    "death_rate": "5.7%",
    "cn_released": 1,
+   "cn_release_at": "2025-08-10",
+   "jp_release_at": "2025-03-03",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1101900.md"
   },
   "1102000": {
@@ -2310,6 +2698,10 @@
    "star_rate": "59%",
    "death_rate": "6.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-05-02",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1102000.md"
   },
   "1102100": {
@@ -2332,6 +2724,10 @@
    "star_rate": "60%",
    "death_rate": "9.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-09-24",
+   "jp_release_at": "2025-09-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1102100.md"
   },
   "1102200": {
@@ -2356,6 +2752,10 @@
    "star_rate": "59%",
    "death_rate": "5.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-10-22",
+   "jp_release_at": "2025-10-22",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1102200.md"
   },
   "1102300": {
@@ -2380,6 +2780,10 @@
    "star_rate": "60%",
    "death_rate": "8.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-08-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1102300.md"
   },
   "1700100": {
@@ -2402,6 +2806,10 @@
    "star_rate": "110%",
    "death_rate": "33.0%",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "2016-12-22",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/1700100.md"
   },
   "200100": {
@@ -2429,6 +2837,10 @@
    "star_rate": "79%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/200100.md"
   },
   "200200": {
@@ -2456,6 +2868,10 @@
    "star_rate": "79%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/200200.md"
   },
   "200300": {
@@ -2481,6 +2897,10 @@
    "star_rate": "80%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/200300.md"
   },
   "200500": {
@@ -2505,6 +2925,10 @@
    "star_rate": "80%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/200500.md"
   },
   "200600": {
@@ -2527,6 +2951,10 @@
    "star_rate": "80%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-12-02",
+   "jp_release_at": "2015-10-28",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/200600.md"
   },
   "200800": {
@@ -2549,6 +2977,10 @@
    "star_rate": "81%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/200800.md"
   },
   "200900": {
@@ -2571,6 +3003,10 @@
    "star_rate": "80%",
    "death_rate": "27.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-10-30",
+   "jp_release_at": "2015-09-26",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/200900.md"
   },
   "201000": {
@@ -2593,6 +3029,10 @@
    "star_rate": "80%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/201000.md"
   },
   "201100": {
@@ -2620,6 +3060,10 @@
    "star_rate": "79%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/201100.md"
   },
   "201200": {
@@ -2644,6 +3088,10 @@
    "star_rate": "79%",
    "death_rate": "22.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/201200.md"
   },
   "201300": {
@@ -2670,6 +3118,10 @@
    "star_rate": "80%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/201300.md"
   },
   "201400": {
@@ -2692,6 +3144,10 @@
    "star_rate": "78%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/201400.md"
   },
   "201500": {
@@ -2717,6 +3173,10 @@
    "star_rate": "80%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-28",
+   "jp_release_at": "2015-12-24",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/201500.md"
   },
   "201600": {
@@ -2739,6 +3199,10 @@
    "star_rate": "79%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2018-04-08",
+   "jp_release_at": "2017-02-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/201600.md"
   },
   "201800": {
@@ -2761,6 +3225,10 @@
    "star_rate": "79%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-03-28",
+   "jp_release_at": "2016-02-19",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/201800.md"
   },
   "202000": {
@@ -2785,6 +3253,10 @@
    "star_rate": "80%",
    "death_rate": "22.5%",
    "cn_released": 1,
+   "cn_release_at": "2018-01-02",
+   "jp_release_at": "2016-11-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/202000.md"
   },
   "202100": {
@@ -2807,6 +3279,10 @@
    "star_rate": "79%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/202100.md"
   },
   "202200": {
@@ -2834,6 +3310,10 @@
    "star_rate": "81%",
    "death_rate": "27.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-01-18",
+   "jp_release_at": "2017-12-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/202200.md"
   },
   "202300": {
@@ -2861,6 +3341,10 @@
    "star_rate": "80%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/202300.md"
   },
   "202400": {
@@ -2886,6 +3370,10 @@
    "star_rate": "79%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-12-14",
+   "jp_release_at": "2015-11-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/202400.md"
   },
   "202500": {
@@ -2908,6 +3396,10 @@
    "star_rate": "81%",
    "death_rate": "40.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/202500.md"
   },
   "202600": {
@@ -2933,6 +3425,10 @@
    "star_rate": "80%",
    "death_rate": "25.8%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/202600.md"
   },
   "202700": {
@@ -2957,6 +3453,10 @@
    "star_rate": "80%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-10-21",
+   "jp_release_at": "2016-09-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/202700.md"
   },
   "202800": {
@@ -2979,6 +3479,10 @@
    "star_rate": "80%",
    "death_rate": "27.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-10-04",
+   "jp_release_at": "2017-08-29",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/202800.md"
   },
   "202900": {
@@ -3001,6 +3505,10 @@
    "star_rate": "79%",
    "death_rate": "27.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-03-19",
+   "jp_release_at": "2018-02-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/202900.md"
   },
   "203000": {
@@ -3023,6 +3531,10 @@
    "star_rate": "81%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/203000.md"
   },
   "203100": {
@@ -3047,6 +3559,10 @@
    "star_rate": "80%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-08-18",
+   "jp_release_at": "2018-07-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/203100.md"
   },
   "203200": {
@@ -3072,6 +3588,10 @@
    "star_rate": "80%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/203200.md"
   },
   "203300": {
@@ -3094,6 +3614,10 @@
    "star_rate": "81%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2020-06-29",
+   "jp_release_at": "2019-06-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/203300.md"
   },
   "203400": {
@@ -3118,6 +3642,10 @@
    "star_rate": "80%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/203400.md"
   },
   "203500": {
@@ -3140,6 +3668,10 @@
    "star_rate": "80%",
    "death_rate": "30.3%",
    "cn_released": 1,
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/203500.md"
   },
   "203600": {
@@ -3162,6 +3694,10 @@
    "star_rate": "80%",
    "death_rate": "27.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-08-31",
+   "jp_release_at": "2019-08-31",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/203600.md"
   },
   "203700": {
@@ -3184,6 +3720,10 @@
    "star_rate": "80%",
    "death_rate": "40.5%",
    "cn_released": 1,
+   "cn_release_at": "2020-10-30",
+   "jp_release_at": "2019-10-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/203700.md"
   },
   "203800": {
@@ -3208,6 +3748,10 @@
    "star_rate": "80%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/203800.md"
   },
   "203900": {
@@ -3230,6 +3774,10 @@
    "star_rate": "80%",
    "death_rate": "39.3%",
    "cn_released": 1,
+   "cn_release_at": "2020-11-27",
+   "jp_release_at": "2019-11-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/203900.md"
   },
   "204000": {
@@ -3255,6 +3803,10 @@
    "star_rate": "80%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-02-12",
+   "jp_release_at": "2020-02-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/204000.md"
   },
   "204100": {
@@ -3277,6 +3829,10 @@
    "star_rate": "79%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-11-05",
+   "jp_release_at": "2025-11-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/204100.md"
   },
   "204200": {
@@ -3299,6 +3855,10 @@
    "star_rate": "80%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2021-08-17",
+   "jp_release_at": "2020-08-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/204200.md"
   },
   "204300": {
@@ -3325,6 +3885,10 @@
    "star_rate": "81%",
    "death_rate": "31.5%",
    "cn_released": 1,
+   "cn_release_at": "2022-06-10",
+   "jp_release_at": "2021-06-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/204300.md"
   },
   "204400": {
@@ -3347,6 +3911,10 @@
    "star_rate": "80%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-09-08",
+   "jp_release_at": "2021-09-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/204400.md"
   },
   "204500": {
@@ -3369,6 +3937,10 @@
    "star_rate": "81%",
    "death_rate": "40.5%",
    "cn_released": 1,
+   "cn_release_at": "2021-12-30",
+   "jp_release_at": "2020-12-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/204500.md"
   },
   "204600": {
@@ -3391,6 +3963,10 @@
    "star_rate": "80%",
    "death_rate": "40.5%",
    "cn_released": 1,
+   "cn_release_at": "2023-07-03",
+   "jp_release_at": "2022-07-03",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/204600.md"
   },
   "204700": {
@@ -3413,6 +3989,10 @@
    "star_rate": "80%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-03-12",
+   "jp_release_at": "2023-03-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/204700.md"
   },
   "204800": {
@@ -3437,6 +4017,10 @@
    "star_rate": "80%",
    "death_rate": "22.5%",
    "cn_released": 1,
+   "cn_release_at": "2024-06-25",
+   "jp_release_at": "2023-06-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/204800.md"
   },
   "204900": {
@@ -3459,6 +4043,10 @@
    "star_rate": "79%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-08-12",
+   "jp_release_at": "2023-08-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/204900.md"
   },
   "205000": {
@@ -3481,6 +4069,10 @@
    "star_rate": "80%",
    "death_rate": "27.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-10-24",
+   "jp_release_at": "2023-10-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/205000.md"
   },
   "205100": {
@@ -3503,6 +4095,10 @@
    "star_rate": "79%",
    "death_rate": "40.5%",
    "cn_released": 1,
+   "cn_release_at": "2024-10-24",
+   "jp_release_at": "2023-10-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/205100.md"
   },
   "205200": {
@@ -3525,6 +4121,10 @@
    "star_rate": "80%",
    "death_rate": "40.5%",
    "cn_released": 1,
+   "cn_release_at": "2024-11-28",
+   "jp_release_at": "2023-11-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/205200.md"
   },
   "205300": {
@@ -3547,6 +4147,10 @@
    "star_rate": "80%",
    "death_rate": "30.3%",
    "cn_released": 1,
+   "cn_release_at": "2025-11-13",
+   "jp_release_at": "2024-11-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/205300.md"
   },
   "205400": {
@@ -3573,6 +4177,10 @@
    "star_rate": "80%",
    "death_rate": "27.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-08-12",
+   "jp_release_at": "2025-08-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/205400.md"
   },
   "205500": {
@@ -3599,6 +4207,10 @@
    "star_rate": "81%",
    "death_rate": "22.5%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-06-03",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/205500.md"
   },
   "205600": {
@@ -3621,6 +4233,10 @@
    "star_rate": "79%",
    "death_rate": "30.3%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2025-02-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/205600.md"
   },
   "2300100": {
@@ -3643,6 +4259,10 @@
    "star_rate": "147%",
    "death_rate": "0.6%",
    "cn_released": 1,
+   "cn_release_at": "2018-06-23",
+   "jp_release_at": "2017-05-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2300100.md"
   },
   "2300200": {
@@ -3665,6 +4285,10 @@
    "star_rate": "148%",
    "death_rate": "0.5%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2300200.md"
   },
   "2300300": {
@@ -3692,6 +4316,10 @@
    "star_rate": "145%",
    "death_rate": "0.7%",
    "cn_released": 1,
+   "cn_release_at": "2020-06-29",
+   "jp_release_at": "2019-06-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2300300.md"
   },
   "2300400": {
@@ -3714,6 +4342,10 @@
    "star_rate": "148%",
    "death_rate": "0.5%",
    "cn_released": 1,
+   "cn_release_at": "2021-08-17",
+   "jp_release_at": "2020-08-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2300400.md"
   },
   "2300500": {
@@ -3738,6 +4370,10 @@
    "star_rate": "150%",
    "death_rate": "0.6%",
    "cn_released": 1,
+   "cn_release_at": "2023-08-02",
+   "jp_release_at": "2022-07-31",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2300500.md"
   },
   "2300600": {
@@ -3760,6 +4396,10 @@
    "star_rate": "148%",
    "death_rate": "0.5%",
    "cn_released": 1,
+   "cn_release_at": "2025-08-24",
+   "jp_release_at": "2024-08-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2300600.md"
   },
   "2300700": {
@@ -3782,6 +4422,10 @@
    "star_rate": "149%",
    "death_rate": "0.6%",
    "cn_released": 1,
+   "cn_release_at": "2025-09-15",
+   "jp_release_at": "2024-10-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2300700.md"
   },
   "2300800": {
@@ -3804,6 +4448,10 @@
    "star_rate": "149%",
    "death_rate": "0.6%",
    "cn_released": 1,
+   "cn_release_at": "2025-09-12",
+   "jp_release_at": "2024-10-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2300800.md"
   },
   "2300900": {
@@ -3828,6 +4476,10 @@
    "star_rate": "150%",
    "death_rate": "0.5%",
    "cn_released": 1,
+   "cn_release_at": "2025-08-10",
+   "jp_release_at": "2024-08-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2300900.md"
   },
   "2301000": {
@@ -3850,6 +4502,10 @@
    "star_rate": "150%",
    "death_rate": "0.9%",
    "cn_released": 1,
+   "cn_release_at": "2025-08-24",
+   "jp_release_at": "2024-08-24",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2301000.md"
   },
   "2301100": {
@@ -3874,6 +4530,10 @@
    "star_rate": "153%",
    "death_rate": "0.8%",
    "cn_released": 1,
+   "cn_release_at": "2026-08-10",
+   "jp_release_at": "2025-08-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2301100.md"
   },
   "2301200": {
@@ -3896,6 +4556,10 @@
    "star_rate": "148%",
    "death_rate": "0.9%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2019-02-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2301200.md"
   },
   "2500100": {
@@ -3922,6 +4586,10 @@
    "star_rate": "148%",
    "death_rate": "7.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2500100.md"
   },
   "2500200": {
@@ -3947,6 +4615,10 @@
    "star_rate": "150%",
    "death_rate": "7.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2500200.md"
   },
   "2500300": {
@@ -3969,6 +4641,10 @@
    "star_rate": "150%",
    "death_rate": "10.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-09-09",
+   "jp_release_at": "2018-08-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2500300.md"
   },
   "2500400": {
@@ -3993,6 +4669,10 @@
    "star_rate": "150%",
    "death_rate": "6.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-12-31",
+   "jp_release_at": "2020-01-01",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2500400.md"
   },
   "2500500": {
@@ -4017,6 +4697,10 @@
    "star_rate": "151%",
    "death_rate": "7.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-05-25",
+   "jp_release_at": "2020-05-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2500500.md"
   },
   "2500600": {
@@ -4039,6 +4723,10 @@
    "star_rate": "149%",
    "death_rate": "6.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-11-10",
+   "jp_release_at": "2020-11-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2500600.md"
   },
   "2500700": {
@@ -4063,6 +4751,10 @@
    "star_rate": "150%",
    "death_rate": "6.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-08-20",
+   "jp_release_at": "2020-08-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2500700.md"
   },
   "2500800": {
@@ -4087,6 +4779,10 @@
    "star_rate": "150%",
    "death_rate": "6.7%",
    "cn_released": 1,
+   "cn_release_at": "2022-04-26",
+   "jp_release_at": "2021-04-26",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2500800.md"
   },
   "2500900": {
@@ -4112,6 +4808,10 @@
    "star_rate": "148%",
    "death_rate": "6.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-12-30",
+   "jp_release_at": "2022-01-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2500900.md"
   },
   "2501000": {
@@ -4138,6 +4838,10 @@
    "star_rate": "147%",
    "death_rate": "5.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-10-20",
+   "jp_release_at": "2021-10-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2501000.md"
   },
   "2501100": {
@@ -4160,6 +4864,10 @@
    "star_rate": "150%",
    "death_rate": "5.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-02-01",
+   "jp_release_at": "2023-02-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2501100.md"
   },
   "2501200": {
@@ -4185,6 +4893,10 @@
    "star_rate": "148%",
    "death_rate": "5.7%",
    "cn_released": 1,
+   "cn_release_at": "2024-08-08",
+   "jp_release_at": "2023-08-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2501200.md"
   },
   "2501300": {
@@ -4207,6 +4919,10 @@
    "star_rate": "153%",
    "death_rate": "7.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-09-19",
+   "jp_release_at": "2023-09-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2501300.md"
   },
   "2501400": {
@@ -4229,6 +4945,10 @@
    "star_rate": "150%",
    "death_rate": "9.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-04-24",
+   "jp_release_at": "2024-04-26",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2501400.md"
   },
   "2501600": {
@@ -4251,6 +4971,10 @@
    "star_rate": "148%",
    "death_rate": "8.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-08-24",
+   "jp_release_at": "2025-04-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2501600.md"
   },
   "2501700": {
@@ -4273,6 +4997,10 @@
    "star_rate": "148%",
    "death_rate": "7.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-11-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2501700.md"
   },
   "2800100": {
@@ -4299,6 +5027,10 @@
    "star_rate": "205%",
    "death_rate": "18.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-08-11",
+   "jp_release_at": "2021-08-11",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2800100.md"
   },
   "2800200": {
@@ -4323,6 +5055,10 @@
    "star_rate": "198%",
    "death_rate": "17.2%",
    "cn_released": 1,
+   "cn_release_at": "2023-01-12",
+   "jp_release_at": "2022-01-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2800200.md"
   },
   "2800300": {
@@ -4347,6 +5083,10 @@
    "star_rate": "198%",
    "death_rate": "16.5%",
    "cn_released": 1,
+   "cn_release_at": "2023-08-10",
+   "jp_release_at": "2022-08-10",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2800300.md"
   },
   "2800400": {
@@ -4369,6 +5109,10 @@
    "star_rate": "200%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-10-12",
+   "jp_release_at": "2022-10-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2800400.md"
   },
   "2800500": {
@@ -4391,6 +5135,10 @@
    "star_rate": "198%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-01-25",
+   "jp_release_at": "2023-01-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2800500.md"
   },
   "2800600": {
@@ -4416,6 +5164,10 @@
    "star_rate": "198%",
    "death_rate": "18.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-08-12",
+   "jp_release_at": "2023-08-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2800600.md"
   },
   "2800700": {
@@ -4441,6 +5193,10 @@
    "star_rate": "196%",
    "death_rate": "20.2%",
    "cn_released": 1,
+   "cn_release_at": "2025-03-20",
+   "jp_release_at": "2024-03-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2800700.md"
   },
   "2800800": {
@@ -4465,6 +5221,10 @@
    "star_rate": "204%",
    "death_rate": "24.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-12-09",
+   "jp_release_at": "2024-12-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2800800.md"
   },
   "2800900": {
@@ -4487,6 +5247,10 @@
    "star_rate": "204%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-12-23",
+   "jp_release_at": "2024-12-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2800900.md"
   },
   "2801000": {
@@ -4512,6 +5276,10 @@
    "star_rate": "198%",
    "death_rate": "19.5%",
    "cn_released": 1,
+   "cn_release_at": "2026-03-05",
+   "jp_release_at": "2025-03-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2801000.md"
   },
   "2801100": {
@@ -4537,6 +5305,10 @@
    "star_rate": "204%",
    "death_rate": "15.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-06-03",
+   "jp_release_at": "2025-06-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2801100.md"
   },
   "2801200": {
@@ -4559,6 +5331,10 @@
    "star_rate": "200%",
    "death_rate": "18.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-12-03",
+   "jp_release_at": "2025-12-03",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2801200.md"
   },
   "2801300": {
@@ -4581,6 +5357,10 @@
    "star_rate": "198%",
    "death_rate": "24.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-08-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2801300.md"
   },
   "2801400": {
@@ -4603,6 +5383,10 @@
    "star_rate": "202%",
    "death_rate": "18.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-11-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/2801400.md"
   },
   "300100": {
@@ -4629,6 +5413,10 @@
    "star_rate": "121%",
    "death_rate": "32.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/300100.md"
   },
   "300200": {
@@ -4655,6 +5443,10 @@
    "star_rate": "123%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-01",
+   "jp_release_at": "2015-11-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/300200.md"
   },
   "300300": {
@@ -4677,6 +5469,10 @@
    "star_rate": "116%",
    "death_rate": "24.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-12-01",
+   "jp_release_at": "2016-10-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/300300.md"
   },
   "300400": {
@@ -4701,6 +5497,10 @@
    "star_rate": "122%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-28",
+   "jp_release_at": "2015-12-24",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/300400.md"
   },
   "300500": {
@@ -4731,6 +5531,10 @@
    "star_rate": "118%",
    "death_rate": "24.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/300500.md"
   },
   "300600": {
@@ -4753,6 +5557,10 @@
    "star_rate": "119%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/300600.md"
   },
   "300700": {
@@ -4778,6 +5586,10 @@
    "star_rate": "121%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/300700.md"
   },
   "300800": {
@@ -4802,6 +5614,10 @@
    "star_rate": "120%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/300800.md"
   },
   "300900": {
@@ -4826,6 +5642,10 @@
    "star_rate": "118%",
    "death_rate": "32.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/300900.md"
   },
   "301000": {
@@ -4848,6 +5668,10 @@
    "star_rate": "121%",
    "death_rate": "32.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/301000.md"
   },
   "301100": {
@@ -4873,6 +5697,10 @@
    "star_rate": "123%",
    "death_rate": "32.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-02-25",
+   "jp_release_at": "2016-01-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/301100.md"
   },
   "301200": {
@@ -4897,6 +5725,10 @@
    "star_rate": "122%",
    "death_rate": "32.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-02-25",
+   "jp_release_at": "2016-01-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/301200.md"
   },
   "301300": {
@@ -4922,6 +5754,10 @@
    "star_rate": "122%",
    "death_rate": "32.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-01",
+   "jp_release_at": "2015-11-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/301300.md"
   },
   "301400": {
@@ -4944,6 +5780,10 @@
    "star_rate": "122%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/301400.md"
   },
   "301600": {
@@ -4966,6 +5806,10 @@
    "star_rate": "122%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-12-02",
+   "jp_release_at": "2015-10-28",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/301600.md"
   },
   "301700": {
@@ -4990,6 +5834,10 @@
    "star_rate": "122%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/301700.md"
   },
   "301900": {
@@ -5012,6 +5860,10 @@
    "star_rate": "118%",
    "death_rate": "23.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/301900.md"
   },
   "302000": {
@@ -5036,6 +5888,10 @@
    "star_rate": "122%",
    "death_rate": "24.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/302000.md"
   },
   "302400": {
@@ -5058,6 +5914,10 @@
    "star_rate": "122%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/302400.md"
   },
   "302500": {
@@ -5080,6 +5940,10 @@
    "star_rate": "120%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/302500.md"
   },
   "302600": {
@@ -5105,6 +5969,10 @@
    "star_rate": "121%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-12-24",
+   "jp_release_at": "2016-11-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/302600.md"
   },
   "302700": {
@@ -5129,6 +5997,10 @@
    "star_rate": "122%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/302700.md"
   },
   "302800": {
@@ -5151,6 +6023,10 @@
    "star_rate": "120%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/302800.md"
   },
   "302900": {
@@ -5173,6 +6049,10 @@
    "star_rate": "118%",
    "death_rate": "24.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-10-02",
+   "jp_release_at": "2017-08-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/302900.md"
   },
   "303000": {
@@ -5195,6 +6075,10 @@
    "star_rate": "118%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/303000.md"
   },
   "303100": {
@@ -5217,6 +6101,10 @@
    "star_rate": "122%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/303100.md"
   },
   "303200": {
@@ -5242,6 +6130,10 @@
    "star_rate": "118%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/303200.md"
   },
   "303300": {
@@ -5264,6 +6156,10 @@
    "star_rate": "120%",
    "death_rate": "23.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/303300.md"
   },
   "303400": {
@@ -5286,6 +6182,10 @@
    "star_rate": "117%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-09-09",
+   "jp_release_at": "2018-08-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/303400.md"
   },
   "303500": {
@@ -5308,6 +6208,10 @@
    "star_rate": "121%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/303500.md"
   },
   "303600": {
@@ -5333,6 +6237,10 @@
    "star_rate": "121%",
    "death_rate": "32.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-07",
+   "jp_release_at": "2018-12-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/303600.md"
   },
   "303800": {
@@ -5355,6 +6263,10 @@
    "star_rate": "122%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-07-20",
+   "jp_release_at": "2019-07-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/303800.md"
   },
   "303900": {
@@ -5377,6 +6289,10 @@
    "star_rate": "121%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/303900.md"
   },
   "304000": {
@@ -5401,6 +6317,10 @@
    "star_rate": "121%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-09-04",
+   "jp_release_at": "2019-09-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/304000.md"
   },
   "304100": {
@@ -5423,6 +6343,10 @@
    "star_rate": "122%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-04-09",
+   "jp_release_at": "2020-04-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/304100.md"
   },
   "304200": {
@@ -5448,6 +6372,10 @@
    "star_rate": "122%",
    "death_rate": "26.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-04-10",
+   "jp_release_at": "2020-04-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/304200.md"
   },
   "304300": {
@@ -5472,6 +6400,10 @@
    "star_rate": "120%",
    "death_rate": "32.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-05-25",
+   "jp_release_at": "2020-05-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/304300.md"
   },
   "304400": {
@@ -5494,6 +6426,10 @@
    "star_rate": "122%",
    "death_rate": "24.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-08-17",
+   "jp_release_at": "2020-08-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/304400.md"
   },
   "304600": {
@@ -5516,6 +6452,10 @@
    "star_rate": "122%",
    "death_rate": "24.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-12-15",
+   "jp_release_at": "2020-12-15",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/304600.md"
   },
   "304700": {
@@ -5538,6 +6478,10 @@
    "star_rate": "120%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-12-30",
+   "jp_release_at": "2020-12-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/304700.md"
   },
   "304800": {
@@ -5564,6 +6508,10 @@
    "star_rate": "120%",
    "death_rate": "23.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-07-14",
+   "jp_release_at": "2021-07-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/304800.md"
   },
   "304900": {
@@ -5588,6 +6536,10 @@
    "star_rate": "118%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-11-05",
+   "jp_release_at": "2025-11-06",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/304900.md"
   },
   "305000": {
@@ -5610,6 +6562,10 @@
    "star_rate": "120%",
    "death_rate": "32.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-11-22",
+   "jp_release_at": "2021-11-22",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/305000.md"
   },
   "305100": {
@@ -5634,6 +6590,10 @@
    "star_rate": "118%",
    "death_rate": "32.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-06-01",
+   "jp_release_at": "2022-06-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/305100.md"
   },
   "305300": {
@@ -5656,6 +6616,10 @@
    "star_rate": "118%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-11-09",
+   "jp_release_at": "2022-11-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/305300.md"
   },
   "305400": {
@@ -5678,6 +6642,10 @@
    "star_rate": "123%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-06-18",
+   "jp_release_at": "2023-06-18",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/305400.md"
   },
   "305500": {
@@ -5700,6 +6668,10 @@
    "star_rate": "120%",
    "death_rate": "27.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-08-10",
+   "jp_release_at": "2025-02-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/305500.md"
   },
   "305600": {
@@ -5722,6 +6694,10 @@
    "star_rate": "117%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-11-13",
+   "jp_release_at": "2024-11-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/305600.md"
   },
   "305700": {
@@ -5744,6 +6720,10 @@
    "star_rate": "118%",
    "death_rate": "24.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-01-15",
+   "jp_release_at": "2025-01-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/305700.md"
   },
   "305800": {
@@ -5766,6 +6746,10 @@
    "star_rate": "118%",
    "death_rate": "28.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-04-30",
+   "jp_release_at": "2025-04-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/305800.md"
   },
   "305900": {
@@ -5788,6 +6772,10 @@
    "star_rate": "121%",
    "death_rate": "24.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-07-02",
+   "jp_release_at": "2025-07-02",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/305900.md"
   },
   "306000": {
@@ -5814,6 +6802,10 @@
    "star_rate": "118%",
    "death_rate": "23.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-08-10",
+   "jp_release_at": "2025-08-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/306000.md"
   },
   "306100": {
@@ -5836,6 +6828,10 @@
    "star_rate": "122%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-09-24",
+   "jp_release_at": "2025-09-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/306100.md"
   },
   "306200": {
@@ -5858,6 +6854,10 @@
    "star_rate": "118%",
    "death_rate": "23.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-10-22",
+   "jp_release_at": "2025-10-22",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/306200.md"
   },
   "306300": {
@@ -5882,6 +6882,10 @@
    "star_rate": "120%",
    "death_rate": "32.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-07-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/306300.md"
   },
   "306400": {
@@ -5906,6 +6910,10 @@
    "star_rate": "118%",
    "death_rate": "20.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-02-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/306400.md"
   },
   "306500": {
@@ -5928,6 +6936,10 @@
    "star_rate": "118%",
    "death_rate": "24.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-12-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/306500.md"
   },
   "3300100": {
@@ -5950,6 +6962,10 @@
    "star_rate": "102%",
    "death_rate": "0.6%",
    "cn_released": 1,
+   "cn_release_at": "2024-04-26",
+   "jp_release_at": "2023-04-26",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/3300100.md"
   },
   "3300200": {
@@ -5972,6 +6988,10 @@
    "star_rate": "102%",
    "death_rate": "0.6%",
    "cn_released": 1,
+   "cn_release_at": "2025-07-27",
+   "jp_release_at": "2024-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/3300200.md"
   },
   "4000100": {
@@ -5999,6 +7019,10 @@
    "star_rate": "98%",
    "death_rate": "18.3%",
    "cn_released": 1,
+   "cn_release_at": "2026-07-29",
+   "jp_release_at": "2025-08-03",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/4000100.md"
   },
   "400100": {
@@ -6021,6 +7045,10 @@
    "star_rate": "90%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/400100.md"
   },
   "400200": {
@@ -6045,6 +7073,10 @@
    "star_rate": "88%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-05-19",
+   "jp_release_at": "2016-04-06",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/400200.md"
   },
   "400300": {
@@ -6070,6 +7102,10 @@
    "star_rate": "90%",
    "death_rate": "50.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-12-02",
+   "jp_release_at": "2015-10-28",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/400300.md"
   },
   "400400": {
@@ -6092,6 +7128,10 @@
    "star_rate": "90%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-03-28",
+   "jp_release_at": "2016-02-19",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/400400.md"
   },
   "400600": {
@@ -6116,6 +7156,10 @@
    "star_rate": "89%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/400600.md"
   },
   "400800": {
@@ -6143,6 +7187,10 @@
    "star_rate": "88%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/400800.md"
   },
   "400900": {
@@ -6169,6 +7217,10 @@
    "star_rate": "91%",
    "death_rate": "50.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-12-02",
+   "jp_release_at": "2015-10-28",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/400900.md"
   },
   "401100": {
@@ -6191,6 +7243,10 @@
    "star_rate": "89%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/401100.md"
   },
   "401200": {
@@ -6216,6 +7272,10 @@
    "star_rate": "90%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/401200.md"
   },
   "401300": {
@@ -6238,6 +7298,10 @@
    "star_rate": "90%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/401300.md"
   },
   "401400": {
@@ -6262,6 +7326,10 @@
    "star_rate": "91%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/401400.md"
   },
   "401500": {
@@ -6284,6 +7352,10 @@
    "star_rate": "90%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/401500.md"
   },
   "401700": {
@@ -6309,6 +7381,10 @@
    "star_rate": "90%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/401700.md"
   },
   "401800": {
@@ -6335,6 +7411,10 @@
    "star_rate": "90%",
    "death_rate": "25.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/401800.md"
   },
   "401900": {
@@ -6359,6 +7439,10 @@
    "star_rate": "90%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/401900.md"
   },
   "402200": {
@@ -6383,6 +7467,10 @@
    "star_rate": "89%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-08",
+   "jp_release_at": "2015-12-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/402200.md"
   },
   "402300": {
@@ -6407,6 +7495,10 @@
    "star_rate": "90%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-08-08",
+   "jp_release_at": "2016-07-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/402300.md"
   },
   "402400": {
@@ -6431,6 +7523,10 @@
    "star_rate": "92%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/402400.md"
   },
   "402500": {
@@ -6456,6 +7552,10 @@
    "star_rate": "89%",
    "death_rate": "50.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-08-21",
+   "jp_release_at": "2017-06-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/402500.md"
   },
   "402600": {
@@ -6478,6 +7578,10 @@
    "star_rate": "90%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-09-30",
+   "jp_release_at": "2017-08-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/402600.md"
   },
   "402700": {
@@ -6503,6 +7607,10 @@
    "star_rate": "90%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/402700.md"
   },
   "402800": {
@@ -6525,6 +7633,10 @@
    "star_rate": "89%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/402800.md"
   },
   "402900": {
@@ -6547,6 +7659,10 @@
    "star_rate": "91%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-05-31",
+   "jp_release_at": "2018-04-29",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/402900.md"
   },
   "403000": {
@@ -6569,6 +7685,10 @@
    "star_rate": "90%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-07-19",
+   "jp_release_at": "2018-06-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/403000.md"
   },
   "403100": {
@@ -6591,6 +7711,10 @@
    "star_rate": "90%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-12-25",
+   "jp_release_at": "2018-11-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/403100.md"
   },
   "403200": {
@@ -6613,6 +7737,10 @@
    "star_rate": "89%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/403200.md"
   },
   "403400": {
@@ -6638,6 +7766,10 @@
    "star_rate": "89%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/403400.md"
   },
   "403500": {
@@ -6662,6 +7794,10 @@
    "star_rate": "90%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/403500.md"
   },
   "403600": {
@@ -6684,6 +7820,10 @@
    "star_rate": "91%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-08-31",
+   "jp_release_at": "2019-08-31",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/403600.md"
   },
   "403700": {
@@ -6708,6 +7848,10 @@
    "star_rate": "89%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-11-10",
+   "jp_release_at": "2020-11-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/403700.md"
   },
   "403800": {
@@ -6733,6 +7877,10 @@
    "star_rate": "89%",
    "death_rate": "33.7%",
    "cn_released": 1,
+   "cn_release_at": "2021-03-05",
+   "jp_release_at": "2020-03-05",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/403800.md"
   },
   "403900": {
@@ -6755,6 +7903,10 @@
    "star_rate": "90%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/403900.md"
   },
   "404000": {
@@ -6777,6 +7929,10 @@
    "star_rate": "89%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-12-18",
+   "jp_release_at": "2019-12-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/404000.md"
   },
   "404100": {
@@ -6799,6 +7955,10 @@
    "star_rate": "88%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-08-19",
+   "jp_release_at": "2020-08-19",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/404100.md"
   },
   "404200": {
@@ -6821,6 +7981,10 @@
    "star_rate": "90%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-08-04",
+   "jp_release_at": "2021-08-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/404200.md"
   },
   "404300": {
@@ -6846,6 +8010,10 @@
    "star_rate": "91%",
    "death_rate": "25.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-12-20",
+   "jp_release_at": "2022-03-08",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/404300.md"
   },
   "404400": {
@@ -6871,6 +8039,10 @@
    "star_rate": "90%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-12-30",
+   "jp_release_at": "2020-12-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/404400.md"
   },
   "404500": {
@@ -6893,6 +8065,10 @@
    "star_rate": "91%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-09-15",
+   "jp_release_at": "2021-09-15",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/404500.md"
   },
   "404600": {
@@ -6917,6 +8093,10 @@
    "star_rate": "91%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-10-20",
+   "jp_release_at": "2021-10-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/404600.md"
   },
   "404700": {
@@ -6941,6 +8121,10 @@
    "star_rate": "89%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-05-18",
+   "jp_release_at": "2022-05-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/404700.md"
   },
   "404800": {
@@ -6963,6 +8147,10 @@
    "star_rate": "90%",
    "death_rate": "33.7%",
    "cn_released": 1,
+   "cn_release_at": "2023-06-29",
+   "jp_release_at": "2022-06-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/404800.md"
   },
   "404900": {
@@ -6985,6 +8173,10 @@
    "star_rate": "90%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-10-12",
+   "jp_release_at": "2022-10-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/404900.md"
   },
   "405000": {
@@ -7007,6 +8199,10 @@
    "star_rate": "91%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-08-08",
+   "jp_release_at": "2023-08-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/405000.md"
   },
   "405200": {
@@ -7029,6 +8225,10 @@
    "star_rate": "89%",
    "death_rate": "38.7%",
    "cn_released": 1,
+   "cn_release_at": "2024-11-28",
+   "jp_release_at": "2023-11-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/405200.md"
   },
   "405300": {
@@ -7051,6 +8251,10 @@
    "star_rate": "90%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-12-18",
+   "jp_release_at": "2023-12-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/405300.md"
   },
   "405500": {
@@ -7075,6 +8279,10 @@
    "star_rate": "90%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-02-13",
+   "jp_release_at": "2024-02-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/405500.md"
   },
   "405600": {
@@ -7097,6 +8305,10 @@
    "star_rate": "91%",
    "death_rate": "40.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-04-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/405600.md"
   },
   "405700": {
@@ -7121,6 +8333,10 @@
    "star_rate": "89%",
    "death_rate": "40.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-09-03",
+   "jp_release_at": "2025-09-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/405700.md"
   },
   "405800": {
@@ -7143,6 +8359,10 @@
    "star_rate": "91%",
    "death_rate": "35.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-08-08",
+   "jp_release_at": "2025-08-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/405800.md"
   },
   "405900": {
@@ -7165,6 +8385,10 @@
    "star_rate": "92%",
    "death_rate": "30.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2022-02-23",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/405900.md"
   },
   "406000": {
@@ -7187,6 +8411,10 @@
    "star_rate": "88%",
    "death_rate": "30.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-10-23",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/406000.md"
   },
   "406100": {
@@ -7209,6 +8437,10 @@
    "star_rate": "90%",
    "death_rate": "40.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-11-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/406100.md"
   },
   "500100": {
@@ -7231,6 +8463,10 @@
    "star_rate": "109%",
    "death_rate": "34.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/500100.md"
   },
   "500200": {
@@ -7253,6 +8489,10 @@
    "star_rate": "108%",
    "death_rate": "48.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/500200.md"
   },
   "500300": {
@@ -7277,6 +8517,10 @@
    "star_rate": "110%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-11-16",
+   "jp_release_at": "2015-10-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/500300.md"
   },
   "500400": {
@@ -7299,6 +8543,10 @@
    "star_rate": "108%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-08",
+   "jp_release_at": "2015-12-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/500400.md"
   },
   "500500": {
@@ -7325,6 +8573,10 @@
    "star_rate": "108%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/500500.md"
   },
   "500700": {
@@ -7349,6 +8601,10 @@
    "star_rate": "108%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/500700.md"
   },
   "500800": {
@@ -7375,6 +8631,10 @@
    "star_rate": "108%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/500800.md"
   },
   "500900": {
@@ -7403,6 +8663,10 @@
    "star_rate": "108%",
    "death_rate": "34.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-05-03",
+   "jp_release_at": "2016-03-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/500900.md"
   },
   "501000": {
@@ -7428,6 +8692,10 @@
    "star_rate": "108%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/501000.md"
   },
   "501100": {
@@ -7453,6 +8721,10 @@
    "star_rate": "108%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/501100.md"
   },
   "501200": {
@@ -7475,6 +8747,10 @@
    "star_rate": "108%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/501200.md"
   },
   "501400": {
@@ -7497,6 +8773,10 @@
    "star_rate": "110%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/501400.md"
   },
   "501500": {
@@ -7523,6 +8803,10 @@
    "star_rate": "110%",
    "death_rate": "40.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/501500.md"
   },
   "501600": {
@@ -7545,6 +8829,10 @@
    "star_rate": "110%",
    "death_rate": "40.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/501600.md"
   },
   "501700": {
@@ -7567,6 +8855,10 @@
    "star_rate": "107%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-12-02",
+   "jp_release_at": "2015-11-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/501700.md"
   },
   "501800": {
@@ -7591,6 +8883,10 @@
    "star_rate": "109%",
    "death_rate": "42.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/501800.md"
   },
   "501900": {
@@ -7618,6 +8914,10 @@
    "star_rate": "108%",
    "death_rate": "34.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/501900.md"
   },
   "502000": {
@@ -7642,6 +8942,10 @@
    "star_rate": "108%",
    "death_rate": "34.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-05-20",
+   "jp_release_at": "2016-04-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/502000.md"
   },
   "502100": {
@@ -7666,6 +8970,10 @@
    "star_rate": "109%",
    "death_rate": "42.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/502100.md"
   },
   "502200": {
@@ -7690,6 +8998,10 @@
    "star_rate": "110%",
    "death_rate": "34.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-07-15",
+   "jp_release_at": "2016-06-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/502200.md"
   },
   "502300": {
@@ -7716,6 +9028,10 @@
    "star_rate": "107%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/502300.md"
   },
   "502500": {
@@ -7741,6 +9057,10 @@
    "star_rate": "106%",
    "death_rate": "60.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/502500.md"
   },
   "502600": {
@@ -7765,6 +9085,10 @@
    "star_rate": "108%",
    "death_rate": "42.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-11-16",
+   "jp_release_at": "2015-10-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/502600.md"
   },
   "502700": {
@@ -7789,6 +9113,10 @@
    "star_rate": "109%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/502700.md"
   },
   "502800": {
@@ -7813,6 +9141,10 @@
    "star_rate": "107%",
    "death_rate": "42.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-10-20",
+   "jp_release_at": "2016-09-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/502800.md"
   },
   "503000": {
@@ -7837,6 +9169,10 @@
    "star_rate": "108%",
    "death_rate": "48.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/503000.md"
   },
   "503200": {
@@ -7862,6 +9198,10 @@
    "star_rate": "111%",
    "death_rate": "42.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/503200.md"
   },
   "503300": {
@@ -7884,6 +9224,10 @@
    "star_rate": "108%",
    "death_rate": "34.5%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/503300.md"
   },
   "503400": {
@@ -7906,6 +9250,10 @@
    "star_rate": "108%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-01-07",
+   "jp_release_at": "2017-11-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/503400.md"
   },
   "503500": {
@@ -7930,6 +9278,10 @@
    "star_rate": "108%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-05-06",
+   "jp_release_at": "2018-04-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/503500.md"
   },
   "503600": {
@@ -7952,6 +9304,10 @@
    "star_rate": "107%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/503600.md"
   },
   "503800": {
@@ -7974,6 +9330,10 @@
    "star_rate": "108%",
    "death_rate": "54.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-05-31",
+   "jp_release_at": "2018-04-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/503800.md"
   },
   "503900": {
@@ -8000,6 +9360,10 @@
    "star_rate": "108%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/503900.md"
   },
   "504000": {
@@ -8022,6 +9386,10 @@
    "star_rate": "110%",
    "death_rate": "34.5%",
    "cn_released": 1,
+   "cn_release_at": "2019-11-21",
+   "jp_release_at": "2018-10-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/504000.md"
   },
   "504100": {
@@ -8049,6 +9417,10 @@
    "star_rate": "109%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-02-12",
+   "jp_release_at": "2019-01-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/504100.md"
   },
   "504200": {
@@ -8071,6 +9443,10 @@
    "star_rate": "107%",
    "death_rate": "42.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/504200.md"
   },
   "504300": {
@@ -8093,6 +9469,10 @@
    "star_rate": "110%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-06-29",
+   "jp_release_at": "2019-06-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/504300.md"
   },
   "504400": {
@@ -8115,6 +9495,10 @@
    "star_rate": "110%",
    "death_rate": "42.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/504400.md"
   },
   "504500": {
@@ -8141,6 +9525,10 @@
    "star_rate": "110%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-08-05",
+   "jp_release_at": "2020-08-05",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/504500.md"
   },
   "504600": {
@@ -8163,6 +9551,10 @@
    "star_rate": "108%",
    "death_rate": "46.5%",
    "cn_released": 1,
+   "cn_release_at": "2022-04-26",
+   "jp_release_at": "2021-04-26",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/504600.md"
   },
   "504700": {
@@ -8185,6 +9577,10 @@
    "star_rate": "107%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-04-27",
+   "jp_release_at": "2022-04-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/504700.md"
   },
   "504800": {
@@ -8207,6 +9603,10 @@
    "star_rate": "107%",
    "death_rate": "45.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-09-08",
+   "jp_release_at": "2021-09-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/504800.md"
   },
   "504900": {
@@ -8229,6 +9629,10 @@
    "star_rate": "109%",
    "death_rate": "42.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-11-17",
+   "jp_release_at": "2021-11-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/504900.md"
   },
   "505000": {
@@ -8251,6 +9655,10 @@
    "star_rate": "108%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-12-08",
+   "jp_release_at": "2021-12-08",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/505000.md"
   },
   "505100": {
@@ -8273,6 +9681,10 @@
    "star_rate": "107%",
    "death_rate": "34.5%",
    "cn_released": 1,
+   "cn_release_at": "2023-06-08",
+   "jp_release_at": "2022-06-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/505100.md"
   },
   "505200": {
@@ -8295,6 +9707,10 @@
    "star_rate": "107%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-08-14",
+   "jp_release_at": "2022-08-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/505200.md"
   },
   "505300": {
@@ -8317,6 +9733,10 @@
    "star_rate": "110%",
    "death_rate": "30.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-07-25",
+   "jp_release_at": "2023-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/505300.md"
   },
   "505400": {
@@ -8339,6 +9759,10 @@
    "star_rate": "108%",
    "death_rate": "36.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-01-16",
+   "jp_release_at": "2024-01-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/505400.md"
   },
   "505500": {
@@ -8361,6 +9785,10 @@
    "star_rate": "106%",
    "death_rate": "33.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-04-29",
+   "jp_release_at": "2024-05-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/505500.md"
   },
   "505600": {
@@ -8388,6 +9816,10 @@
    "star_rate": "108%",
    "death_rate": "36.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-04-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/505600.md"
   },
   "505800": {
@@ -8410,6 +9842,10 @@
    "star_rate": "108%",
    "death_rate": "40.5%",
    "cn_released": 1,
+   "cn_release_at": "2026-02-12",
+   "jp_release_at": "2025-02-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/505800.md"
   },
   "505900": {
@@ -8434,6 +9870,10 @@
    "star_rate": "107%",
    "death_rate": "34.5%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-01-23",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/505900.md"
   },
   "506000": {
@@ -8456,6 +9896,10 @@
    "star_rate": "112%",
    "death_rate": "34.5%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2025-01-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/506000.md"
   },
   "506100": {
@@ -8478,6 +9922,10 @@
    "star_rate": "110%",
    "death_rate": "39.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-12-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/506100.md"
   },
   "600100": {
@@ -8500,6 +9948,10 @@
    "star_rate": "253%",
    "death_rate": "55.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/600100.md"
   },
   "600200": {
@@ -8522,6 +9974,10 @@
    "star_rate": "252%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/600200.md"
   },
   "600300": {
@@ -8544,6 +10000,10 @@
    "star_rate": "255%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-05-19",
+   "jp_release_at": "2016-04-06",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/600300.md"
   },
   "600500": {
@@ -8568,6 +10028,10 @@
    "star_rate": "255%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-08",
+   "jp_release_at": "2015-12-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/600500.md"
   },
   "600700": {
@@ -8592,6 +10056,10 @@
    "star_rate": "256%",
    "death_rate": "55.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/600700.md"
   },
   "600800": {
@@ -8614,6 +10082,10 @@
    "star_rate": "255%",
    "death_rate": "49.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-12-01",
+   "jp_release_at": "2016-10-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/600800.md"
   },
   "600900": {
@@ -8636,6 +10108,10 @@
    "star_rate": "256%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/600900.md"
   },
   "601000": {
@@ -8658,6 +10134,10 @@
    "star_rate": "250%",
    "death_rate": "27.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/601000.md"
   },
   "601100": {
@@ -8680,6 +10160,10 @@
    "star_rate": "252%",
    "death_rate": "55.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/601100.md"
   },
   "601200": {
@@ -8705,6 +10189,10 @@
    "star_rate": "248%",
    "death_rate": "49.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/601200.md"
   },
   "601300": {
@@ -8727,6 +10215,10 @@
    "star_rate": "252%",
    "death_rate": "49.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/601300.md"
   },
   "601400": {
@@ -8752,6 +10244,10 @@
    "star_rate": "246%",
    "death_rate": "55.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/601400.md"
   },
   "601500": {
@@ -8774,6 +10270,10 @@
    "star_rate": "256%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-05-19",
+   "jp_release_at": "2016-04-06",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/601500.md"
   },
   "601700": {
@@ -8796,6 +10296,10 @@
    "star_rate": "252%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/601700.md"
   },
   "601800": {
@@ -8818,6 +10322,10 @@
    "star_rate": "256%",
    "death_rate": "38.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-02-11",
+   "jp_release_at": "2016-01-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/601800.md"
   },
   "601900": {
@@ -8840,6 +10348,10 @@
    "star_rate": "256%",
    "death_rate": "38.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-08-08",
+   "jp_release_at": "2016-06-26",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/601900.md"
   },
   "602100": {
@@ -8864,6 +10376,10 @@
    "star_rate": "250%",
    "death_rate": "31.6%",
    "cn_released": 1,
+   "cn_release_at": "2017-06-30",
+   "jp_release_at": "2016-05-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/602100.md"
   },
   "602300": {
@@ -8889,6 +10405,10 @@
    "star_rate": "256%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-03-13",
+   "jp_release_at": "2016-02-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/602300.md"
   },
   "602400": {
@@ -8914,6 +10434,10 @@
    "star_rate": "256%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/602400.md"
   },
   "602500": {
@@ -8938,6 +10462,10 @@
    "star_rate": "255%",
    "death_rate": "49.5%",
    "cn_released": 1,
+   "cn_release_at": "2018-01-16",
+   "jp_release_at": "2016-12-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/602500.md"
   },
   "602600": {
@@ -8960,6 +10488,10 @@
    "star_rate": "256%",
    "death_rate": "49.5%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/602600.md"
   },
   "602700": {
@@ -8982,6 +10514,10 @@
    "star_rate": "255%",
    "death_rate": "38.5%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/602700.md"
   },
   "602800": {
@@ -9004,6 +10540,10 @@
    "star_rate": "250%",
    "death_rate": "33.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-09-30",
+   "jp_release_at": "2017-08-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/602800.md"
   },
   "602900": {
@@ -9026,6 +10566,10 @@
    "star_rate": "255%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/602900.md"
   },
   "603000": {
@@ -9048,6 +10592,10 @@
    "star_rate": "255%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-11-26",
+   "jp_release_at": "2017-10-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/603000.md"
   },
   "603100": {
@@ -9072,6 +10620,10 @@
    "star_rate": "246%",
    "death_rate": "31.6%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/603100.md"
   },
   "603200": {
@@ -9094,6 +10646,10 @@
    "star_rate": "247%",
    "death_rate": "33.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/603200.md"
   },
   "603300": {
@@ -9116,6 +10672,10 @@
    "star_rate": "250%",
    "death_rate": "55.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-07-19",
+   "jp_release_at": "2018-06-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/603300.md"
   },
   "603400": {
@@ -9138,6 +10698,10 @@
    "star_rate": "253%",
    "death_rate": "38.5%",
    "cn_released": 1,
+   "cn_release_at": "2019-09-09",
+   "jp_release_at": "2018-08-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/603400.md"
   },
   "603500": {
@@ -9160,6 +10724,10 @@
    "star_rate": "247%",
    "death_rate": "31.6%",
    "cn_released": 1,
+   "cn_release_at": "2019-12-25",
+   "jp_release_at": "2018-11-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/603500.md"
   },
   "603600": {
@@ -9184,6 +10752,10 @@
    "star_rate": "253%",
    "death_rate": "55.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-12-25",
+   "jp_release_at": "2018-11-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/603600.md"
   },
   "603700": {
@@ -9208,6 +10780,10 @@
    "star_rate": "250%",
    "death_rate": "31.6%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/603700.md"
   },
   "603800": {
@@ -9233,6 +10809,10 @@
    "star_rate": "247%",
    "death_rate": "55.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/603800.md"
   },
   "603900": {
@@ -9255,6 +10835,10 @@
    "star_rate": "250%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-05-18",
+   "jp_release_at": "2019-04-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/603900.md"
   },
   "604000": {
@@ -9279,6 +10863,10 @@
    "star_rate": "253%",
    "death_rate": "49.5%",
    "cn_released": 1,
+   "cn_release_at": "2020-09-06",
+   "jp_release_at": "2019-09-06",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/604000.md"
   },
   "604100": {
@@ -9301,6 +10889,10 @@
    "star_rate": "256%",
    "death_rate": "27.5%",
    "cn_released": 1,
+   "cn_release_at": "2022-01-20",
+   "jp_release_at": "2021-01-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/604100.md"
   },
   "604200": {
@@ -9326,6 +10918,10 @@
    "star_rate": "255%",
    "death_rate": "33.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-07-27",
+   "jp_release_at": "2022-01-10",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/604200.md"
   },
   "604300": {
@@ -9348,6 +10944,10 @@
    "star_rate": "255%",
    "death_rate": "31.6%",
    "cn_released": 1,
+   "cn_release_at": "2023-08-10",
+   "jp_release_at": "2022-08-10",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/604300.md"
   },
   "604400": {
@@ -9370,6 +10970,10 @@
    "star_rate": "255%",
    "death_rate": "31.6%",
    "cn_released": 1,
+   "cn_release_at": "2023-08-10",
+   "jp_release_at": "2022-08-10",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/604400.md"
   },
   "604500": {
@@ -9392,6 +10996,10 @@
    "star_rate": "255%",
    "death_rate": "31.6%",
    "cn_released": 1,
+   "cn_release_at": "2023-08-10",
+   "jp_release_at": "2022-08-10",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/604500.md"
   },
   "604600": {
@@ -9414,6 +11022,10 @@
    "star_rate": "255%",
    "death_rate": "49.5%",
    "cn_released": 1,
+   "cn_release_at": "2023-10-12",
+   "jp_release_at": "2022-10-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/604600.md"
   },
   "604700": {
@@ -9438,6 +11050,10 @@
    "star_rate": "255%",
    "death_rate": "33.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-01-25",
+   "jp_release_at": "2023-01-31",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/604700.md"
   },
   "604800": {
@@ -9460,6 +11076,10 @@
    "star_rate": "242%",
    "death_rate": "49.5%",
    "cn_released": 1,
+   "cn_release_at": "2024-04-26",
+   "jp_release_at": "2023-04-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/604800.md"
   },
   "604900": {
@@ -9482,6 +11102,10 @@
    "star_rate": "250%",
    "death_rate": "37.1%",
    "cn_released": 1,
+   "cn_release_at": "2024-05-23",
+   "jp_release_at": "2023-05-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/604900.md"
   },
   "605000": {
@@ -9504,6 +11128,10 @@
    "star_rate": "256%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2025-03-20",
+   "jp_release_at": "2024-03-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/605000.md"
   },
   "605100": {
@@ -9531,6 +11159,10 @@
    "star_rate": "256%",
    "death_rate": "44.0%",
    "cn_released": 1,
+   "cn_release_at": "2026-09-24",
+   "jp_release_at": "2025-09-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/605100.md"
   },
   "605200": {
@@ -9553,6 +11185,10 @@
    "star_rate": "245%",
    "death_rate": "33.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-01-23",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/605200.md"
   },
   "605300": {
@@ -9575,6 +11211,10 @@
    "star_rate": "256%",
    "death_rate": "52.2%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-08-02",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/605300.md"
   },
   "700100": {
@@ -9603,6 +11243,10 @@
    "star_rate": "50%",
    "death_rate": "39.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/700100.md"
   },
   "700200": {
@@ -9630,6 +11274,10 @@
    "star_rate": "50%",
    "death_rate": "52.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/700200.md"
   },
   "700300": {
@@ -9655,6 +11303,10 @@
    "star_rate": "50%",
    "death_rate": "50.3%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/700300.md"
   },
   "700400": {
@@ -9679,6 +11331,10 @@
    "star_rate": "49%",
    "death_rate": "58.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/700400.md"
   },
   "700500": {
@@ -9703,6 +11359,10 @@
    "star_rate": "49%",
    "death_rate": "65.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/700500.md"
   },
   "700600": {
@@ -9728,6 +11388,10 @@
    "star_rate": "50%",
    "death_rate": "52.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-11-06",
+   "jp_release_at": "2015-10-03",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/700600.md"
   },
   "700700": {
@@ -9752,6 +11416,10 @@
    "star_rate": "49%",
    "death_rate": "45.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/700700.md"
   },
   "700800": {
@@ -9774,6 +11442,10 @@
    "star_rate": "49%",
    "death_rate": "58.5%",
    "cn_released": 1,
+   "cn_release_at": "2017-02-25",
+   "jp_release_at": "2016-01-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/700800.md"
   },
   "700900": {
@@ -9796,6 +11468,10 @@
    "star_rate": "49%",
    "death_rate": "58.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/700900.md"
   },
   "701000": {
@@ -9818,6 +11494,10 @@
    "star_rate": "50%",
    "death_rate": "56.8%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/701000.md"
   },
   "701100": {
@@ -9840,6 +11520,10 @@
    "star_rate": "50%",
    "death_rate": "65.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/701100.md"
   },
   "701300": {
@@ -9862,6 +11546,10 @@
    "star_rate": "49%",
    "death_rate": "65.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/701300.md"
   },
   "701400": {
@@ -9886,6 +11574,10 @@
    "star_rate": "50%",
    "death_rate": "56.8%",
    "cn_released": 1,
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/701400.md"
   },
   "701500": {
@@ -9908,6 +11600,10 @@
    "star_rate": "49%",
    "death_rate": "58.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/701500.md"
   },
   "701600": {
@@ -9932,6 +11628,10 @@
    "star_rate": "50%",
    "death_rate": "39.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/701600.md"
   },
   "702000": {
@@ -9958,6 +11658,10 @@
    "star_rate": "51%",
    "death_rate": "52.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/702000.md"
   },
   "702200": {
@@ -9980,6 +11684,10 @@
    "star_rate": "49%",
    "death_rate": "52.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-08-08",
+   "jp_release_at": "2016-06-26",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/702200.md"
   },
   "702300": {
@@ -10005,6 +11713,10 @@
    "star_rate": "49%",
    "death_rate": "39.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-08-08",
+   "jp_release_at": "2016-06-26",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/702300.md"
   },
   "702400": {
@@ -10027,6 +11739,10 @@
    "star_rate": "50%",
    "death_rate": "37.3%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/702400.md"
   },
   "702500": {
@@ -10049,6 +11765,10 @@
    "star_rate": "49%",
    "death_rate": "65.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/702500.md"
   },
   "702600": {
@@ -10071,6 +11791,10 @@
    "star_rate": "49%",
    "death_rate": "52.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-05-18",
+   "jp_release_at": "2017-04-11",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/702600.md"
   },
   "702700": {
@@ -10093,6 +11817,10 @@
    "star_rate": "49%",
    "death_rate": "39.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/702700.md"
   },
   "702800": {
@@ -10118,6 +11846,10 @@
    "star_rate": "49%",
    "death_rate": "65.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-09-23",
+   "jp_release_at": "2017-08-02",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/702800.md"
   },
   "702900": {
@@ -10140,6 +11872,10 @@
    "star_rate": "50%",
    "death_rate": "52.0%",
    "cn_released": 1,
+   "cn_release_at": "2018-09-30",
+   "jp_release_at": "2017-08-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/702900.md"
   },
   "703000": {
@@ -10162,6 +11898,10 @@
    "star_rate": "51%",
    "death_rate": "45.5%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/703000.md"
   },
   "703100": {
@@ -10184,6 +11924,10 @@
    "star_rate": "50%",
    "death_rate": "45.5%",
    "cn_released": 1,
+   "cn_release_at": "2019-09-09",
+   "jp_release_at": "2018-08-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/703100.md"
   },
   "703200": {
@@ -10208,6 +11952,10 @@
    "star_rate": "51%",
    "death_rate": "52.0%",
    "cn_released": 1,
+   "cn_release_at": "2019-12-25",
+   "jp_release_at": "2018-12-01",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/703200.md"
   },
   "703300": {
@@ -10234,6 +11982,10 @@
    "star_rate": "51%",
    "death_rate": "35.7%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/703300.md"
   },
   "703400": {
@@ -10256,6 +12008,10 @@
    "star_rate": "50%",
    "death_rate": "58.5%",
    "cn_released": 1,
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/703400.md"
   },
   "703500": {
@@ -10278,6 +12034,10 @@
    "star_rate": "49%",
    "death_rate": "65.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-07-20",
+   "jp_release_at": "2019-07-05",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/703500.md"
   },
   "703600": {
@@ -10302,6 +12062,10 @@
    "star_rate": "50%",
    "death_rate": "52.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/703600.md"
   },
   "703700": {
@@ -10327,6 +12091,10 @@
    "star_rate": "49%",
    "death_rate": "45.5%",
    "cn_released": 1,
+   "cn_release_at": "2021-05-25",
+   "jp_release_at": "2020-05-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/703700.md"
   },
   "703800": {
@@ -10349,6 +12117,10 @@
    "star_rate": "51%",
    "death_rate": "45.5%",
    "cn_released": 1,
+   "cn_release_at": "2021-08-17",
+   "jp_release_at": "2020-08-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/703800.md"
   },
   "703900": {
@@ -10373,6 +12145,10 @@
    "star_rate": "48%",
    "death_rate": "43.8%",
    "cn_released": 1,
+   "cn_release_at": "2022-03-24",
+   "jp_release_at": "2021-03-24",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/703900.md"
   },
   "704000": {
@@ -10398,6 +12174,10 @@
    "star_rate": "50%",
    "death_rate": "37.3%",
    "cn_released": 1,
+   "cn_release_at": "2022-06-10",
+   "jp_release_at": "2021-06-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/704000.md"
   },
   "704100": {
@@ -10420,6 +12200,10 @@
    "star_rate": "50%",
    "death_rate": "65.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-09-15",
+   "jp_release_at": "2022-02-06",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/704100.md"
   },
   "704200": {
@@ -10445,6 +12229,10 @@
    "star_rate": "49%",
    "death_rate": "39.0%",
    "cn_released": 1,
+   "cn_release_at": "2023-06-01",
+   "jp_release_at": "2022-06-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/704200.md"
   },
   "704300": {
@@ -10469,6 +12257,10 @@
    "star_rate": "49%",
    "death_rate": "32.5%",
    "cn_released": 1,
+   "cn_release_at": "2023-08-14",
+   "jp_release_at": "2022-08-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/704300.md"
   },
   "704400": {
@@ -10491,6 +12283,10 @@
    "star_rate": "49%",
    "death_rate": "45.5%",
    "cn_released": 1,
+   "cn_release_at": "2023-09-14",
+   "jp_release_at": "2022-09-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/704400.md"
   },
   "704600": {
@@ -10513,6 +12309,10 @@
    "star_rate": "49%",
    "death_rate": "45.5%",
    "cn_released": 1,
+   "cn_release_at": "2024-06-18",
+   "jp_release_at": "2023-06-18",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/704600.md"
   },
   "704700": {
@@ -10535,6 +12335,10 @@
    "star_rate": "50%",
    "death_rate": "39.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-08-08",
+   "jp_release_at": "2023-08-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/704700.md"
   },
   "704800": {
@@ -10557,6 +12361,10 @@
    "star_rate": "49%",
    "death_rate": "65.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-11-28",
+   "jp_release_at": "2023-11-29",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/704800.md"
   },
   "704900": {
@@ -10579,6 +12387,10 @@
    "star_rate": "49%",
    "death_rate": "66.6%",
    "cn_released": 1,
+   "cn_release_at": "2025-04-24",
+   "jp_release_at": "2024-04-26",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/704900.md"
   },
   "705000": {
@@ -10603,6 +12415,10 @@
    "star_rate": "50%",
    "death_rate": "35.7%",
    "cn_released": 1,
+   "cn_release_at": "2025-12-09",
+   "jp_release_at": "2024-12-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/705000.md"
   },
   "705100": {
@@ -10627,6 +12443,10 @@
    "star_rate": "50%",
    "death_rate": "37.3%",
    "cn_released": 1,
+   "cn_release_at": "2026-05-07",
+   "jp_release_at": "2025-05-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/705100.md"
   },
   "705200": {
@@ -10649,6 +12469,10 @@
    "star_rate": "51%",
    "death_rate": "58.5%",
    "cn_released": 1,
+   "cn_release_at": "2026-08-08",
+   "jp_release_at": "2025-08-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/705200.md"
   },
   "705300": {
@@ -10671,6 +12495,10 @@
    "star_rate": "51%",
    "death_rate": "52.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2023-01-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/705300.md"
   },
   "705400": {
@@ -10693,6 +12521,10 @@
    "star_rate": "49%",
    "death_rate": "65.0%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-09-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/705400.md"
   },
   "705500": {
@@ -10715,6 +12547,10 @@
    "star_rate": "49%",
    "death_rate": "45.5%",
    "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2026-11-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/705500.md"
   },
   "800100": {
@@ -10745,6 +12581,10 @@
    "star_rate": "99%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/800100.md"
   },
   "900100": {
@@ -10770,6 +12610,10 @@
    "star_rate": "101%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/900100.md"
   },
   "900200": {
@@ -10794,6 +12638,10 @@
    "star_rate": "100%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-03-28",
+   "jp_release_at": "2016-02-19",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/900200.md"
   },
   "900400": {
@@ -10818,6 +12666,10 @@
    "star_rate": "100%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/900400.md"
   },
   "900500": {
@@ -10843,6 +12695,10 @@
    "star_rate": "100%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/900500.md"
   },
   "900600": {
@@ -10867,6 +12723,10 @@
    "star_rate": "100%",
    "death_rate": "23.6%",
    "cn_released": 1,
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/900600.md"
   },
   "900700": {
@@ -10891,6 +12751,10 @@
    "star_rate": "100%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-07",
+   "jp_release_at": "2018-12-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/900700.md"
   },
   "900800": {
@@ -10913,6 +12777,10 @@
    "star_rate": "99%",
    "death_rate": "17.5%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/900800.md"
   },
   "900900": {
@@ -10943,6 +12811,10 @@
    "star_rate": "100%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/900900.md"
   },
   "901000": {
@@ -10965,6 +12837,10 @@
    "star_rate": "99%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2021-10-08",
+   "jp_release_at": "2020-10-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/901000.md"
   },
   "901100": {
@@ -10989,6 +12865,10 @@
    "star_rate": "99%",
    "death_rate": "28.8%",
    "cn_released": 1,
+   "cn_release_at": "2022-02-10",
+   "jp_release_at": "2021-02-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/901100.md"
   },
   "901200": {
@@ -11011,6 +12891,10 @@
    "star_rate": "100%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2022-09-08",
+   "jp_release_at": "2021-09-08",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/901200.md"
   },
   "901300": {
@@ -11035,6 +12919,10 @@
    "star_rate": "100%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2023-06-08",
+   "jp_release_at": "2022-06-08",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/901300.md"
   },
   "901400": {
@@ -11057,6 +12945,10 @@
    "star_rate": "98%",
    "death_rate": "17.5%",
    "cn_released": 1,
+   "cn_release_at": "2023-08-13",
+   "jp_release_at": "2022-08-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/901400.md"
   },
   "901500": {
@@ -11079,6 +12971,10 @@
    "star_rate": "101%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2023-09-14",
+   "jp_release_at": "2022-09-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/901500.md"
   },
   "901600": {
@@ -11101,6 +12997,10 @@
    "star_rate": "99%",
    "death_rate": "21.0%",
    "cn_released": 1,
+   "cn_release_at": "2024-02-08",
+   "jp_release_at": "2023-02-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/901600.md"
   },
   "901700": {
@@ -11123,6 +13023,10 @@
    "star_rate": "104%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2024-08-12",
+   "jp_release_at": "2023-08-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/901700.md"
   },
   "901800": {
@@ -11145,6 +13049,10 @@
    "star_rate": "102%",
    "death_rate": "24.5%",
    "cn_released": 1,
+   "cn_release_at": "2024-12-05",
+   "jp_release_at": "2023-12-06",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/901800.md"
   },
   "901900": {
@@ -11171,6 +13079,10 @@
    "star_rate": "97%",
    "death_rate": "17.5%",
    "cn_released": 1,
+   "cn_release_at": "2026-04-30",
+   "jp_release_at": "2025-04-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/901900.md"
   },
   "9935400": {
@@ -11193,6 +13105,10 @@
    "star_rate": "99%",
    "death_rate": "11.0%",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "2023-04-19",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/9935400.md"
   },
   "9935500": {
@@ -11215,6 +13131,10 @@
    "star_rate": "0%",
    "death_rate": "100.0%",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/9935500.md"
   },
   "9935530": {
@@ -11237,6 +13157,10 @@
    "star_rate": "110%",
    "death_rate": "33.0%",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "2016-12-22",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/9935530.md"
   },
   "9939130": {
@@ -11259,6 +13183,10 @@
    "star_rate": "100%",
    "death_rate": "",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/9939130.md"
   },
   "9941730": {
@@ -11281,6 +13209,10 @@
    "star_rate": "102%",
    "death_rate": "",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/9941730.md"
   },
   "9943610": {
@@ -11303,6 +13235,10 @@
    "star_rate": "0%",
    "death_rate": "100.0%",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/9943610.md"
   },
   "9945590": {
@@ -11325,6 +13261,10 @@
    "star_rate": "0%",
    "death_rate": "100.0%",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/9945590.md"
   },
   "9945600": {
@@ -11347,6 +13287,10 @@
    "star_rate": "0%",
    "death_rate": "100.0%",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/9945600.md"
   },
   "9946280": {
@@ -11369,6 +13313,10 @@
    "star_rate": "0%",
    "death_rate": "100.0%",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/9946280.md"
   },
   "9946760": {
@@ -11391,6 +13339,10 @@
    "star_rate": "0%",
    "death_rate": "100.0%",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/9946760.md"
   },
   "9947530": {
@@ -11416,6 +13368,10 @@
    "star_rate": "0%",
    "death_rate": "100.0%",
    "cn_released": 1,
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
    "file": "entities/servants/9947530.md"
   }
  }

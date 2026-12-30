@@ -1,0 +1,3946 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-30T15:33:38+08:00",
+ "desc": "从者国服/日服实装日期（首次可获得）与 wiki 资料最近更新时间",
+ "source": [
+  "overrides/servant_dates.json",
+  "raw/atlas/nice_gacha.json",
+  "raw/atlas/nice_gacha_JP.json",
+  "raw/atlas/nice_event_CN.json",
+  "raw/atlas/nice_event_JP.json",
+  "raw/gacha/gacha_raw.json",
+  "data/servant_sync_state_CN.json",
+  "data/servant_sync_state_JP.json"
+ ],
+ "count": 491,
+ "items": {
+  "100100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "100200": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "100300": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "100500": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "100600": {
+   "cn_release_at": "2017-03-04",
+   "jp_release_at": "2016-01-28",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "100700": {
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "100800": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "100900": {
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "101000": {
+   "cn_release_at": "2017-12-01",
+   "jp_release_at": "2016-10-19",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "101200": {
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "101300": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "101400": {
+   "cn_release_at": "2017-01-01",
+   "jp_release_at": "2015-11-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "101700": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "101800": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "101900": {
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "102000": {
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "102200": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "102600": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "102700": {
+   "cn_release_at": "2016-12-14",
+   "jp_release_at": "2015-11-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "102800": {
+   "cn_release_at": "2017-03-13",
+   "jp_release_at": "2016-02-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "102900": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "103000": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "103100": {
+   "cn_release_at": "2018-09-30",
+   "jp_release_at": "2017-08-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "103200": {
+   "cn_release_at": "2018-11-26",
+   "jp_release_at": "2017-10-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "103300": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "103400": {
+   "cn_release_at": "2019-09-09",
+   "jp_release_at": "2018-08-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "103500": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "103600": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "103700": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "103800": {
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "103900": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "104000": {
+   "cn_release_at": "2020-08-31",
+   "jp_release_at": "2019-08-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "104100": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "104200": {
+   "cn_release_at": "2021-04-09",
+   "jp_release_at": "2020-04-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "104300": {
+   "cn_release_at": "2023-06-01",
+   "jp_release_at": "2022-06-01",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "104400": {
+   "cn_release_at": "2021-10-08",
+   "jp_release_at": "2020-10-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "104500": {
+   "cn_release_at": "2021-08-19",
+   "jp_release_at": "2020-08-19",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "104600": {
+   "cn_release_at": "2021-12-10",
+   "jp_release_at": "2020-12-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "104700": {
+   "cn_release_at": "2020-12-31",
+   "jp_release_at": "2020-01-01",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "104800": {
+   "cn_release_at": "2021-12-15",
+   "jp_release_at": "2020-12-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "104900": {
+   "cn_release_at": "2021-12-30",
+   "jp_release_at": "2020-12-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "105000": {
+   "cn_release_at": "2022-06-10",
+   "jp_release_at": "2021-06-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "105100": {
+   "cn_release_at": "2022-09-08",
+   "jp_release_at": "2021-09-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "105200": {
+   "cn_release_at": "2023-06-01",
+   "jp_release_at": "2022-06-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "105300": {
+   "cn_release_at": "2023-04-06",
+   "jp_release_at": "2022-04-06",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "105400": {
+   "cn_release_at": "2023-08-10",
+   "jp_release_at": "2022-08-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "105500": {
+   "cn_release_at": "2023-09-14",
+   "jp_release_at": "2022-09-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "105600": {
+   "cn_release_at": "2024-07-04",
+   "jp_release_at": "2023-07-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "105700": {
+   "cn_release_at": "2024-04-26",
+   "jp_release_at": "2023-04-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "105800": {
+   "cn_release_at": "2024-10-29",
+   "jp_release_at": "2023-10-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "105900": {
+   "cn_release_at": "2024-12-31",
+   "jp_release_at": "2024-01-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "106000": {
+   "cn_release_at": "2025-01-16",
+   "jp_release_at": "2024-01-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "106100": {
+   "cn_release_at": "2025-12-30",
+   "jp_release_at": "2025-01-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "106200": {
+   "cn_release_at": "2026-01-15",
+   "jp_release_at": "2025-05-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_feature"
+  },
+  "106300": {
+   "cn_release_at": "2026-08-08",
+   "jp_release_at": "2025-08-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "106400": {
+   "cn_release_at": "2026-09-30",
+   "jp_release_at": "2025-10-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "106500": {
+   "cn_release_at": "2026-12-29",
+   "jp_release_at": "2026-01-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-29",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "106600": {
+   "cn_release_at": "",
+   "jp_release_at": "2022-05-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "106700": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-07-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "event"
+  },
+  "200100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "200200": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "200300": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "200500": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "200600": {
+   "cn_release_at": "2016-12-02",
+   "jp_release_at": "2015-10-28",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "200800": {
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "200900": {
+   "cn_release_at": "2016-10-30",
+   "jp_release_at": "2015-09-26",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "201000": {
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "201100": {
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "201200": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "201300": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "201400": {
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "201500": {
+   "cn_release_at": "2017-01-28",
+   "jp_release_at": "2015-12-24",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "201600": {
+   "cn_release_at": "2018-04-08",
+   "jp_release_at": "2017-02-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "201800": {
+   "cn_release_at": "2017-03-28",
+   "jp_release_at": "2016-02-19",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "202000": {
+   "cn_release_at": "2018-01-02",
+   "jp_release_at": "2016-11-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "202100": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "202200": {
+   "cn_release_at": "2019-01-18",
+   "jp_release_at": "2017-12-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "202300": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "202400": {
+   "cn_release_at": "2016-12-14",
+   "jp_release_at": "2015-11-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "202500": {
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "202600": {
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "202700": {
+   "cn_release_at": "2017-10-21",
+   "jp_release_at": "2016-09-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "202800": {
+   "cn_release_at": "2018-10-04",
+   "jp_release_at": "2017-08-29",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "202900": {
+   "cn_release_at": "2019-03-19",
+   "jp_release_at": "2018-02-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "203000": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "203100": {
+   "cn_release_at": "2019-08-18",
+   "jp_release_at": "2018-07-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "203200": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "203300": {
+   "cn_release_at": "2020-06-29",
+   "jp_release_at": "2019-06-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "203400": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "203500": {
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "203600": {
+   "cn_release_at": "2020-08-31",
+   "jp_release_at": "2019-08-31",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "203700": {
+   "cn_release_at": "2020-10-30",
+   "jp_release_at": "2019-10-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "203800": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "203900": {
+   "cn_release_at": "2020-11-27",
+   "jp_release_at": "2019-11-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "204000": {
+   "cn_release_at": "2021-02-12",
+   "jp_release_at": "2020-02-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "204100": {
+   "cn_release_at": "2026-11-05",
+   "jp_release_at": "2025-11-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_feature"
+  },
+  "204200": {
+   "cn_release_at": "2021-08-17",
+   "jp_release_at": "2020-08-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "204300": {
+   "cn_release_at": "2022-06-10",
+   "jp_release_at": "2021-06-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "204400": {
+   "cn_release_at": "2022-09-08",
+   "jp_release_at": "2021-09-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "204500": {
+   "cn_release_at": "2021-12-30",
+   "jp_release_at": "2020-12-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "204600": {
+   "cn_release_at": "2023-07-03",
+   "jp_release_at": "2022-07-03",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "204700": {
+   "cn_release_at": "2024-03-12",
+   "jp_release_at": "2023-03-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "204800": {
+   "cn_release_at": "2024-06-25",
+   "jp_release_at": "2023-06-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "204900": {
+   "cn_release_at": "2024-08-12",
+   "jp_release_at": "2023-08-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "205000": {
+   "cn_release_at": "2024-10-24",
+   "jp_release_at": "2023-10-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "205100": {
+   "cn_release_at": "2024-10-24",
+   "jp_release_at": "2023-10-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "205200": {
+   "cn_release_at": "2024-11-28",
+   "jp_release_at": "2023-11-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "205300": {
+   "cn_release_at": "2025-11-13",
+   "jp_release_at": "2024-11-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "205400": {
+   "cn_release_at": "2026-08-12",
+   "jp_release_at": "2025-08-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "205500": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-06-03",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "205600": {
+   "cn_release_at": "",
+   "jp_release_at": "2025-02-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "300100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "300200": {
+   "cn_release_at": "2017-01-01",
+   "jp_release_at": "2015-11-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "300300": {
+   "cn_release_at": "2017-12-01",
+   "jp_release_at": "2016-10-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "300400": {
+   "cn_release_at": "2017-01-28",
+   "jp_release_at": "2015-12-24",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "300500": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "300600": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "300700": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "300800": {
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "300900": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "301000": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "301100": {
+   "cn_release_at": "2017-02-25",
+   "jp_release_at": "2016-01-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "301200": {
+   "cn_release_at": "2017-02-25",
+   "jp_release_at": "2016-01-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "301300": {
+   "cn_release_at": "2017-01-01",
+   "jp_release_at": "2015-11-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "301400": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "301600": {
+   "cn_release_at": "2016-12-02",
+   "jp_release_at": "2015-10-28",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "301700": {
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "301900": {
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "302000": {
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "302400": {
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "302500": {
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "302600": {
+   "cn_release_at": "2017-12-24",
+   "jp_release_at": "2016-11-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "302700": {
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "302800": {
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "302900": {
+   "cn_release_at": "2018-10-02",
+   "jp_release_at": "2017-08-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "303000": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "303100": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "303200": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "303300": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "303400": {
+   "cn_release_at": "2019-09-09",
+   "jp_release_at": "2018-08-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "303500": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "303600": {
+   "cn_release_at": "2020-01-07",
+   "jp_release_at": "2018-12-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "303800": {
+   "cn_release_at": "2020-07-20",
+   "jp_release_at": "2019-07-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "303900": {
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "304000": {
+   "cn_release_at": "2020-09-04",
+   "jp_release_at": "2019-09-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "304100": {
+   "cn_release_at": "2021-04-09",
+   "jp_release_at": "2020-04-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "304200": {
+   "cn_release_at": "2021-04-10",
+   "jp_release_at": "2020-04-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "304300": {
+   "cn_release_at": "2021-05-25",
+   "jp_release_at": "2020-05-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "304400": {
+   "cn_release_at": "2021-08-17",
+   "jp_release_at": "2020-08-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "304600": {
+   "cn_release_at": "2021-12-15",
+   "jp_release_at": "2020-12-15",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "304700": {
+   "cn_release_at": "2021-12-30",
+   "jp_release_at": "2020-12-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "304800": {
+   "cn_release_at": "2022-07-14",
+   "jp_release_at": "2021-07-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "304900": {
+   "cn_release_at": "2026-11-05",
+   "jp_release_at": "2025-11-06",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_feature"
+  },
+  "305000": {
+   "cn_release_at": "2022-11-22",
+   "jp_release_at": "2021-11-22",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "305100": {
+   "cn_release_at": "2023-06-01",
+   "jp_release_at": "2022-06-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "305300": {
+   "cn_release_at": "2023-11-09",
+   "jp_release_at": "2022-11-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "305400": {
+   "cn_release_at": "2024-06-18",
+   "jp_release_at": "2023-06-18",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "305500": {
+   "cn_release_at": "2025-08-10",
+   "jp_release_at": "2025-02-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_feature"
+  },
+  "305600": {
+   "cn_release_at": "2025-11-13",
+   "jp_release_at": "2024-11-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "305700": {
+   "cn_release_at": "2026-01-15",
+   "jp_release_at": "2025-01-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "305800": {
+   "cn_release_at": "2026-04-30",
+   "jp_release_at": "2025-04-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "305900": {
+   "cn_release_at": "2026-07-02",
+   "jp_release_at": "2025-07-02",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "306000": {
+   "cn_release_at": "2026-08-10",
+   "jp_release_at": "2025-08-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_feature"
+  },
+  "306100": {
+   "cn_release_at": "2026-09-24",
+   "jp_release_at": "2025-09-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "306200": {
+   "cn_release_at": "2026-10-22",
+   "jp_release_at": "2025-10-22",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "306300": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-07-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "event"
+  },
+  "306400": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-02-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "306500": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-12-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "400100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "400200": {
+   "cn_release_at": "2017-05-19",
+   "jp_release_at": "2016-04-06",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "400300": {
+   "cn_release_at": "2016-12-02",
+   "jp_release_at": "2015-10-28",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "400400": {
+   "cn_release_at": "2017-03-28",
+   "jp_release_at": "2016-02-19",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "400600": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "400800": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "400900": {
+   "cn_release_at": "2016-12-02",
+   "jp_release_at": "2015-10-28",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "401100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "401200": {
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "401300": {
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "401400": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "401500": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "401700": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "401800": {
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "401900": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "402200": {
+   "cn_release_at": "2017-01-08",
+   "jp_release_at": "2015-12-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "402300": {
+   "cn_release_at": "2017-08-08",
+   "jp_release_at": "2016-07-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "402400": {
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "402500": {
+   "cn_release_at": "2018-08-21",
+   "jp_release_at": "2017-06-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "402600": {
+   "cn_release_at": "2018-09-30",
+   "jp_release_at": "2017-08-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "402700": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "402800": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "402900": {
+   "cn_release_at": "2019-05-31",
+   "jp_release_at": "2018-04-29",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "403000": {
+   "cn_release_at": "2019-07-19",
+   "jp_release_at": "2018-06-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "403100": {
+   "cn_release_at": "2019-12-25",
+   "jp_release_at": "2018-11-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "403200": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "403400": {
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "403500": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "403600": {
+   "cn_release_at": "2020-08-31",
+   "jp_release_at": "2019-08-31",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "403700": {
+   "cn_release_at": "2021-11-10",
+   "jp_release_at": "2020-11-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "403800": {
+   "cn_release_at": "2021-03-05",
+   "jp_release_at": "2020-03-05",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "403900": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "404000": {
+   "cn_release_at": "2020-12-18",
+   "jp_release_at": "2019-12-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "404100": {
+   "cn_release_at": "2021-08-19",
+   "jp_release_at": "2020-08-19",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "404200": {
+   "cn_release_at": "2022-08-04",
+   "jp_release_at": "2021-08-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "404300": {
+   "cn_release_at": "2022-12-20",
+   "jp_release_at": "2022-03-08",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "404400": {
+   "cn_release_at": "2021-12-30",
+   "jp_release_at": "2020-12-30",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "404500": {
+   "cn_release_at": "2022-09-15",
+   "jp_release_at": "2021-09-15",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "404600": {
+   "cn_release_at": "2022-10-20",
+   "jp_release_at": "2021-10-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "404700": {
+   "cn_release_at": "2023-05-18",
+   "jp_release_at": "2022-05-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "404800": {
+   "cn_release_at": "2023-06-29",
+   "jp_release_at": "2022-06-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "404900": {
+   "cn_release_at": "2023-10-12",
+   "jp_release_at": "2022-10-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "405000": {
+   "cn_release_at": "2024-08-08",
+   "jp_release_at": "2023-08-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "405200": {
+   "cn_release_at": "2024-11-28",
+   "jp_release_at": "2023-11-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "405300": {
+   "cn_release_at": "2024-12-18",
+   "jp_release_at": "2023-12-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "405500": {
+   "cn_release_at": "2025-02-13",
+   "jp_release_at": "2024-02-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "405600": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-04-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "event"
+  },
+  "405700": {
+   "cn_release_at": "2026-09-03",
+   "jp_release_at": "2025-09-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "405800": {
+   "cn_release_at": "2026-08-08",
+   "jp_release_at": "2025-08-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_feature"
+  },
+  "405900": {
+   "cn_release_at": "",
+   "jp_release_at": "2022-02-23",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "406000": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-10-23",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "406100": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-11-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_feature"
+  },
+  "500100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "500200": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "500300": {
+   "cn_release_at": "2016-11-16",
+   "jp_release_at": "2015-10-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "500400": {
+   "cn_release_at": "2017-01-08",
+   "jp_release_at": "2015-12-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "500500": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "500700": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "500800": {
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "500900": {
+   "cn_release_at": "2017-05-03",
+   "jp_release_at": "2016-03-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "501000": {
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "501100": {
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "501200": {
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "501400": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "501500": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "501600": {
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "501700": {
+   "cn_release_at": "2016-12-02",
+   "jp_release_at": "2015-11-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "501800": {
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "501900": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "502000": {
+   "cn_release_at": "2017-05-20",
+   "jp_release_at": "2016-04-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "502100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "502200": {
+   "cn_release_at": "2017-07-15",
+   "jp_release_at": "2016-06-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "502300": {
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "502500": {
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "502600": {
+   "cn_release_at": "2016-11-16",
+   "jp_release_at": "2015-10-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "502700": {
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "502800": {
+   "cn_release_at": "2017-10-20",
+   "jp_release_at": "2016-09-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "503000": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "503200": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "503300": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "503400": {
+   "cn_release_at": "2019-01-07",
+   "jp_release_at": "2017-11-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "503500": {
+   "cn_release_at": "2019-05-06",
+   "jp_release_at": "2018-04-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "503600": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "503800": {
+   "cn_release_at": "2019-05-31",
+   "jp_release_at": "2018-04-29",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "503900": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "504000": {
+   "cn_release_at": "2019-11-21",
+   "jp_release_at": "2018-10-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "504100": {
+   "cn_release_at": "2020-02-12",
+   "jp_release_at": "2019-01-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "504200": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "504300": {
+   "cn_release_at": "2020-06-29",
+   "jp_release_at": "2019-06-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "504400": {
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "504500": {
+   "cn_release_at": "2021-08-05",
+   "jp_release_at": "2020-08-05",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "504600": {
+   "cn_release_at": "2022-04-26",
+   "jp_release_at": "2021-04-26",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "504700": {
+   "cn_release_at": "2023-04-27",
+   "jp_release_at": "2022-04-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "504800": {
+   "cn_release_at": "2022-09-08",
+   "jp_release_at": "2021-09-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "504900": {
+   "cn_release_at": "2022-11-17",
+   "jp_release_at": "2021-11-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "505000": {
+   "cn_release_at": "2022-12-08",
+   "jp_release_at": "2021-12-08",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "505100": {
+   "cn_release_at": "2023-06-08",
+   "jp_release_at": "2022-06-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "505200": {
+   "cn_release_at": "2023-08-14",
+   "jp_release_at": "2022-08-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "505300": {
+   "cn_release_at": "2024-07-25",
+   "jp_release_at": "2023-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "505400": {
+   "cn_release_at": "2025-01-16",
+   "jp_release_at": "2024-01-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "505500": {
+   "cn_release_at": "2025-04-29",
+   "jp_release_at": "2024-05-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "505600": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-04-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "505700": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-04-25",
+   "jp_release_estimated": false,
+   "updated_at": "",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "505800": {
+   "cn_release_at": "2026-02-12",
+   "jp_release_at": "2025-02-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "505900": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-01-23",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "506000": {
+   "cn_release_at": "",
+   "jp_release_at": "2025-01-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "506100": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-12-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "event"
+  },
+  "600100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "600200": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "600300": {
+   "cn_release_at": "2017-05-19",
+   "jp_release_at": "2016-04-06",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "600500": {
+   "cn_release_at": "2017-01-08",
+   "jp_release_at": "2015-12-04",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "600700": {
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "600800": {
+   "cn_release_at": "2017-12-01",
+   "jp_release_at": "2016-10-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "600900": {
+   "cn_release_at": "2017-09-01",
+   "jp_release_at": "2016-07-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "601000": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "601100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "601200": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "601300": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "601400": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "601500": {
+   "cn_release_at": "2017-05-19",
+   "jp_release_at": "2016-04-06",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "601700": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "601800": {
+   "cn_release_at": "2017-02-11",
+   "jp_release_at": "2016-01-07",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "601900": {
+   "cn_release_at": "2017-08-08",
+   "jp_release_at": "2016-06-26",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "602100": {
+   "cn_release_at": "2017-06-30",
+   "jp_release_at": "2016-05-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "602300": {
+   "cn_release_at": "2017-03-13",
+   "jp_release_at": "2016-02-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "602400": {
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "602500": {
+   "cn_release_at": "2018-01-16",
+   "jp_release_at": "2016-12-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "602600": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "602700": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "602800": {
+   "cn_release_at": "2018-09-30",
+   "jp_release_at": "2017-08-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "602900": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "603000": {
+   "cn_release_at": "2018-11-26",
+   "jp_release_at": "2017-10-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "603100": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "603200": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "603300": {
+   "cn_release_at": "2019-07-19",
+   "jp_release_at": "2018-06-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "603400": {
+   "cn_release_at": "2019-09-09",
+   "jp_release_at": "2018-08-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "603500": {
+   "cn_release_at": "2019-12-25",
+   "jp_release_at": "2018-11-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "603600": {
+   "cn_release_at": "2019-12-25",
+   "jp_release_at": "2018-11-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "603700": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "603800": {
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "603900": {
+   "cn_release_at": "2020-05-18",
+   "jp_release_at": "2019-04-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "604000": {
+   "cn_release_at": "2020-09-06",
+   "jp_release_at": "2019-09-06",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "604100": {
+   "cn_release_at": "2022-01-20",
+   "jp_release_at": "2021-01-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "604200": {
+   "cn_release_at": "2022-07-27",
+   "jp_release_at": "2022-01-10",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "604300": {
+   "cn_release_at": "2023-08-10",
+   "jp_release_at": "2022-08-10",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "604400": {
+   "cn_release_at": "2023-08-10",
+   "jp_release_at": "2022-08-10",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "604500": {
+   "cn_release_at": "2023-08-10",
+   "jp_release_at": "2022-08-10",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "604600": {
+   "cn_release_at": "2023-10-12",
+   "jp_release_at": "2022-10-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "604700": {
+   "cn_release_at": "2024-01-25",
+   "jp_release_at": "2023-01-31",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "604800": {
+   "cn_release_at": "2024-04-26",
+   "jp_release_at": "2023-04-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "604900": {
+   "cn_release_at": "2024-05-23",
+   "jp_release_at": "2023-05-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "605000": {
+   "cn_release_at": "2025-03-20",
+   "jp_release_at": "2024-03-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "605100": {
+   "cn_release_at": "2026-09-24",
+   "jp_release_at": "2025-09-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "605200": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-01-23",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_feature"
+  },
+  "605300": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-08-02",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "700100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "700200": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "700300": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "700400": {
+   "cn_release_at": "2017-01-18",
+   "jp_release_at": "2015-12-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "700500": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "700600": {
+   "cn_release_at": "2016-11-06",
+   "jp_release_at": "2015-10-03",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "700700": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "700800": {
+   "cn_release_at": "2017-02-25",
+   "jp_release_at": "2016-01-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "700900": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "701000": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "701100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "701300": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "701400": {
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-14",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "701500": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "701600": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "702000": {
+   "cn_release_at": "2017-04-26",
+   "jp_release_at": "2016-03-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "702200": {
+   "cn_release_at": "2017-08-08",
+   "jp_release_at": "2016-06-26",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "702300": {
+   "cn_release_at": "2017-08-08",
+   "jp_release_at": "2016-06-26",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "702400": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "702500": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "702600": {
+   "cn_release_at": "2018-05-18",
+   "jp_release_at": "2017-04-11",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "702700": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "702800": {
+   "cn_release_at": "2018-09-23",
+   "jp_release_at": "2017-08-02",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "702900": {
+   "cn_release_at": "2018-09-30",
+   "jp_release_at": "2017-08-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "703000": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "703100": {
+   "cn_release_at": "2019-09-09",
+   "jp_release_at": "2018-08-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "703200": {
+   "cn_release_at": "2019-12-25",
+   "jp_release_at": "2018-12-01",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "703300": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "703400": {
+   "cn_release_at": "2020-08-21",
+   "jp_release_at": "2019-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "703500": {
+   "cn_release_at": "2020-07-20",
+   "jp_release_at": "2019-07-05",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "703600": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "703700": {
+   "cn_release_at": "2021-05-25",
+   "jp_release_at": "2020-05-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "703800": {
+   "cn_release_at": "2021-08-17",
+   "jp_release_at": "2020-08-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "703900": {
+   "cn_release_at": "2022-03-24",
+   "jp_release_at": "2021-03-24",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "704000": {
+   "cn_release_at": "2022-06-10",
+   "jp_release_at": "2021-06-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "704100": {
+   "cn_release_at": "2022-09-15",
+   "jp_release_at": "2022-02-06",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "704200": {
+   "cn_release_at": "2023-06-01",
+   "jp_release_at": "2022-06-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "704300": {
+   "cn_release_at": "2023-08-14",
+   "jp_release_at": "2022-08-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "704400": {
+   "cn_release_at": "2023-09-14",
+   "jp_release_at": "2022-09-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "704600": {
+   "cn_release_at": "2024-06-18",
+   "jp_release_at": "2023-06-18",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "704700": {
+   "cn_release_at": "2024-08-08",
+   "jp_release_at": "2023-08-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "704800": {
+   "cn_release_at": "2024-11-28",
+   "jp_release_at": "2023-11-29",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "704900": {
+   "cn_release_at": "2025-04-24",
+   "jp_release_at": "2024-04-26",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "705000": {
+   "cn_release_at": "2025-12-09",
+   "jp_release_at": "2024-12-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "705100": {
+   "cn_release_at": "2026-05-07",
+   "jp_release_at": "2025-05-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "705200": {
+   "cn_release_at": "2026-08-08",
+   "jp_release_at": "2025-08-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "705300": {
+   "cn_release_at": "",
+   "jp_release_at": "2023-01-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "705400": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-09-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "705500": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-11-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "event"
+  },
+  "800100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "900100": {
+   "cn_release_at": "2016-09-29",
+   "jp_release_at": "2015-07-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "900200": {
+   "cn_release_at": "2017-03-28",
+   "jp_release_at": "2016-02-19",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "900400": {
+   "cn_release_at": "2017-09-30",
+   "jp_release_at": "2016-08-18",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "900500": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "900600": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "900700": {
+   "cn_release_at": "2020-01-07",
+   "jp_release_at": "2018-12-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "900800": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "900900": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "901000": {
+   "cn_release_at": "2021-10-08",
+   "jp_release_at": "2020-10-08",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "901100": {
+   "cn_release_at": "2022-02-10",
+   "jp_release_at": "2021-02-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "901200": {
+   "cn_release_at": "2022-09-08",
+   "jp_release_at": "2021-09-08",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "901300": {
+   "cn_release_at": "2023-06-08",
+   "jp_release_at": "2022-06-08",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "901400": {
+   "cn_release_at": "2023-08-13",
+   "jp_release_at": "2022-08-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "gacha_name"
+  },
+  "901500": {
+   "cn_release_at": "2023-09-14",
+   "jp_release_at": "2022-09-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "901600": {
+   "cn_release_at": "2024-02-08",
+   "jp_release_at": "2023-02-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "901700": {
+   "cn_release_at": "2024-08-12",
+   "jp_release_at": "2023-08-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "901800": {
+   "cn_release_at": "2024-12-05",
+   "jp_release_at": "2023-12-06",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "901900": {
+   "cn_release_at": "2026-04-30",
+   "jp_release_at": "2025-04-30",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "1000100": {
+   "cn_release_at": "2018-06-18",
+   "jp_release_at": "2017-05-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1000200": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1000300": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1000400": {
+   "cn_release_at": "2018-12-07",
+   "jp_release_at": "2017-11-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "1000500": {
+   "cn_release_at": "2018-12-08",
+   "jp_release_at": "2017-11-03",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "1000700": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1000800": {
+   "cn_release_at": "2019-08-23",
+   "jp_release_at": "2018-07-18",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "1000900": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-02-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "1001000": {
+   "cn_release_at": "2021-12-03",
+   "jp_release_at": "2020-12-03",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1001100": {
+   "cn_release_at": "2023-02-09",
+   "jp_release_at": "2022-02-09",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "1001200": {
+   "cn_release_at": "2023-04-06",
+   "jp_release_at": "2022-04-06",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "1001300": {
+   "cn_release_at": "2023-04-27",
+   "jp_release_at": "2022-04-27",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1001400": {
+   "cn_release_at": "2023-08-02",
+   "jp_release_at": "2022-08-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1001500": {
+   "cn_release_at": "2023-12-29",
+   "jp_release_at": "2022-12-29",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1001600": {
+   "cn_release_at": "2024-04-19",
+   "jp_release_at": "2023-04-19",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "1001700": {
+   "cn_release_at": "2025-06-26",
+   "jp_release_at": "2024-06-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "1001800": {
+   "cn_release_at": "2025-10-16",
+   "jp_release_at": "2024-10-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "1001900": {
+   "cn_release_at": "2026-08-12",
+   "jp_release_at": "2025-08-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_feature"
+  },
+  "1002000": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-01-23",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "event"
+  },
+  "1002200": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-07-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "1100100": {
+   "cn_release_at": "2017-05-19",
+   "jp_release_at": "2016-04-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "1100200": {
+   "cn_release_at": "2017-04-05",
+   "jp_release_at": "2016-02-23",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1100300": {
+   "cn_release_at": "2017-05-03",
+   "jp_release_at": "2016-03-21",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1100400": {
+   "cn_release_at": "2018-01-14",
+   "jp_release_at": "2016-12-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "1100500": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1100600": {
+   "cn_release_at": "2019-05-06",
+   "jp_release_at": "2018-04-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "1100700": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1100900": {
+   "cn_release_at": "2020-01-25",
+   "jp_release_at": "2019-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1101000": {
+   "cn_release_at": "2022-01-20",
+   "jp_release_at": "2021-01-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1101100": {
+   "cn_release_at": "2022-09-15",
+   "jp_release_at": "2021-09-15",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1101200": {
+   "cn_release_at": "2022-11-17",
+   "jp_release_at": "2021-11-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "1101300": {
+   "cn_release_at": "2025-03-20",
+   "jp_release_at": "2024-03-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "1101400": {
+   "cn_release_at": "2023-08-11",
+   "jp_release_at": "2022-08-11",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "1101500": {
+   "cn_release_at": "2024-01-18",
+   "jp_release_at": "2023-01-18",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "1101600": {
+   "cn_release_at": "2024-08-08",
+   "jp_release_at": "2023-08-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "1101700": {
+   "cn_release_at": "2025-03-27",
+   "jp_release_at": "2024-03-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "1101800": {
+   "cn_release_at": "2025-01-16",
+   "jp_release_at": "2024-01-17",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "1101900": {
+   "cn_release_at": "2025-08-10",
+   "jp_release_at": "2025-03-03",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_feature"
+  },
+  "1102000": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-05-02",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "1102100": {
+   "cn_release_at": "2026-09-24",
+   "jp_release_at": "2025-09-24",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_feature"
+  },
+  "1102200": {
+   "cn_release_at": "2026-10-22",
+   "jp_release_at": "2025-10-22",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "1102300": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-08-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "1700100": {
+   "cn_release_at": "",
+   "jp_release_at": "2016-12-22",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "2300100": {
+   "cn_release_at": "2018-06-23",
+   "jp_release_at": "2017-05-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "2300200": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2300300": {
+   "cn_release_at": "2020-06-29",
+   "jp_release_at": "2019-06-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2300400": {
+   "cn_release_at": "2021-08-17",
+   "jp_release_at": "2020-08-17",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2300500": {
+   "cn_release_at": "2023-08-02",
+   "jp_release_at": "2022-07-31",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2300600": {
+   "cn_release_at": "2025-08-24",
+   "jp_release_at": "2024-08-28",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2300700": {
+   "cn_release_at": "2025-09-15",
+   "jp_release_at": "2024-10-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "gacha_name"
+  },
+  "2300800": {
+   "cn_release_at": "2025-09-12",
+   "jp_release_at": "2024-10-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "gacha_name"
+  },
+  "2300900": {
+   "cn_release_at": "2025-08-10",
+   "jp_release_at": "2024-08-14",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2301000": {
+   "cn_release_at": "2025-08-24",
+   "jp_release_at": "2024-08-24",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2301100": {
+   "cn_release_at": "2026-08-10",
+   "jp_release_at": "2025-08-15",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2301200": {
+   "cn_release_at": "",
+   "jp_release_at": "2019-02-27",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "2500100": {
+   "cn_release_at": "2018-02-16",
+   "jp_release_at": "2017-01-09",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2500200": {
+   "cn_release_at": "2019-02-05",
+   "jp_release_at": "2018-01-02",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2500300": {
+   "cn_release_at": "2019-09-09",
+   "jp_release_at": "2018-08-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "2500400": {
+   "cn_release_at": "2020-12-31",
+   "jp_release_at": "2020-01-01",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2500500": {
+   "cn_release_at": "2021-05-25",
+   "jp_release_at": "2020-05-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2500600": {
+   "cn_release_at": "2021-11-10",
+   "jp_release_at": "2020-11-10",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2500700": {
+   "cn_release_at": "2021-08-20",
+   "jp_release_at": "2020-08-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "estimated_from_cn"
+  },
+  "2500800": {
+   "cn_release_at": "2022-04-26",
+   "jp_release_at": "2021-04-26",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "2500900": {
+   "cn_release_at": "2022-12-30",
+   "jp_release_at": "2022-01-01",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2501000": {
+   "cn_release_at": "2022-10-20",
+   "jp_release_at": "2021-10-20",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2501100": {
+   "cn_release_at": "2024-02-01",
+   "jp_release_at": "2023-02-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2501200": {
+   "cn_release_at": "2024-08-08",
+   "jp_release_at": "2023-08-13",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "2501300": {
+   "cn_release_at": "2024-09-19",
+   "jp_release_at": "2023-09-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2501400": {
+   "cn_release_at": "2025-04-24",
+   "jp_release_at": "2024-04-26",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2501500": {
+   "cn_release_at": "",
+   "jp_release_at": "2024-04-26",
+   "jp_release_estimated": false,
+   "updated_at": "",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "2501600": {
+   "cn_release_at": "2025-08-24",
+   "jp_release_at": "2025-04-07",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_feature"
+  },
+  "2501700": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-11-16",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "2800100": {
+   "cn_release_at": "2022-08-11",
+   "jp_release_at": "2021-08-11",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2800200": {
+   "cn_release_at": "2023-01-12",
+   "jp_release_at": "2022-01-12",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2800300": {
+   "cn_release_at": "2023-08-10",
+   "jp_release_at": "2022-08-10",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2800400": {
+   "cn_release_at": "2023-10-12",
+   "jp_release_at": "2022-10-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "2800500": {
+   "cn_release_at": "2024-01-25",
+   "jp_release_at": "2023-01-25",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2800600": {
+   "cn_release_at": "2024-08-12",
+   "jp_release_at": "2023-08-13",
+   "jp_release_estimated": true,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "estimated_from_cn"
+  },
+  "2800700": {
+   "cn_release_at": "2025-03-20",
+   "jp_release_at": "2024-03-20",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "override",
+   "jp_source": "override"
+  },
+  "2800800": {
+   "cn_release_at": "2025-12-09",
+   "jp_release_at": "2024-12-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "2800900": {
+   "cn_release_at": "2025-12-23",
+   "jp_release_at": "2024-12-25",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2801000": {
+   "cn_release_at": "2026-03-05",
+   "jp_release_at": "2025-03-05",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2801100": {
+   "cn_release_at": "2026-06-03",
+   "jp_release_at": "2025-06-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "2801200": {
+   "cn_release_at": "2026-12-03",
+   "jp_release_at": "2025-12-03",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "event"
+  },
+  "2801300": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-08-12",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "event"
+  },
+  "2801400": {
+   "cn_release_at": "",
+   "jp_release_at": "2026-11-11",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "3300100": {
+   "cn_release_at": "2024-04-26",
+   "jp_release_at": "2023-04-26",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "3300200": {
+   "cn_release_at": "2025-07-27",
+   "jp_release_at": "2024-08-04",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "4000100": {
+   "cn_release_at": "2026-07-29",
+   "jp_release_at": "2025-08-03",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "public",
+   "jp_source": "gacha_name"
+  },
+  "9935400": {
+   "cn_release_at": "",
+   "jp_release_at": "2023-04-19",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "9935500": {
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": ""
+  },
+  "9935530": {
+   "cn_release_at": "",
+   "jp_release_at": "2016-12-22",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": "gacha_name"
+  },
+  "9939130": {
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": ""
+  },
+  "9941730": {
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": ""
+  },
+  "9943610": {
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": ""
+  },
+  "9945590": {
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": ""
+  },
+  "9945600": {
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": ""
+  },
+  "9946280": {
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": ""
+  },
+  "9946760": {
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": ""
+  },
+  "9947530": {
+   "cn_release_at": "",
+   "jp_release_at": "",
+   "jp_release_estimated": false,
+   "updated_at": "2026-12-27",
+   "cn_source": "",
+   "jp_source": ""
+  }
+ }
+}
