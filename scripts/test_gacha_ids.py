@@ -39,6 +39,17 @@ class TestGachaAvailable(unittest.TestCase):
         ordinary = next(v for k, v in items.items() if int(k) not in available)
         self.assertNotIn("available", ordinary)
 
+    def test_old_gacha_featured_backfilled_from_mooncell(self):
+        payload = gm.gen_gacha_ids()
+        items = payload["items"]
+        # 2023 水怪危机 摩根推荐召唤：Atlas 旧导出无 featured，Mooncell 有 UP 名单。
+        self.assertEqual(items["5002385"]["featured"], [602700, 704000])
+        # 剧情召唤没有 UP 名单，不应被硬配。
+        self.assertEqual(items["500121"]["featured"], [])
+        self.assertGreater(payload["counts"]["with_featured"], 1628)
+        # 已有 Atlas featured 的现代池不被旧数据回填覆盖。
+        self.assertTrue(items["5004541"]["featured"])
+
 
 if __name__ == "__main__":
     unittest.main()
