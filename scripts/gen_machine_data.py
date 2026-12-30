@@ -23,6 +23,7 @@ import glob
 import hashlib
 import json
 import os
+import re
 import sys
 import unicodedata
 
@@ -508,11 +509,121 @@ def load_gacha_available() -> dict[int, list[int]]:
     return out
 
 
+_GACHA_PUNCT = "「」『』“”\"\'（）()[]【】《》<>，,。.！!？?：:；;・·･~～-—–_/\\☆★*"
+
+
+def _norm_gacha_name(name: str) -> str:
+    text = unicodedata.normalize("NFKC", str(name or "")).lower()
+    text = re.sub(r"[\s\u3000]+", "", text)
+    text = re.sub(r"^复刻[:：]?", "", text)
+    text = text.replace("每日替换", "")
+    text = text.replace("推荐召唤", "").replace("召唤", "")
+    for ch in _GACHA_PUNCT:
+        text = text.replace(ch, "")
+    return text
+
+
+def _mooncell_featured_fallback() -> dict[int, list[int]]:
+    """用 Mooncell 旧池 UP 从者补齐 2020～2024 年 Atlas 缺失的 featured。
+
+    Atlas CN 导出从 2025 年才有 featuredSvtIds；更早的池只有名称/时间。
+    Mooncell 的 raw/gacha/gacha_raw.json 有旧池的推荐召唤从者（图鉴编号），
+    这里按「开池日期落在池区间 + 归一化名称相似」匹配；有歧义或匹配不到就留空，
+    不覆盖 Atlas 已有的 featured。
+    """
+    mc_path = os.path.join(WIKI, "raw", "gacha", "gacha_raw.json")
+    raw = _load_json(mc_path) if os.path.exists(mc_path) else None
+    if not isinstance(raw, dict):
+        return {}
+    gachas = raw.get("gachas") or {}
+    if not isinstance(gachas, dict):
+        return {}
+
+    cno_to_sid: dict[int, int] = {}
+    for sid, cno in ((gen_servant_cno() or {}).get("items") or {}).items():
+        try:
+            cno_to_sid[int(cno)] = int(sid)
+        except (TypeError, ValueError):
+            continue
+
+    moon: list[dict] = []
+    for key, g in gachas.items():
+        if not isinstance(g, dict) or g.get("region") != "CN":
+            continue
+        sids = g.get("servant_ids") or []
+        if not sids:
+            continue
+        try:
+            sd = datetime.datetime.strptime(str(g.get("start_date")), "%Y-%m-%d").date()
+            ed = datetime.datetime.strptime(str(g.get("end_date")), "%Y-%m-%d").date()
+        except (TypeError, ValueError):
+            continue
+        mc_sids = []
+        for cno in sids:
+            try:
+                sid = cno_to_sid.get(int(cno))
+            except (TypeError, ValueError):
+                continue
+            if sid:
+                mc_sids.append(sid)
+        if not mc_sids:
+            continue
+        moon.append({
+            "name": str(g.get("name") or ""),
+            "nn": _norm_gacha_name(g.get("name")),
+            "sd": sd, "ed": ed, "featured": sorted(set(mc_sids)),
+        })
+
+    atlas = _load_json(os.path.join(RAW_ATLAS, "nice_gacha.json")) or []
+    out: dict[int, list[int]] = {}
+    for g in atlas:
+        try:
+            gid = int(g.get("id") or 0)
+            ts = int(g.get("openedAt") or 0)
+        except (TypeError, ValueError):
+            continue
+        if not gid or not ts or g.get("featuredSvtIds"):
+            continue
+        day = datetime.datetime.fromtimestamp(
+            ts, datetime.timezone(datetime.timedelta(hours=8))).date()
+        if not (2020 <= day.year <= 2024):
+            continue
+        nn = _norm_gacha_name(g.get("name"))
+        if not nn:
+            continue
+        cands = []
+        for m in moon:
+            if not (m["sd"] <= day <= m["ed"]):
+                continue
+            mnn = m["nn"]
+            if not mnn:
+                continue
+            if nn == mnn:
+                score = 3
+            elif nn.startswith(mnn) or mnn.startswith(nn):
+                score = 2
+            elif mnn in nn or nn in mnn:
+                score = 1
+            else:
+                continue
+            cands.append((score, len(mnn), -abs((m["sd"] - day).days), m))
+        if not cands:
+            continue
+        cands.sort(key=lambda x: (x[0], x[1], x[2]), reverse=True)
+        top = cands[0]
+        tied = [c for c in cands if c[:3] == top[:3]]
+        if len({tuple(c[3]["featured"]) for c in tied}) > 1:
+            continue
+        out[gid] = list(top[3]["featured"])
+    return out
+
+
 def gen_gacha_ids() -> dict | None:
     path = os.path.join(RAW_ATLAS, "nice_gacha.json")
     if not os.path.exists(path):
         return None
     available = load_gacha_available()
+    fallback = _mooncell_featured_fallback()
     items: dict[str, dict] = {}
     for g in _load_json(path) or []:
         try:
@@ -522,12 +633,15 @@ def gen_gacha_ids() -> dict | None:
         name = str(g.get("name") or "").strip()
         if not gid or not name:
             continue
+        featured = [int(x) for x in (g.get("featuredSvtIds") or [])]
+        if not featured:
+            featured = fallback.get(gid, [])
         item = {
             "name": name,
             "type": g.get("type") or "",
             "opened_at": int(g.get("openedAt") or 0),
             "closed_at": int(g.get("closedAt") or 0),
-            "featured": [int(x) for x in (g.get("featuredSvtIds") or [])],
+            "featured": featured,
         }
         if gid in available:
             item["available"] = available[gid]
@@ -536,8 +650,9 @@ def gen_gacha_ids() -> dict | None:
         "schema_version": SCHEMA_VERSION,
         "generated_at": _now(),
         "source": ["raw/atlas/nice_gacha.json",
+                   "raw/gacha/gacha_raw.json",
                    "overrides/gacha_available.json"],
-        "desc": "游戏 gachaId → 名称/类型/时间/UP 名单/特殊池可获得从者（CN）",
+        "desc": "游戏 gachaId → 名称/类型/时间/UP 名单/特殊池可获得从者（CN；2020～2024 缺失项由 Mooncell 旧池补）",
         "count": len(items),
         "counts": {"gachas": len(items),
                    "with_featured": sum(1 for v in items.values() if v["featured"]),
