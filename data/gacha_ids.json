@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T03:26:47+08:00",
+ "generated_at": "2026-12-31T03:33:08+08:00",
  "source": [
   "raw/atlas/nice_gacha.json",
   "raw/gacha/gacha_raw.json",
@@ -10,7 +10,7 @@
  "count": 4013,
  "counts": {
   "gachas": 4013,
-  "with_featured": 2842,
+  "with_featured": 2851,
   "with_available": 20
  },
  "items": {
@@ -25995,7 +25995,11 @@
    "type": "stone",
    "opened_at": 1686214800,
    "closed_at": 1686808799,
-   "featured": []
+   "featured": [
+    305100,
+    505100,
+    901300
+   ]
   },
   "5002405": {
    "name": "Traum 夏洛克·福尔摩斯推荐召唤",
@@ -31449,7 +31453,10 @@
    "type": "stone",
    "opened_at": 1707372000,
    "closed_at": 1708235999,
-   "featured": []
+   "featured": [
+    304000,
+    901300
+   ]
   },
   "5002592": {
    "name": "白色情人节纪念阿周那〔Alter〕&\n白色情人节2023概念礼装推荐召唤",
@@ -31581,7 +31588,10 @@
    "type": "stone",
    "opened_at": 1710838800,
    "closed_at": 1712037599,
-   "featured": []
+   "featured": [
+    305000,
+    603300
+   ]
   },
   "5002602": {
    "name": "CBC2024 源为朝推荐召唤",
@@ -32206,7 +32216,11 @@
    "type": "stone",
    "opened_at": 1716627600,
    "closed_at": 1717325999,
-   "featured": []
+   "featured": [
+    502800,
+    504100,
+    601900
+   ]
   },
   "5002643": {
    "name": "风云机关伊莉雅城 志度内推荐召唤",
@@ -32394,7 +32408,9 @@
    "type": "stone",
    "opened_at": 1720072800,
    "closed_at": 1721887199,
-   "featured": []
+   "featured": [
+    105600
+   ]
   },
   "5002661": {
    "name": "魔眼·交响曲\n曲亭马琴推荐召唤",
@@ -32980,7 +32996,11 @@
    "type": "stone",
    "opened_at": 1723096800,
    "closed_at": 1724911199,
-   "featured": []
+   "featured": [
+    405000,
+    704700,
+    1101600
+   ]
   },
   "5002690": {
    "name": "从者·夏日·庆典2024！\n奥伯龙推荐召唤",
@@ -32999,7 +33019,11 @@
    "type": "stone",
    "opened_at": 1723460400,
    "closed_at": 1724911199,
-   "featured": []
+   "featured": [
+    204900,
+    901700,
+    2800600
+   ]
   },
   "5002692": {
    "name": "从者·夏日·庆典2024！\n特斯卡特利波卡推荐召唤",
@@ -33403,7 +33427,10 @@
    "type": "stone",
    "opened_at": 1731564000,
    "closed_at": 1732859999,
-   "featured": []
+   "featured": [
+    105000,
+    304800
+   ]
   },
   "5002728": {
    "name": "「巡灵的祝祭 第6弹」 魔王信长（织田信长）推荐召唤",
@@ -33557,7 +33584,10 @@
    "type": "stone",
    "opened_at": 1734944400,
    "closed_at": 1735570799,
-   "featured": []
+   "featured": [
+    203300,
+    503900
+   ]
   },
   "5002744": {
    "name": "新年2025 大和武尊推荐召唤",

@@ -510,10 +510,20 @@ def load_gacha_available() -> dict[int, list[int]]:
 
 
 _GACHA_PUNCT = "「」『』“”\"\'（）()[]【】《》<>，,。.！!？?：:；;・·･~～-—–_/\\☆★*"
+_GACHA_CLASS_ALIAS = (
+    ("grandcaster", "魔术师"), ("alterego", "他人格"), ("mooncancer", "月之癌"),
+    ("berserker", "狂战士"), ("assassin", "暗杀者"), ("shielder", "盾兵"),
+    ("foreigner", "降临者"), ("pretender", "伪装者"), ("avenger", "复仇者"),
+    ("caster", "魔术师"), ("archer", "弓兵"), ("saber", "剑士"),
+    ("lancer", "枪兵"), ("rider", "骑兵"), ("ruler", "裁定者"),
+    ("beast", "兽"),
+)
 
 
 def _norm_gacha_name(name: str) -> str:
     text = unicodedata.normalize("NFKC", str(name or "")).lower()
+    for en, cn in _GACHA_CLASS_ALIAS:
+        text = text.replace(en, cn)
     text = re.sub(r"[\s\u3000]+", "", text)
     text = re.sub(r"^复刻[:：]?", "", text)
     text = text.replace("每日替换", "")

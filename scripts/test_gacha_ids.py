@@ -46,6 +46,8 @@ class TestGachaAvailable(unittest.TestCase):
         self.assertEqual(items["5002385"]["featured"], [602700, 704000])
         # 剧情召唤没有 UP 名单，不应被硬配。
         self.assertEqual(items["500121"]["featured"], [])
+        # 名字里的英文职阶（Berserker）与国服中文职阶（狂战士）视为同一池。
+        self.assertIn(704700, items["5002689"]["featured"])
         self.assertGreater(payload["counts"]["with_featured"], 1628)
         # 已有 Atlas featured 的现代池不被旧数据回填覆盖。
         self.assertTrue(items["5004541"]["featured"])
