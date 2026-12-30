@@ -29,7 +29,9 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 # 中文名｜日文名
 
 > **图鉴编号**: 309 | **职阶**: ... | **星级**: ★★★★★
-> **国服实装**: ✅ 已实装
+> **国服实装**: ✅ 已实装（2018-06-18）
+> **日服实装**: 2017-05-01
+> **最近更新**: 2026-12-30
 
 ## 基础
 - 中文名：...
@@ -89,6 +91,9 @@ raw/gacha/gacha_raw.json             ─► scripts/gen_gacha_md.py ─► entit
 - 数值、材料、图标只存一份，差异进 `## 待核查`；
 - 国服未实装用 `❌`，不编日期；缺失写「未知」；
 - 800100 玛修手工维护，生成器跳过。
+
+- `国服实装`/`日服实装` 记首次可获得的日期（不是玩家个人图鉴登记时间，也不是首次被做成卡池 UP 的日期）；无可靠来源时国服写「未知」或未实装，日服写「未知」；日服日期由国服档期回推时加「约」；
+- `最近更新` 是 wiki 从者资料最后一次 CN/JP raw 同步或内容变更的日期（无记录写「未知」）；`servant_dates.json` 保存同一口径，`servants_base.json` 从 MD 解析出 `cn_release_at` / `jp_release_at` / `jp_release_estimated` / `updated_at`。
 
 ## 礼装 MD：`entities/craft-essences/<内部ID>.md`
 

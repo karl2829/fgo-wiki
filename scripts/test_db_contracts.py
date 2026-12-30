@@ -137,7 +137,9 @@ class TestBaseAndMystic(unittest.TestCase):
             _write(w / "entities/servants/1.md", """# 测试从者｜テスト
 
 > **图鉴编号**: 1 | **职阶**: saber | **星级**: ★★★★
-> **国服实装**: ✅ 已实装
+> **国服实装**: ✅ 已实装（2019-05-06）
+> **日服实装**: 约 2018-04-04
+> **最近更新**: 2026-12-30
 
 ## 基础
 
@@ -167,6 +169,28 @@ class TestBaseAndMystic(unittest.TestCase):
             self.assertEqual(s["aliases"], ["小名"])  # 自身图鉴编号 1 被过滤
             self.assertEqual((s["atk_max"], s["hp_max"], s["max_level"]), (200, 400, 80))
             self.assertEqual(s["cn_released"], 1)
+            self.assertEqual(s["cn_release_at"], "2019-05-06")
+            self.assertEqual(s["jp_release_at"], "2018-04-04")
+            self.assertTrue(s["jp_release_estimated"])
+            self.assertEqual(s["updated_at"], "2026-12-30")
+
+    def test_servants_base_missing_dates(self):
+        with tempfile.TemporaryDirectory() as td:
+            w = Path(td)
+            _write(w / "data/servant_cards.json", json.dumps({
+                "schema_version": 1, "items": {"1": {"regions": {"JP": {}}}}}))
+            _write(w / "data/alias_map.json", "{}")
+            _write(w / "entities/servants/1.md", """# 测试｜テスト
+
+> **图鉴编号**: 1 | **职阶**: saber | **星级**: ★★★★
+> **国服实装**: ❌ 未实装
+> **日服实装**: 未知
+> **最近更新**: 未知
+""")
+            s = gc.build_servants_base(w)["items"]["1"]
+            self.assertEqual((s["cn_released"], s["cn_release_at"],
+                              s["jp_release_at"], s["jp_release_estimated"],
+                              s["updated_at"]), (0, "", "", False, ""))
 
     def test_mystic_codes_build(self):
         with tempfile.TemporaryDirectory() as td:

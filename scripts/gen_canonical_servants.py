@@ -37,6 +37,7 @@ except ImportError:
 sys.path.insert(0, str(WIKI))
 sys.path.insert(0, str(WIKI / "scripts"))
 import canonical_v2 as C  # noqa: E402
+import servant_dates  # noqa: E402
 from jp_translation import (has_translation, load_cache, load_manual,
                             translate_jp_md)  # noqa: E402
 
@@ -68,6 +69,7 @@ def main() -> int:
     old_count = len(list(OUT.glob("*.md"))) if OUT.is_dir() else 0
     ok, fails = [], []
     manual_tl, cache_tl = load_manual(), load_cache()
+    date_items = servant_dates.load(WIKI)
     for sid in ids:
         if sid in MANUAL:
             continue
@@ -107,7 +109,8 @@ def main() -> int:
                 raise ValueError("canonical 为空")
             md = C.build(sid, cn_md, jp_md,
                          cn_official=bool(cn_data),
-                         cn_translated=bool(cn_translated))
+                         cn_translated=bool(cn_translated),
+                         dates=date_items.get(sid))
             if not md:
                 raise ValueError("canonical 为空")
             ok.append(sid)

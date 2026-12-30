@@ -256,11 +256,14 @@ def icon_of(kvbase, key):
     return m.group(1) if m else ""
 
 
-def build(sid, cn=None, jp=None, cn_official=None, cn_translated=False):
+def build(sid, cn=None, jp=None, cn_official=None, cn_translated=False, dates=None):
     """cn 可以是官方 CN MD 或 JP-only 的中文试译 MD。
 
     cn_official 决定「国服实装」/进度等状态；必须由官方 CN raw 是否存在决定，
     不能因为传入了试译文本而被判成已实装。
+
+    dates 是 ``data/servant_dates.json`` 的 item，含国服/日服首次可获得日期与
+    资料最近更新时间；不传时只写状态（兼容旧测试和单独调用）。
     """
     if cn_official is None:
         cn_official = bool(cn)
@@ -300,7 +303,20 @@ def build(sid, cn=None, jp=None, cn_official=None, cn_translated=False):
     out = [f"# {name_cn}" + (f"｜{name_jp}" if name_jp != name_cn else ""), ""]
     icon_md = f"![{klass}]({class_icon}) " if class_icon else ""
     out.append(f"> **图鉴编号**: {base.get('图鉴编号','')} | **职阶**: {icon_md}{klass} | **星级**: {stars}")
-    out.append(f"> **国服实装**: {'✅ 已实装' if released else '❌ 未实装'}")
+    dates = dates if isinstance(dates, dict) else {}
+    cn_date = str(dates.get("cn_release_at") or "").strip() if released else ""
+    jp_date = str(dates.get("jp_release_at") or "").strip()
+    updated = str(dates.get("updated_at") or "").strip()
+    cn_text = '✅ 已实装' if released else '❌ 未实装'
+    if released:
+        cn_text += f"（{cn_date or '未知'}）"
+    out.append(f"> **国服实装**: {cn_text}")
+    if jp_date:
+        jp_text = ("约 " if dates.get("jp_release_estimated") else "") + jp_date
+    else:
+        jp_text = "未知"
+    out.append(f"> **日服实装**: {jp_text}")
+    out.append(f"> **最近更新**: {updated or '未知'}")
 
     # 基础
     out += ["", "## 基础", ""]

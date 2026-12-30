@@ -107,7 +107,8 @@ fgo-wiki/
 | `bond_bonus.json` | 羁绊加成礼装条件与达标名单（含职阶限定 3 张；`schema_version=1`）| `scripts/gen_db_contracts.py` |
 | `bondce.json` | 从者 → 羁绊加成礼装反查（供 FGOUID `card/bondce.json`；`schema_version=1`）| `scripts/gen_db_contracts.py` |
 | `events_gacha.json` | 旧 `events` / `gacha` 表（canonical MD + raw banner/UP 回填；`schema_version=1`）| `scripts/gen_db_contracts.py` |
-| `servants_base.json` | 基础从者表（canonical MD 解析；别名已按正式名/cno 过滤；`schema_version=1`）| `scripts/gen_db_contracts.py` |
+| `servant_dates.json` | 从者国服/日服首次可获取日期与 wiki 资料最近更新时间（`schema_version=1`，见 `rules/servant.md`）| `scripts/servant_dates.py` |
+| `servants_base.json` | 基础从者表（canonical MD 解析；别名已按正式名/cno 过滤；含 `cn_release_at` / `jp_release_at` / `jp_release_estimated` / `updated_at`；`schema_version=1`）| `scripts/gen_db_contracts.py` |
 | `craft_essences.json` | 礼装基础表（名/日文名/星级/COST/类型/效果/国服进度；`schema_version=1`）| `scripts/gen_db_contracts.py` |
 | `ce_details.json` | 礼装详情（卡面/未破满破效果/ATK/HP/获取途径/解说；`schema_version=1`）| `scripts/gen_db_contracts.py` |
 | `mystic_codes.json` | 御主礼装（技能表/图标/立绘/解说；`schema_version=1`）| `scripts/gen_db_contracts.py` |
@@ -125,6 +126,7 @@ fgo-wiki/
 |------|------|
 | `scripts/sync_all.py` | 一键同步入口（raw → canonical → data 契约；默认跳过卡池，`--with-gacha` 开启） |
 | `scripts/daily_sync.py` | 每日 20:00 同步 + 仅提交推送 `entities/data/references` 到 `main`；失败补偿 `--retry-if-failed`（20:05/20:10/20:15/20:20）；FGOUID 只读取已推送的 `main` |
+| `scripts/servant_dates.py` | 从者实装日期与资料最近更新时间（Atlas 卡池/活动、Mooncell 卡池、主线章节日期 + 覆盖） |
 | `scripts/gen_canonical_servants.py` | 从者 MD（raw → 单文件双语/进度） |
 | `scripts/gen_canonical_ce.py` | 礼装 MD（raw → 单文件双语/进度） |
 | `scripts/gen_canonical_events.py` | 活动 MD（raw → 单文件双语/档期） |

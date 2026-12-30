@@ -23,6 +23,16 @@
 | 声优 | `cv` / `profile.cv` | |
 | 特性标签 | `traits[]` | 过滤黑名单，映射中文 |
 
+## 实装日期与最近更新时间
+
+- 页首在原有 `国服实装` 后追加首次可获得日期，并新增 `日服实装`、`最近更新`；
+- 国服优先：`overrides/servant_dates.json`（开服/主线章节等）→ 最早卡池 UP / 活动赠送 → 最早图鉴观测日期校准；
+- 日服优先：覆盖 → 活动 `join/directJoin` → 与国服档期匹配的同名/UP 卡池 → 按活动开服档期差回推（回推时显示「约」，数据里 `jp_release_estimated=true`）；
+- `condJoin` 是活动加成，不是从者实装，不能当来源；
+- **不能用** `userSvtCollection.createdAt` 当全服实装日：它是每个玩家自己的首次图鉴登记时间，跨账号不一致；
+- 来源缺失就写「未知」，不要猜；主线章节日期优先从 Mooncell 章节页的 `开始时间cn/jp` 取值。
+- `最近更新` 取 `data/servant_sync_state_{CN,JP}.json` 的 `updated` 映射（`servant_refresh.py` 在 raw 签名新增/变化时写入当天），MD 取两者较大值；没有记录写「未知」。
+
 ## 宝具渲染
 
 ### 数据选择

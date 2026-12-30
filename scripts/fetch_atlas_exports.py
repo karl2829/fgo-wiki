@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""下载 FGOUID 需要的 Atlas 导出（war / shop / gacha / basic_equip），落到 raw/atlas/。
+"""下载 FGOUID / 从者日期推导需要的 Atlas 导出，落到 raw/atlas/。
 
-只做「下载 + 缓存」，不解析；解析在 ``scripts/gen_machine_data.py``。
-缓存 20 小时内不重复下载（``--force`` 强制）。
+- CN war / shop / gacha / basic_equip：供机器契约与 FGOUID DB；
+- CN/JP nice_event：供从者实装日期（活动赠送）推导，避免只依赖已截断的 raw/events；
+- JP nice_gacha：供日服从者卡池档期推导。
+
+只做「下载 + 缓存」，不解析；缓存 20 小时内不重复下载（``--force`` 强制）。
 
 用法：
   python3 scripts/fetch_atlas_exports.py [--force]
@@ -23,6 +26,9 @@ EXPORTS = {
     "nice_war": "https://api.atlasacademy.io/export/CN/nice_war.json",
     "nice_shop": "https://api.atlasacademy.io/export/CN/nice_shop.json",
     "nice_gacha": "https://api.atlasacademy.io/export/CN/nice_gacha.json",
+    "nice_gacha_JP": "https://api.atlasacademy.io/export/JP/nice_gacha.json",
+    "nice_event_CN": "https://api.atlasacademy.io/export/CN/nice_event.json",
+    "nice_event_JP": "https://api.atlasacademy.io/export/JP/nice_event.json",
     "basic_equip": "https://api.atlasacademy.io/export/CN/basic_equip.json",
 }
 

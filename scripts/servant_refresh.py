@@ -147,6 +147,7 @@ def refresh(wiki: str, region: str) -> int:
     print(f"  导出 {len(exp_sigs)} 位从者")
 
     local_sigs = state.get("sigs") or _local_sigs(wiki, raw_dir)
+    updated = state.get("updated") if isinstance(state.get("updated"), dict) else {}
     changed = [sid for sid, s in exp_sigs.items()
                if sid in local_sigs and local_sigs[sid] != s]
     new = [sid for sid in exp_sigs if sid not in local_sigs]
@@ -167,14 +168,18 @@ def refresh(wiki: str, region: str) -> int:
         time.sleep(INTERVAL)
 
     # 成功重拉的用导出签名，失败的保留旧签名（下次继续）
+    today = time.strftime("%Y-%m-%d")
     for sid in todo:
         if sid not in fail:
             local_sigs[sid] = exp_sigs[sid]
+            if sid in new or sid in changed:
+                updated[sid] = today
     state.update({
         "etag": headers.get("etag") or etag,
         "last_modified": headers.get("last-modified") or state.get("last_modified"),
         "checked_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "sigs": local_sigs,
+        "updated": updated,
         "last_run": {"new": len(new), "changed": len(changed), "fetched": ok,
                      "failed": fail},
     })

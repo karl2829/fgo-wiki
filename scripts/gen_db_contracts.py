@@ -563,6 +563,14 @@ def build_servants_base(wiki: Path = WIKI) -> dict:
         cls_m = re.search(r"职阶\*\*:\s*(?:!\[[^\]]*\]\([^)]*\)\s*)?([a-zA-Z_]+)", text)
         klass = cls_m.group(1) if cls_m else ""
         released = "国服实装**: ✅" in text
+        cn_date_m = re.search(r"国服实装\*\*:\s*✅ 已实装（(\d{4}-\d{2}-\d{2})）", text)
+        jp_date_m = re.search(
+            r"日服实装\*\*:\s*(约\s*)?(\d{4}-\d{2}-\d{2}|未知)", text)
+        upd_date_m = re.search(r"最近更新\*\*:\s*(\d{4}-\d{2}-\d{2}|未知)", text)
+        cn_release_at = cn_date_m.group(1) if cn_date_m else ""
+        jp_release_at = (jp_date_m.group(2) if jp_date_m and jp_date_m.group(2) != "未知" else "")
+        jp_release_estimated = bool(jp_date_m and jp_date_m.group(1))
+        updated_at = (upd_date_m.group(1) if upd_date_m and upd_date_m.group(1) != "未知" else "")
         rm = re.search(r"星级\*\*:\s*(★+)", text)
         rarity = len(rm.group(1)) if rm else 0
         regions = list((cards.get(sid, {}).get("regions") or {}).keys())
@@ -623,6 +631,10 @@ def build_servants_base(wiki: Path = WIKI) -> dict:
             "star_rate": num.get("出星率", ""),
             "death_rate": num.get("被即死率", ""),
             "cn_released": 1 if released else 0,
+            "cn_release_at": cn_release_at,
+            "jp_release_at": jp_release_at,
+            "jp_release_estimated": jp_release_estimated,
+            "updated_at": updated_at,
             "file": _rel(f, wiki),
         }
     return {

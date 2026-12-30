@@ -134,7 +134,8 @@ class TestBuild(unittest.TestCase):
         payload = gsm.build_payload(raws["CN"], raws["JP"])
         self.assertEqual(gsm.validate_payload(payload), [])
         item = payload["items"]["106500"]
-        self.assertEqual(item["ascension"]["region"], "JP")
+        expected_region = "CN" if (WIKI / "raw/servants/CN/106500.json").is_file() else "JP"
+        self.assertEqual(item["ascension"]["region"], expected_region)
         self.assertEqual(sum(s["qp"] for s in item["ascension"]["stages"]), 4_400_000)
         self.assertEqual(sum(s["qp"] for s in item["skill"]["stages"]), 54_400_000)
         self.assertEqual(item["skill_count"], 3)
