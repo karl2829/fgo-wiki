@@ -48,7 +48,13 @@ class TestGachaAvailable(unittest.TestCase):
         self.assertEqual(items["500121"]["featured"], [])
         # 名字里的英文职阶（Berserker）与国服中文职阶（狂战士）视为同一池。
         self.assertIn(704700, items["5002689"]["featured"])
-        self.assertGreater(payload["counts"]["with_featured"], 1628)
+        # 旧池名带 UP 从者名、Mooncell 池名是活动名时，用从者名反向匹配。
+        self.assertIn(1001600, items["5002626"]["featured"])
+        self.assertIn(1001600, items["5002748"]["featured"])
+        self.assertIn(505500, items["5002875"]["featured"])
+        # 2018 年起旧池也纳入兜底（Mooncell 有数据的部分）。
+        self.assertEqual(items["5000560"]["featured"], [1100200])
+        self.assertGreater(payload["counts"]["with_featured"], 2851)
         # 已有 Atlas featured 的现代池不被旧数据回填覆盖。
         self.assertTrue(items["5004541"]["featured"])
 

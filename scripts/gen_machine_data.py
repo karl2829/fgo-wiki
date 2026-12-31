@@ -533,13 +533,32 @@ def _norm_gacha_name(name: str) -> str:
     return text
 
 
+def _servant_name_map() -> dict[int, str]:
+    """内部从者 ID → CN 名称（必要时回退 JP），用于旧池名称里的从者名匹配。"""
+    out: dict[int, str] = {}
+    for region in ("JP", "CN"):
+        for fp in _raw_files(region):
+            try:
+                d = _load_json(fp)
+            except Exception:
+                continue
+            try:
+                sid = int(d.get("id") or 0)
+            except (TypeError, ValueError):
+                continue
+            name = str(d.get("name") or "").strip()
+            if sid and name:
+                out[sid] = name
+    return out
+
+
 def _mooncell_featured_fallback() -> dict[int, list[int]]:
-    """用 Mooncell 旧池 UP 从者补齐 2020～2024 年 Atlas 缺失的 featured。
+    """用 Mooncell 旧池 UP 名单补齐 Atlas 缺失的 featured（2016 年起）。
 
     Atlas CN 导出从 2025 年才有 featuredSvtIds；更早的池只有名称/时间。
     Mooncell 的 raw/gacha/gacha_raw.json 有旧池的推荐召唤从者（图鉴编号），
-    这里按「开池日期落在池区间 + 归一化名称相似」匹配；有歧义或匹配不到就留空，
-    不覆盖 Atlas 已有的 featured。
+    这里按「开池日期落在池区间 + 归一化名称相似/卡池名含 UP 从者名」匹配；
+    有歧义或匹配不到就留空，不覆盖 Atlas 已有的 featured。
     """
     mc_path = os.path.join(WIKI, "raw", "gacha", "gacha_raw.json")
     raw = _load_json(mc_path) if os.path.exists(mc_path) else None
@@ -556,6 +575,8 @@ def _mooncell_featured_fallback() -> dict[int, list[int]]:
         except (TypeError, ValueError):
             continue
 
+    sid_names = {sid: _norm_gacha_name(name)
+                 for sid, name in _servant_name_map().items()}
     moon: list[dict] = []
     for key, g in gachas.items():
         if not isinstance(g, dict) or g.get("region") != "CN":
@@ -578,10 +599,13 @@ def _mooncell_featured_fallback() -> dict[int, list[int]]:
                 mc_sids.append(sid)
         if not mc_sids:
             continue
+        featured = sorted(set(mc_sids))
         moon.append({
             "name": str(g.get("name") or ""),
             "nn": _norm_gacha_name(g.get("name")),
-            "sd": sd, "ed": ed, "featured": sorted(set(mc_sids)),
+            "sd": sd, "ed": ed, "featured": featured,
+            "name_norms": [sid_names[s] for s in featured
+                           if len(sid_names.get(s) or "") >= 2],
         })
 
     atlas = _load_json(os.path.join(RAW_ATLAS, "nice_gacha.json")) or []
@@ -596,7 +620,7 @@ def _mooncell_featured_fallback() -> dict[int, list[int]]:
             continue
         day = datetime.datetime.fromtimestamp(
             ts, datetime.timezone(datetime.timedelta(hours=8))).date()
-        if not (2020 <= day.year <= 2024):
+        if day.year < 2016:
             continue
         nn = _norm_gacha_name(g.get("name"))
         if not nn:
@@ -609,13 +633,22 @@ def _mooncell_featured_fallback() -> dict[int, list[int]]:
             if not mnn:
                 continue
             if nn == mnn:
-                score = 3
+                score = 30.0
             elif nn.startswith(mnn) or mnn.startswith(nn):
-                score = 2
-            elif mnn in nn or nn in mnn:
-                score = 1
+                score = 20.0
             else:
-                continue
+                # 旧池名常带「UP 从者名」，Mooncell 池名则可能是活动名；
+                # 用池内从者名反向匹配可覆盖这类命名差异（如 Lilim Harlot）。
+                best_name = 0
+                for sn in m.get("name_norms") or ():
+                    if sn and sn in nn:
+                        best_name = max(best_name, len(sn))
+                if best_name:
+                    score = 25.0 + best_name / 100.0
+                elif mnn in nn or nn in mnn:
+                    score = 10.0
+                else:
+                    continue
             cands.append((score, len(mnn), -abs((m["sd"] - day).days), m))
         if not cands:
             continue
@@ -644,7 +677,7 @@ def gen_gacha_ids() -> dict | None:
         if not gid or not name:
             continue
         featured = [int(x) for x in (g.get("featuredSvtIds") or [])]
-        if not featured:
+        if not featured and gid not in available:
             featured = fallback.get(gid, [])
         item = {
             "name": name,
@@ -662,7 +695,7 @@ def gen_gacha_ids() -> dict | None:
         "source": ["raw/atlas/nice_gacha.json",
                    "raw/gacha/gacha_raw.json",
                    "overrides/gacha_available.json"],
-        "desc": "游戏 gachaId → 名称/类型/时间/UP 名单/特殊池可获得从者（CN；2020～2024 缺失项由 Mooncell 旧池补）",
+        "desc": "游戏 gachaId → 名称/类型/时间/UP 名单/特殊池可获得从者（CN；2016 年起缺失项由 Mooncell 旧池补）",
         "count": len(items),
         "counts": {"gachas": len(items),
                    "with_featured": sum(1 for v in items.values() if v["featured"]),
