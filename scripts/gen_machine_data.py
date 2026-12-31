@@ -533,6 +533,23 @@ def _norm_gacha_name(name: str) -> str:
     return text
 
 
+def _lcs_len(a: str, b: str) -> int:
+    """最长公共子串长度（旧池活动名常与 Mooncell 译名不同，但共享事件关键词）。"""
+    if not a or not b:
+        return 0
+    prev = [0] * (len(b) + 1)
+    best = 0
+    for ca in a:
+        cur = [0] * (len(b) + 1)
+        for j, cb in enumerate(b, 1):
+            if ca == cb:
+                cur[j] = prev[j - 1] + 1
+                if cur[j] > best:
+                    best = cur[j]
+        prev = cur
+    return best
+
+
 def _servant_name_map() -> dict[int, str]:
     """内部从者 ID → CN 名称（必要时回退 JP），用于旧池名称里的从者名匹配。"""
     out: dict[int, str] = {}
@@ -632,10 +649,15 @@ def _mooncell_featured_fallback() -> dict[int, list[int]]:
             mnn = m["nn"]
             if not mnn:
                 continue
+            # 男性/女性池和普通池是同时开放的独立卡池，名称缺少区分词时不能混配。
+            if ("男性" in mnn) != ("男性" in nn):
+                continue
+            if ("女性" in mnn) != ("女性" in nn):
+                continue
             if nn == mnn:
-                score = 30.0
+                score = 40.0
             elif nn.startswith(mnn) or mnn.startswith(nn):
-                score = 20.0
+                score = 30.0
             else:
                 # 旧池名常带「UP 从者名」，Mooncell 池名则可能是活动名；
                 # 用池内从者名反向匹配可覆盖这类命名差异（如 Lilim Harlot）。
@@ -644,11 +666,12 @@ def _mooncell_featured_fallback() -> dict[int, list[int]]:
                     if sn and sn in nn:
                         best_name = max(best_name, len(sn))
                 if best_name:
-                    score = 25.0 + best_name / 100.0
-                elif mnn in nn or nn in mnn:
-                    score = 10.0
+                    score = 28.0 + best_name / 100.0
                 else:
-                    continue
+                    shared = _lcs_len(nn, mnn)
+                    if shared < 4:
+                        continue
+                    score = 10.0 + shared
             cands.append((score, len(mnn), -abs((m["sd"] - day).days), m))
         if not cands:
             continue

@@ -52,9 +52,12 @@ class TestGachaAvailable(unittest.TestCase):
         self.assertIn(1001600, items["5002626"]["featured"])
         self.assertIn(1001600, items["5002748"]["featured"])
         self.assertIn(505500, items["5002875"]["featured"])
+        # 名称缺少区分词时不能把普通池配到男性池；共同事件词可跨译名匹配。
+        self.assertIn(2300400, items["5001777"]["featured"])
+        self.assertIn(404300, items["5002292"]["featured"])
         # 2018 年起旧池也纳入兜底（Mooncell 有数据的部分）。
         self.assertEqual(items["5000560"]["featured"], [1100200])
-        self.assertGreater(payload["counts"]["with_featured"], 2851)
+        self.assertGreater(payload["counts"]["with_featured"], 3228)
         # 已有 Atlas featured 的现代池不被旧数据回填覆盖。
         self.assertTrue(items["5004541"]["featured"])
 

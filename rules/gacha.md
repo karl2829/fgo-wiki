@@ -15,7 +15,7 @@
 | `name` | 国服卡池名（Atlas 原文） |
 | `type` | 货币/付费类型：`stone` / `chargeStone` / `friendPoint`；**不是**内容分类 |
 | `opened_at` / `closed_at` | 开池/关池时间（Unix 秒） |
-| `featured` | **UP 从者**名单（概率提升对象）。Atlas `featuredSvtIds` 优先；2016 年起旧池 Atlas 为空时，按开池日落在 Mooncell 池区间，并用归一化卡池名 / 池名含 Mooncell 池内从者名匹配，从 Mooncell `servant_ids`（图鉴编号→内部 ID）补录；有歧义/匹配不到保持空，不覆盖 Atlas 已有值 |
+| `featured` | **UP 从者**名单（概率提升对象）。Atlas `featuredSvtIds` 优先；2016 年起旧池 Atlas 为空时，按开池日落在 Mooncell 池区间，并用归一化卡池名 / 池名含 Mooncell 池内从者名 / 共同事件关键词匹配，从 Mooncell `servant_ids`（图鉴编号→内部 ID）补录；男性/女性/普通池不混配；有歧义/匹配不到保持空，不覆盖 Atlas 已有值 |
 | `available` | 可选。官方公告「召唤对象从者」明确列出的**池内可获得从者**（含 4★/3★）；仅特殊池补录。不是 UP 名单，不改变 `featured`。未补录的条目不写该字段（消费端默认空） |
 
 `available` 的口径：
