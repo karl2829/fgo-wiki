@@ -57,6 +57,10 @@ class TestGachaAvailable(unittest.TestCase):
         self.assertIn(404300, items["5002292"]["featured"])
         # 2018 年起旧池也纳入兜底（Mooncell 有数据的部分）。
         self.assertEqual(items["5000560"]["featured"], [1100200])
+        # Chaldea 旧 CN gachaId 补入；福袋不能误配到普通推荐池。
+        self.assertIn("5000500", items)
+        self.assertEqual(items["5000500"]["featured"], [500800])
+        self.assertEqual(items["5000876"]["featured"], [])
         self.assertGreater(payload["counts"]["with_featured"], 3228)
         # 已有 Atlas featured 的现代池不被旧数据回填覆盖。
         self.assertTrue(items["5004541"]["featured"])

@@ -1,0 +1,827 @@
+{
+ "schema_version": 1,
+ "source": "https://data.chaldea.center/mstGachaCNExtra.json",
+ "desc": "Chaldea 维护的国服早期（2016-2019）缺失 gachaId/名称/时间；Atlas CN 导出未收录，UP 名单仍由 Mooncell 兜底",
+ "count": 117,
+ "items": [
+  {
+   "id": 50000141,
+   "name": "限时·序章冬木-呆毛",
+   "type": "stone",
+   "opened_at": 1476349200,
+   "closed_at": 1477807199
+  },
+  {
+   "id": 50000131,
+   "name": "300万DL-闪闪",
+   "type": "stone",
+   "opened_at": 1476572400,
+   "closed_at": 1477238399
+  },
+  {
+   "id": 50000051,
+   "name": "尼禄祭-阿蒂拉",
+   "type": "stone",
+   "opened_at": 1477040400,
+   "closed_at": 1477807199
+  },
+  {
+   "id": 50000061,
+   "name": "赏月少女-月神",
+   "type": "stone",
+   "opened_at": 1477818000,
+   "closed_at": 1478411999
+  },
+  {
+   "id": 50000101,
+   "name": "400万DL-金时",
+   "type": "stone",
+   "opened_at": 1478422800,
+   "closed_at": 1478879999
+  },
+  {
+   "id": 50000111,
+   "name": "限时·一章奥尔良-贞德",
+   "type": "stone",
+   "opened_at": 1478880000,
+   "closed_at": 1479275999
+  },
+  {
+   "id": 50000071,
+   "name": "万圣2016-玉藻前",
+   "type": "stone",
+   "opened_at": 1479286800,
+   "closed_at": 1480658399
+  },
+  {
+   "id": 24211,
+   "name": "剧情·三章俄刻阿诺斯-德雷克",
+   "type": "stone",
+   "opened_at": 1480669200,
+   "closed_at": 1481212799
+  },
+  {
+   "id": 50000121,
+   "name": "特选帅哥-诸葛孔明",
+   "type": "stone",
+   "opened_at": 1481212800,
+   "closed_at": 1481695199
+  },
+  {
+   "id": 50000081,
+   "name": "本能寺-冲田总司",
+   "type": "stone",
+   "opened_at": 1481706000,
+   "closed_at": 1483250399
+  },
+  {
+   "id": 50000091,
+   "name": "斯卡哈推荐-斯卡哈",
+   "type": "stone",
+   "opened_at": 1483261200,
+   "closed_at": 1483804799
+  },
+  {
+   "id": 50000151,
+   "name": "圣诞一期-杰克",
+   "type": "stone",
+   "opened_at": 1483876800,
+   "closed_at": 1484719199
+  },
+  {
+   "id": 27211,
+   "name": "剧情·四章伦敦-莫德雷德",
+   "type": "stone",
+   "opened_at": 1484730000,
+   "closed_at": 1485532799
+  },
+  {
+   "id": 50000161,
+   "name": "2017新年日替-闪闪",
+   "type": "stone",
+   "opened_at": 1485532800,
+   "closed_at": 1485619199
+  },
+  {
+   "id": 50000171,
+   "name": "2017新年福袋",
+   "type": "chargeStone",
+   "opened_at": 1485532800,
+   "closed_at": 1486137599
+  },
+  {
+   "id": 50000162,
+   "name": "2017新年日替-迦尔纳",
+   "type": "stone",
+   "opened_at": 1485619200,
+   "closed_at": 1485705599
+  },
+  {
+   "id": 50000163,
+   "name": "2017新年日替-阿周那",
+   "type": "stone",
+   "opened_at": 1485705600,
+   "closed_at": 1485791999
+  },
+  {
+   "id": 50000164,
+   "name": "2017新年日替-坂田金时",
+   "type": "stone",
+   "opened_at": 1485792000,
+   "closed_at": 1485878399
+  },
+  {
+   "id": 50000165,
+   "name": "2017新年日替-斯卡哈",
+   "type": "stone",
+   "opened_at": 1485878400,
+   "closed_at": 1485964799
+  },
+  {
+   "id": 50000166,
+   "name": "2017新年日替-迦尔纳、阿周那",
+   "type": "stone",
+   "opened_at": 1485964800,
+   "closed_at": 1486051199
+  },
+  {
+   "id": 50000167,
+   "name": "2017新年日替-闪闪、迦尔纳、阿周那、坂田金时、斯卡哈",
+   "type": "stone",
+   "opened_at": 1486051200,
+   "closed_at": 1486137599
+  },
+  {
+   "id": 29311,
+   "name": "剧情·四章伦敦2-特斯拉",
+   "type": "stone",
+   "opened_at": 1486137600,
+   "closed_at": 1486792799
+  },
+  {
+   "id": 50000181,
+   "name": "SaberWars-X呆",
+   "type": "stone",
+   "opened_at": 1486803600,
+   "closed_at": 1488002399
+  },
+  {
+   "id": 50000191,
+   "name": "500万DL-布伦希尔德",
+   "type": "stone",
+   "opened_at": 1488013200,
+   "closed_at": 1488607199
+  },
+  {
+   "id": 50000201,
+   "name": "情人节-花嫁尼禄",
+   "type": "stone",
+   "opened_at": 1488618000,
+   "closed_at": 1488643199
+  },
+  {
+   "id": 50000202,
+   "name": "情人节-花嫁、呆毛",
+   "type": "stone",
+   "opened_at": 1488643200,
+   "closed_at": 1488729599
+  },
+  {
+   "id": 50000203,
+   "name": "情人节-花嫁、阿蒂拉",
+   "type": "stone",
+   "opened_at": 1488729600,
+   "closed_at": 1488815999
+  },
+  {
+   "id": 50000204,
+   "name": "情人节-花嫁、贞德",
+   "type": "stone",
+   "opened_at": 1488816000,
+   "closed_at": 1488902399
+  },
+  {
+   "id": 50000205,
+   "name": "情人节-花嫁、月神",
+   "type": "stone",
+   "opened_at": 1488902400,
+   "closed_at": 1488988799
+  },
+  {
+   "id": 50000206,
+   "name": "情人节-花嫁、玉藻前",
+   "type": "stone",
+   "opened_at": 1488988800,
+   "closed_at": 1489075199
+  },
+  {
+   "id": 50000207,
+   "name": "情人节-花嫁、德雷克",
+   "type": "stone",
+   "opened_at": 1489075200,
+   "closed_at": 1489161599
+  },
+  {
+   "id": 50000208,
+   "name": "情人节-花嫁、杰克",
+   "type": "stone",
+   "opened_at": 1489161600,
+   "closed_at": 1489247999
+  },
+  {
+   "id": 50000209,
+   "name": "情人节-花嫁、莫德雷德",
+   "type": "stone",
+   "opened_at": 1489248000,
+   "closed_at": 1489334399
+  },
+  {
+   "id": 50000210,
+   "name": "情人节-花嫁尼禄",
+   "type": "stone",
+   "opened_at": 1489334400,
+   "closed_at": 1489384799
+  },
+  {
+   "id": 50000211,
+   "name": "空境联动-两仪式",
+   "type": "stone",
+   "opened_at": 1489395600,
+   "closed_at": 1490680799
+  },
+  {
+   "id": 50000221,
+   "name": "白情-天草四郎",
+   "type": "stone",
+   "opened_at": 1490691600,
+   "closed_at": 1490716799
+  },
+  {
+   "id": 50000222,
+   "name": "白情-天草四郎",
+   "type": "stone",
+   "opened_at": 1490716800,
+   "closed_at": 1490803199
+  },
+  {
+   "id": 50000223,
+   "name": "白情-天草、大公",
+   "type": "stone",
+   "opened_at": 1490803200,
+   "closed_at": 1490889599
+  },
+  {
+   "id": 50000224,
+   "name": "白情-天草、孔明",
+   "type": "stone",
+   "opened_at": 1490889600,
+   "closed_at": 1490975999
+  },
+  {
+   "id": 50000225,
+   "name": "白情-天草、特斯拉",
+   "type": "stone",
+   "opened_at": 1490976000,
+   "closed_at": 1491062399
+  },
+  {
+   "id": 50000226,
+   "name": "白情-天草四郎",
+   "type": "stone",
+   "opened_at": 1491062400,
+   "closed_at": 1491371999
+  },
+  {
+   "id": 50000231,
+   "name": "监狱塔-岩窟王",
+   "type": "stone",
+   "opened_at": 1491382800,
+   "closed_at": 1492063199
+  },
+  {
+   "id": 50000241,
+   "name": "迦尔纳、阿周那-迦尔纳、阿周那",
+   "type": "stone",
+   "opened_at": 1492074000,
+   "closed_at": 1492099199
+  },
+  {
+   "id": 50000242,
+   "name": "迦尔纳-迦尔纳",
+   "type": "stone",
+   "opened_at": 1492099200,
+   "closed_at": 1492185599
+  },
+  {
+   "id": 50000243,
+   "name": "阿周那-阿周那",
+   "type": "stone",
+   "opened_at": 1492185600,
+   "closed_at": 1492271999
+  },
+  {
+   "id": 50000244,
+   "name": "迦尔纳-迦尔纳",
+   "type": "stone",
+   "opened_at": 1492272000,
+   "closed_at": 1492358399
+  },
+  {
+   "id": 50000245,
+   "name": "阿周那-阿周那",
+   "type": "stone",
+   "opened_at": 1492358400,
+   "closed_at": 1492444799
+  },
+  {
+   "id": 50000246,
+   "name": "迦尔纳-迦尔纳",
+   "type": "stone",
+   "opened_at": 1492444800,
+   "closed_at": 1492531199
+  },
+  {
+   "id": 50000247,
+   "name": "阿周那-阿周那",
+   "type": "stone",
+   "opened_at": 1492531200,
+   "closed_at": 1492617599
+  },
+  {
+   "id": 50000248,
+   "name": "迦尔纳、阿周那-迦尔纳、阿周那",
+   "type": "stone",
+   "opened_at": 1492617600,
+   "closed_at": 1492667999
+  },
+  {
+   "id": 35506,
+   "name": "剧情·五章美利坚1-南丁",
+   "type": "stone",
+   "opened_at": 1493197200,
+   "closed_at": 1493737199
+  },
+  {
+   "id": 50000251,
+   "name": "赝作-黑贞",
+   "type": "stone",
+   "opened_at": 1493802000,
+   "closed_at": 1494655199
+  },
+  {
+   "id": 5000261,
+   "name": "FZ预热-闪闪、呆毛",
+   "type": "stone",
+   "opened_at": 1494666000,
+   "closed_at": 1494691199
+  },
+  {
+   "id": 5000262,
+   "name": "FZ预热-闪闪",
+   "type": "stone",
+   "opened_at": 1494691200,
+   "closed_at": 1494777599
+  },
+  {
+   "id": 5000263,
+   "name": "FZ预热-呆毛",
+   "type": "stone",
+   "opened_at": 1494777600,
+   "closed_at": 1494863999
+  },
+  {
+   "id": 5000264,
+   "name": "FZ预热-闪闪",
+   "type": "stone",
+   "opened_at": 1494864000,
+   "closed_at": 1494950399
+  },
+  {
+   "id": 5000265,
+   "name": "FZ预热-呆毛",
+   "type": "stone",
+   "opened_at": 1494950400,
+   "closed_at": 1495036799
+  },
+  {
+   "id": 5000266,
+   "name": "FZ预热-闪闪",
+   "type": "stone",
+   "opened_at": 1495036800,
+   "closed_at": 1495123199
+  },
+  {
+   "id": 5000267,
+   "name": "FZ预热-闪闪、呆毛",
+   "type": "stone",
+   "opened_at": 1495123200,
+   "closed_at": 1495173599
+  },
+  {
+   "id": 5000271,
+   "name": "FZ联动-大帝",
+   "type": "stone",
+   "opened_at": 1495184400,
+   "closed_at": 1495727999
+  },
+  {
+   "id": 5000272,
+   "name": "FZ联动-大帝、孔明",
+   "type": "stone",
+   "opened_at": 1495728000,
+   "closed_at": 1495814399
+  },
+  {
+   "id": 5000273,
+   "name": "FZ联动-大帝",
+   "type": "stone",
+   "opened_at": 1495814400,
+   "closed_at": 1495900799
+  },
+  {
+   "id": 5000274,
+   "name": "FZ联动-大帝、孔明",
+   "type": "stone",
+   "opened_at": 1495900800,
+   "closed_at": 1495987199
+  },
+  {
+   "id": 5000275,
+   "name": "FZ联动-大帝",
+   "type": "stone",
+   "opened_at": 1495987200,
+   "closed_at": 1496073599
+  },
+  {
+   "id": 5000276,
+   "name": "FZ联动-大帝、孔明",
+   "type": "stone",
+   "opened_at": 1496073600,
+   "closed_at": 1496159999
+  },
+  {
+   "id": 5000277,
+   "name": "FZ联动-大帝",
+   "type": "stone",
+   "opened_at": 1496160000,
+   "closed_at": 1496246399
+  },
+  {
+   "id": 5000278,
+   "name": "FZ联动-大帝、孔明",
+   "type": "stone",
+   "opened_at": 1496246400,
+   "closed_at": 1496332799
+  },
+  {
+   "id": 5000279,
+   "name": "FZ联动-大帝",
+   "type": "stone",
+   "opened_at": 1496332800,
+   "closed_at": 1496987999
+  },
+  {
+   "id": 3900100,
+   "name": "限时·五章美利坚2-梅芙",
+   "type": "stone",
+   "opened_at": 1497085200,
+   "closed_at": 1497592799
+  },
+  {
+   "id": 4100100,
+   "name": "限时·五章美利坚3-黑狗",
+   "type": "stone",
+   "opened_at": 1497603600,
+   "closed_at": 1498233599
+  },
+  {
+   "id": 5000281,
+   "name": "坂田金时推荐-坂田金时",
+   "type": "stone",
+   "opened_at": 1498233600,
+   "closed_at": 1498802399
+  },
+  {
+   "id": 5000291,
+   "name": "罗生门-酒吞童子",
+   "type": "stone",
+   "opened_at": 1498813200,
+   "closed_at": 1500098399
+  },
+  {
+   "id": 5000301,
+   "name": "西游-三藏",
+   "type": "stone",
+   "opened_at": 1500109200,
+   "closed_at": 1501307999
+  },
+  {
+   "id": 5000311,
+   "name": "600万DL-斯卡哈",
+   "type": "stone",
+   "opened_at": 1501318800,
+   "closed_at": 1502171999
+  },
+  {
+   "id": 5000321,
+   "name": "鬼岛-源赖光",
+   "type": "stone",
+   "opened_at": 1502182800,
+   "closed_at": 1503413999
+  },
+  {
+   "id": 450007,
+   "name": "剧情·六章卡美洛-拉二",
+   "type": "stone",
+   "opened_at": 1504256400,
+   "closed_at": 1505023199
+  },
+  {
+   "id": 4700001,
+   "name": "限时·六章卡美洛2-白枪呆",
+   "type": "stone",
+   "opened_at": 1505034000,
+   "closed_at": 1505973599
+  },
+  {
+   "id": 5000331,
+   "name": "一周年福袋-下四",
+   "type": "chargeStone",
+   "opened_at": 1505984400,
+   "closed_at": 1506751199
+  },
+  {
+   "id": 5000341,
+   "name": "一周年福袋-上三",
+   "type": "chargeStone",
+   "opened_at": 1505984400,
+   "closed_at": 1506751199
+  },
+  {
+   "id": 5000351,
+   "name": "一周年卡池-达芬奇",
+   "type": "stone",
+   "opened_at": 1505984400,
+   "closed_at": 1506182399
+  },
+  {
+   "id": 5000352,
+   "name": "一周年+序章-达芬奇、呆毛",
+   "type": "stone",
+   "opened_at": 1506182400,
+   "closed_at": 1506268799
+  },
+  {
+   "id": 5000353,
+   "name": "一周年+一章-达芬奇、贞德",
+   "type": "stone",
+   "opened_at": 1506268800,
+   "closed_at": 1506355199
+  },
+  {
+   "id": 5000354,
+   "name": "一周年+二章-达芬奇、阿蒂拉",
+   "type": "stone",
+   "opened_at": 1506355200,
+   "closed_at": 1506441599
+  },
+  {
+   "id": 5000355,
+   "name": "一周年+三章-达芬奇、德雷克",
+   "type": "stone",
+   "opened_at": 1506441600,
+   "closed_at": 1506527999
+  },
+  {
+   "id": 5000356,
+   "name": "一周年+四章-达芬奇、莫德雷德、特斯拉",
+   "type": "stone",
+   "opened_at": 1506528000,
+   "closed_at": 1506614399
+  },
+  {
+   "id": 5000357,
+   "name": "一周年+五章-达芬奇、南丁、梅芙、黑狗",
+   "type": "stone",
+   "opened_at": 1506614400,
+   "closed_at": 1506751199
+  },
+  {
+   "id": 5000361,
+   "name": "泳装一期-水玉藻",
+   "type": "stone",
+   "opened_at": 1506762000,
+   "closed_at": 1508479199
+  },
+  {
+   "id": 5000362,
+   "name": "泳装一期2-弓呆",
+   "type": "stone",
+   "opened_at": 1507366800,
+   "closed_at": 1508479199
+  },
+  {
+   "id": 5000371,
+   "name": "魔伊联动-伊莉雅",
+   "type": "stone",
+   "opened_at": 1508490000,
+   "closed_at": 1509033599
+  },
+  {
+   "id": 5000372,
+   "name": "魔伊联动-梅芙",
+   "type": "stone",
+   "opened_at": 1509033600,
+   "closed_at": 1509119999
+  },
+  {
+   "id": 5000373,
+   "name": "魔伊联动-伊莉雅、梅芙",
+   "type": "stone",
+   "opened_at": 1509120000,
+   "closed_at": 1509206399
+  },
+  {
+   "id": 5000374,
+   "name": "魔伊联动-梅芙",
+   "type": "stone",
+   "opened_at": 1509206400,
+   "closed_at": 1509292799
+  },
+  {
+   "id": 5000375,
+   "name": "魔伊联动-伊莉雅",
+   "type": "stone",
+   "opened_at": 1509292800,
+   "closed_at": 1509688799
+  },
+  {
+   "id": 5000381,
+   "name": "职介区别1 Saber-阿尔托莉雅、阿蒂拉、莫德雷德",
+   "type": "stone",
+   "opened_at": 1509699600,
+   "closed_at": 1509724799
+  },
+  {
+   "id": 5000382,
+   "name": "职介区别1 Archer-月神、特斯拉、阿周那",
+   "type": "stone",
+   "opened_at": 1509724800,
+   "closed_at": 1509811199
+  },
+  {
+   "id": 5000383,
+   "name": "职介区别1 Lancer-迦尔纳、白枪呆",
+   "type": "stone",
+   "opened_at": 1509811200,
+   "closed_at": 1509897599
+  },
+  {
+   "id": 5000384,
+   "name": "职介区别1 Rider-德雷克、梅芙、拉二",
+   "type": "stone",
+   "opened_at": 1509897600,
+   "closed_at": 1509983999
+  },
+  {
+   "id": 5000385,
+   "name": "职介区别1 Assassin+Ex-杰克、贞德",
+   "type": "stone",
+   "opened_at": 1509984000,
+   "closed_at": 1510070399
+  },
+  {
+   "id": 5000386,
+   "name": "职介区别1 Caster-诸葛孔明、玉藻前、三藏",
+   "type": "stone",
+   "opened_at": 1510070400,
+   "closed_at": 1510156799
+  },
+  {
+   "id": 5000387,
+   "name": "职介区别1 Berserker-大公、南丁、黑狗",
+   "type": "stone",
+   "opened_at": 1510156800,
+   "closed_at": 1510243199
+  },
+  {
+   "id": 5000388,
+   "name": "职介区别1 Saber-阿尔托莉雅、阿蒂拉、莫德雷德",
+   "type": "stone",
+   "opened_at": 1510243200,
+   "closed_at": 1510293599
+  },
+  {
+   "id": 5000390,
+   "name": "尼禄祭再临-花嫁尼禄",
+   "type": "stone",
+   "opened_at": 1510304400,
+   "closed_at": 1511503199
+  },
+  {
+   "id": 5000400,
+   "name": "700万DL-黑贞",
+   "type": "stone",
+   "opened_at": 1510909200,
+   "closed_at": 1511503199
+  },
+  {
+   "id": 5000410,
+   "name": "万圣1复刻-玉藻前",
+   "type": "stone",
+   "opened_at": 1511521200,
+   "closed_at": 1512712799
+  },
+  {
+   "id": 5000420,
+   "name": "万圣2-艳后",
+   "type": "stone",
+   "opened_at": 1512122400,
+   "closed_at": 1513317599
+  },
+  {
+   "id": 5000430,
+   "name": "F/E发售纪念-呆毛、阿蒂拉、迦尔纳、德雷克、玉藻前、贞德",
+   "type": "stone",
+   "opened_at": 1513328400,
+   "closed_at": 1513835999
+  },
+  {
+   "id": 5000440,
+   "name": "圆桌骑士-呆毛、莫德雷德、白枪呆",
+   "type": "stone",
+   "opened_at": 1513846800,
+   "closed_at": 1514440799
+  },
+  {
+   "id": 5000450,
+   "name": "圣诞1复刻-杰克",
+   "type": "stone",
+   "opened_at": 1513846800,
+   "closed_at": 1514872799
+  },
+  {
+   "id": 5000460,
+   "name": "圣诞二期-弓凛",
+   "type": "stone",
+   "opened_at": 1514883600,
+   "closed_at": 1515855599
+  },
+  {
+   "id": 5000470,
+   "name": "阿蒂拉推荐-阿蒂拉",
+   "type": "stone",
+   "opened_at": 1514883600,
+   "closed_at": 1515855599
+  },
+  {
+   "id": 5000480,
+   "name": "天草四郎推荐-天草四郎",
+   "type": "stone",
+   "opened_at": 1514883600,
+   "closed_at": 1515855599
+  },
+  {
+   "id": 500008,
+   "name": "剧情·七章巴比伦-恩奇都",
+   "type": "stone",
+   "opened_at": 1515920400,
+   "closed_at": 1517896799
+  },
+  {
+   "id": 5000490,
+   "name": "限时·七章巴比伦2-羽蛇神",
+   "type": "stone",
+   "opened_at": 1516464000,
+   "closed_at": 1517896799
+  },
+  {
+   "id": 5000500,
+   "name": "终章所罗门-梅林",
+   "type": "stone",
+   "opened_at": 1516705200,
+   "closed_at": 1517896799
+  },
+  {
+   "id": 5000570,
+   "name": "800万DL-达芬奇",
+   "type": "stone",
+   "opened_at": 1521018000,
+   "closed_at": 1521903599
+  },
+  {
+   "id": 5000876,
+   "name": "2019新年福袋-上三",
+   "type": "chargeStone",
+   "opened_at": 1549296000,
+   "closed_at": 1550901599
+  },
+  {
+   "id": 5000877,
+   "name": "2019新年福袋-下四",
+   "type": "chargeStone",
+   "opened_at": 1549296000,
+   "closed_at": 1550901599
+  }
+ ]
+}

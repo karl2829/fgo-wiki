@@ -4,7 +4,7 @@
 
 > 抽卡基础概率、UP 概率、11 连保底与 330 抽确定召唤属于**全局规则**，维护在 `rules/gacha_probability.md` / `data/gacha_probability.json`；本文件不按卡池存概率。
 生成脚本：`scripts/gen_machine_data.py::gen_gacha_ids`。
-输入：`raw/atlas/nice_gacha.json`（Atlas CN 导出）+ `raw/gacha/gacha_raw.json`（仅补 2016 年起旧池缺失的 UP 名单）+ `overrides/gacha_available.json`。
+输入：`raw/atlas/nice_gacha.json`（Atlas CN 导出）+ `overrides/gacha_extra.json`（Chaldea 维护的 2016～2019 缺失游戏池 ID/名称/时间）+ `raw/gacha/gacha_raw.json`（补 2016 年起旧池缺失的 UP 名单）+ `overrides/gacha_available.json`。
 
 ## 字段
 
@@ -33,3 +33,4 @@
 - 新增特殊池/复刻时只改 upstream `overrides/gacha_available.json`，再跑
   `python3 scripts/gen_machine_data.py` 生成 `data/gacha_ids.json`；
 - 下游 FGOUID 的 `gacha_names.available` 由 `tools/sync_gacha_ids.py` 同步，不手改数据库。
+- 2016～2019 早期国服池：Atlas CN 导出缺少部分 gachaId；`overrides/gacha_extra.json` 收 Chaldea `mstGachaCNExtra.json` 的 117 条 id/名称/时间（只增不改 Atlas），`featured` 仍按上面规则由 Mooncell 兜底；匹配不到保持空。
