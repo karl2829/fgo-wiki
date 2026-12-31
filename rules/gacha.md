@@ -34,3 +34,4 @@
   `python3 scripts/gen_machine_data.py` 生成 `data/gacha_ids.json`；
 - 下游 FGOUID 的 `gacha_names.available` 由 `tools/sync_gacha_ids.py` 同步，不手改数据库。
 - 2016～2019 早期国服池：Atlas CN 导出缺少部分 gachaId；`overrides/gacha_extra.json` 收 Chaldea `mstGachaCNExtra.json` 的 117 条 id/名称/时间（只增不改 Atlas），`featured` 仍按上面规则由 Mooncell 兜底；匹配不到保持空。
+- 公开来源调查结论（2026-12-31）：Atlas CN/JP `mstGacha`、Chaldea `mstGachaCNExtra`、Mooncell 已结束卡池与 GitHub 上的 Chaldea/FGO 数据仓库都没有更早的完整 UP 结构化数据；账号抽卡记录里仍出现的早期 5 位旧 gachaId（多为剧情/日常池）在可获得的公开数据中查不到名称/UP，暂不强行补录。
