@@ -569,6 +569,63 @@ def _servant_name_map() -> dict[int, str]:
     return out
 
 
+def load_gacha_extra() -> list[dict]:
+    """Chaldea 维护的早期国服 gachaId（Atlas CN 导出缺失的 2016～2019 记录）。
+
+    仅补 id/名称/类型/时间；UP 名单不在该文件里，仍走 Mooncell 兜底。
+    """
+    path = os.path.join(OVERRIDES_DIR, "gacha_extra.json")
+    if not os.path.exists(path):
+        return []
+    data = _load_json(path)
+    items = data.get("items") if isinstance(data, dict) else data
+    if not isinstance(items, list):
+        return []
+    type_map = {1: "stone", 7: "chargeStone", 3: "friendPoint", 5: "stone"}
+    out: list[dict] = []
+    for x in items:
+        if not isinstance(x, dict):
+            continue
+        try:
+            gid = int(x.get("id") or 0)
+        except (TypeError, ValueError):
+            continue
+        name = str(x.get("name") or "").strip()
+        if not gid or not name:
+            continue
+        t = x.get("type")
+        if isinstance(t, (int, float)):
+            t = type_map.get(int(t), "stone")
+        out.append({
+            "id": gid,
+            "name": name,
+            "type": str(t or "stone"),
+            "openedAt": int(x.get("openedAt") or x.get("opened_at") or 0),
+            "closedAt": int(x.get("closedAt") or x.get("closed_at") or 0),
+        })
+    return out
+
+
+def _load_game_gacha_rows() -> list[dict]:
+    """Atlas CN 游戏卡池 + Chaldea 早期缺失卡池（按 id 去重，Atlas 优先）。"""
+    atlas = _load_json(os.path.join(RAW_ATLAS, "nice_gacha.json")) or []
+    if not isinstance(atlas, list):
+        atlas = []
+    rows = [g for g in atlas if isinstance(g, dict)]
+    seen = set()
+    for g in rows:
+        try:
+            seen.add(int(g.get("id") or 0))
+        except (TypeError, ValueError):
+            continue
+    for g in load_gacha_extra():
+        if int(g["id"]) in seen:
+            continue
+        rows.append(g)
+        seen.add(int(g["id"]))
+    return rows
+
+
 def _mooncell_featured_fallback() -> dict[int, list[int]]:
     """用 Mooncell 旧池 UP 名单补齐 Atlas 缺失的 featured（2016 年起）。
 
@@ -625,7 +682,7 @@ def _mooncell_featured_fallback() -> dict[int, list[int]]:
                            if len(sid_names.get(s) or "") >= 2],
         })
 
-    atlas = _load_json(os.path.join(RAW_ATLAS, "nice_gacha.json")) or []
+    atlas = _load_game_gacha_rows()
     out: dict[int, list[int]] = {}
     for g in atlas:
         try:
@@ -642,9 +699,17 @@ def _mooncell_featured_fallback() -> dict[int, list[int]]:
         nn = _norm_gacha_name(g.get("name"))
         if not nn:
             continue
+        game_bag = ("福袋" in str(g.get("name") or "")
+                    or str(g.get("type") or "") == "chargeStone")
+        if game_bag:
+            # 福袋的各分组名字常只写「上三/下四/额外职阶」，Mooncell 通用
+            # 「福袋召唤」名单是全量，硬配会误导；来源已由 chargeStone/福袋识别。
+            continue
         cands = []
         for m in moon:
             if not (m["sd"] <= day <= m["ed"]):
+                continue
+            if game_bag != ("福袋" in str(m.get("name") or "")):
                 continue
             mnn = m["nn"]
             if not mnn:
@@ -691,7 +756,7 @@ def gen_gacha_ids() -> dict | None:
     available = load_gacha_available()
     fallback = _mooncell_featured_fallback()
     items: dict[str, dict] = {}
-    for g in _load_json(path) or []:
+    for g in _load_game_gacha_rows():
         try:
             gid = int(g.get("id") or 0)
         except (TypeError, ValueError):
@@ -716,9 +781,10 @@ def gen_gacha_ids() -> dict | None:
         "schema_version": SCHEMA_VERSION,
         "generated_at": _now(),
         "source": ["raw/atlas/nice_gacha.json",
+                   "overrides/gacha_extra.json",
                    "raw/gacha/gacha_raw.json",
                    "overrides/gacha_available.json"],
-        "desc": "游戏 gachaId → 名称/类型/时间/UP 名单/特殊池可获得从者（CN；2016 年起缺失项由 Mooncell 旧池补）",
+        "desc": "游戏 gachaId → 名称/类型/时间/UP 名单/特殊池可获得从者（CN；2016 年起缺失项由 Chaldea 旧 ID + Mooncell 旧池补）",
         "count": len(items),
         "counts": {"gachas": len(items),
                    "with_featured": sum(1 for v in items.values() if v["featured"]),
