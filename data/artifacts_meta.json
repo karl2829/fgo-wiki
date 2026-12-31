@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T12:16:24+08:00",
+ "generated_at": "2026-12-31T12:21:27+08:00",
  "artifacts": {
   "ascension.json": {
    "count": 67,
@@ -42,11 +42,11 @@
    "count": 4013,
    "counts": {
     "gachas": 4013,
-    "with_featured": 3222,
+    "with_featured": 3586,
     "with_available": 20
    },
-   "generated_at": "2026-12-31T12:16:23+08:00",
-   "sha256": "01d0db0d614741bc"
+   "generated_at": "2026-12-31T12:21:26+08:00",
+   "sha256": "ffad165fc4170f70"
   },
   "quests.json": {
    "count": 15432,
