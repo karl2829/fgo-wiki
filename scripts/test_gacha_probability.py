@@ -18,7 +18,7 @@ class GachaProbabilityTest(unittest.TestCase):
 
     def test_schema_sources_and_refs(self):
         d = self.data
-        self.assertEqual(d["schema_version"], 1)
+        self.assertEqual(d["schema_version"], 2)
         self.assertEqual(d["kind"], "gacha_probability")
         self.assertEqual(d["region"], "CN")
         self.assertTrue(d["verified_at"])
@@ -91,6 +91,25 @@ class GachaProbabilityTest(unittest.TestCase):
             ten["cost_quartz"] * pity["threshold_summons"] // ten["total_draws"],
         )
 
+    def test_pity_history_has_three_phases(self):
+        phases = self.data["pity"]["history"]
+        self.assertEqual([p["mode"] for p in phases],
+                         ["none", "once_per_pool", "repeat_every_330"])
+        self.assertEqual([p["max_guarantees"] for p in phases], [0, 1, None])
+        self.assertEqual([p["first_gacha_id"] for p in phases], [None, 5002666, 5002906])
+        self.assertEqual(phases[1]["effective_from"], "2024-07-18T19:00:00+08:00")
+        self.assertEqual(phases[1]["effective_to"], "2025-07-28T14:00:00+08:00")
+        self.assertEqual(phases[2]["effective_from"], "2025-07-28T14:00:00+08:00")
+        for phase in phases[1:]:
+            self.assertEqual(phase["threshold_summons"], 330)
+            ids = phase["source_ids"]
+            self.assertTrue(ids)
+            for sid in ids:
+                self.assertIn(sid, self.sources)
+        gacha = json.loads(GACHA_IDS.read_text(encoding="utf-8"))["items"]
+        for gid in (5002666, 5002906):
+            self.assertIn(str(gid), gacha)
+
     def test_special_and_unverified(self):
         lucky = self.data["special"]["lucky_bag"]
         self.assertEqual(lucky["cost_paid_quartz"], 15)
@@ -119,7 +138,8 @@ class GachaProbabilityTest(unittest.TestCase):
         page = WIKI / "entities" / "mechanics" / "gacha_probability.md"
         self.assertTrue(page.is_file())
         text = page.read_text(encoding="utf-8")
-        for token in ("11 抽", "330 抽", "900 石", "2.10%"):
+        for token in ("11 抽", "330 抽", "900 石", "2.10%",
+                      "2024-07-18", "2025-07-28", "5002666", "5002906"):
             self.assertIn(token, text)
 
     def test_gacha_ids_do_not_duplicate_probability(self):

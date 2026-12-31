@@ -1,8 +1,8 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "kind": "gacha_probability",
   "region": "CN",
-  "verified_at": "2026-12-28",
+  "verified_at": "2027-01-01",
   "sources": [
     {
       "id": "cn_probability_1509",
@@ -73,10 +73,54 @@
       "title": "【FGO】ガチャの確率と演出の種類一覧",
       "url": "https://gamewith.jp/fgo/article/show/189843",
       "retrieved_at": "2026-12-28"
+    },
+    {
+      "id": "cn_8th_eve_pickup",
+      "type": "official",
+      "title": "【限时】『「Fate/Grand Order ～8th Anniversary～」开幕前夕推荐召唤』！",
+      "url": "https://game.bilibili.com/fgo/news.html#!news/0/1/14021",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "id": "cn_8th_eve_maintenance",
+      "type": "official",
+      "title": "活动维护公告（2024年7月18日 14时）",
+      "url": "https://game.bilibili.com/fgo/news.html#!news/0/1/14019",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "id": "cn_9th_maintenance",
+      "type": "official",
+      "title": "版本更新维护公告（2025年7月27日 22时）",
+      "url": "https://game.bilibili.com/fgo/news.html#!news/0/1/15997",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "id": "cn_9th_anniversary",
+      "type": "official",
+      "title": "【限时】「Fate/Grand Order ～9th Anniversary～」举办！",
+      "url": "https://game.bilibili.com/fgo/news.html#!news/0/1/15998",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "id": "cn_9th_space_eresh",
+      "type": "official",
+      "title": "【限时】「9周年纪念 太空埃列什基伽勒推荐召唤」！",
+      "url": "https://game.bilibili.com/fgo/news.html#!news/0/1/15999",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "id": "cn_10th_olga",
+      "type": "official",
+      "title": "【限时】「10周年纪念 U-奥尔加玛丽推荐召唤」！",
+      "url": "https://game.bilibili.com/fgo/news.html#!news/0/1/18182",
+      "retrieved_at": "2027-01-01"
     }
   ],
   "base_rates": {
-    "source_ids": ["cn_probability_1509"],
+    "source_ids": [
+      "cn_probability_1509"
+    ],
     "unit": "probability_per_card",
     "servant": {
       "5": 0.01,
@@ -128,7 +172,10 @@
     "notes": "同稀有度其他对象分摊对应基础档位中扣掉推荐召唤对象后的剩余概率；逐项概率以游戏内召唤详情为准。"
   },
   "summon": {
-    "source_ids": ["cn_probability_1509", "cn_2027_newyear_pickup"],
+    "source_ids": [
+      "cn_probability_1509",
+      "cn_2027_newyear_pickup"
+    ],
     "single": {
       "cost_quartz": 3,
       "cost_ticket": 1,
@@ -149,7 +196,9 @@
     }
   },
   "pity": {
-    "source_ids": ["cn_2027_newyear_pickup"],
+    "source_ids": [
+      "cn_2027_newyear_pickup"
+    ],
     "scope": "limited_pickup",
     "target": "featured_5star_servant",
     "threshold_summons": 330,
@@ -167,11 +216,58 @@
       "ten_pull_bonus",
       "daily_paid_single"
     ],
-    "notes": "限时推荐召唤前 329 次未出当期推荐召唤 ★5 从者时，第 330 次必定获得；329 次内提前获得或第 330 次触发后计数重置；各卡池页面、日替内容分别计数且不继承；11 连内满足条件时在该 11 连内触发，4★以上/3★以上保底另行适用；不适用于剧情召唤、友情点召唤、福袋。"
+    "notes": "限时推荐召唤前 329 次未出当期推荐召唤 ★5 从者时，第 330 次必定获得；329 次内提前获得或第 330 次触发后计数重置；各卡池页面、日替内容分别计数且不继承；11 连内满足条件时在该 11 连内触发，4★以上/3★以上保底另行适用；不适用于剧情召唤、友情点召唤、福袋。",
+    "history": [
+      {
+        "id": "no_pity",
+        "mode": "none",
+        "effective_from": null,
+        "effective_to": "2024-07-18T19:00:00+08:00",
+        "threshold_summons": null,
+        "max_guarantees": 0,
+        "first_gacha_id": null,
+        "source_ids": [
+          "cn_8th_eve_pickup"
+        ]
+      },
+      {
+        "id": "once_per_pool",
+        "mode": "once_per_pool",
+        "effective_from": "2024-07-18T19:00:00+08:00",
+        "effective_to": "2025-07-28T14:00:00+08:00",
+        "threshold_summons": 330,
+        "max_guarantees": 1,
+        "first_gacha_id": 5002666,
+        "first_gacha_name": "「Fate/Grand Order～8th Anniversary」开幕前夕 詹姆斯·莫里亚蒂（弓兵）（新宿的弓兵）推荐召唤",
+        "source_ids": [
+          "cn_8th_eve_pickup",
+          "cn_8th_eve_maintenance"
+        ]
+      },
+      {
+        "id": "repeat_every_330",
+        "mode": "repeat_every_330",
+        "effective_from": "2025-07-28T14:00:00+08:00",
+        "effective_to": null,
+        "threshold_summons": 330,
+        "max_guarantees": null,
+        "first_gacha_id": 5002906,
+        "first_gacha_name": "9周年纪念 太空埃列什基伽勒推荐召唤",
+        "source_ids": [
+          "cn_9th_maintenance",
+          "cn_9th_anniversary",
+          "cn_9th_space_eresh",
+          "cn_10th_olga"
+        ]
+      }
+    ],
+    "history_note": "effective_from/effective_to 为北京时间官方维护后实际生效边界；gacha_names.started_at 可能记录维护开始时刻，阶段首个生效池以 first_gacha_id 为准。"
   },
   "special": {
     "lucky_bag": {
-      "source_ids": ["cn_2027_newyear_lucky_bag"],
+      "source_ids": [
+        "cn_2027_newyear_lucky_bag"
+      ],
       "cost_paid_quartz": 15,
       "draws": 11,
       "guarantees": {
@@ -184,7 +280,10 @@
       "notes": "各福袋池仅可从该池官方列出的召唤对象中获取；公告未列出每骑 ★5 的概率。"
     },
     "friend_point": {
-      "source_ids": ["mooncell_friend_point", "cn_fp_pickup_18606"],
+      "source_ids": [
+        "mooncell_friend_point",
+        "cn_fp_pickup_18606"
+      ],
       "cost": {
         "1": 200,
         "10": 2000,
