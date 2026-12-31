@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T12:21:27+08:00",
+ "generated_at": "2026-12-31T12:37:14+08:00",
  "artifacts": {
   "ascension.json": {
    "count": 67,
@@ -39,14 +39,14 @@
    "sha256": "dbdd851eecc6425f"
   },
   "gacha_ids.json": {
-   "count": 4013,
+   "count": 4130,
    "counts": {
-    "gachas": 4013,
-    "with_featured": 3586,
+    "gachas": 4130,
+    "with_featured": 3568,
     "with_available": 20
    },
-   "generated_at": "2026-12-31T12:21:26+08:00",
-   "sha256": "ffad165fc4170f70"
+   "generated_at": "2026-12-31T12:37:13+08:00",
+   "sha256": "868b24cf1b2618c8"
   },
   "quests.json": {
    "count": 15432,
