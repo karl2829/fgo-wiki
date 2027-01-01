@@ -509,6 +509,34 @@ def load_gacha_available() -> dict[int, list[int]]:
     return out
 
 
+def load_gacha_featured() -> dict[int, list[int]]:
+    """卡池 UP 名单人工补录：``{gachaId: [svtId]}``。
+
+    数据源 ``overrides/gacha_featured.json``，口径见 ``rules/gacha.md``。
+    用于 Atlas/Mooncell 都缺失或不可靠的单池；人工名单优先级最高，空数组/非法条目跳过。
+    """
+    path = os.path.join(OVERRIDES_DIR, "gacha_featured.json")
+    if not os.path.exists(path):
+        return {}
+    out: dict[int, list[int]] = {}
+    for key, ids in (_load_json(path) or {}).items():
+        try:
+            gid = int(key)
+        except (TypeError, ValueError):
+            continue
+        if not isinstance(ids, list) or not ids:
+            continue
+        vals = set()
+        for x in ids:
+            try:
+                vals.add(int(x))
+            except (TypeError, ValueError):
+                continue
+        if vals:
+            out[gid] = sorted(vals)
+    return out
+
+
 _GACHA_PUNCT = "「」『』“”\"\'（）()[]【】《》<>，,。.！!？?：:；;・·･~～-—–_/\\☆★*"
 _GACHA_CLASS_ALIAS = (
     ("grandcaster", "魔术师"), ("alterego", "他人格"), ("mooncancer", "月之癌"),
@@ -754,6 +782,7 @@ def gen_gacha_ids() -> dict | None:
     if not os.path.exists(path):
         return None
     available = load_gacha_available()
+    manual_featured = load_gacha_featured()
     fallback = _mooncell_featured_fallback()
     items: dict[str, dict] = {}
     for g in _load_game_gacha_rows():
@@ -767,6 +796,9 @@ def gen_gacha_ids() -> dict | None:
         featured = [int(x) for x in (g.get("featuredSvtIds") or [])]
         if not featured and gid not in available:
             featured = fallback.get(gid, [])
+        if gid in manual_featured:
+            # 人工核对的单池 UP 名单优先级最高（Atlas 旧/错数据也可覆盖）。
+            featured = list(manual_featured[gid])
         item = {
             "name": name,
             "type": g.get("type") or "",
@@ -783,7 +815,8 @@ def gen_gacha_ids() -> dict | None:
         "source": ["raw/atlas/nice_gacha.json",
                    "overrides/gacha_extra.json",
                    "raw/gacha/gacha_raw.json",
-                   "overrides/gacha_available.json"],
+                   "overrides/gacha_available.json",
+                   "overrides/gacha_featured.json"],
         "desc": "游戏 gachaId → 名称/类型/时间/UP 名单/特殊池可获得从者（CN；2016 年起缺失项由 Chaldea 旧 ID + Mooncell 旧池补）",
         "count": len(items),
         "counts": {"gachas": len(items),
