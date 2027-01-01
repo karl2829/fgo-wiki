@@ -513,7 +513,8 @@ def load_gacha_featured() -> dict[int, list[int]]:
     """卡池 UP 名单人工补录：``{gachaId: [svtId]}``。
 
     数据源 ``overrides/gacha_featured.json``，口径见 ``rules/gacha.md``。
-    用于 Atlas/Mooncell 都缺失或不可靠的单池；人工名单优先级最高，空数组/非法条目跳过。
+    用于非每日替换池的 Atlas/Mooncell 缺失或不可靠单池；人工名单优先于 Atlas/Mooncell，
+    但每日替换池的批量时序文件会再覆盖它。空数组/非法条目跳过。
     """
     path = os.path.join(OVERRIDES_DIR, "gacha_featured.json")
     if not os.path.exists(path):
@@ -534,6 +535,39 @@ def load_gacha_featured() -> dict[int, list[int]]:
                 continue
         if vals:
             out[gid] = sorted(vals)
+    return out
+
+
+def load_gacha_daily_schedules() -> dict[int, list[int]]:
+    """每日替换池批量逐日 UP 名单，生成文件勿手改。
+
+    数据源 ``overrides/gacha_daily_schedules.json``，口径见 ``rules/gacha.md``。
+    每个 gachaId 的 ``featured`` 只对应自身时间窗；空数组代表该池没有 UP 从者
+    （例如概念礼装池），不能跳过。
+    """
+    path = os.path.join(OVERRIDES_DIR, "gacha_daily_schedules.json")
+    if not os.path.exists(path):
+        return {}
+    payload = _load_json(path) or {}
+    items = payload.get("items") if isinstance(payload, dict) else None
+    if not isinstance(items, dict):
+        return {}
+    out: dict[int, list[int]] = {}
+    for key, entry in items.items():
+        try:
+            gid = int(key)
+        except (TypeError, ValueError):
+            continue
+        raw = entry.get("featured") if isinstance(entry, dict) else entry
+        if not isinstance(raw, list):
+            continue
+        vals = set()
+        for x in raw:
+            try:
+                vals.add(int(x))
+            except (TypeError, ValueError):
+                continue
+        out[gid] = sorted(vals)
     return out
 
 
@@ -783,6 +817,7 @@ def gen_gacha_ids() -> dict | None:
         return None
     available = load_gacha_available()
     manual_featured = load_gacha_featured()
+    daily_featured = load_gacha_daily_schedules()
     fallback = _mooncell_featured_fallback()
     items: dict[str, dict] = {}
     for g in _load_game_gacha_rows():
@@ -797,8 +832,11 @@ def gen_gacha_ids() -> dict | None:
         if not featured and gid not in available:
             featured = fallback.get(gid, [])
         if gid in manual_featured:
-            # 人工核对的单池 UP 名单优先级最高（Atlas 旧/错数据也可覆盖）。
+            # 人工核对的单池 UP 名单（非每日替换池）优先于 Atlas/Mooncell。
             featured = list(manual_featured[gid])
+        if gid in daily_featured:
+            # 每日替换池用批量逐日时序，优先于活动级并集/旧人工补丁。
+            featured = list(daily_featured[gid])
         item = {
             "name": name,
             "type": g.get("type") or "",
@@ -816,12 +854,14 @@ def gen_gacha_ids() -> dict | None:
                    "overrides/gacha_extra.json",
                    "raw/gacha/gacha_raw.json",
                    "overrides/gacha_available.json",
-                   "overrides/gacha_featured.json"],
+                   "overrides/gacha_featured.json",
+                   "overrides/gacha_daily_schedules.json"],
         "desc": "游戏 gachaId → 名称/类型/时间/UP 名单/特殊池可获得从者（CN；2016 年起缺失项由 Chaldea 旧 ID + Mooncell 旧池补）",
         "count": len(items),
         "counts": {"gachas": len(items),
                    "with_featured": sum(1 for v in items.values() if v["featured"]),
-                   "with_available": sum(1 for v in items.values() if v.get("available"))},
+                   "with_available": sum(1 for v in items.values() if v.get("available")),
+                   "with_daily_schedule": len(daily_featured)},
         "items": items,
     }
 
