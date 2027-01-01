@@ -26,6 +26,19 @@ class TestGachaAvailable(unittest.TestCase):
         self.assertEqual(len(available[5003342]), 19)   # OTS JUNE
         self.assertEqual(len(available[5003555]), 13)   # OTS SEPTEMBER
 
+    def test_manual_featured_override_wins(self):
+        manual = gm.load_gacha_featured()
+        self.assertEqual(len(manual), 22)
+        payload = gm.gen_gacha_ids()
+        items = payload["items"]
+        for gid, ids in manual.items():
+            self.assertEqual(items[str(gid)]["featured"], ids, gid)
+        self.assertEqual(items["5002525"]["featured"], [604200])
+        self.assertEqual(items["5001426"]["featured"],
+                         [100700, 100900, 101200, 102000, 200800, 401200, 500900])
+        self.assertEqual(items["5002318"]["featured"], [1100200])
+        self.assertEqual(items["5002319"]["featured"], [701400])
+
     def test_gen_gacha_ids_attaches_available_only_to_special(self):
         payload = gm.gen_gacha_ids()
         self.assertIsNotNone(payload)
