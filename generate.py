@@ -1,10 +1,38 @@
 #!/usr/bin/env python3
 """FGO 从者知识库完整生成器 v3"""
 
+import enum
 import json, os, sys, re
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
+
+
+def _install_enum_alias_compat() -> None:
+    """兼容 Python 3.12 与新版 fgo-api-types。
+
+    2027.1.1.14+ 的 gameenums.py 会调用 ``Enum._add_alias_``；该方法是
+    Python 3.13+ 才提供的枚举 API。本机运行环境是 3.12，先补一个最小实现：
+    只为枚举成员登记别名名称，不改值映射。Python 3.13+ 保留原生实现。
+    """
+    if hasattr(enum.Enum, "_add_alias_"):
+        return
+
+    def _add_alias_(self, name: str):
+        cls = type(self)
+        if name in cls._member_map_:
+            raise ValueError(f"{name!r} is already defined in {cls.__name__}")
+        cls._member_map_[name] = self
+        try:
+            setattr(cls, name, self)
+        except (AttributeError, TypeError):
+            pass
+        return self
+
+    enum.Enum._add_alias_ = _add_alias_
+
+
+_install_enum_alias_compat()
 
 from fgo_api_types.nice import (
     NiceServant, NiceFunction, NiceBuff, Vals,

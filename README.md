@@ -131,7 +131,7 @@ fgo-wiki/
 | 脚本 | 作用 |
 |------|------|
 | `scripts/sync_all.py` | 一键同步入口（raw → canonical → data 契约；默认跳过卡池，`--with-gacha` 开启） |
-| `scripts/daily_sync.py` | 每日 20:00 同步 + 仅提交推送 `entities/data/references` 到 `main`；失败补偿 `--retry-if-failed`（20:05/20:10/20:15/20:20）；FGOUID 只读取已推送的 `main` |
+| `scripts/daily_sync.py` | 每日 20:00 同步 + 仅提交推送 `entities/data/references` 到 `main`；失败补偿 `--retry-if-failed`（20:35/20:50/21:05/21:20）；FGOUID 只读取已推送的 `main` |
 | `scripts/servant_dates.py` | 从者实装日期与资料最近更新时间（Atlas 卡池/活动、Mooncell 卡池、主线章节日期 + 覆盖） |
 | `scripts/gen_canonical_servants.py` | 从者 MD（raw → 单文件双语/进度） |
 | `scripts/gen_canonical_ce.py` | 礼装 MD（raw → 单文件双语/进度） |
@@ -168,6 +168,10 @@ fgo-wiki/
 cd <本仓库>
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
+# 本机 cron 实际通过 PYTHONPATH 使用 ~/fgo/.deps，升级依赖时两边都要更新：
+#   pip install --target ~/fgo/.deps --upgrade --no-deps fgo-api-types==2027.1.1.14.1.54
+# fgo-api-types 2027.1.1.14+ 使用 Python 3.13 的 Enum._add_alias_；generate.py
+# 在导入前补了 Python 3.12 兼容垫片，requirements 保持该版本时无需另装 Python。
 # 纯本地回归（不依赖 raw）：
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_material_drops
 FGO_WIKI="$PWD" .venv/bin/python -m unittest scripts.test_official_announcements

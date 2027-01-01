@@ -53,7 +53,7 @@ class TestFailureCompensation(_Base):
         self.assertEqual(marker["date"], "2026-12-28")
         self.assertEqual(marker["max_attempts"], ds.MAX_ATTEMPTS)
         self.assertEqual(len(self.alerts), 1)
-        self.assertIn("20:05", self.alerts[0])
+        self.assertIn("20:35", self.alerts[0])
 
     def test_retry_without_marker_does_nothing(self):
         called = []

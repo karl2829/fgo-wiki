@@ -1,3 +1,4 @@
 # 维护者环境依赖（同步/生成脚本与回归测试）
 # 当前环境实测版本；Atlas API 类型升级后按需更新并重跑 scripts/test_*.py
-fgo-api-types==2026.11.11.12.2.26
+# 注意：2027.1.1.14+ 使用 Python 3.13 的 Enum._add_alias_，generate.py 已提供 3.12 兼容垫片。
+fgo-api-types==2027.1.1.14.1.54
