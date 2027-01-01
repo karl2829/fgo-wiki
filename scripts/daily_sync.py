@@ -13,7 +13,7 @@ FGOUID 的每日同步只读取已推送的 main（HEAD == origin/main 且数据
 失败补偿（cron）：
   * 标准 20:00 运行失败（exit != 0）写失败标记
     `~/.config/fgo-wiki/daily_sync_failed.json`，告警写入 `~/fgo/logs/wiki_sync_alerts.log`；
-  * cron 在 20:05 / 20:10 / 20:15 / 20:20 运行 `--retry-if-failed`，
+  * cron 在 20:35 / 20:50 / 21:05 / 21:20 运行 `--retry-if-failed`，
     仅当当天存在失败标记才补跑一轮；最多 5 次（首次 + 4 次补跑）；
   * 成功（或补跑成功）清除标记并记录恢复；失败达到上限后停止自动补跑并告警；
   * 可选 webhook：环境变量 `FGO_WIKI_ALERT_WEBHOOK` 或
@@ -308,7 +308,7 @@ def main(argv=None) -> int:
     _write_failure(marker)
     if attempts == 1:
         _alert(f"fgo-wiki 每日数据同步失败（exit {rc}，第 1/{MAX_ATTEMPTS} 次）；"
-               "将在 20:05 / 20:10 / 20:15 / 20:20 自动补跑，详见 logs/wiki_sync.log")
+               "将在 20:35 / 20:50 / 21:05 / 21:20 自动补跑，详见 logs/wiki_sync.log")
     elif attempts >= MAX_ATTEMPTS:
         _alert(f"fgo-wiki 每日数据同步连续失败 {attempts} 次（exit {rc}），自动补跑已停止；"
                "需要人工处理，详见 logs/wiki_sync.log")
