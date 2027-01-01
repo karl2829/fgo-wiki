@@ -42,11 +42,12 @@
    "count": 4130,
    "counts": {
     "gachas": 4130,
-    "with_featured": 3570,
-    "with_available": 20
+    "with_featured": 3553,
+    "with_available": 20,
+    "with_daily_schedule": 898
    },
-   "generated_at": "2027-01-02T04:51:43+08:00",
-   "sha256": "c732686327a5fe4d"
+   "generated_at": "2027-01-02T06:18:39+08:00",
+   "sha256": "2495de341df871eb"
   },
   "quests.json": {
    "count": 15432,

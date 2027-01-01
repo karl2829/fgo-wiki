@@ -52,6 +52,54 @@ class TestGachaAvailable(unittest.TestCase):
         ordinary = next(v for k, v in items.items() if int(k) not in available)
         self.assertNotIn("available", ordinary)
 
+    def test_daily_schedules_cover_all_daily_gachas_and_drive_featured(self):
+        schedules = gm.load_gacha_daily_schedules()
+        payload = gm.gen_gacha_ids()
+        self.assertIsNotNone(payload)
+        items = payload["items"]
+        daily_gids = {int(gid) for gid, item in items.items()
+                      if "每日替换" in str(item.get("name") or "")}
+        self.assertEqual(set(schedules), daily_gids)
+        self.assertEqual(len(schedules), 898)
+        for gid in daily_gids:
+            self.assertEqual(items[str(gid)]["featured"], schedules[gid], gid)
+        self.assertEqual(payload["counts"]["with_daily_schedule"], len(schedules))
+
+    def test_daily_schedule_examples_are_not_event_unions(self):
+        payload = gm.gen_gacha_ids()
+        items = payload["items"]
+        # 2022 6 周年：首日只有一个 UP，不是整期并集。
+        self.assertEqual(items["5002124"]["featured"], [604200])
+        self.assertEqual(items["5002125"]["featured"], [103600, 103900, 104200, 604200])
+        self.assertNotEqual(items["5002126"]["featured"], items["5002125"]["featured"])
+        # 日替/职阶池：按日映射、按职阶展开。
+        self.assertEqual(items["5001554"]["featured"], [103500, 103700])
+        self.assertEqual(items["5001692"]["featured"], [1100500])
+        self.assertIn(100100, items["5001984"]["featured"])
+        self.assertNotIn(200100, items["5001984"]["featured"])
+        self.assertIn(400100, items["5001992"]["featured"])
+        self.assertNotIn(100100, items["5001992"]["featured"])
+        # CE 池为空；固定池沿用固定名单。
+        self.assertEqual(items["5001740"]["featured"], [])
+        self.assertEqual(items["5002080"]["featured"], [204200, 703800, 2300400])
+        # 页面日期错字/维护后/边界行也已纳入。
+        self.assertEqual(items["5001831"]["featured"],
+                         [101300, 104100, 203300, 400400, 500400, 701100])
+        self.assertEqual(items["5002266"]["featured"], [2500200])
+
+    def test_daily_schedule_file_metadata(self):
+        import json
+        path = os.path.join(WIKI, "overrides", "gacha_daily_schedules.json")
+        with open(path, encoding="utf-8") as f:
+            payload = json.load(f)
+        self.assertEqual(payload["count"], 898)
+        self.assertEqual(sum(payload["sources"].values()), 898)
+        self.assertEqual(set(payload["sources"]), {"scheduled", "fixed", "ce_only", "class"})
+        for gid, entry in payload["items"].items():
+            self.assertIsInstance(int(gid), int)
+            self.assertTrue(str(entry["source"]))
+            self.assertEqual(entry["featured"], sorted(set(entry["featured"])))
+
     def test_old_gacha_featured_backfilled_from_mooncell(self):
         payload = gm.gen_gacha_ids()
         items = payload["items"]
