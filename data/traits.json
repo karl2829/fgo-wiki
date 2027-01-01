@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T20:49:42+08:00",
+ "generated_at": "2027-01-02T04:53:22+08:00",
  "source": [
   "raw/servants/CN",
   "raw/servants/JP",
@@ -10,8 +10,8 @@
  "count": 89,
  "counts": {
   "traits": 89,
-  "servants": 489,
-  "jp_only": 28
+  "servants": 490,
+  "jp_only": 29
  },
  "items": {
   "zeroStarServant": {
@@ -3729,8 +3729,8 @@
    "name": "人型",
    "aliases": [],
    "kind": "regular",
-   "count": 476,
-   "jp_only": 28,
+   "count": 477,
+   "jp_only": 29,
    "servants": [
     {
      "id": "100100",
@@ -6453,6 +6453,16 @@
      "note": ""
     },
     {
+     "id": "506200",
+     "collection_no": 490,
+     "name": "蒼崎橙子",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": "仅部分形态:第1阶段、第2阶段、第3阶段"
+    },
+    {
      "id": "600100",
      "collection_no": 39,
      "name": "佐佐木小次郎",
@@ -8499,8 +8509,8 @@
    "name": "人科从者",
    "aliases": [],
    "kind": "regular",
-   "count": 365,
-   "jp_only": 15,
+   "count": 366,
+   "jp_only": 16,
    "servants": [
     {
      "id": "100100",
@@ -10741,6 +10751,16 @@
      "class_rank": 4,
      "jp_only": true,
      "note": ""
+    },
+    {
+     "id": "506200",
+     "collection_no": 490,
+     "name": "蒼崎橙子",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": "仅部分形态:第1阶段、第2阶段、第3阶段"
     },
     {
      "id": "600100",
@@ -13201,8 +13221,8 @@
    "name": "善",
    "aliases": [],
    "kind": "combo",
-   "count": 223,
-   "jp_only": 14,
+   "count": 224,
+   "jp_only": 15,
    "servants": [
     {
      "id": "100100",
@@ -14638,6 +14658,16 @@
      "id": "506100",
      "collection_no": 489,
      "name": "天草四郎〔サンタ〕",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "506200",
+     "collection_no": 490,
+     "name": "蒼崎橙子",
      "class": "caster",
      "class_cn": "魔术师",
      "class_rank": 4,
@@ -17251,8 +17281,8 @@
    "name": "天属性从者",
    "aliases": [],
    "kind": "regular",
-   "count": 81,
-   "jp_only": 6,
+   "count": 82,
+   "jp_only": 7,
    "servants": [
     {
      "id": "101900",
@@ -17775,6 +17805,16 @@
      "note": ""
     },
     {
+     "id": "506200",
+     "collection_no": 490,
+     "name": "蒼崎橙子",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": "仅部分形态:第4阶段、第5阶段"
+    },
+    {
      "id": "601000",
      "collection_no": 41,
      "name": "斯忒诺",
@@ -18071,8 +18111,8 @@
    "name": "太空飞行",
    "aliases": [],
    "kind": "regular",
-   "count": 33,
-   "jp_only": 2,
+   "count": 34,
+   "jp_only": 3,
    "servants": [
     {
      "id": "202000",
@@ -18123,6 +18163,16 @@
      "class_rank": 4,
      "jp_only": false,
      "note": "仅部分形态:第4阶段、第5阶段"
+    },
+    {
+     "id": "506200",
+     "collection_no": 490,
+     "name": "蒼崎橙子",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": "仅部分形态:第2阶段、第3阶段、第4阶段、第5阶段"
     },
     {
      "id": "601800",
@@ -26213,8 +26263,8 @@
    "name": "机械",
    "aliases": [],
    "kind": "regular",
-   "count": 28,
-   "jp_only": 4,
+   "count": 29,
+   "jp_only": 5,
    "servants": [
     {
      "id": "103100",
@@ -26285,6 +26335,16 @@
      "class_rank": 4,
      "jp_only": false,
      "note": ""
+    },
+    {
+     "id": "506200",
+     "collection_no": 490,
+     "name": "蒼崎橙子",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": "仅部分形态:第2阶段、第3阶段"
     },
     {
      "id": "603000",
@@ -26703,8 +26763,8 @@
    "name": "活在当下的人类",
    "aliases": [],
    "kind": "regular",
-   "count": 34,
-   "jp_only": 2,
+   "count": 35,
+   "jp_only": 3,
    "servants": [
     {
      "id": "104900",
@@ -26884,6 +26944,16 @@
      "class_cn": "魔术师",
      "class_rank": 4,
      "jp_only": false,
+     "note": ""
+    },
+    {
+     "id": "506200",
+     "collection_no": 490,
+     "name": "蒼崎橙子",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
      "note": ""
     },
     {
@@ -27733,8 +27803,8 @@
    "name": "混沌",
    "aliases": [],
    "kind": "combo",
-   "count": 192,
-   "jp_only": 8,
+   "count": 193,
+   "jp_only": 9,
    "servants": [
     {
      "id": "100500",
@@ -28620,6 +28690,16 @@
      "id": "506100",
      "collection_no": 489,
      "name": "天草四郎〔サンタ〕",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "506200",
+     "collection_no": 490,
+     "name": "蒼崎橙子",
      "class": "caster",
      "class_cn": "魔术师",
      "class_rank": 4,
@@ -29663,8 +29743,8 @@
    "name": "混沌且七骑士",
    "aliases": [],
    "kind": "combo",
-   "count": 138,
-   "jp_only": 6,
+   "count": 139,
+   "jp_only": 7,
    "servants": [
     {
      "id": "100500",
@@ -30550,6 +30630,16 @@
      "id": "506100",
      "collection_no": 489,
      "name": "天草四郎〔サンタ〕",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
+     "jp_only": true,
+     "note": ""
+    },
+    {
+     "id": "506200",
+     "collection_no": 490,
+     "name": "蒼崎橙子",
      "class": "caster",
      "class_cn": "魔术师",
      "class_rank": 4,
@@ -45793,8 +45883,8 @@
    "name": "超巨大",
    "aliases": [],
    "kind": "regular",
-   "count": 15,
-   "jp_only": 3,
+   "count": 16,
+   "jp_only": 4,
    "servants": [
     {
      "id": "205400",
@@ -45813,6 +45903,16 @@
      "class": "lancer",
      "class_cn": "枪兵",
      "class_rank": 2,
+     "jp_only": true,
+     "note": "仅部分形态:第4阶段、第5阶段"
+    },
+    {
+     "id": "506200",
+     "collection_no": 490,
+     "name": "蒼崎橙子",
+     "class": "caster",
+     "class_cn": "魔术师",
+     "class_rank": 4,
      "jp_only": true,
      "note": "仅部分形态:第4阶段、第5阶段"
     },

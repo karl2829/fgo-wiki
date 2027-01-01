@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T20:47:58+08:00",
+ "generated_at": "2027-01-02T04:51:37+08:00",
  "source": [
   "raw/servants/CN",
   "raw/servants/JP"
  ],
  "desc": "内部 id → 图鉴编号（collectionNo）",
- "count": 489,
+ "count": 490,
  "counts": {
-  "servants": 489
+  "servants": 490
  },
  "items": {
   "1000100": 164,
@@ -495,6 +495,7 @@
   "505900": 462,
   "506000": 477,
   "506100": 489,
+  "506200": 490,
   "605200": 463,
   "605300": 474,
   "705300": 475,

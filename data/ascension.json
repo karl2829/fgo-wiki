@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T20:47:55+08:00",
+ "generated_at": "2027-01-02T04:51:34+08:00",
  "source": [
   "raw/servants/JP（形态以 JP 为准，CN 补缺）",
   "Mooncell 灵衣一览"
  ],
  "desc": "按战斗形象的阵营/属性/特性（Atlas ascensionAdd + 属性覆盖 + traitAdd + 灵衣）；含 Mooncell 灵衣名与 Jekyll/Hyde 特殊形态",
- "count": 67,
+ "count": 68,
  "counts": {
-  "servants": 67,
-  "rows": 206,
-  "form_servants": 489,
-  "forms": 1620,
+  "servants": 68,
+  "rows": 211,
+  "form_servants": 490,
+  "forms": 1623,
   "costumes": 154
  },
  "items": {
@@ -1337,6 +1337,38 @@
     "alignment": "中立·善",
     "attribute": "地",
     "traits": "中立、善、地、地属性、男性、魔兽型从者、兽科从者、七骑士职阶、魔术师"
+   }
+  ],
+  "506200": [
+   {
+    "asc": 0,
+    "alignment": "混沌·善",
+    "attribute": "人",
+    "traits": "混沌、善、人、人属性、女性、活在当下的人类、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 1,
+    "alignment": "混沌·善",
+    "attribute": "人",
+    "traits": "混沌、善、人、人属性、女性、活在当下的人类、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 2,
+    "alignment": "混沌·善",
+    "attribute": "人",
+    "traits": "混沌、善、人、人属性、女性、活在当下的人类、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 3,
+    "alignment": "混沌·善",
+    "attribute": "天",
+    "traits": "混沌、善、天、天属性、女性、活在当下的人类、七骑士职阶、魔术师"
+   },
+   {
+    "asc": 4,
+    "alignment": "混沌·善",
+    "attribute": "天",
+    "traits": "混沌、善、天、天属性、女性、活在当下的人类、七骑士职阶、魔术师"
    }
   ],
   "605300": [
@@ -19385,6 +19417,40 @@
      "alignment": "混沌·善",
      "attribute": "人",
      "traits": "混沌、善、人、人属性、男性、持有灵衣之人、七骑士职阶、魔术师"
+    }
+   ]
+  },
+  "506200": {
+   "name": "蒼崎橙子",
+   "cno": 490,
+   "region": "JP",
+   "forms": [
+    {
+     "key": "stage:1",
+     "kind": "stage",
+     "stage": 1,
+     "label": "战斗形象「第1阶段」",
+     "alignment": "混沌·善",
+     "attribute": "人",
+     "traits": "混沌、善、人、人属性、女性、活在当下的人类、七骑士职阶、魔术师"
+    },
+    {
+     "key": "stage:2",
+     "kind": "stage",
+     "stage": 2,
+     "label": "战斗形象「第2阶段」",
+     "alignment": "混沌·善",
+     "attribute": "人",
+     "traits": "混沌、善、人、人属性、女性、活在当下的人类、七骑士职阶、魔术师"
+    },
+    {
+     "key": "stage:3",
+     "kind": "stage",
+     "stage": 3,
+     "label": "战斗形象「第3阶段」",
+     "alignment": "混沌·善",
+     "attribute": "天",
+     "traits": "混沌、善、天、天属性、女性、活在当下的人类、七骑士职阶、魔术师"
     }
    ]
   }

@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T20:56:45+08:00",
+ "generated_at": "2027-01-02T04:54:41+08:00",
  "source": [
   "entities/craft-essences"
  ],
- "count": 2731,
+ "count": 2737,
  "items": {
   "90086001": {
    "name": "简中版6周年纪念",
@@ -12646,6 +12646,26 @@
    "cn_released": 0,
    "file": "entities/craft-essences/9312730.md"
   },
+  "9312750": {
+   "name": "スノー・クラフト",
+   "name_jp": "スノー・クラフト",
+   "rarity": 4,
+   "cost": 9,
+   "ce_type": "从者牵绊礼装",
+   "effect": "自身の被ダメージを300カットする状態を付与",
+   "cn_released": 0,
+   "file": "entities/craft-essences/9312750.md"
+  },
+  "9312780": {
+   "name": "クライン・ゲート",
+   "name_jp": "クライン・ゲート",
+   "rarity": 4,
+   "cost": 9,
+   "ce_type": "从者牵绊礼装",
+   "effect": "[servantName 506200](キャスター)装備時のみ、自身の宝具威力を30%アップ＆「NPが0%の時、攻撃時のダメージ前に自身の攻撃力を20%アップ(1回)する状態」を付与",
+   "cn_released": 0,
+   "file": "entities/craft-essences/9312780.md"
+  },
   "9400010": {
    "name": "顽强",
    "name_jp": "頑強",
@@ -21946,6 +21966,36 @@
    "cn_released": 0,
    "file": "entities/craft-essences/9409830.md"
   },
+  "9409840": {
+   "name": "厄除けの一矢",
+   "name_jp": "厄除けの一矢",
+   "rarity": 5,
+   "cost": 12,
+   "ce_type": "从者牵绊礼装",
+   "effect": "自身のNPを50%チャージした状態でバトルを開始する＆宝具使用時にチャージ段階を1段階分上げる(1回)＆弱体耐性を5%アップ 自身のNPを60%チャージした状態でバトルを開始する＆宝具使用時にチャージ段階を1段階分上げる(1回)＆弱体耐性を10%アップ[最大解放]",
+   "cn_released": 0,
+   "file": "entities/craft-essences/9409840.md"
+  },
+  "9409850": {
+   "name": "明くる年の此方から",
+   "name_jp": "明くる年の此方から",
+   "rarity": 4,
+   "cost": 9,
+   "ce_type": "从者牵绊礼装",
+   "effect": "自身に毎ターンNP4%獲得状態を付与＆クリティカル威力を5%アップ＆スター集中度を50%アップ 自身に毎ターンNP5%獲得状態を付与＆クリティカル威力を10%アップ＆スター集中度を100%アップ[最大解放]",
+   "cn_released": 0,
+   "file": "entities/craft-essences/9409850.md"
+  },
+  "9409860": {
+   "name": "子羊たちの沈黙",
+   "name_jp": "子羊たちの沈黙",
+   "rarity": 3,
+   "cost": 5,
+   "ce_type": "从者牵绊礼装",
+   "effect": "クエストクリアで得られるQPを2027増やす クエストクリアで得られるQPを2027増やす ＋ 自身の強化解除耐性を2.7%アップ[最大解放]",
+   "cn_released": 0,
+   "file": "entities/craft-essences/9409860.md"
+  },
   "9800300": {
    "name": "概念礼装经验卡：冲太",
    "name_jp": "概念礼装EXPカード：おき太",
@@ -27315,6 +27365,16 @@
    "effect": "効果なし",
    "cn_released": 0,
    "file": "entities/craft-essences/9809910.md"
+  },
+  "9810230": {
+   "name": "概念礼装EXPカード：羊を数える",
+   "name_jp": "概念礼装EXPカード：羊を数える",
+   "rarity": 4,
+   "cost": 9,
+   "ce_type": "从者牵绊礼装",
+   "effect": "効果なし",
+   "cn_released": 0,
+   "file": "entities/craft-essences/9810230.md"
   }
  }
 }

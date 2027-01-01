@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T20:56:44+08:00",
+ "generated_at": "2027-01-02T04:54:40+08:00",
  "source": [
   "entities/events",
   "entities/gacha",
   "raw/gacha",
   "raw/events"
  ],
- "count": 518,
+ "count": 519,
  "counts": {
-  "events": 429,
+  "events": 430,
   "gacha": 89
  },
  "events": [
@@ -4731,6 +4731,17 @@
    "status": "",
    "banner": "",
    "file": "entities/events/80652.md"
+  },
+  {
+   "id": "80658",
+   "region": "JP",
+   "name": "蒼崎橙子体験クエスト",
+   "event_type": "eventQuest",
+   "start_time": "2026-12-31",
+   "end_time": "2027-01-15",
+   "status": "",
+   "banner": "https://static.atlasacademy.io/JP/Banner/event_war_80570.png",
+   "file": "entities/events/80658.md"
   }
  ],
  "gacha": [

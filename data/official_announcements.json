@@ -1,19 +1,8 @@
 {
  "schema_version": 1,
- "built_at": "2026-12-28",
+ "built_at": "2027-01-01",
  "source": "official",
  "events": [
-  {
-   "id": "17006",
-   "kind": "maint",
-   "title": "版本更新维护公告（2025年12月30日 23时）",
-   "raw_title": "版本更新维护公告（2025年12月30日 23时）",
-   "start_at": "2025-12-30",
-   "end_at": "2025-12-31",
-   "detail_url": "",
-   "banner_url": "",
-   "source": "official"
-  },
   {
    "id": "17007",
    "kind": "event",

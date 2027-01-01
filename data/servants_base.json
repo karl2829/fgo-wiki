@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T20:56:44+08:00",
+ "generated_at": "2027-01-02T04:54:40+08:00",
  "source": [
   "entities/servants",
   "data/alias_map.json",
   "data/servant_cards.json"
  ],
- "count": 489,
+ "count": 490,
  "items": {
   "1000100": {
    "name_cn": "Passionlip",
@@ -9927,6 +9927,32 @@
    "jp_release_estimated": false,
    "updated_at": "2026-12-27",
    "file": "entities/servants/506100.md"
+  },
+  "506200": {
+   "name_cn": "蒼崎橙子",
+   "name_jp": "蒼崎橙子",
+   "aliases": [],
+   "servant_class": "caster",
+   "rarity": 5,
+   "cost": 16,
+   "alignment": "混沌·善",
+   "camp": "人",
+   "gender": "女性",
+   "gacha": "",
+   "traits": "人、善、混沌、活在当下的人类、convertScoreStartingNpToNpDamage",
+   "atk_base": 1645,
+   "atk_max": 10650,
+   "hp_base": 2242,
+   "hp_max": 15288,
+   "max_level": 90,
+   "star_rate": "110%",
+   "death_rate": "33.0%",
+   "cn_released": 0,
+   "cn_release_at": "",
+   "jp_release_at": "2027-01-01",
+   "jp_release_estimated": false,
+   "updated_at": "2027-01-01",
+   "file": "entities/servants/506200.md"
   },
   "600100": {
    "name_cn": "佐佐木小次郎",

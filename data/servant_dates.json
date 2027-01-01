@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T20:37:03+08:00",
+ "generated_at": "2027-01-02T04:50:42+08:00",
  "desc": "从者国服/日服实装日期（首次可获得）与 wiki 资料最近更新时间",
  "source": [
   "overrides/servant_dates.json",
@@ -12,7 +12,7 @@
   "data/servant_sync_state_CN.json",
   "data/servant_sync_state_JP.json"
  ],
- "count": 491,
+ "count": 492,
  "items": {
   "100100": {
    "cn_release_at": "2016-09-29",
@@ -2213,6 +2213,14 @@
    "updated_at": "2026-12-27",
    "cn_source": "",
    "jp_source": "event"
+  },
+  "506200": {
+   "cn_release_at": "",
+   "jp_release_at": "2027-01-01",
+   "jp_release_estimated": false,
+   "updated_at": "2027-01-01",
+   "cn_source": "",
+   "jp_source": "gacha_name"
   },
   "600100": {
    "cn_release_at": "2016-09-29",
