@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T04:54:42+08:00",
+ "generated_at": "2027-01-02T20:07:04+08:00",
  "artifacts": {
   "ascension.json": {
    "count": 68,
@@ -11,32 +11,32 @@
     "forms": 1623,
     "costumes": 154
    },
-   "generated_at": "2027-01-02T04:51:34+08:00",
-   "sha256": "f8320c349d9568ed"
+   "generated_at": "2027-01-02T20:01:26+08:00",
+   "sha256": "d5df1a3896263bce"
   },
   "servant_cno.json": {
    "count": 490,
    "counts": {
     "servants": 490
    },
-   "generated_at": "2027-01-02T04:51:37+08:00",
-   "sha256": "96e0fac399dfee03"
+   "generated_at": "2027-01-02T20:01:29+08:00",
+   "sha256": "3e95f3340b2ca727"
   },
   "ce_names.json": {
    "count": 2554,
    "counts": {
     "ces": 2554
    },
-   "generated_at": "2027-01-02T04:51:37+08:00",
-   "sha256": "05450711f32437b9"
+   "generated_at": "2027-01-02T20:01:29+08:00",
+   "sha256": "c8ac124e864f2638"
   },
   "bond_ce.json": {
    "count": 450,
    "counts": {
     "ces": 450
    },
-   "generated_at": "2027-01-02T04:51:38+08:00",
-   "sha256": "22b9cc9fc9eb2518"
+   "generated_at": "2027-01-02T20:01:29+08:00",
+   "sha256": "7daf46483d33b635"
   },
   "gacha_ids.json": {
    "count": 4130,
@@ -46,8 +46,8 @@
     "with_available": 20,
     "with_daily_schedule": 898
    },
-   "generated_at": "2027-01-02T06:18:39+08:00",
-   "sha256": "2495de341df871eb"
+   "generated_at": "2027-01-02T20:01:35+08:00",
+   "sha256": "16036a0d66800cf4"
   },
   "quests.json": {
    "count": 15432,
@@ -55,16 +55,16 @@
     "quests": 15432,
     "wars": 232
    },
-   "generated_at": "2027-01-02T04:51:43+08:00",
-   "sha256": "1cc78a5b48521de9"
+   "generated_at": "2027-01-02T20:01:35+08:00",
+   "sha256": "d094aad725d303a6"
   },
   "shops.json": {
    "count": 4724,
    "counts": {
     "shops": 4724
    },
-   "generated_at": "2027-01-02T04:51:44+08:00",
-   "sha256": "dbebda4875de3f79"
+   "generated_at": "2027-01-02T20:01:35+08:00",
+   "sha256": "f4d793fed4c65a95"
   },
   "ce_regions.json": {
    "count": 2747,
@@ -73,16 +73,16 @@
     "cn": 2554,
     "jp": 2736
    },
-   "generated_at": "2027-01-02T04:51:44+08:00",
-   "sha256": "fbd302176749b68f"
+   "generated_at": "2027-01-02T20:01:36+08:00",
+   "sha256": "f41cffa693917d8d"
   },
   "bond_bonus_svt.json": {
    "count": 8,
    "counts": {
     "ces": 8,
-    "svts": 850
+    "svts": 852
    },
-   "generated_at": "2027-01-02T04:51:53+08:00"
+   "generated_at": "2027-01-02T20:01:43+08:00"
   },
   "strengthenings.json": {
    "count": 49,
@@ -91,7 +91,7 @@
     "scanned": 461,
     "rows": 49
    },
-   "generated_at": "2027-01-02T04:53:29+08:00"
+   "generated_at": "2027-01-02T20:03:21+08:00"
   },
   "servant_cards.json": {
    "count": 489,
@@ -100,7 +100,7 @@
     "JP": 489,
     "CN_TL": 29
    },
-   "generated_at": "2027-01-02T04:53:14+08:00"
+   "generated_at": "2027-01-02T20:03:06+08:00"
   },
   "traits.json": {
    "count": 89,
@@ -109,7 +109,7 @@
     "servants": 490,
     "jp_only": 29
    },
-   "generated_at": "2027-01-02T04:53:22+08:00"
+   "generated_at": "2027-01-02T20:03:14+08:00"
   },
   "tokou.json": {
    "count": 229,
@@ -121,7 +121,7 @@
     "universal": 32,
     "targets": 89
    },
-   "generated_at": "2027-01-02T04:53:26+08:00"
+   "generated_at": "2027-01-02T20:03:18+08:00"
   },
   "material_drops.json": {
    "count": 570,
@@ -136,8 +136,8 @@
      "event": 150
     }
    },
-   "generated_at": "2027-01-02T04:54:24+08:00",
-   "sha256": "b0ec9a592ac3e978"
+   "generated_at": "2027-01-02T20:06:45+08:00",
+   "sha256": "3a7f2d438250bbae"
   },
   "servant_materials.json": {
    "count": 490,
@@ -149,8 +149,8 @@
     "cn_fields": 1346,
     "jp_fields": 87
    },
-   "generated_at": "2027-01-02T04:53:19+08:00",
-   "sha256": "11d6b48ac810019e"
+   "generated_at": "2027-01-02T20:03:11+08:00",
+   "sha256": "069c143019ff5391"
   },
   "official_announcements.json": {
    "count": 255,
@@ -163,7 +163,7 @@
   "voices.json": {
    "count": 465,
    "counts": {},
-   "generated_at": "2027-01-02T04:54:39+08:00"
+   "generated_at": "2027-01-02T20:07:00+08:00"
   },
   "bond_bonus.json": {
    "count": 11,
@@ -171,12 +171,12 @@
     "ces": 11,
     "svts": 828
    },
-   "generated_at": "2027-01-02T04:54:39+08:00"
+   "generated_at": "2027-01-02T20:07:00+08:00"
   },
   "bondce.json": {
    "count": 451,
    "counts": {},
-   "generated_at": "2027-01-02T04:54:39+08:00"
+   "generated_at": "2027-01-02T20:07:01+08:00"
   },
   "events_gacha.json": {
    "count": 519,
@@ -184,17 +184,17 @@
     "events": 430,
     "gacha": 89
    },
-   "generated_at": "2027-01-02T04:54:40+08:00"
+   "generated_at": "2027-01-02T20:07:01+08:00"
   },
   "servants_base.json": {
    "count": 490,
    "counts": {},
-   "generated_at": "2027-01-02T04:54:40+08:00"
+   "generated_at": "2027-01-02T20:07:02+08:00"
   },
   "craft_essences.json": {
    "count": 2737,
    "counts": {},
-   "generated_at": "2027-01-02T04:54:41+08:00"
+   "generated_at": "2027-01-02T20:07:02+08:00"
   },
   "ce_details.json": {
    "count": 2747,
@@ -202,21 +202,21 @@
     "raw_files": 5290,
     "stored": 2747
    },
-   "generated_at": "2027-01-02T04:54:42+08:00"
+   "generated_at": "2027-01-02T20:07:04+08:00"
   },
   "mystic_codes.json": {
    "count": 26,
    "counts": {},
-   "generated_at": "2027-01-02T04:54:42+08:00"
+   "generated_at": "2027-01-02T20:07:04+08:00"
   },
   "alias_exceptions.json": {
    "count": 6,
    "counts": {},
-   "generated_at": "2027-01-02T04:54:42+08:00"
+   "generated_at": "2027-01-02T20:07:04+08:00"
   },
   "servant_dates.json": {
    "count": 492,
-   "generated_at": "2027-01-02T04:50:42+08:00"
+   "generated_at": "2027-01-02T20:00:40+08:00"
   }
  }
 }
