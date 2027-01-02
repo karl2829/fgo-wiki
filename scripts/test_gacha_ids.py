@@ -14,6 +14,19 @@ from scripts import gen_machine_data as gm  # noqa: E402
 
 
 class TestGachaAvailable(unittest.TestCase):
+
+    def test_gacha_date_override_applies(self):
+        dates = gm.load_gacha_dates()
+        self.assertEqual(len(dates), 59)
+        self.assertEqual(dates[5003436], {"opened_at": 1785279600})
+        payload = gm.gen_gacha_ids()
+        items = payload["items"]
+        for gid in range(5003428, 5003487):
+            self.assertEqual(items[str(gid)]["opened_at"], 1785279600)
+            self.assertEqual(items[str(gid)]["closed_at"], 1788415199)
+        # 11 月第二批复刻保持原时间
+        self.assertEqual(items["5003651"]["opened_at"], 1793858400)
+
     def test_override_shape_and_2026_lists(self):
         available = gm.load_gacha_available()
         self.assertEqual(len(available), 20)
