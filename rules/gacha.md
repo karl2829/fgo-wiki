@@ -4,7 +4,7 @@
 
 > 抽卡基础概率、UP 概率、11 连保底与 330 抽确定召唤属于**全局规则**，维护在 `rules/gacha_probability.md` / `data/gacha_probability.json`；本文件不按卡池存概率。
 生成脚本：`scripts/gen_machine_data.py::gen_gacha_ids`。
-输入：`raw/atlas/nice_gacha.json`（Atlas CN 导出）+ `overrides/gacha_extra.json`（Chaldea 维护的 2016～2019 缺失游戏池 ID/名称/时间）+ `raw/gacha/gacha_raw.json`（补 2016 年起旧池缺失的 UP 名单）+ `overrides/gacha_available.json` + `overrides/gacha_featured.json` + `overrides/gacha_daily_schedules.json`（每日替换池批量日替时序）。
+输入：`raw/atlas/nice_gacha.json`（Atlas CN 导出）+ `overrides/gacha_extra.json`（Chaldea 维护的 2016～2019 缺失游戏池 ID/名称/时间）+ `raw/gacha/gacha_raw.json`（补 2016 年起旧池缺失的 UP 名单）+ `overrides/gacha_available.json` + `overrides/gacha_featured.json` + `overrides/gacha_daily_schedules.json`（每日替换池批量日替时序）+ `overrides/gacha_dates.json`（人工核对后的异常开闭池时间覆盖）。
 
 ## 字段
 
@@ -34,6 +34,7 @@
 - 新增特殊池/复刻时只改 upstream `overrides/gacha_available.json`，再跑
   `python3 scripts/gen_machine_data.py` 生成 `data/gacha_ids.json`；
 - 下游 FGOUID 的 `gacha_names.available` 由 `tools/sync_gacha_ids.py` 同步，不手改数据库。
+- `overrides/gacha_dates.json` 只覆盖已核对的 `opened_at`/`closed_at`（如 2026-07-29 的 `冠位戴冠战：Extra` 推荐召唤 5003428～5003486：Atlas 误记为 08-26；同一批 ID 后在 08-26 再次出现抽取，当前按最早开放/最晚关闭合并窗口）；新增日期修正必须写清公告/用户抽取证据。
 - 2016～2019 早期国服池：Atlas CN 导出缺少部分 gachaId；`overrides/gacha_extra.json` 收 Chaldea `mstGachaCNExtra.json` 的 117 条 id/名称/时间（只增不改 Atlas），`featured` 仍按上面规则由 Mooncell 兜底；匹配不到保持空。
 - 公开来源调查结论（2026-12-31，2027-01-02 补）：Atlas CN/JP `mstGacha`、Chaldea `mstGachaCNExtra` 没有更早的完整 UP 结构化数据；每日替换池的逐日名单已由 Mooncell 日替表批量补齐（见上），不受此限制。账号抽卡记录里仍出现的早期 5 位旧 gachaId（多为剧情/日常池）在可获得的公开数据中查不到名称/UP，暂不强行补录。
 

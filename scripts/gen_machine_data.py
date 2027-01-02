@@ -811,6 +811,33 @@ def _mooncell_featured_fallback() -> dict[int, list[int]]:
     return out
 
 
+def load_gacha_dates() -> dict[int, dict]:
+    """人工核对的卡池开闭时间覆盖（优先于 Atlas/Mooncell 原始时间）。"""
+    path = os.path.join(OVERRIDES_DIR, "gacha_dates.json")
+    data = _load_json(path)
+    raw = data.get("items") if isinstance(data, dict) else {}
+    out: dict[int, dict] = {}
+    if not isinstance(raw, dict):
+        return out
+    for key, val in raw.items():
+        if not isinstance(val, dict):
+            continue
+        try:
+            gid = int(key)
+        except (TypeError, ValueError):
+            continue
+        row = {}
+        for field in ("opened_at", "closed_at"):
+            if field in val:
+                try:
+                    row[field] = int(val.get(field) or 0)
+                except (TypeError, ValueError):
+                    pass
+        if row:
+            out[gid] = row
+    return out
+
+
 def gen_gacha_ids() -> dict | None:
     path = os.path.join(RAW_ATLAS, "nice_gacha.json")
     if not os.path.exists(path):
@@ -818,6 +845,7 @@ def gen_gacha_ids() -> dict | None:
     available = load_gacha_available()
     manual_featured = load_gacha_featured()
     daily_featured = load_gacha_daily_schedules()
+    date_overrides = load_gacha_dates()
     fallback = _mooncell_featured_fallback()
     items: dict[str, dict] = {}
     for g in _load_game_gacha_rows():
@@ -844,6 +872,10 @@ def gen_gacha_ids() -> dict | None:
             "closed_at": int(g.get("closedAt") or 0),
             "featured": featured,
         }
+        try:
+            item.update(date_overrides.get(gid) or {})
+        except Exception:
+            pass
         if gid in available:
             item["available"] = available[gid]
         items[str(gid)] = item
@@ -855,7 +887,8 @@ def gen_gacha_ids() -> dict | None:
                    "raw/gacha/gacha_raw.json",
                    "overrides/gacha_available.json",
                    "overrides/gacha_featured.json",
-                   "overrides/gacha_daily_schedules.json"],
+                   "overrides/gacha_daily_schedules.json",
+                   "overrides/gacha_dates.json"],
         "desc": "游戏 gachaId → 名称/类型/时间/UP 名单/特殊池可获得从者（CN；2016 年起缺失项由 Chaldea 旧 ID + Mooncell 旧池补）",
         "count": len(items),
         "counts": {"gachas": len(items),
